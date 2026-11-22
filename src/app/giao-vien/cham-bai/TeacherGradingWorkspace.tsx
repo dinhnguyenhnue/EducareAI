@@ -18,12 +18,53 @@ export function TeacherGradingWorkspace({
 }) {
   const { pushToast } = useToast();
   const [submissions, setSubmissions] = useState(initialSubmissions);
+  const [statusFilter, setStatusFilter] = useState<"ALL" | "PENDING" | "GRADED">(
+    "ALL"
+  );
+  const [assignmentIdFilter, setAssignmentIdFilter] = useState<string | null>(
+    null
+  );
   const [selectedId, setSelectedId] = useState<string>(
     initialSubmissions[0]?.id || ""
   );
 
+  React.useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    const trangThai = params.get("trang-thai");
+    if (trangThai === "cho-cham") {
+      setStatusFilter("PENDING");
+    } else if (trangThai === "da-cham") {
+      setStatusFilter("GRADED");
+    }
+    const asmId = params.get("assignmentId");
+    if (asmId) {
+      setAssignmentIdFilter(asmId);
+    }
+    const subId = params.get("id");
+    if (subId && initialSubmissions.some((s) => s.id === subId)) {
+      setSelectedId(subId);
+    }
+  }, [initialSubmissions]);
+
+  const filteredSubmissions = submissions.filter((s) => {
+    if (assignmentIdFilter && s.assignmentId !== assignmentIdFilter) {
+      return false;
+    }
+    if (statusFilter === "PENDING" && s.status === "GRADED") {
+      return false;
+    }
+    if (statusFilter === "GRADED" && s.status !== "GRADED") {
+      return false;
+    }
+    return true;
+  });
+
   const selectedSub =
-    submissions.find((s) => s.id === selectedId) || submissions[0];
+    filteredSubmissions.find((s) => s.id === selectedId) ||
+    filteredSubmissions[0] ||
+    submissions.find((s) => s.id === selectedId) ||
+    submissions[0];
 
   // Rubric Scores State
   const [crit1, setCrit1] = useState<number>(2.5);
@@ -96,7 +137,7 @@ export function TeacherGradingWorkspace({
     setComment(suggestion);
   };
 
-  const handleSaveGrade = async () => {
+  const handleSaveGrade = async (advanceToNext = false) => {
     if (!selectedSub) return;
     setIsSaving(true);
     setActionError(null);
@@ -122,23 +163,31 @@ export function TeacherGradingWorkspace({
 
       if (res.ok) {
         setSavedSuccess(true);
-        setSubmissions((prev) =>
-          prev.map((s) =>
-            s.id === selectedSub.id
-              ? {
-                  ...s,
-                  score: totalScore,
-                  teacherComment: comment,
-                  status: "GRADED",
-                }
-              : s
-          )
+        const nextList = submissions.map((s) =>
+          s.id === selectedSub.id
+            ? {
+                ...s,
+                score: totalScore,
+                teacherComment: comment,
+                status: "GRADED",
+              }
+            : s
         );
+        setSubmissions(nextList);
         pushToast({
           variant: "success",
           title: "Đã lưu kết quả chấm bài",
           description: `Đã cập nhật điểm ${totalScore}/10 cho học sinh ${selectedSub.student?.user?.fullName || ""}.`,
         });
+        if (advanceToNext) {
+          const nextPending =
+            nextList.find((s) => s.id !== selectedSub.id && s.status !== "GRADED") ||
+            nextList.find((s) => s.id !== selectedSub.id);
+          if (nextPending) {
+            setSelectedId(nextPending.id);
+            setComment(nextPending.teacherComment || "");
+          }
+        }
         setTimeout(() => setSavedSuccess(false), 2500);
       } else {
         const errText =
@@ -178,18 +227,60 @@ export function TeacherGradingWorkspace({
       <div className="lg:col-span-4 bg-surface rounded-panel border border-border shadow-card p-4 space-y-3">
         <div className="flex items-center justify-between pb-2 border-b border-border">
           <span className="text-xs font-bold text-ink uppercase tracking-wide">
-            Danh sách bài nộp ({submissions.length})
+            Danh sách bài nộp ({filteredSubmissions.length})
           </span>
-          <span className="text-[11px] text-ink-muted">Tất cả lớp phụ trách</span>
+          {assignmentIdFilter && (
+            <button
+              type="button"
+              onClick={() => setAssignmentIdFilter(null)}
+              className="text-[11px] font-semibold text-ocean-700 hover:underline"
+            >
+              Xem mọi bài tập
+            </button>
+          )}
+        </div>
+
+        {/* Status Filter Pills: Tất cả / Chờ chấm / Đã chấm */}
+        <div className="grid grid-cols-3 gap-1.5 p-1 rounded-xl bg-canvas border border-border text-[11px] font-bold">
+          {(
+            [
+              { id: "ALL" as const, label: `Tất cả (${submissions.length})` },
+              {
+                id: "PENDING" as const,
+                label: `Chờ chấm (${
+                  submissions.filter((s) => s.status !== "GRADED").length
+                })`,
+              },
+              {
+                id: "GRADED" as const,
+                label: `Đã chấm (${
+                  submissions.filter((s) => s.status === "GRADED").length
+                })`,
+              },
+            ] as const
+          ).map((f) => (
+            <button
+              key={f.id}
+              type="button"
+              onClick={() => setStatusFilter(f.id)}
+              className={`py-1.5 px-2 rounded-lg transition-colors ${
+                statusFilter === f.id
+                  ? "bg-ocean-600 text-white"
+                  : "text-ink-muted hover:text-ink"
+              }`}
+            >
+              {f.label}
+            </button>
+          ))}
         </div>
 
         <div className="space-y-2 overflow-y-auto max-h-[620px]">
-          {submissions.length === 0 ? (
+          {filteredSubmissions.length === 0 ? (
             <div className="py-8 px-4 text-center text-xs text-ink-muted bg-canvas/60 rounded-xl border border-dashed border-border">
-              Chưa có bài nộp nào cần chấm trong lớp phụ trách.
+              Không có bài nộp nào trong bộ lọc hiện tại.
             </div>
           ) : (
-            submissions.map((sub) => {
+            filteredSubmissions.map((sub) => {
             const isSelected = sub.id === selectedSub?.id;
             const isGraded = sub.status === "GRADED";
             return (
@@ -488,15 +579,26 @@ export function TeacherGradingWorkspace({
                 </button>
               )}
 
-              <button
-                type="button"
-                onClick={handleSaveGrade}
-                disabled={isSaving}
-                className="min-h-[44px] px-6 py-2.5 rounded-xl bg-ocean-600 text-white text-sm font-semibold hover:bg-ocean-700 transition-colors shadow-sm flex items-center justify-center gap-2 disabled:opacity-50 cursor-pointer"
-              >
-                <Save className="w-4 h-4" />
-                <span>{isSaving ? "Đang lưu..." : "Phê duyệt & Lưu điểm"}</span>
-              </button>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <button
+                  type="button"
+                  onClick={() => handleSaveGrade(false)}
+                  disabled={isSaving}
+                  className="min-h-[44px] px-4 py-2.5 rounded-button bg-surface hover:bg-surface-muted border border-border text-ink text-sm font-semibold transition-colors flex items-center justify-center gap-2 disabled:opacity-50 cursor-pointer"
+                >
+                  <Save className="w-4 h-4" />
+                  <span>{isSaving ? "Đang lưu..." : "Lưu điểm"}</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleSaveGrade(true)}
+                  disabled={isSaving}
+                  className="min-h-[44px] px-5 py-2.5 rounded-button bg-ocean-600 text-white text-sm font-semibold hover:bg-ocean-deep transition-colors shadow-1 flex items-center justify-center gap-2 disabled:opacity-50 cursor-pointer"
+                >
+                  <CheckCircle2 className="w-4 h-4" />
+                  <span>{isSaving ? "Đang lưu..." : "Lưu & chấm bài tiếp"}</span>
+                </button>
+              </div>
             </div>
           </>
         ) : (

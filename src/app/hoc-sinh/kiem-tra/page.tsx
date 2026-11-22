@@ -4,7 +4,7 @@ import React, { Suspense, useCallback, useEffect, useMemo, useRef, useState } fr
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { AppShell } from "@/components/layout/AppShell";
-import { PageHeader } from "@/components/ui";
+import { Modal, PageHeader } from "@/components/ui";
 import {
   FileCheck2,
   Clock,
@@ -77,9 +77,17 @@ interface AssessmentData {
 
 function StudentAssessmentsContent() {
   const searchParams = useSearchParams();
-  const initialModeParam = searchParams.get("mode");
+  const initialTabParam = searchParams.get("tab");
+  const initialModeParam =
+    searchParams.get("mode") ||
+    (initialTabParam === "luyen-tap"
+      ? "PRACTICE"
+      : initialTabParam === "kiem-tra"
+      ? "EXAM"
+      : null);
   const requestedAssessmentId = searchParams.get("assessmentId");
-  const contextLessonTitle = searchParams.get("lessonTitle");
+  const contextLessonTitle =
+    searchParams.get("lessonTitle") || searchParams.get("bai");
   const contextGrade = searchParams.get("grade");
 
   const [modeFilter, setModeFilter] = useState<"EXAM" | "PRACTICE" | "ALL">(
@@ -89,6 +97,7 @@ function StudentAssessmentsContent() {
       ? "EXAM"
       : "EXAM"
   );
+  const [showSubmitConfirmModal, setShowSubmitConfirmModal] = useState(false);
   const [assessments, setAssessments] = useState<AssessmentData[]>([]);
   const [selectedId, setSelectedId] = useState<string | null>(
     requestedAssessmentId
@@ -213,6 +222,24 @@ function StudentAssessmentsContent() {
     const timer = setInterval(updateCountdown, 1000);
     return () => clearInterval(timer);
   }, [activeAttempt]);
+
+  // Toggle data-exam-active="true" on <html> when an EXAM attempt is IN_PROGRESS (disables transitions & floating widgets)
+  useEffect(() => {
+    const isExamActive =
+      Boolean(
+        activeAttempt &&
+          activeAttempt.status === "IN_PROGRESS" &&
+          selectedAssessment?.mode === "EXAM"
+      );
+    if (isExamActive) {
+      document.documentElement.dataset.examActive = "true";
+    } else {
+      delete document.documentElement.dataset.examActive;
+    }
+    return () => {
+      delete document.documentElement.dataset.examActive;
+    };
+  }, [activeAttempt, selectedAssessment]);
 
   const handleStartOrResume = async (assessment: AssessmentData) => {
     setStatusBanner(null);
@@ -757,10 +784,35 @@ function StudentAssessmentsContent() {
                   </div>
                 )}
 
-                {autoSaveMsg && activeAttempt?.status === "IN_PROGRESS" && (
-                  <div className="flex items-center gap-1.5 text-xs text-slate-500">
-                    <RefreshCw className="w-3.5 h-3.5 text-ocean-600" />
-                    <span>{autoSaveMsg}</span>
+                {/* Sticky Compact Exam Status Bar (Countdown + Answered Count + Save Status) */}
+                {activeAttempt?.status === "IN_PROGRESS" && (
+                  <div
+                    role="region"
+                    aria-label="Thanh trạng thái làm bài kiểm tra"
+                    className="sticky top-16 z-20 p-3.5 rounded-2xl bg-ocean-950 text-white shadow-md flex flex-wrap items-center justify-between gap-3 text-xs"
+                  >
+                    <div className="flex flex-wrap items-center gap-3">
+                      <span className="inline-flex items-center gap-1.5 font-bold tabular-nums">
+                        <Clock className="w-4 h-4 text-sky-400" />
+                        Thời gian còn lại:{" "}
+                        {remainingSeconds !== null
+                          ? `${Math.floor(remainingSeconds / 60)}:${String(
+                              remainingSeconds % 60
+                            ).padStart(2, "0")}`
+                          : "Không giới hạn"}
+                      </span>
+                      <span className="text-slate-400">•</span>
+                      <span className="font-bold tabular-nums">
+                        Số câu đã làm: {Object.keys(responses).length}/
+                        {selectedAssessment.items.length} câu
+                      </span>
+                    </div>
+                    <div className="flex items-center gap-1.5 text-[11px] text-sky-200 font-medium">
+                      <RefreshCw className="w-3.5 h-3.5 text-sky-400" />
+                      <span>
+                        {autoSaveMsg || "Trạng thái lưu: Tự động lưu ngay khi chọn đáp án"}
+                      </span>
+                    </div>
                   </div>
                 )}
 
@@ -873,7 +925,7 @@ function StudentAssessmentsContent() {
                         <button
                           type="button"
                           disabled={submitting}
-                          onClick={handleSubmitAttempt}
+                          onClick={() => setShowSubmitConfirmModal(true)}
                           className="min-h-[48px] inline-flex items-center gap-2 px-6 py-2.5 rounded-xl text-sm font-bold bg-ocean-600 hover:bg-ocean-700 active:scale-[0.98] transition-all text-white disabled:opacity-50 shadow-sm"
                         >
                           <Send className="w-4 h-4" />
@@ -894,6 +946,44 @@ function StudentAssessmentsContent() {
           </div>
         </div>
       )}
+
+      {/* Submit Attempt Confirmation Modal */}
+      <Modal
+        open={showSubmitConfirmModal}
+        onClose={() => setShowSubmitConfirmModal(false)}
+        title="Xác nhận nộp bài kiểm tra"
+        maxWidth="max-w-md"
+      >
+        <div className="space-y-4 text-xs sm:text-sm text-ink">
+          <p className="leading-relaxed">
+            Em đã trả lời{" "}
+            <strong className="tabular-nums">
+              {Object.keys(responses).length}/
+              {selectedAssessment?.items.length || 0} câu hỏi
+            </strong>
+            . Sau khi xác nhận nộp bài, hệ thống sẽ chốt điểm lượt làm bài này.
+          </p>
+          <div className="flex justify-end gap-2 pt-2">
+            <button
+              type="button"
+              onClick={() => setShowSubmitConfirmModal(false)}
+              className="min-h-[40px] px-4 py-2 rounded-xl bg-canvas border border-border text-xs font-bold text-ink hover:bg-surface-muted"
+            >
+              Làm tiếp
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setShowSubmitConfirmModal(false);
+                void handleSubmitAttempt();
+              }}
+              className="min-h-[40px] px-4 py-2 rounded-xl bg-ocean-600 hover:bg-ocean-700 text-white text-xs font-bold"
+            >
+              Xác nhận nộp bài
+            </button>
+          </div>
+        </div>
+      </Modal>
     </div>
   );
 }

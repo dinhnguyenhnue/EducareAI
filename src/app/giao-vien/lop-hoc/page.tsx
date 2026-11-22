@@ -1,13 +1,24 @@
 import React from "react";
 import Link from "next/link";
+import { redirect } from "next/navigation";
 import { AppShell } from "@/components/layout/AppShell";
 import { PageHeader, EmptyState } from "@/components/ui";
+import { TeacherClassAnalyticsTabs } from "@/components/teacher/TeacherClassAnalyticsTabs";
 import { prisma } from "@/lib/prisma";
 import { Users } from "lucide-react";
 
 export const dynamic = "force-dynamic";
 
-export default async function TeacherClassesPage() {
+export default async function TeacherClassesPage({
+  searchParams,
+}: {
+  searchParams?: Promise<{ tab?: string }>;
+}) {
+  const resolvedParams = searchParams ? await searchParams : {};
+  if (resolvedParams.tab === "phan-tich") {
+    redirect("/giao-vien/phan-tich");
+  }
+
   const [classes, trackingSheets] = await Promise.all([
     prisma.schoolClass.findMany({
       include: {
@@ -39,9 +50,11 @@ export default async function TeacherClassesPage() {
           tone="overview"
           badge="Lớp Chủ nhiệm & Giảng dạy"
           badgeIcon={<Users className="w-3.5 h-3.5" />}
-          title="Quản lý Lớp học & Học sinh"
-          description="Theo dõi danh sách học sinh, bài nộp thực tế và hồ sơ năng lực trực tiếp từ CSDL."
+          title="Quản lý Lớp học & Phân tích Tiến độ"
+          description="Theo dõi danh sách học sinh, bài nộp thực tế, phân tích tiến độ và nhận xét AI trực tiếp từ CSDL."
         />
+
+        <TeacherClassAnalyticsTabs />
 
         {classes.length === 0 ? (
           <EmptyState

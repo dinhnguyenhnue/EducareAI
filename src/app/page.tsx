@@ -30,16 +30,16 @@ const PORTALS: Array<{
 }> = [
   {
     title: "Cổng Học sinh",
-    desc: "Không gian tự học sinh động: lộ trình năng lực, bài tập, xưởng trò chơi HTML Sandbox và AI Tutor Socratic.",
+    desc: "Không gian tự học sinh động: lộ trình năng lực, bài tập, xưởng trò chơi HTML tương tác và Gia sư AI gợi mở.",
     role: "STUDENT",
     href: "/hoc-sinh/tong-quan",
     tone: "progress",
     icon: GraduationCap,
     features: [
       "Lộ trình học tập trực quan",
-      "Xưởng trò chơi HTML Sandbox",
-      "Prompt Lab & Gemini Gems",
-      "AI Tutor gợi mở tư duy",
+      "Xưởng trò chơi HTML an toàn",
+      "Gợi ý câu hỏi & Kỹ năng AI",
+      "Gia sư AI gợi mở tư duy",
     ],
     badge: "HS Khối 6, 7, 8",
   },
@@ -195,7 +195,7 @@ export default function HomePage() {
               href="/dang-nhap"
               className="text-xs font-bold text-ocean-600 hover:text-ocean-deep inline-flex items-center gap-1"
             >
-              <span>Đăng nhập Google OAuth 2.0</span>
+              <span>Đăng nhập bằng Mã học sinh hoặc Google</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>
@@ -293,11 +293,11 @@ export default function HomePage() {
               Điều khoản Sử dụng
             </Link>
             <Link href="/dang-nhap" className="hover:text-ocean-600 font-medium">
-              Cổng Google OAuth 2.0
+              Đăng nhập hệ thống
             </Link>
             <span className="flex items-center gap-1.5 text-emerald-700 font-semibold">
               <span className="w-2 h-2 rounded-full bg-emerald-500" />
-              Core LMS & RBAC Active
+              Hệ thống học tập số hoạt động ổn định
             </span>
           </div>
         </div>

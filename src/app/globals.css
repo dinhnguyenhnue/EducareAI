@@ -2,13 +2,38 @@
 @import "tailwindcss/components";
 @import "tailwindcss/utilities";
 
-:root {
-  /* Primary Ocean Palette */
-  --ocean-primary: #2563EB;
-  --ocean-deep: #1D4ED8;
-  --ocean-sky: #38BDF8;
-  --ocean-light: #E0F2FE;
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Layer 1 & 2 — Semantic Tokens (Light Mode, OKLCH-anchored) */
+  --bg: #F8FAFC;
+  --bg-subtle: #F1F5F9;
+  --surface-1: #FFFFFF;
+  --surface-2: #F1F5F9;
+  --surface-3: #E2E8F0;
+  --border: #E2E8F0;
+  --border-subtle: #F1F5F9;
+  --border-strong: #64748B;
+  --text: #0F172A;
+  --text-muted: #475569;
+  --text-on-accent: #FFFFFF;
+  --accent: #2563EB;
+  --accent-hover: #1D4ED8;
+  --accent-soft: #E0F2FE;
+  --focus-ring: #2563EB;
+
+  /* Backward-compatible Ocean Blue 3.0 aliases */
+  --ocean-primary: var(--accent);
+  --ocean-deep: var(--accent-hover);
+  --ocean-sky: #0284C7;
+  --ocean-light: var(--accent-soft);
   --deep-navy: #0F172A;
+  --canvas: var(--bg);
+  --surface: var(--surface-1);
+  --surface-muted: var(--surface-2);
+  --ink: var(--text);
+  --muted-ink: var(--text-muted);
 
   /* Secondary Semantic Accents */
   --accent-violet: #8B5CF6;
@@ -18,44 +43,317 @@
   --accent-pink: #EC4899;
   --accent-cyan: #06B6D4;
 
-  /* Neutral Palette */
-  --canvas: #F8FAFC;
-  --surface: #FFFFFF;
-  --surface-muted: #F1F5F9;
-  --border: #E2E8F0;
-  --ink: #0F172A;
-  --muted-ink: #64748B;
+  /* Status Tokens (WCAG 2.2 AA verified >= 4.5:1 fg/bg, >= 3.0:1 border/bg) */
+  --status-success-fg: #065F46;
+  --status-success-bg: #ECFDF5;
+  --status-success-border: #059669;
+  --status-warning-fg: #92400E;
+  --status-warning-bg: #FFFBEB;
+  --status-warning-border: #D97706;
+  --status-danger-fg: #991B1B;
+  --status-danger-bg: #FEF2F2;
+  --status-danger-border: #DC2626;
+  --status-info-fg: #1E40AF;
+  --status-info-bg: #EFF6FF;
+  --status-info-border: #2563EB;
 
-  /* Gradients (Reserved strictly for hero/banner, primary CTAs, AI Assistant, achievements) */
-  --gradient-primary: linear-gradient(135deg, #2563EB, #38BDF8);
-  --gradient-ai: linear-gradient(135deg, #6366F1, #A855F7);
-  --gradient-achievement: linear-gradient(135deg, #F59E0B, #F97316);
-  --gradient-creative: linear-gradient(135deg, #EC4899, #8B5CF6);
-  --gradient-success: linear-gradient(135deg, #10B981, #06B6D4);
+  --success: var(--status-success-fg);
+  --warning: var(--status-warning-fg);
+  --danger: var(--status-danger-fg);
 
-  /* Status */
-  --success: #047857;
-  --warning: #B45309;
-  --danger: #B91C1C;
+  /* Controlled Gradients (<= 2 stops, hue delta <= 30 deg, max 1 hero region per screen) */
+  --grad-hero: linear-gradient(135deg, #1D4ED8 0%, #0284C7 100%);
+  --grad-accent: linear-gradient(135deg, var(--accent) 0%, #0284C7 100%);
+  --gradient-primary: var(--grad-accent);
+  --gradient-ai: linear-gradient(135deg, #4F46E5, #7C3AED);
+  --gradient-achievement: linear-gradient(135deg, #D97706, #EA580C);
+  --gradient-creative: linear-gradient(135deg, #DB2777, #7C3AED);
+  --gradient-success: linear-gradient(135deg, #059669, #0284C7);
 
-  /* Motion Timing Tokens */
-  --ease-ocean: cubic-bezier(0.22, 1, 0.36, 1);
+  /* Multi-layer Elevation Scale (--shadow-1..4) */
+  --shadow-1: 0 1px 2px rgba(15, 23, 42, 0.04), 0 2px 6px rgba(15, 23, 42, 0.03);
+  --shadow-2: 0 2px 4px rgba(15, 23, 42, 0.04), 0 8px 20px -4px rgba(15, 23, 42, 0.06);
+  --shadow-3: 0 8px 24px -4px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+  --shadow-4: 0 20px 45px -10px rgba(15, 23, 42, 0.18), 0 4px 14px rgba(15, 23, 42, 0.06);
+
+  /* Border Radius Scale (8 / 12 / 16 / 24px) */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* Fluid Typography Scale (WCAG 1.4.4 max <= 2.5 * min) */
+  --font-size-body: clamp(1rem, 0.96rem + 0.18vw, 1.125rem);
+  --font-size-h1: clamp(1.5rem, 1.3rem + 0.9vw, 2rem);
+  --font-size-display: clamp(2rem, 1.6rem + 1.8vw, 3.25rem);
+
+  /* Motion Timing & Easing Tokens (Phase V Section 6.1) */
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-emphasized-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-emphasized-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-ocean: var(--ease-standard);
+  --duration-instant: 100ms;
+  --duration-fast: 160ms;
+  --duration-base: 240ms;
+  --duration-slow: 360ms;
+  --duration-page: 320ms;
   --duration-micro: 150ms;
   --duration-hover: 180ms;
   --duration-modal: 240ms;
   --duration-sidebar: 260ms;
-  --duration-page: 300ms;
+}
+
+/* Dark Theme Semantic Tokens */
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #0B1120;
+  --bg-subtle: #0F172A;
+  --surface-1: #111827;
+  --surface-2: #1E293B;
+  --surface-3: #273549;
+  --border: #273549;
+  --border-subtle: #1E293B;
+  --border-strong: #94A3B8;
+  --text: #F8FAFC;
+  --text-muted: #CBD5E1;
+  --text-on-accent: #FFFFFF;
+  --accent: #2563EB;
+  --accent-hover: #1D4ED8;
+  --accent-soft: #1E3A8A;
+  --focus-ring: #60A5FA;
+
+  --status-success-fg: #A7F3D0;
+  --status-success-bg: #064E3B;
+  --status-success-border: #34D399;
+  --status-warning-fg: #FDE68A;
+  --status-warning-bg: #451A03;
+  --status-warning-border: #FBBF24;
+  --status-danger-fg: #FECACA;
+  --status-danger-bg: #450A0A;
+  --status-danger-border: #F87171;
+  --status-info-fg: #BFDBFE;
+  --status-info-bg: #172554;
+  --status-info-border: #60A5FA;
+
+  /* Deeper shadows paired with brighter 1px borders in dark mode */
+  --shadow-1: 0 1px 3px rgba(2, 6, 23, 0.45), 0 0 0 1px rgba(148, 163, 184, 0.08);
+  --shadow-2: 0 4px 16px -2px rgba(2, 6, 23, 0.55), 0 0 0 1px rgba(148, 163, 184, 0.12);
+  --shadow-3: 0 10px 28px -4px rgba(2, 6, 23, 0.65), 0 0 0 1px rgba(96, 165, 250, 0.22);
+  --shadow-4: 0 24px 48px -12px rgba(2, 6, 23, 0.78), 0 0 0 1px rgba(148, 163, 184, 0.16);
+}
+
+/* Layer 3 — Role Accent Overrides (student | teacher | parent | admin) */
+[data-role="student"] {
+  --accent: #2563EB;
+  --accent-hover: #1D4ED8;
+  --accent-soft: #E0F2FE;
+  --focus-ring: #2563EB;
+}
+[data-theme="dark"][data-role="student"],
+[data-theme="dark"] [data-role="student"] {
+  --accent: #2563EB;
+  --accent-hover: #1D4ED8;
+  --accent-soft: #1E3A8A;
+  --focus-ring: #60A5FA;
+}
+
+[data-role="teacher"] {
+  --accent: #4F46E5;
+  --accent-hover: #4338CA;
+  --accent-soft: #EEF2FF;
+  --focus-ring: #4F46E5;
+}
+[data-theme="dark"][data-role="teacher"],
+[data-theme="dark"] [data-role="teacher"] {
+  --accent: #4F46E5;
+  --accent-hover: #4338CA;
+  --accent-soft: #312E81;
+  --focus-ring: #818CF8;
+}
+
+[data-role="parent"] {
+  --accent: #0F766E;
+  --accent-hover: #115E59;
+  --accent-soft: #CCFBF1;
+  --focus-ring: #0F766E;
+}
+[data-theme="dark"][data-role="parent"],
+[data-theme="dark"] [data-role="parent"] {
+  --accent: #0F766E;
+  --accent-hover: #115E59;
+  --accent-soft: #134E4A;
+  --focus-ring: #2DD4BF;
+}
+
+[data-role="admin"] {
+  --accent: #1D4ED8;
+  --accent-hover: #1E40AF;
+  --accent-soft: #DBEAFE;
+  --focus-ring: #1D4ED8;
+}
+[data-theme="dark"][data-role="admin"],
+[data-theme="dark"] [data-role="admin"] {
+  --accent: #1D4ED8;
+  --accent-hover: #1E40AF;
+  --accent-soft: #1E3A8A;
+  --focus-ring: #60A5FA;
+}
+
+html {
+  scroll-padding-top: 5.5rem;
 }
 
 body {
-  background-color: var(--canvas);
-  color: var(--ink);
+  background-color: var(--bg);
+  color: var(--text);
   font-family: var(--font-sans), "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.55;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Signature Ocean Gradient Utilities (restricted to accent elements) */
+/* Deep-link anchor targets (#nop-bai, #phan-hoi, #main-content) */
+[id] {
+  scroll-margin-top: 5.5rem;
+}
+
+/* Fluid Typography & Vietnamese Diacritic Protection */
+.text-fluid-body {
+  font-size: var(--font-size-body);
+  line-height: 1.62;
+}
+.text-fluid-h1 {
+  font-size: var(--font-size-h1);
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+.text-fluid-display {
+  font-size: var(--font-size-display);
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+/* Modern Bento Grid & Subgrid Alignment (Phase V Section 5) */
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+@media (min-width: 768px) {
+  .bento-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+}
+@supports (grid-template-rows: subgrid) {
+  .bento-subgrid-card {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 2;
+  }
+}
+
+/* Container Queries for adaptive cards & table toolbars */
+.cq-card {
+  container-type: inline-size;
+}
+@container (max-width: 240px) {
+  .cq-stat-value {
+    font-size: 1.25rem;
+  }
+}
+
+/* Parent :has() contextual states */
+.card-interactive:has(:focus-visible) {
+  border-color: var(--focus-ring);
+  box-shadow: var(--shadow-3);
+}
+.field-group:has([aria-invalid="true"]) {
+  border-color: var(--status-danger-border);
+}
+
+/* Conditional Backdrop Blur with Solid Fallback & Reduced Transparency */
+.surface-glass {
+  background-color: var(--surface-1);
+}
+@supports ((backdrop-filter: blur(10px)) or (-webkit-backdrop-filter: blur(10px))) {
+  .surface-glass {
+    background-color: color-mix(in oklab, var(--surface-1) 88%, transparent);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .surface-glass {
+    background-color: var(--surface-1) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+}
+
+/* @starting-style progressive enhancement for discrete overlays */
+@supports (transition-behavior: allow-discrete) {
+  .discrete-overlay {
+    transition: opacity var(--duration-base) var(--ease-standard),
+      transform var(--duration-base) var(--ease-emphasized-out),
+      display var(--duration-base) allow-discrete;
+  }
+  @starting-style {
+    .discrete-overlay {
+      opacity: 0;
+      transform: translateY(6px) scale(0.98);
+    }
+  }
+}
+
+/* Progressive Scroll-Driven Reading Progress Bar (Phase V Section 6.3) */
+@keyframes grow-reading-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+@supports (animation-timeline: scroll()) {
+  .scroll-reading-progress {
+    transform-origin: 0 50%;
+    animation: grow-reading-progress linear both;
+    animation-timeline: scroll(root block);
+  }
+}
+
+/* View Transitions API Progressive Enhancement (Phase V Section 6.2) */
+@keyframes vt-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes vt-fade-out {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}
+::view-transition-old(root) {
+  animation: 160ms var(--ease-standard) both vt-fade-out;
+}
+::view-transition-new(root) {
+  animation: 260ms var(--ease-emphasized-out) both vt-fade-in;
+}
+
+/* Controlled Gradients & Static Mesh */
 .bg-gradient-primary {
   background-image: var(--gradient-primary);
 }
@@ -72,9 +370,8 @@ body {
   background-image: var(--gradient-success);
 }
 
-/* Subtle Ocean Sky Dot Grid Backdrop for Auth & Hero Panes */
 .bg-ocean-mesh {
-  background-color: #F8FAFC;
+  background-color: var(--bg);
   background-image:
     radial-gradient(at 0% 0%, rgba(56, 189, 248, 0.14) 0px, transparent 50%),
     radial-gradient(at 100% 0%, rgba(37, 99, 235, 0.10) 0px, transparent 48%),
@@ -86,27 +383,39 @@ body {
   width: 6px;
   height: 6px;
 }
-
 ::-webkit-scrollbar-track {
   background: transparent;
 }
-
 ::-webkit-scrollbar-thumb {
   background: #CBD5E1;
   border-radius: 9999px;
 }
-
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background: #475569;
+}
 ::-webkit-scrollbar-thumb:hover {
   background: #94A3B8;
 }
 
-/* Clear WCAG AA Focus Indicator */
+/* Clear WCAG 2.2 AA Focus Indicator (>= 3:1 in both Light & Dark & Forced Colors) */
 :focus-visible {
-  outline: 2px solid var(--ocean-primary);
+  outline: 2px solid var(--focus-ring);
   outline-offset: 2px;
 }
 
-/* Reduced Motion Respect (Section VIII) */
+/* High Contrast / Forced Colors Mode Support */
+@media (prefers-contrast: more) {
+  :root {
+    --border: #64748B;
+    --text-muted: #1E293B;
+  }
+  [data-theme="dark"] {
+    --border: #94A3B8;
+    --text-muted: #F1F5F9;
+  }
+}
+
+/* Dual-layer Reduced Motion + User Toggle + Exam Room Suppression (Section 6.6) */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -116,4 +425,21 @@ body {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
+
+[data-reduced-motion="true"] *,
+[data-reduced-motion="true"] *::before,
+[data-reduced-motion="true"] *::after,
+[data-exam-active="true"] ::view-transition-group(*),
+[data-exam-active="true"] ::view-transition-old(*),
+[data-exam-active="true"] ::view-transition-new(*) {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
 }

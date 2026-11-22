@@ -94,6 +94,24 @@ export function PilotLearningHub({
 
   // Prompt copy state
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
+  const [returnToPath, setReturnToPath] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    const g = Number(params.get("grade") || "");
+    if (g === 6 || g === 7 || g === 8) {
+      setSelectedGrade(g);
+    }
+    const tab = (params.get("tab") || "").toUpperCase();
+    if (tab === "GAME" || tab === "LESSON" || tab === "PROMPTS" || tab === "GEMS") {
+      setActiveTab(tab);
+    }
+    const ret = params.get("returnTo");
+    if (ret && ret.startsWith("/hoc-sinh/")) {
+      setReturnToPath(ret);
+    }
+  }, []);
 
   const moduleData: PilotGradeModule = PILOT_CURRICULUM[selectedGrade];
   const fullBank = moduleData.game.questions;
@@ -305,6 +323,20 @@ export function PilotLearningHub({
           </div>
         }
       />
+
+      {returnToPath && (
+        <div className="flex items-center justify-between p-3.5 rounded-2xl bg-sky-50 border border-sky-200 text-xs">
+          <span className="font-semibold text-ink">
+            Em đang luyện tập trò chơi mở từ trang chi tiết bài học.
+          </span>
+          <a
+            href={returnToPath}
+            className="px-3.5 py-1.5 rounded-xl bg-ocean-600 hover:bg-ocean-700 text-white font-bold transition-colors"
+          >
+            ← Quay lại bài học đang đọc
+          </a>
+        </div>
+      )}
 
       {/* Navigation Tabs */}
       <div

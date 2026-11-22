@@ -1,7 +1,37 @@
 import React from "react";
-import { Inbox } from "lucide-react";
 import { getModuleTheme, type ModuleToneKey } from "@/lib/theme";
 import { cn } from "@/lib/utils";
+
+function TokenEmptySvg() {
+  return (
+    <svg
+      width="32"
+      height="32"
+      viewBox="0 0 32 32"
+      fill="none"
+      aria-hidden="true"
+      className="text-current"
+    >
+      <rect
+        x="4"
+        y="6"
+        width="24"
+        height="20"
+        rx="4"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeDasharray="3 3"
+      />
+      <path
+        d="M10 14H22M10 19H17"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+      />
+      <circle cx="22" cy="19" r="2" fill="currentColor" />
+    </svg>
+  );
+}
 
 export function EmptyState({
   title,
@@ -33,11 +63,11 @@ export function EmptyState({
           theme.iconBg
         )}
       >
-        {icon || <Inbox className="w-5 h-5" />}
+        {icon || <TokenEmptySvg />}
       </div>
-      <h3 className="text-sm font-bold text-ink">{title}</h3>
+      <h3 className="text-base font-bold text-ink">{title}</h3>
       {description && (
-        <p className="text-xs text-ink-muted mt-1.5 max-w-md leading-relaxed">
+        <p className="text-sm text-ink-muted mt-1.5 max-w-md leading-relaxed text-pretty">
           {description}
         </p>
       )}
@@ -45,4 +75,3 @@ export function EmptyState({
     </div>
   );
 }
-

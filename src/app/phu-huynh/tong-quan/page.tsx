@@ -10,6 +10,7 @@ import {
   EmptyState,
   OceanButtonLink,
 } from "@/components/ui";
+import { ParentChildSwitcher } from "@/components/parent/ParentChildSwitcher";
 import {
   Award,
   CheckCircle2,
@@ -21,7 +22,13 @@ import {
 
 export const dynamic = "force-dynamic";
 
-export default async function ParentDashboardPage() {
+export default async function ParentDashboardPage({
+  searchParams,
+}: {
+  searchParams?: Promise<{ studentId?: string }>;
+}) {
+  const resolvedParams = searchParams ? await searchParams : {};
+  const requestedStudentId = resolvedParams.studentId;
   const session = await getServerSession();
   const isParentSession =
     session?.user.role === "PARENT" && !session.isSuperAdmin;
@@ -58,7 +65,18 @@ export default async function ParentDashboardPage() {
     },
   });
 
-  const linkedChild = parentUser?.parentProfile?.children[0]?.student;
+  const verifiedChildren = (parentUser?.parentProfile?.children || []).map(
+    (c) => c.student
+  );
+  const linkedChild =
+    verifiedChildren.find((s) => s.id === requestedStudentId) ||
+    verifiedChildren[0];
+  const childrenOptions = verifiedChildren.map((s) => ({
+    studentId: s.id,
+    studentCode: s.studentCode,
+    fullName: s.user.fullName,
+    className: s.schoolClass?.name || "--",
+  }));
   const studentUser = linkedChild?.user;
   const progressRecords = linkedChild?.progressRecords || [];
   const childAvatar =
@@ -94,7 +112,13 @@ export default async function ParentDashboardPage() {
           }
           actions={
             <OceanButtonLink
-              href="/phu-huynh/bai-tap-kiem-tra"
+              href={
+                linkedChild
+                  ? `/phu-huynh/bai-tap-kiem-tra?studentId=${encodeURIComponent(
+                      linkedChild.id
+                    )}`
+                  : "/phu-huynh/bai-tap-kiem-tra"
+              }
               variant="soft"
               size="sm"
             >
@@ -102,6 +126,11 @@ export default async function ParentDashboardPage() {
               <ArrowRight className="w-3.5 h-3.5" />
             </OceanButtonLink>
           }
+        />
+
+        <ParentChildSwitcher
+          childrenList={childrenOptions}
+          selectedStudentId={linkedChild?.id}
         />
 
         {/* Privacy Assurance Banner */}

@@ -29,7 +29,7 @@ export default async function TeacherDashboardPage() {
   const session = await getServerSession();
   const isTeacherSession = session?.user.role === "TEACHER" && !session.isSuperAdmin;
 
-  const [teacher, pendingSubmissions] = await Promise.all([
+  const [teacher, pendingSubmissions, pendingGamesCount] = await Promise.all([
     prisma.user.findFirst({
       where: isTeacherSession
         ? { id: session.user.id }
@@ -63,6 +63,9 @@ export default async function TeacherDashboardPage() {
       },
       orderBy: { submittedAt: "desc" },
     }),
+    prisma.project.count({
+      where: { status: "PENDING_REVIEW" },
+    }),
   ]);
 
   const homeroomClass = teacher?.teacherProfile?.homeroomClasses[0];
@@ -79,10 +82,10 @@ export default async function TeacherDashboardPage() {
           badgeIcon={<Briefcase className="w-3.5 h-3.5" />}
           tone="overview"
           title={`Kính chào ${teacher?.fullName ?? "Thầy/Cô"}!`}
-          description={`Hôm nay có ${pendingSubmissions.length} bài nộp đang chờ chấm và lớp ${homeroomClass?.name || "7A1"} hiện có ${teacher?.teacherProfile?._count.assignments || 0} nhiệm vụ trong CSDL.`}
+          description={`Việc cần làm hôm nay: ${pendingSubmissions.length} bài nộp chờ chấm, ${pendingGamesCount} trò chơi chờ duyệt và ${studentsWithoutSubmissions} học sinh lớp ${homeroomClass?.name || "7A1"} cần nhắc nộp bài.`}
           actions={
             <OceanButtonLink
-              href="/giao-vien/cham-bai"
+              href="/giao-vien/cham-bai?trang-thai=cho-cham"
               variant="gradient"
               icon={<CheckSquare className="w-4 h-4" />}
             >
@@ -92,33 +95,34 @@ export default async function TeacherDashboardPage() {
           }
         />
 
-        {/* Semantic Priority KPI Grid */}
+        {/* Priority Action Queue ("Việc cần làm hôm nay") */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           <StatCard
-            label="Hàng đợi bài cần chấm"
+            label="Bài nộp chờ chấm"
             value={`${pendingSubmissions.length} bài`}
-            hint="Ưu tiên chấm theo Rubric 4 tiêu chí"
+            hint="Bấm để mở danh sách bài chờ chấm Rubric"
             icon={<CheckSquare className="w-4 h-4" />}
             tone="assignments"
-            href="/giao-vien/cham-bai"
+            href="/giao-vien/cham-bai?trang-thai=cho-cham"
           />
           <StatCard
-            label="Lớp phụ trách / Chủ nhiệm"
-            value={`Lớp ${homeroomClass?.name || "Chưa gán"}`}
-            hint={`Sĩ số thực tế trong CSDL: ${classStudentCount} học sinh`}
-            icon={<Users className="w-4 h-4" />}
-            tone="overview"
-            href="/giao-vien/lop-hoc"
+            label="Trò chơi HTML chờ duyệt"
+            value={`${pendingGamesCount} sản phẩm`}
+            hint="Chạy thử an toàn & duyệt xuất bản"
+            icon={<BookOpen className="w-4 h-4" />}
+            tone="games"
+            href="/giao-vien/duyet-tro-choi?trang-thai=cho-duyet"
           />
           <StatCard
-            label="Học sinh chưa có bài nộp"
-            value={`${studentsWithoutSubmissions} học sinh`}
-            hint="Theo dõi thực tế từ bảng Submission"
+            label="Học sinh cần hỗ trợ / chưa nộp bài"
+            value={`${studentsWithoutSubmissions}/${classStudentCount} HS`}
+            hint={`Lớp ${homeroomClass?.name || "7A1"} • Xem phân tích tiến độ`}
             icon={<AlertCircle className="w-4 h-4" />}
             tone="assessments"
+            href="/giao-vien/lop-hoc?tab=phan-tich"
           />
           <StatCard
-            label="Google Workspace"
+            label="Đồng bộ lớp (Google Workspace)"
             value={isGoogleConnected ? "Đã kết nối" : "Chưa kết nối"}
             hint="Drive • Classroom • Sheets"
             icon={<Network className="w-4 h-4" />}
@@ -186,7 +190,7 @@ export default async function TeacherDashboardPage() {
                       </div>
 
                       <OceanButtonLink
-                        href={`/giao-vien/cham-bai?id=${sub.id}`}
+                        href={`/giao-vien/cham-bai?id=${sub.id}&trang-thai=cho-cham`}
                         variant="primary"
                         size="sm"
                         className="shrink-0"
@@ -204,23 +208,23 @@ export default async function TeacherDashboardPage() {
               <FeatureCard
                 title="Giao bài tập mới"
                 description="Gắn rubric 4 tiêu chí, thời hạn và giới hạn lượt nộp."
-                href="/giao-vien/bai-tap"
+                href="/giao-vien/bai-tap?tao=moi"
                 ctaLabel="Giao bài"
                 tone="assignments"
                 icon={<FileEdit className="w-5 h-5" />}
               />
               <FeatureCard
                 title="Bài giảng & Học liệu"
-                description="Tải tài liệu đa định dạng an toàn hoặc nhúng bài học số."
+                description="Ưu tiên dán liên kết Google Drive kèm xem trước ngay."
                 href="/giao-vien/bai-giang"
                 ctaLabel="Biên tập bài"
                 tone="materials"
                 icon={<BookOpen className="w-5 h-5" />}
               />
               <FeatureCard
-                title="Phân tích Yêu cầu cần đạt"
-                description="Theo dõi điểm trung bình thực tế và mức độ tiến bộ theo lớp."
-                href="/giao-vien/phan-tich"
+                title="Lớp & Phân tích tiến độ"
+                description="Theo dõi điểm trung bình thực tế và duyệt nhận xét AI."
+                href="/giao-vien/lop-hoc?tab=phan-tich"
                 ctaLabel="Xem phân tích"
                 tone="progress"
                 icon={<LineChart className="w-5 h-5" />}

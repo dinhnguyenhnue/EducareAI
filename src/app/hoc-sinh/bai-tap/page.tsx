@@ -135,14 +135,14 @@ export default async function StudentAssignmentsPage() {
                   <div className="flex items-center gap-4 shrink-0">
                     {isGraded ? (
                       <div className="text-right">
-                        <div className="flex items-center gap-1.5 text-sm font-bold text-emerald-700">
+                        <div className="flex items-center gap-1.5 text-sm font-bold text-emerald-700 tabular-nums">
                           <CheckCircle2 className="w-4 h-4" />
                           <span>
                             Đã chấm điểm: {submission.score !== null ? `${submission.score}/10` : "Chưa có dữ liệu"}
                           </span>
                         </div>
                         <Link
-                          href={`/hoc-sinh/bai-tap/${a.id}`}
+                          href={`/hoc-sinh/bai-tap/${a.id}#phan-hoi`}
                           className="text-xs text-ocean-700 font-semibold hover:underline block mt-1"
                         >
                           Xem nhận xét & rubric →
@@ -155,7 +155,7 @@ export default async function StudentAssignmentsPage() {
                           <span>Đã nộp bài • Chờ chấm</span>
                         </div>
                         <Link
-                          href={`/hoc-sinh/bai-tap/${a.id}`}
+                          href={`/hoc-sinh/bai-tap/${a.id}#nop-bai`}
                           className="text-xs text-ocean-700 font-semibold hover:underline block mt-1"
                         >
                           Xem lại bài nộp →
@@ -163,7 +163,7 @@ export default async function StudentAssignmentsPage() {
                       </div>
                     ) : (
                       <Link
-                        href={`/hoc-sinh/bai-tap/${a.id}`}
+                        href={`/hoc-sinh/bai-tap/${a.id}#nop-bai`}
                         className="min-h-[44px] px-5 py-2.5 rounded-xl bg-ocean-600 text-white text-sm font-semibold hover:bg-ocean-700 active:scale-[0.98] transition-all shadow-sm flex items-center justify-center gap-1.5"
                       >
                         <span>Làm bài & Nộp</span>

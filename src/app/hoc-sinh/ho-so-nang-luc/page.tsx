@@ -34,7 +34,7 @@ export default async function StudentCompetencyProfilePage() {
     },
   });
 
-  const [attempts, approvedInsights] = student
+  const [attempts, approvedInsights, gameRecords] = student
     ? await Promise.all([
         prisma.attempt.findMany({
           where: {
@@ -53,8 +53,15 @@ export default async function StudentCompetencyProfilePage() {
           orderBy: { reviewedAt: "desc" },
           take: 5,
         }),
+        prisma.learningRecord.findMany({
+          where: {
+            studentId: student.id,
+            activityType: "HTML_GAME_PLAY",
+          },
+          orderBy: { recordedAt: "desc" },
+        }),
       ])
-    : [[], []];
+    : [[], [], []];
 
   const validAttempts = attempts.filter(
     (a) => a.totalScore !== null && a.totalScore !== undefined && a.maxScore > 0
@@ -92,17 +99,104 @@ export default async function StudentCompetencyProfilePage() {
   const examStats = computeModeSummary(examAttempts);
   const progressRecords = student?.studentProfile?.progressRecords || [];
   const submissions = student?.studentProfile?.submissions || [];
+  const gradedSubmissions = submissions.filter(
+    (s) => s.score !== null && s.score !== undefined && s.assignment.maxScore > 0
+  );
+  const submissionMeanScale10 =
+    gradedSubmissions.length > 0
+      ? Math.round(
+          (gradedSubmissions.reduce(
+            (sum, s) => sum + ((s.score || 0) / (s.assignment.maxScore || 10)) * 10,
+            0
+          ) /
+            gradedSubmissions.length) *
+            100
+        ) / 100
+      : null;
+
+  const validGameRecords = gameRecords.filter(
+    (g) => g.score !== null && g.score !== undefined
+  );
+  const gameMeanScale10 =
+    validGameRecords.length > 0
+      ? Math.round(
+          (validGameRecords.reduce((sum, g) => sum + (g.score || 0), 0) /
+            validGameRecords.length) *
+            100
+        ) / 100
+      : null;
 
   return (
     <AppShell>
       <div className="space-y-6">
         <PageHeader
           tone="progress"
-          badge="Chỉ số minh bạch • Tách Luyện tập & Kiểm tra"
+          badge="Chỉ số minh bạch • Tách 3 nhóm điểm học tập"
           badgeIcon={<Award className="w-3.5 h-3.5" />}
           title="Hồ sơ năng lực học tập số"
-          description='Thống kê trực tiếp từ các lượt làm bài hợp lệ (Điểm đầu, Gần nhất, Tốt nhất, Trung bình, Mức cải thiện). Khi chưa đủ minh chứng hệ thống hiển thị "Chưa có dữ liệu", không tự suy diễn năng lực.'
+          description='Thống kê tách bạch 3 nguồn điểm trên thang 10: (1) Điểm kiểm tra chính thức, (2) Điểm bài nộp & dự án, (3) Điểm tự luyện trò chơi & trắc nghiệm. Khi chưa đủ minh chứng hệ thống hiển thị "Chưa có dữ liệu", không tự suy diễn năng lực.'
         />
+
+        {/* 3-Source Score Separation Overview (Thang 10, tabular-nums) */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="p-5 rounded-2xl bg-surface border border-border shadow-card space-y-2">
+            <div className="flex items-center justify-between">
+              <span className="text-xs font-bold uppercase tracking-wide text-amber-700">
+                1. Điểm kiểm tra chính thức (EXAM)
+              </span>
+              <span className="px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-50 text-amber-800 border border-amber-200">
+                Điểm chính thức
+              </span>
+            </div>
+            <div className="text-2xl font-extrabold text-ink tabular-nums">
+              {examStats.mean !== null ? `${examStats.mean}/10` : "Chưa có dữ liệu"}
+            </div>
+            <p className="text-xs text-ink-muted tabular-nums">
+              Tổng hợp từ {examStats.count} lượt làm đề kiểm tra chính thức hợp lệ.
+            </p>
+          </div>
+
+          <div className="p-5 rounded-2xl bg-surface border border-border shadow-card space-y-2">
+            <div className="flex items-center justify-between">
+              <span className="text-xs font-bold uppercase tracking-wide text-emerald-700">
+                2. Điểm bài nộp & dự án (Submission)
+              </span>
+              <span className="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-800 border border-emerald-200">
+                Giáo viên chấm
+              </span>
+            </div>
+            <div className="text-2xl font-extrabold text-ink tabular-nums">
+              {submissionMeanScale10 !== null
+                ? `${submissionMeanScale10}/10`
+                : "Chưa có dữ liệu"}
+            </div>
+            <p className="text-xs text-ink-muted tabular-nums">
+              Tổng hợp từ {gradedSubmissions.length}/{submissions.length} bài nộp đã được giáo viên chấm điểm.
+            </p>
+          </div>
+
+          <div className="p-5 rounded-2xl bg-surface border border-border shadow-card space-y-2">
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-xs font-bold uppercase tracking-wide text-sky-700">
+                3. Điểm tự luyện & trò chơi
+              </span>
+              <span className="px-2 py-0.5 rounded-full text-[11px] font-bold bg-sky-50 text-sky-800 border border-sky-200">
+                Điểm tự luyện (không tính vào điểm chính thức)
+              </span>
+            </div>
+            <div className="text-2xl font-extrabold text-ink tabular-nums">
+              {practiceStats.mean !== null
+                ? `${practiceStats.mean}/10`
+                : gameMeanScale10 !== null
+                ? `${gameMeanScale10}/10`
+                : "Chưa có dữ liệu"}
+            </div>
+            <p className="text-xs text-ink-muted tabular-nums">
+              {practiceStats.count} lượt trắc nghiệm tự luyện (PRACTICE) •{" "}
+              {validGameRecords.length} lượt chơi trò chơi HTML (HTML_GAME_PLAY).
+            </p>
+          </div>
+        </div>
 
         {/* Transparent Practice vs Exam Metrics */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

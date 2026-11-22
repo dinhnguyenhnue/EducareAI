@@ -202,35 +202,7 @@ function LoginForm() {
         </m.div>
       )}
 
-      {/* Google Sign-In */}
-      <m.button
-        type="button"
-        whileTap={{ scale: 0.985 }}
-        onClick={handleGoogleLogin}
-        disabled={isGoogleLoading || isLoading}
-        className="w-full flex items-center justify-center gap-3 py-3 px-4 rounded-button bg-surface border border-border hover:bg-ocean-50/50 hover:border-ocean-300 text-ink font-semibold text-sm transition-all shadow-card hover:shadow-card-hover disabled:opacity-60"
-      >
-        {isGoogleLoading ? (
-          <Loader2 className="w-5 h-5 animate-spin text-ocean-600" />
-        ) : (
-          <GoogleIcon />
-        )}
-        <span>Đăng nhập bằng Google</span>
-      </m.button>
-
-      {/* Divider */}
-      <div className="relative my-6">
-        <div className="absolute inset-0 flex items-center">
-          <div className="w-full border-t border-border" />
-        </div>
-        <div className="relative flex justify-center text-[11px] uppercase tracking-wider">
-          <span className="bg-surface px-3 text-ink-muted font-semibold">
-            hoặc đăng nhập bằng Mã học sinh / Email
-          </span>
-        </div>
-      </div>
-
-      {/* Student Code / Email & Password Form */}
+      {/* Priority 1: Student Code / Email & Password Form */}
       <form onSubmit={handleEmailPasswordLogin} className="space-y-4">
         <div>
           <label
@@ -246,14 +218,14 @@ function LoginForm() {
               type="text"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="VD: HS2026-0701 hoặc email giáo viên"
+              placeholder="VD: HS26-7A1-01 hoặc email@unigo.edu.vn"
               required
               autoComplete="username"
-              className="w-full pl-10 pr-4 py-2.5 rounded-button bg-canvas border border-border focus:bg-surface focus:border-ocean-600 focus:ring-2 focus:ring-ocean-light text-sm text-ink outline-none transition-all placeholder:text-ink-muted/55"
+              className="w-full pl-10 pr-4 py-2.5 rounded-button bg-canvas border border-border focus:bg-surface focus:border-ocean-600 focus:ring-2 focus:ring-ocean-light text-base sm:text-sm text-ink outline-none transition-all placeholder:text-ink-muted/55"
             />
           </div>
           <p className="text-[11px] text-ink-muted mt-1">
-            Học sinh chưa có email trường dùng trực tiếp <strong>Mã học sinh</strong> do quản trị viên cấp.
+            Học sinh chưa có email trường dùng trực tiếp <strong>Mã học sinh</strong> do nhà trường cấp.
           </p>
         </div>
 
@@ -282,7 +254,7 @@ function LoginForm() {
               placeholder="Nhập mật khẩu của bạn"
               required
               autoComplete="current-password"
-              className="w-full pl-10 pr-10 py-2.5 rounded-button bg-canvas border border-border focus:bg-surface focus:border-ocean-600 focus:ring-2 focus:ring-ocean-light text-sm text-ink outline-none transition-all placeholder:text-ink-muted/55"
+              className="w-full pl-10 pr-10 py-2.5 rounded-button bg-canvas border border-border focus:bg-surface focus:border-ocean-600 focus:ring-2 focus:ring-ocean-light text-base sm:text-sm text-ink outline-none transition-all placeholder:text-ink-muted/55"
             />
             <button
               type="button"
@@ -322,7 +294,40 @@ function LoginForm() {
           <span>{isLoading ? "Đang xác thực..." : "Đăng nhập"}</span>
           {!isLoading && <ArrowRight className="w-4 h-4" />}
         </OceanButton>
+
+        <div className="p-3 rounded-xl bg-canvas border border-border text-[11px] text-ink-muted leading-relaxed">
+          <strong className="text-ink">Học sinh quên mật khẩu hoặc chưa có email?</strong>{" "}
+          Em hãy liên hệ Giáo viên chủ nhiệm hoặc Quản trị viên nhà trường để được cấp lại mật khẩu tạm một lần.
+        </div>
       </form>
+
+      {/* Divider */}
+      <div className="relative my-6">
+        <div className="absolute inset-0 flex items-center">
+          <div className="w-full border-t border-border" />
+        </div>
+        <div className="relative flex justify-center text-[11px] uppercase tracking-wider">
+          <span className="bg-surface px-3 text-ink-muted font-semibold">
+            hoặc đăng nhập nhanh bằng tài khoản Google
+          </span>
+        </div>
+      </div>
+
+      {/* Priority 2: Google Sign-In */}
+      <m.button
+        type="button"
+        whileTap={{ scale: 0.985 }}
+        onClick={handleGoogleLogin}
+        disabled={isGoogleLoading || isLoading}
+        className="w-full min-h-[44px] flex items-center justify-center gap-3 py-3 px-4 rounded-button bg-surface border border-border hover:bg-ocean-50/50 hover:border-ocean-300 text-ink font-semibold text-sm transition-all shadow-card hover:shadow-card-hover disabled:opacity-60"
+      >
+        {isGoogleLoading ? (
+          <Loader2 className="w-5 h-5 animate-spin text-ocean-600" />
+        ) : (
+          <GoogleIcon />
+        )}
+        <span>Đăng nhập bằng Google</span>
+      </m.button>
 
       <div className="mt-7 text-center text-xs sm:text-sm text-ink-muted">
         Chưa có tài khoản?{" "}

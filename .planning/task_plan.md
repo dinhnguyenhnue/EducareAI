@@ -122,3 +122,37 @@
 - [x] **SL-6 — Kiểm thử Tự động, Kiểm chứng CSDL Thực & Lưu vết Bàn giao (`complete`)**:
   - Đã viết `tests/student-journey-e2e.test.ts` kiểm chứng cả 5 mục: `prisma validate` PASS, `tsc --noEmit` PASS (0 lỗi), `pnpm test` **67/67 PASS (10 suites)**, `pnpm build` **PASS (28/28 routes, shared JS 103 kB)**.
   - Đã chạy kiểm chứng E2E trực tiếp trên CSDL với tài khoản học sinh thí điểm (`HS26-6A1-01`, `HS26-7A1-01`), xác nhận đối soát 2 lượt làm bài (`6/10` rồi `8/10`) + 1 lượt chơi game tự luyện sang `tab7_ChiTietLuotNop` và `tab8_TongHopKetQua`.
+
+---
+
+# Kế hoạch Tái cấu trúc Tổng thể EDUCARE AI (Master Redesign & Visual Motion Overhaul — 2026-11-22)
+
+> **Tài liệu điều phối**: `docs/EDUCAREAI_MASTER_REDESIGN_PROMPT.md`, `docs/EDUCAREAI_VISUAL_MOTION_OVERHAUL_PROMPT.md`, `docs/EDUCAREAI_REDESIGN_PLAN.md`, `docs/IA_ROUTE_MAP.md`
+> **Thứ tự thực thi**: `Phase 0 → Phase V → Phase 1 → Phase 2 → Phase 3 → Phase 4 → Phase 5`
+
+- [x] **Phase 0 — Dọn dẹp `docs/`, Audit 51 Tuyến trang & Chốt Kiến trúc Thông tin (`complete`)**:
+  - Đã xóa 5 file docs lịch sử/lỗi thời trong `docs/` (`EDUCAREAI_REDESIGN_PROMPT.md` bản 15/11, `LMS_MASTER_PROMPT.md`, `LMS_IMPLEMENTATION_REPORT.md`, `LMS_QA_2026-11-12.md`, `PROMPT_TRIEN_KHAI_LUONG_HOC_SINH.md`); giữ 7 file chuẩn.
+  - Đã xác minh tương thích mã nguồn & RBAC cho toàn bộ 7 đề xuất gộp trang (`M-01`..`M-07`), bảng độ phủ 51 `page.tsx` routes, bảng 26 nút → đích, 3 wireframe ASCII và chốt 5 quyết định thiết kế trong `docs/IA_ROUTE_MAP.md` & `docs/EDUCAREAI_VISION_AND_DECISIONS.md` (Mục 6).
+  - Đã chụp baseline `375×812`, `768×1024`, `1440×900` cho 3 màn hình trọng tâm (`/hoc-sinh/tong-quan`, `/giao-vien/cham-bai`, `/admin/settings/integrations`) và đo số thao tác điều hướng hiện tại.
+- [x] **Phase V — Hệ thống Thị giác, Màu sắc OKLCH (Sáng/Tối), Thang chữ Fluid & Chuyển động Hiện đại (`complete`)**:
+  - Đã thiết lập token 3 lớp OKLCH + Role themes (`student|teacher|parent|admin`) + Dark mode 3 chế độ (Hệ thống/Sáng/Tối) không chớp trắng (`THEME_INIT_SCRIPT`) + công tắc `"Giảm hiệu ứng"` trong `AppHeader.tsx`.
+  - Đã viết unit test tự động `tests/design-tokens-contrast.test.ts` kiểm tra tương phản WCAG 2.2 AA sáng/tối (**74/74 tests PASS**).
+  - Đã nâng cấp thư viện component dùng chung (`src/components/ui/*`, `src/components/layout/*`), bỏ `overflow-x-hidden` trên `<main>` (qua đó phát hiện & sửa lỗi tràn bảng `IntegrationSlot` tại `IntegrationsDiagnosticsClient.tsx:770`), thêm View Transitions có fallback `PageTransition`, tạo trang `/design-lab` (chỉ môi trường dev) và áp dụng lên 3 màn hình mẫu (`/hoc-sinh/tong-quan`, `/giao-vien/cham-bai`, `/quan-tri/tich-hop`).
+- [x] **Phase 1 — Nền tảng Điều hướng & Khung Ứng dụng theo IA mới (`complete`)**:
+  - Đã cập nhật `AppShell`, `AppHeader` (breadcrumb tối đa 3 cấp có liên kết, huy hiệu cố định lớp/năm học `header-scope-pill`, nhãn tiếng Việt không chứa thuật ngữ kỹ thuật), `AppSidebar` (Học sinh 5 nhóm/7 mục, Giáo viên 5 nhóm/10 mục, Phụ huynh 4 nhóm/4 mục, Quản trị 4 nhóm/6 mục; `buildNavigationGroups` xuất hàm kiểm thử), `BottomNav` (tắt ở Quản trị).
+  - Đã nâng cấp `RoleContext.tsx` (`inferViewRoleFromPathname`) tự đồng bộ `role`, `AppSidebar`, `Breadcrumb` và `data-role` theo đường dẫn cổng hiện tại (`/hoc-sinh/*`, `/giao-vien/*`, `/phu-huynh/*`, `/quan-tri/*`).
+  - Đã nâng cấp `StudentAiCenterTabs.tsx` lên đủ 4 tab chuẩn (`1. Gia sư môn học`, `2. Gợi ý câu hỏi`, `3. Kỹ năng AI theo môn`, `4. Sáng tạo cùng AI`), bổ sung IME-safe Enter & tự ẩn trong phòng thi cho `FloatingAIAssistant.tsx`, chuyển hướng 3 route tích hợp cũ về `/quan-tri/tich-hop`, và viết bộ test hành vi `tests/phase1-ia-navigation.test.ts`.
+- [x] **Phase 2 — Cổng Học sinh (`complete`)**:
+  - Tổng quan *"Hôm nay em cần làm gì?"*, thanh 3 Tab học tập trên `/hoc-sinh/mon-hoc` (`1. Chương trình & bài học` · `2. Lớp thí điểm (Khối 6–8)` · `3. Ôn tập lớp 6 (KNTT)`), luồng bài học → bài tập (`#nop-bai`, `#phan-hoi`, 6 trạng thái upload, nút `"Chọn tệp từ máy"`, modal xác nhận nộp bài) → phòng thi gọn (`?tab=kiem-tra|luyen-tap` song song `?mode=EXAM|PRACTICE`, thanh trạng thái làm bài cố định, `data-exam-active="true"`, modal xác nhận nộp bài), Xưởng trò chơi 4 Tab (`StudentCreativeTabs`), Trung tâm AI 4 Tab (`StudentAiCenterTabs` trên `/hoc-sinh/ai-tutor` hỗ trợ `?mon=` & `?bai=`), Hồ sơ năng lực tách 3 nguồn điểm trên thang 10 (`tabular-nums`). Viết bộ test `tests/phase2-student-portal.test.ts` (**84/84 tests PASS**).
+- [x] **Phase 3 — Cổng Giáo viên (`complete`)**:
+  - Tổng quan *"Việc cần làm hôm nay"* (đếm bài nộp chờ chấm, trò chơi chờ duyệt, học sinh chưa có bài nộp kèm deep-link), khung biên tập bài giảng rộng (`max-w-4xl`) ưu tiên Dán liên kết Drive, giao bài (`?tao=moi`), chấm bài 1 màn hình có nút **Lưu & chấm bài tiếp** và bộ lọc `?trang-thai=cho-cham`, Lớp & phân tích 2 tab (`TeacherClassAnalyticsTabs` gộp `/giao-vien/lop-hoc` và `/giao-vien/phan-tich`, hỗ trợ `?tab=phan-tich` và bộ duyệt nhận xét AI `TeacherInsightReviewList`), duyệt trò chơi (`?trang-thai=cho-duyet`), đồng bộ lớp. Viết bộ test `tests/phase3-teacher-portal.test.ts` (**89/89 tests PASS**).
+- [x] **Phase 4 — Cổng Phụ huynh & Quản trị (`complete`)**:
+  - Phụ huynh: tạo và nhúng bộ chọn con cố định `ParentChildSwitcher` ở đầu cả 4 trang Phụ huynh (`?studentId=...`), giữ bố cục dễ đọc trên điện thoại và ngôn ngữ không thuật ngữ kỹ thuật.
+  - Quản trị: tạo `AdminSchoolTabs` (`M-05`) gộp 2 tab giữa `/quan-tri/lop-hoc` và `/quan-tri/mon-hoc` (`?tab=mon-hoc`), hỗ trợ `?nhap=excel` và `?tao=hoc-sinh` trên `/quan-tri/nguoi-dung`, nối `/quan-tri/tong-quan` tới Hub Tích hợp hợp nhất `/quan-tri/tich-hop` (`M-06`, 3 thẻ dịch vụ + 4 mức trạng thái trung thực từ server). Viết bộ test `tests/phase4-parent-admin-portals.test.ts` (**92/92 tests PASS**).
+- [x] **Phase 5 — Trang Công khai/Auth + QA Toàn diện + Cập nhật Tài liệu & Brief (`complete`)**:
+  - Đã hoàn thiện `/` (4 thẻ cổng không còn thuật ngữ kỹ thuật), `/dang-nhap` (đặt Mã học sinh / Email lên ưu tiên số 1 trên nút Google OAuth, kèm hướng dẫn lấy lại mật khẩu tạm qua GVCN/Quản trị), `/quen-mat-khau`, `/khong-co-quyen`, `/chinh-sach-bao-mat` ↔ `/privacy`, `/dieu-khoan-su-dung` ↔ `/terms`, `error.tsx`, `not-found.tsx`.
+  - Đã cập nhật đồng bộ `DESIGN.md`, `MOTION_SPEC.md`, `PRODUCT_SPEC.md`, `AUDIT_REPORT.md`, `docs/EDUCAREAI_SYSTEM_AND_UIUX_BRIEF.md`.
+  - Đã viết bộ test `tests/phase5-public-auth-and-full-ia.test.ts` và chạy toàn bộ kiểm chứng CLI (`prisma validate`, `tsc --noEmit`, `pnpm test` **95/95 PASS**, `pnpm build` **PASS — First Load JS = 103 kB**) & Playwright `320/375/768/1440` + `200% zoom` (**24/24 Light/Dark viewports PASS**).
+
+## AUDIT-2026-11-22 — Rà soát toàn website và đề xuất
+- [ ] **A1** (in_progress): Rà soát mã hiện tại, kiểm chứng local với dữ liệu cô lập, tổng hợp phát hiện và lộ trình ưu tiên; không sửa mã ứng dụng trong lượt audit.

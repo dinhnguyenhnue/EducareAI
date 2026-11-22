@@ -1,6 +1,7 @@
 import React from "react";
 import { AppShell } from "@/components/layout/AppShell";
 import { PageHeader } from "@/components/ui";
+import { ParentChildSwitcher } from "@/components/parent/ParentChildSwitcher";
 import { prisma } from "@/lib/prisma";
 import { getServerSession } from "@/lib/auth";
 import {
@@ -12,7 +13,13 @@ import {
 
 export const dynamic = "force-dynamic";
 
-export default async function ParentCompanionGuidePage() {
+export default async function ParentCompanionGuidePage({
+  searchParams,
+}: {
+  searchParams?: Promise<{ studentId?: string }>;
+}) {
+  const resolvedParams = searchParams ? await searchParams : {};
+  const requestedStudentId = resolvedParams.studentId;
   const session = await getServerSession();
   const isParentSession = session?.user.role === "PARENT" && !session.isSuperAdmin;
 
@@ -41,7 +48,18 @@ export default async function ParentCompanionGuidePage() {
     },
   });
 
-  const child = parentUser?.parentProfile?.children[0]?.student;
+  const verifiedChildren = (parentUser?.parentProfile?.children || []).map(
+    (c) => c.student
+  );
+  const child =
+    verifiedChildren.find((s) => s.id === requestedStudentId) ||
+    verifiedChildren[0];
+  const childrenOptions = verifiedChildren.map((s) => ({
+    studentId: s.id,
+    studentCode: s.studentCode,
+    fullName: s.user.fullName,
+    className: s.schoolClass?.name || "--",
+  }));
   const studentUser = child?.user;
 
   const companionTips = [
@@ -73,10 +91,15 @@ export default async function ParentCompanionGuidePage() {
       <div className="space-y-6">
         <PageHeader
           tone="overview"
-          badge="AI Parent Assistant • Trợ lý Đồng hành cùng Phụ huynh (SRS §4.4 & §4.5)"
+          badge="Trợ lý Đồng hành cùng Phụ huynh"
           badgeIcon={<HeartHandshake className="w-3.5 h-3.5" />}
           title={`Gợi ý Đồng hành cùng ${studentUser?.fullName || "Chưa có dữ liệu"} tại nhà`}
           description="Các gợi ý dưới đây được thiết kế ngắn gọn, dễ áp dụng trong 10–15 phút mỗi tối mà không đòi hỏi phụ huynh phải giảng lại kiến thức chuyên sâu của chương trình THCS."
+        />
+
+        <ParentChildSwitcher
+          childrenList={childrenOptions}
+          selectedStudentId={child?.id}
         />
 
         {/* Weekly Actionable Companion Cards */}

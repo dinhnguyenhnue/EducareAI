@@ -1,6 +1,7 @@
 import type { Config } from "tailwindcss";
 
 const config: Config = {
+  darkMode: ["selector", '[data-theme="dark"]'],
   content: [
     "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
@@ -9,14 +10,14 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // EDUCARE OCEAN DESIGN SYSTEM — Primary Ocean Palette
+        // EDUCARE OCEAN DESIGN SYSTEM — Primary Ocean & Role Accent Palette
         ocean: {
-          DEFAULT: "#2563EB", // Primary Blue
-          primary: "#2563EB",
-          deep: "#1D4ED8", // Ocean Blue
-          sky: "#38BDF8", // Sky Blue
-          light: "#E0F2FE", // Light Sky
-          navy: "#0F172A", // Deep Navy
+          DEFAULT: "var(--accent)",
+          primary: "var(--accent)",
+          deep: "var(--accent-hover)",
+          sky: "#0284C7",
+          light: "var(--accent-soft)",
+          navy: "#0F172A",
           50: "#EFF6FF",
           100: "#DBEAFE",
           200: "#BFDBFE",
@@ -31,6 +32,9 @@ const config: Config = {
         },
         // Secondary Semantic Accents
         accent: {
+          DEFAULT: "var(--accent)",
+          hover: "var(--accent-hover)",
+          soft: "var(--accent-soft)",
           violet: "#8B5CF6",
           "violet-soft": "#F3E8FF",
           emerald: "#10B981",
@@ -46,34 +50,42 @@ const config: Config = {
           sky: "#0284C7",
           "sky-soft": "#E0F2FE",
         },
-        // Neutral Palette
-        canvas: "#F8FAFC",
+        // Layer 2 Semantic Surface & Text Tokens (auto-adapt to Light & Dark modes)
+        canvas: "var(--bg)",
         surface: {
-          DEFAULT: "#FFFFFF",
-          muted: "#F1F5F9",
+          DEFAULT: "var(--surface-1)",
+          1: "var(--surface-1)",
+          2: "var(--surface-2)",
+          3: "var(--surface-3)",
+          muted: "var(--surface-2)",
         },
         ink: {
-          DEFAULT: "#0F172A",
-          muted: "#64748B",
+          DEFAULT: "var(--text)",
+          muted: "var(--text-muted)",
         },
         border: {
-          DEFAULT: "#E2E8F0",
-          subtle: "#F1F5F9",
+          DEFAULT: "var(--border)",
+          subtle: "var(--border-subtle)",
+          strong: "var(--border-strong)",
         },
-        // Accessible Semantic Status Palette (WCAG AA on light tint)
+        // Accessible Semantic Status Palette (WCAG 2.2 AA in both Light & Dark)
         status: {
-          success: "#047857",
+          success: "var(--status-success-fg)",
           "success-accent": "#10B981",
-          "success-soft": "#ECFDF5",
-          warning: "#B45309",
+          "success-soft": "var(--status-success-bg)",
+          "success-border": "var(--status-success-border)",
+          warning: "var(--status-warning-fg)",
           "warning-accent": "#F59E0B",
-          "warning-soft": "#FFFBEB",
-          danger: "#B91C1C",
+          "warning-soft": "var(--status-warning-bg)",
+          "warning-border": "var(--status-warning-border)",
+          danger: "var(--status-danger-fg)",
           "danger-accent": "#EF4444",
-          "danger-soft": "#FEF2F2",
-          info: "#1D4ED8",
+          "danger-soft": "var(--status-danger-bg)",
+          "danger-border": "var(--status-danger-border)",
+          info: "var(--status-info-fg)",
           "info-accent": "#2563EB",
-          "info-soft": "#EFF6FF",
+          "info-soft": "var(--status-info-bg)",
+          "info-border": "var(--status-info-border)",
         },
       },
       fontFamily: {
@@ -89,19 +101,22 @@ const config: Config = {
         mono: ["var(--font-mono)", "JetBrains Mono", "ui-monospace", "monospace"],
       },
       boxShadow: {
-        card: "0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 12px rgba(15, 23, 42, 0.03)",
-        "card-hover":
-          "0 8px 24px -4px rgba(37, 99, 235, 0.10), 0 2px 6px rgba(15, 23, 42, 0.04)",
-        panel:
-          "0 4px 20px -2px rgba(15, 23, 42, 0.05), 0 1px 3px rgba(15, 23, 42, 0.03)",
-        dialog:
-          "0 20px 45px -10px rgba(15, 23, 42, 0.16), 0 4px 14px rgba(15, 23, 42, 0.06)",
+        1: "var(--shadow-1)",
+        2: "var(--shadow-2)",
+        3: "var(--shadow-3)",
+        4: "var(--shadow-4)",
+        card: "var(--shadow-1)",
+        "card-hover": "var(--shadow-3)",
+        panel: "var(--shadow-2)",
+        dialog: "var(--shadow-4)",
         ocean: "0 8px 24px -4px rgba(37, 99, 235, 0.28)",
         ai: "0 8px 24px -4px rgba(139, 92, 246, 0.28)",
       },
       borderRadius: {
-        button: "10px",
+        sm: "8px",
+        button: "12px",
         panel: "16px",
+        bento: "24px",
       },
       keyframes: {
         shimmer: {

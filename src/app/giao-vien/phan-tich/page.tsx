@@ -1,6 +1,8 @@
 import React from "react";
 import { AppShell } from "@/components/layout/AppShell";
 import { PageHeader, StatCard, ChartCard, ProgressCard, EmptyState } from "@/components/ui";
+import { TeacherClassAnalyticsTabs } from "@/components/teacher/TeacherClassAnalyticsTabs";
+import { TeacherInsightReviewList } from "@/components/teacher/TeacherInsightReviewList";
 import { prisma } from "@/lib/prisma";
 import { Award, Sparkles, TrendingUp, Users, FileCheck2 } from "lucide-react";
 
@@ -102,11 +104,13 @@ export default async function TeacherAnalyticsPage() {
         <PageHeader
           variant="card"
           tone="progress"
-          badge="Learning Analytics Engine"
+          badge="Phân tích Học tập Minh bạch"
           badgeIcon={<TrendingUp className="w-3.5 h-3.5" />}
-          title="Phân tích Học tập & Đề xuất AI (Dữ liệu Thực)"
-          description={`Tổng hợp trực tiếp từ ${submissions.length} bài nộp, ${grades.length} bản ghi điểm chính thức và ${progressRecords.length} hồ sơ tiến độ trong CSDL.`}
+          title="Phân tích Tiến độ & Duyệt Nhận xét AI (Dữ liệu Thực)"
+          description={`Tổng hợp trực tiếp từ ${submissions.length} bài nộp, ${grades.length} bản ghi điểm chính thức và ${progressRecords.length} hồ sơ tiến độ trong CSDL. Không hiển thị điểm dự đoán AI khi chưa đủ dữ liệu.`}
         />
+
+        <TeacherClassAnalyticsTabs />
 
         {/* Real DB Analytics KPI Row */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -192,30 +196,21 @@ export default async function TeacherAnalyticsPage() {
             <div className="space-y-3">
               <div className="flex items-center gap-2 text-violet-700 font-bold text-xs uppercase tracking-wider pb-2 border-b border-violet-200/80">
                 <Sparkles className="w-4 h-4" />
-                <span>AI Recommendation Engine</span>
+                <span>Duyệt & Chỉnh sửa Gợi ý Sư phạm AI</span>
               </div>
 
-              <div className="text-xs text-ink leading-relaxed space-y-3">
-                {progressRecords.length === 0 ? (
-                  <div className="p-4 rounded-xl bg-surface border border-violet-200/60 shadow-xs text-ink-muted">
-                    Chưa có dữ liệu tiến độ để tạo gợi ý sư phạm.
-                  </div>
-                ) : (
-                  progressRecords
-                    .filter((r) => Boolean(r.gaps))
-                    .slice(0, 4)
-                    .map((r) => (
-                      <div key={r.id} className="p-3.5 rounded-xl bg-surface border border-violet-200/70 shadow-xs">
-                        <span className="font-bold text-violet-700 block mb-1">
-                          {r.student.user.fullName} • {r.subject.name} ({r.masteryPercent}%)
-                        </span>
-                        <p className="text-ink-muted">
-                          Cần củng cố: {r.gaps}
-                        </p>
-                      </div>
-                    ))
-                )}
-              </div>
+              <TeacherInsightReviewList
+                items={progressRecords
+                  .filter((r) => Boolean(r.gaps))
+                  .slice(0, 4)
+                  .map((r) => ({
+                    id: r.id,
+                    studentName: r.student.user.fullName,
+                    subjectName: r.subject.name,
+                    masteryPercent: r.masteryPercent,
+                    gaps: r.gaps || "",
+                  }))}
+              />
             </div>
           </div>
         </div>

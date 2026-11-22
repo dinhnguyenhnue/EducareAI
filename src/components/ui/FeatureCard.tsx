@@ -32,30 +32,31 @@ export function FeatureCard({
   const theme = getModuleTheme(tone);
   const gradientClass =
     gradientAccent === "primary"
-      ? "bg-gradient-primary text-white border-transparent shadow-ocean/30"
+      ? "bg-gradient-primary text-white border-transparent shadow-3"
       : gradientAccent === "ai"
       ? "bg-gradient-ai text-white border-transparent shadow-ai/30"
       : gradientAccent === "achievement"
-      ? "bg-gradient-achievement text-white border-transparent shadow-card-hover"
+      ? "bg-gradient-achievement text-white border-transparent shadow-3"
       : gradientAccent === "creative"
-      ? "bg-gradient-creative text-white border-transparent shadow-card-hover"
+      ? "bg-gradient-creative text-white border-transparent shadow-3"
       : gradientAccent === "success"
-      ? "bg-gradient-success text-white border-transparent shadow-card-hover"
+      ? "bg-gradient-success text-white border-transparent shadow-3"
       : "";
 
   const isGradient = Boolean(gradientClass);
+  const isClickable = Boolean(href);
 
   const card = (
     <m.div
-      whileHover={{ y: -3 }}
-      transition={OCEAN_TRANSITION.hover}
+      whileHover={isClickable ? { y: -3 } : undefined}
+      transition={OCEAN_TRANSITION.fast}
       className={cn(
-        "group h-full p-5 rounded-panel border transition-all duration-200 flex flex-col justify-between",
+        "cq-card group h-full p-5 rounded-panel border transition-all duration-200 flex flex-col justify-between",
         isGradient
           ? gradientClass
           : cn(
-              "bg-surface border-border shadow-card hover:shadow-card-hover",
-              theme.hoverBorder
+              "bg-surface border-border shadow-1",
+              isClickable && cn("card-interactive hover:shadow-3", theme.hoverBorder)
             ),
         className
       )}
@@ -65,7 +66,8 @@ export function FeatureCard({
           {icon && (
             <div
               className={cn(
-                "w-10 h-10 rounded-xl flex items-center justify-center shrink-0 transition-transform duration-200 group-hover:scale-105",
+                "w-10 h-10 rounded-xl flex items-center justify-center shrink-0 transition-transform duration-200",
+                isClickable && "group-hover:scale-105",
                 isGradient ? "bg-white/20 text-white" : theme.iconBg
               )}
             >
@@ -75,7 +77,7 @@ export function FeatureCard({
           {badge && (
             <span
               className={cn(
-                "text-[10px] font-bold px-2 py-0.5 rounded-full border",
+                "text-xs font-bold px-2.5 py-0.5 rounded-full border",
                 isGradient
                   ? "bg-white/20 text-white border-white/25"
                   : cn(theme.bgSoft, theme.text, theme.border)
@@ -87,7 +89,7 @@ export function FeatureCard({
         </div>
         <h3
           className={cn(
-            "text-sm font-bold tracking-tight",
+            "text-base font-bold tracking-tight",
             isGradient ? "text-white" : "text-ink"
           )}
         >
@@ -95,7 +97,7 @@ export function FeatureCard({
         </h3>
         <p
           className={cn(
-            "text-xs mt-1.5 leading-relaxed",
+            "text-sm mt-1.5 leading-relaxed text-pretty",
             isGradient ? "text-white/90" : "text-ink-muted"
           )}
         >
@@ -106,14 +108,14 @@ export function FeatureCard({
       {href && (
         <div
           className={cn(
-            "mt-4 pt-3 border-t flex items-center justify-between text-xs font-semibold",
+            "mt-4 pt-3 border-t flex items-center justify-between text-sm font-semibold",
             isGradient
               ? "border-white/20 text-white"
               : cn("border-border/70", theme.text)
           )}
         >
           <span>{ctaLabel}</span>
-          <ArrowRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-1" />
+          <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" />
         </div>
       )}
     </m.div>
@@ -128,4 +130,3 @@ export function FeatureCard({
   }
   return card;
 }
-

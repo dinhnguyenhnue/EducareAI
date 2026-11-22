@@ -11,6 +11,7 @@ import React, {
 import { useSearchParams } from "next/navigation";
 import { AppShell } from "@/components/layout/AppShell";
 import { PageHeader } from "@/components/ui";
+import { StudentAiCenterTabs } from "@/components/ai/StudentAiCenterTabs";
 import {
   QUICK_INTENT_ACTIONS,
   resolveTutorCatalogForClass,
@@ -43,8 +44,10 @@ function StudentAITutorContent() {
   const searchParams = useSearchParams();
   const queryGrade = Number(searchParams.get("grade") || "");
   const queryClassName = searchParams.get("className") || "";
-  const querySubject = searchParams.get("subject") || "";
-  const queryLessonTitle = searchParams.get("lessonTitle") || "";
+  const querySubject =
+    searchParams.get("subject") || searchParams.get("mon") || "";
+  const queryLessonTitle =
+    searchParams.get("lessonTitle") || searchParams.get("bai") || "";
 
   const [studentId, setStudentId] = useState<string>("student");
   const [gradeLevel, setGradeLevel] = useState<number>(
@@ -308,10 +311,10 @@ function StudentAITutorContent() {
     <div className="space-y-6">
       <PageHeader
         tone="aiTutor"
-        badge={`Lớp ${className} • Khối ${gradeLevel} • Socratic AI`}
+        badge={`Lớp ${className} • Khối ${gradeLevel} • Gia sư AI`}
         badgeIcon={<Sparkles className="w-3.5 h-3.5" />}
         title={`${currentSubject.tutorName} — Đồng hành theo Lớp & Môn`}
-        description="Gợi mở từng bước theo đúng chương trình lớp và bài đang học • Không giải hộ đáp án • Tự động ẩn thông tin cá nhân."
+        description="Gợi mở từng bước theo đúng chương trình lớp và bài đang học • Không giải hộ đáp án • Tự động bảo vệ thông tin cá nhân."
         actions={
           isTeacherPreview ? (
             <div className="flex flex-wrap items-center gap-1.5 p-1 bg-slate-100 rounded-xl border border-slate-200 text-xs">
@@ -339,6 +342,8 @@ function StudentAITutorContent() {
           ) : null
         }
       />
+
+      <StudentAiCenterTabs />
 
       {activeExamInProgress && (
         <div

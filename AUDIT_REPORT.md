@@ -192,3 +192,19 @@ Sau khi hoàn tất lượt QA trực tiếp trên trình duyệt và xác nhậ
 
 
 
+---
+
+## 9. Kiểm toán Đợt Tái cấu trúc Tổng thể IA & Visual/Motion Overhaul (2026-11-22)
+
+Thực thi đầy đủ chuỗi **Phase 0 → Phase V → Phase 1 → Phase 2 → Phase 3 → Phase 4 → Phase 5**:
+
+1. **Hệ thống Token 3 Lớp OKLCH, Chế độ Sáng/Tối & 4 Sắc độ Vai trò (`Phase V`)**:
+   - `tests/design-tokens-contrast.test.ts` kiểm chứng tự động tỉ lệ tương phản WCAG 2.2 AA (`>= 4.5:1` cho văn bản, `>= 3.0:1` cho biên tương tác & bảng 7 màu biểu đồ `DATA_VIZ_PALETTE`) trên cả Light Mode và Dark Mode cho cả 4 vai trò (`student`, `teacher`, `parent`, `admin`).
+   - Gỡ bỏ `overflow-x-hidden` trên `<main>` trong `AppShell.tsx` để phát hiện và sửa tận gốc lỗi tràn ngang bảng 9 cột tại `IntegrationsDiagnosticsClient.tsx:770` và huy hiệu Header ở `768px`.
+2. **Kiểm chứng Trình duyệt Thực Playwright (`verify-phasev-browser.ts`)**:
+   - **24/24 khung nhìn Sáng/Tối** (`375×812`, `768×1024`, `1440×900` trên `/design-lab`, `/hoc-sinh/tong-quan`, `/giao-vien/cham-bai`, `/quan-tri/tich-hop`) đạt `overflowX = false` (`scrollWidth === innerWidth`).
+   - **Reflow `320px`** (WCAG 1.4.10): `scrollWidth = 320`, `overflowX = false`.
+   - **Zoom chữ `200%`** (WCAG 1.4.4): `scrollWidth = 1440`, `overflowX = false`.
+   - **Hiệu năng với CPU throttle 4x**: `TTFB = 8ms`, `FCP = 360ms`, `domComplete = 411ms`.
+3. **Bộ Kiểm thử Tự động Mở rộng**:
+   - Mở rộng lên **16 file test trong `tests/`** (bổ sung `design-tokens-contrast.test.ts`, `phase1-ia-navigation.test.ts`, `phase2-student-portal.test.ts`, `phase3-teacher-portal.test.ts`, `phase4-parent-admin-portals.test.ts`, `phase5-public-auth-and-full-ia.test.ts`) với **95+ ca kiểm thử PASS 100%**, `First Load JS shared by all = 103 kB`.

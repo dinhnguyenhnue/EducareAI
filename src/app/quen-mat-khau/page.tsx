@@ -95,6 +95,13 @@ export default function ForgotPasswordPage() {
           </p>
         </div>
 
+        <div className="mb-5 p-3.5 rounded-xl bg-sky-50 border border-sky-200 text-xs text-ink leading-relaxed">
+          <strong className="font-bold text-ocean-800 block mb-0.5">
+            Dành cho Học sinh dùng Mã học sinh (chưa có email cá nhân):
+          </strong>
+          Em hãy báo với Giáo viên chủ nhiệm hoặc Quản trị viên nhà trường để được cấp lại mật khẩu tạm một lần ngay trên lớp.
+        </div>
+
         {errorMessage && (
           <div
             role="alert"

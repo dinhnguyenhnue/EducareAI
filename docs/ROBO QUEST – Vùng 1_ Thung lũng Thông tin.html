@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ROBO QUEST – Vùng 1: Thung lũng Thông tin</title>
+<style>
+:root{--bg:#E8F1FB;--pn:#FFFFFF;--sb:#F1F5F9;--ln:#CBD5E1;--bd:#64748B;--tx:#0F172A;--mu:#475569;--ac:#2563EB;--ax:#FFFFFF;--as:#EFF6FF;--ok:#047857;--er:#B91C1C;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#060B16;--pn:#111A2E;--sb:#18233B;--ln:#24324F;--bd:#8A9BB8;--tx:#E8EEFB;--mu:#A9B7D0;--ac:#60A5FA;--ax:#0B1220;--as:#16264A;--ok:#6EE7B7;--er:#FCA5A5;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#060B16;--pn:#111A2E;--sb:#18233B;--ln:#24324F;--bd:#8A9BB8;--tx:#E8EEFB;--mu:#A9B7D0;--ac:#60A5FA;--ax:#0B1220;--as:#16264A;--ok:#6EE7B7;--er:#FCA5A5;color-scheme:dark}
+*{box-sizing:border-box}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;display:grid;place-items:center;overflow:hidden;touch-action:manipulation}
+#w{position:relative;width:min(100vw,calc(100dvh*16/9));aspect-ratio:16/9;background:#0F2A5E;border-radius:12px;overflow:hidden;box-shadow:0 8px 32px rgba(15,42,94,.35)}
+canvas{width:100%;height:100%;display:block}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid #FBBF24;outline-offset:2px}
+#hud{position:absolute;inset:0 0 auto 0;display:flex;gap:8px 14px;align-items:center;flex-wrap:wrap;padding:8px 10px;color:#fff;font-size:clamp(12px,1.7vw,16px);font-weight:600;pointer-events:none;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+#hud button{pointer-events:auto}
+.bar{width:clamp(80px,16vw,160px);height:12px;border-radius:9px;background:rgba(255,255,255,.25);overflow:hidden;border:1px solid rgba(255,255,255,.6)}
+.bar i{display:block;height:100%;background:#22D3EE;transform-origin:left;transition:transform .2s}
+.hb{background:rgba(7,24,60,.6);border:1px solid rgba(255,255,255,.55);color:#fff;border-radius:9px;min-height:36px;padding:2px 12px}
+#obj{flex-basis:100%;font-weight:500;background:rgba(7,24,60,.55);border-radius:9px;padding:3px 10px;max-width:max-content}
+#ov{position:absolute;inset:0;display:none;align-items:center;justify-content:center;background:rgba(7,24,60,.55);padding:10px}
+.pn{background:var(--pn);color:var(--tx);border-radius:16px;padding:18px;max-width:560px;width:100%;max-height:96%;overflow:auto;display:grid;gap:10px;box-shadow:0 8px 32px rgba(0,0,0,.35)}
+.pn h1,.pn h2{margin:0;line-height:1.25;text-wrap:balance}.pn h1{font-size:clamp(1.6rem,6vw,2.4rem);letter-spacing:-.02em}.pn h2{font-size:clamp(1.05rem,3.2vw,1.3rem)}.pn p{margin:0}
+.mu{color:var(--mu);font-size:.9rem}.chip{justify-self:start;background:var(--as);color:var(--ac);border:1px solid var(--ln);border-radius:99px;padding:1px 12px;font-size:.85rem;font-weight:600}
+.btn{min-height:48px;padding:8px 18px;border-radius:12px;border:2px solid var(--ac);background:var(--ac);color:var(--ax);font-weight:700}
+.btn.sec{background:transparent;color:var(--ac)}.btn[disabled]{opacity:.45;cursor:not-allowed}
+.opts,.ord,.grp{display:grid;gap:8px;list-style:none;margin:0;padding:0}.grp{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}
+.opt{display:flex;gap:10px;align-items:center;min-height:48px;padding:8px 12px;border-radius:12px;border:2px solid var(--bd);background:var(--pn);text-align:left;width:100%}
+.opt.sel{border-color:var(--ac);background:var(--as)}.opt.bad{border-color:var(--er)}.opt:disabled{opacity:.6}
+.k,.n{flex:none;min-width:26px;height:26px;border-radius:8px;background:var(--sb);display:inline-grid;place-items:center;font-weight:700;font-size:.85rem}.n{background:var(--ac);color:var(--ax);border-radius:99px}
+.tag{margin-left:auto;font-size:.8rem;font-weight:700;color:var(--ac)}
+.ord li{display:flex;gap:8px;align-items:center;padding:6px 8px;border:2px solid var(--bd);border-radius:12px}.ord .t{flex:1}
+.mv{min-width:48px;min-height:44px;border-radius:10px;border:2px solid var(--bd);background:var(--sb);font-weight:700}.mv:disabled{opacity:.35}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:8px}.cols>div{display:grid;gap:8px;align-content:start}
+.fb{font-weight:600}.fb.bad{color:var(--er)}
+#ts{position:absolute;left:50%;bottom:16%;transform:translateX(-50%);background:#0F172A;color:#fff;padding:8px 16px;border-radius:12px;font-weight:600;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90%;text-align:center}
+#tc{position:absolute;inset:auto 0 8px 0;display:none;justify-content:space-between;padding:0 12px;pointer-events:none}
+#tc div{display:flex;gap:10px}#tc button{pointer-events:auto;width:64px;height:64px;border-radius:50%;border:2px solid rgba(255,255,255,.8);background:rgba(7,24,60,.55);color:#fff;font-size:1.1rem;font-weight:700}
+@media (pointer:coarse){#tc{display:flex}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div id="w">
+<canvas id="c" width="960" height="540" aria-label="Màn chơi ROBO QUEST" role="img"></canvas>
+<div id="hud"><span>Năng lượng</span><div class="bar"><i id="en"></i></div><span id="cr"></span><span id="xp"></span><button class="hb" id="pz">Tạm dừng</button><button class="hb" id="sd">Âm thanh: Bật</button><span id="obj"></span></div>
+<div id="tc"><div><button id="bl" aria-label="Sang trái">◀</button><button id="br" aria-label="Sang phải">▶</button></div><div><button id="be" aria-label="Tương tác">E</button><button id="bj" aria-label="Nhảy">▲</button></div></div>
+<div id="ts" role="status" aria-live="polite"></div>
+<div id="ov"></div>
+</div>
+<script>
+(()=>{"use strict";
+const $=i=>document.getElementById(i),cv=$("c"),g=cv.getContext("2d"),WW=3600,GY=460,PW=34,PH=50,RM=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const SRC="DEMO, cần giáo viên đối chiếu SGK Tin học 6 (Kết nối tri thức)";
+const O={tt:"Thông tin và dữ liệu",vm:"Vật mang tin",bd:"Biểu diễn và đo thông tin",xl:"Xử lí thông tin"};
+/* Dữ liệu câu hỏi tách riêng khỏi mã trò chơi: có thể thay bằng dữ liệu chuẩn sau khi đối chiếu SGK */
+const CH=[
+{id:"c1",t:"mcq",o:"tt",x:520,y:410,q:"Thông tin là gì?",c:"Những gì đem lại hiểu biết cho con người về thế giới xung quanh và về chính mình",w:["Chỉ là các con số trong máy tính","Chỉ là chữ viết trên giấy","Các linh kiện bên trong máy tính"],h:"Thông tin giúp em hiểu thêm điều gì đó.",why:"Thông tin là những gì đem lại hiểu biết. Không chỉ là số hay chữ.",ex:"Tin nhắn “Mai nghỉ học” cho em biết điều em chưa biết."},
+{id:"c2",t:"mcq",f:1,o:"tt",x:910,y:340,q:"“Hình ảnh và âm thanh cũng có thể mang thông tin.” Đúng hay sai?",c:"Đúng",w:[],h:"Em nhìn bảng chỉ đường hoặc nghe tiếng còi xe cũng hiểu được điều gì đó.",why:"Thông tin có thể ở dạng chữ, hình ảnh hoặc âm thanh.",ex:"Biển báo giao thông là hình ảnh mang thông tin."},
+{id:"c3",t:"mcq",o:"vm",x:1230,y:410,q:"Vật mang tin là gì?",c:"Vật dùng để lưu trữ và truyền tải thông tin, như sách vở hoặc thẻ nhớ",w:["Chỉ là máy tính để bàn","Chỉ là những vật phát ra âm thanh","Phần mềm soạn thảo văn bản"],h:"Nghĩ tới nơi thông tin được ghi lại.",why:"Vật mang tin giúp lưu giữ và truyền thông tin đi.",ex:"Cuốn sách, tờ báo, USB đều là vật mang tin."},
+{id:"c4",t:"mcq",o:"bd",x:1900,y:400,q:"Máy tính biểu diễn thông tin bằng gì?",c:"Dãy bit gồm các số 0 và 1",w:["Các chữ cái từ A đến Z","Các chữ số từ 0 đến 9","Các màu sắc"],h:"Chỉ có hai kí hiệu.",why:"Thông tin trong máy tính được mã hoá thành dãy bit 0 và 1.",ex:"Một bức ảnh trong điện thoại thực chất là rất nhiều bit."},
+{id:"c5",t:"mcq",o:"bd",x:2080,y:310,q:"1 byte bằng bao nhiêu bit?",c:"8 bit",w:["2 bit","10 bit","1024 bit"],h:"Bit nhỏ hơn byte. Một nhóm nhỏ các bit tạo thành byte.",why:"1 byte = 8 bit.",ex:"Một kí tự đơn giản thường cần 1 byte."},
+{id:"c6",t:"mcq",o:"xl",x:2620,y:410,q:"Thiết bị nào dùng để xuất thông tin ra cho người dùng xem?",c:"Màn hình",w:["Bàn phím","Chuột","Micro"],h:"Ba thiết bị còn lại dùng để đưa thông tin vào.",why:"Màn hình hiển thị kết quả, là thiết bị xuất.",ex:"Em xem video trên màn hình điện thoại."},
+{id:"c7",t:"mcq",o:"tt",x:3350,y:165,q:"Dữ liệu là gì?",c:"Thông tin được lưu trữ trong máy tính để xử lí",w:["Bất kì vật nào cầm nắm được","Chỉ là âm thanh","Một loại phần mềm"],h:"Hãy nhớ nơi dữ liệu được lưu.",why:"Thông tin khi được lưu trong máy tính gọi là dữ liệu.",ex:"Bài thơ gõ trong máy là dữ liệu dạng văn bản."},
+{id:"t1",t:"sort",o:"xl",tx:1380,q:"Cầu bị hỏng! Sắp xếp các bước xử lí thông tin để sửa cầu.",i:["Nhập thông tin vào","Xử lí thông tin","Xuất kết quả ra"],h:"Phải có thông tin vào trước, rồi mới xử lí.",why:"Thông tin được đưa vào, xử lí rồi cho kết quả ra.",ex:"Gõ phép tính (vào), máy tính tính (xử lí), hiện kết quả (ra)."},
+{id:"t2",t:"match",o:"xl",tx:2230,q:"Cửa bị khoá! Ghép mỗi thiết bị với vai trò của nó.",p:[["Bàn phím","Nhập thông tin"],["Màn hình","Xuất thông tin"],["Bộ xử lí (CPU)","Xử lí thông tin"],["USB","Lưu trữ thông tin"]],h:"Bàn phím và màn hình đối lập nhau.",why:"Bàn phím đưa thông tin vào, CPU xử lí, màn hình đưa ra, USB lưu lại.",ex:"Gõ bài (bàn phím), máy xử lí (CPU), lưu vào USB."},
+{id:"t3",t:"cls",o:"tt",tx:2790,q:"Xếp các ví dụ vào đúng dạng thông tin để dựng cầu thang lên cao.",g:["Văn bản","Hình ảnh","Âm thanh"],it:[["Bài văn",0],["Tấm ảnh chụp lớp",1],["Tiếng chuông báo thức",2],["Tin nhắn chữ",0],["Bức tranh",1],["Tiếng nói của cô giáo",2]],h:"Chữ viết, hình vẽ và tiếng động là ba nhóm khác nhau.",why:"Thông tin có ba dạng quen thuộc: văn bản, hình ảnh, âm thanh.",ex:"Một bài giảng điện tử có thể có cả ba dạng."}
+];
+const TY={
+mcq(c,b,ok,no){const o=c.f?[{t:"Đúng",k:c.c==="Đúng"},{t:"Sai",k:c.c==="Sai"}]:sh([{t:c.c,k:1}].concat(c.w.map(t=>({t,k:0}))));const bx=el("div","opts");o.forEach((v,i)=>{const e=el("button","opt");e.append(el("span","k","ABCD"[i]),el("span",null,v.t));e.onclick=()=>{if(v.k)ok();else{e.disabled=true;e.classList.add("bad");no("Chưa đúng. Gợi ý: "+c.h)}};bx.append(e)});b.append(bx)},
+sort(c,b,ok,no){let a=sh(c.i);while(a.join()===c.i.join())a=sh(c.i);const u=el("ul","ord"),r=()=>{u.textContent="";a.forEach((t,i)=>{const li=el("li");li.append(el("span","n",i+1),el("span","t",t));[["Lên",-1],["Xuống",1]].forEach(([l,d])=>{const m=el("button","mv",l);m.setAttribute("aria-label",l+": "+t);m.disabled=i+d<0||i+d>=a.length;m.onclick=()=>{[a[i],a[i+d]]=[a[i+d],a[i]];r()};li.append(m)});u.append(li)})};r();const k=el("button","btn","Kiểm tra");k.onclick=()=>a.join()===c.i.join()?ok():no("Chưa đúng thứ tự. Gợi ý: "+c.h);b.append(u,k)},
+match(c,b,ok,no){const L=c.p.map(p=>p[0]),R=sh(c.p.map((p,i)=>[p[1],i])),pr={},sq=[];let s=null;const cl=el("div"),cr=el("div"),cs=el("div","cols"),k=el("button","btn","Kiểm tra");cs.append(cl,cr);k.disabled=true;
+const lb=L.map((t,i)=>{const e=el("button","opt");e.onclick=()=>{if(i in pr){sq.splice(sq.indexOf(i),1);delete pr[i];s=null}else s=s===i?null:i;pt()};cl.append(e);return e});
+const rb=R.map((r,j)=>{const e=el("button","opt");e.onclick=()=>{const u=Object.keys(pr).find(x=>pr[x]===j);if(u!==undefined){sq.splice(sq.indexOf(+u),1);delete pr[u]}else if(s!==null){pr[s]=j;sq.push(s);s=null}pt()};cr.append(e);return e});
+function pt(){lb.forEach((e,i)=>{e.className="opt"+(s===i?" sel":"");e.textContent=L[i];if(i in pr)e.append(el("span","n",sq.indexOf(i)+1))});rb.forEach((e,j)=>{e.textContent=R[j][0];const u=Object.keys(pr).find(x=>pr[x]===j);if(u!==undefined)e.append(el("span","n",sq.indexOf(+u)+1))});k.disabled=sq.length!==L.length}
+pt();k.onclick=()=>L.every((_,i)=>R[pr[i]][1]===i)?ok():no("Có cặp chưa đúng. Chạm vào cặp đã ghép để gỡ ra. Gợi ý: "+c.h);b.append(el("p","mu","Chạm bên trái rồi chạm bên phải để ghép."),cs,k)},
+cls(c,b,ok,no){const as={};let s=null;const it=el("div","opts"),gr=el("div","grp"),k=el("button","btn","Kiểm tra");k.disabled=true;
+const ib=c.it.map((v,i)=>{const e=el("button","opt");e.onclick=()=>{if(i in as)delete as[i];else s=s===i?null:i;pt()};it.append(e);return e});
+c.g.forEach((n,j)=>{const e=el("button","btn sec",n);e.onclick=()=>{if(s!==null){as[s]=j;s=null;pt()}};gr.append(e)});
+function pt(){ib.forEach((e,i)=>{e.className="opt"+(s===i?" sel":"");e.textContent=c.it[i][0];if(i in as)e.append(el("span","tag","Nhóm: "+c.g[as[i]]))});k.disabled=Object.keys(as).length!==c.it.length}
+pt();k.onclick=()=>c.it.every((v,i)=>as[i]===v[1])?ok():no("Còn ví dụ chưa đúng nhóm. Chạm ví dụ để gỡ ra. Gợi ý: "+c.h);b.append(el("p","mu","Chạm một ví dụ, rồi chạm nhóm để xếp vào."),it,gr,k)}};
+/* Âm thanh tổng hợp bằng Web Audio, chỉ bật sau thao tác của người dùng */
+let AC=null,snd=true;
+const tone=(f,d,ty="sine",v=.05,s=0)=>{if(!snd)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),a=AC.createGain(),t=AC.currentTime+s;o.type=ty;o.frequency.value=f;a.gain.setValueAtTime(v,t);a.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(a);a.connect(AC.destination);o.start(t);o.stop(t+d)}catch(e){}};
+const jingle=a=>a.forEach((f,i)=>tone(f,.18,"triangle",.06,i*.09));
+const NOTES=[262,330,392,523,392,330];let ni=0;setInterval(()=>{if(S.mode==="play"&&snd&&AC){tone(NOTES[ni++%6],.3,"sine",.018)}},420);
+/* Cầu nối LMS: chỉ gửi kết quả luyện tập lên trang cha, LMS phải tự xác thực và kiểm tra phía máy chủ */
+const LMS={send(r){try{parent.postMessage({type:"TIN_HOC_GAME_PRACTICE_COMPLETE",score:r.correctCount,maxScore:r.total,tasksCompleted:r.total,detail:r},"*")}catch(e){}}};
+const KEY="roboquest.v1.z1m1";
+const ST=[[2900,400,110,20],[3030,340,110,20],[3160,280,110,20],[3290,220,150,20]];
+const PL=[[0,GY,1500,90],[1760,GY,1840,90],[820,380,190,20],[1150,330,150,20],[2000,350,170,20]];
+const BR=[1500,GY,260,90],HZ=[[700,GY-28,56,28],[2450,GY-28,56,28],[3000,GY-28,56,28]],DR=[2330,GY-170,50,170],GT=[3480,GY-150,60,150];
+let S={mode:"menu"},K={l:0,r:0,j:0,e:0,sh:0},P=[],cam=0,sT=0,last=0,cloud=[...Array(7)].map((_,i)=>[i*190,40+(i*53%110),.6+(i%3)*.3]);
+const fresh=()=>({mode:"play",x:100,y:GY-PH,vx:0,vy:0,f:1,on:0,en:100,xp:0,done:{},att:{},errs:0,cp:100,inv:0,t:0,rs:"idle",rt:0,ph:0,sec:0});
+const sol=()=>PL.concat(S.done.t1?[BR]:[],S.done.t2?[]:[DR],S.done.t3?ST:[]);
+const nDone=()=>Object.keys(S.done).length,nCry=()=>Object.keys(S.done).filter(k=>k[0]==="c").length;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({done:S.done,att:S.att,xp:S.xp,en:S.en,errs:S.errs,cp:S.cp,sec:S.sec}))}catch(e){}};
+const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}};
+const ov=$("ov"),show=p=>{ov.textContent="";ov.append(p);ov.style.display="flex"},hide=()=>{ov.style.display="none";ov.textContent=""};
+let tt=0;const toast=m=>{const t=$("ts");t.textContent=m;t.style.opacity=1;clearTimeout(tt);tt=setTimeout(()=>t.style.opacity=0,2400)};
+const burst=(x,y,c,n)=>{if(RM)return;for(let i=0;i<n;i++)P.push({x,y,vx:(Math.random()-.5)*7,vy:-Math.random()*6-1,l:1,c})};
+function menu(){S={mode:"menu",x:100,y:GY-PH,vx:0,vy:0,f:1,on:1,en:100,xp:0,done:{},att:{},errs:0,cp:100,inv:0,t:0,rs:"idle",rt:0,ph:0,sec:0};const sv=load(),p=el("div","pn");
+ p.append(el("span","chip","Vùng 1 · Thung lũng Thông tin · Màn 1"),el("h1",null,"ROBO QUEST"),el("p",null,"Giúp ROBO-6 thu thập pha lê tri thức, sửa cầu, mở cửa và khôi phục thư viện của hành tinh Cyberia."));
+ const a=el("button","btn","Bắt đầu"),b=el("button","btn sec","Tiếp tục"),c=el("button","btn sec","Hướng dẫn"),d=el("button","btn sec","Âm thanh: "+(snd?"Bật":"Tắt"));
+ b.disabled=!sv||!Object.keys(sv.done||{}).length;
+ a.onclick=()=>{try{localStorage.removeItem(KEY)}catch(e){}go(null)};b.onclick=()=>go(sv);c.onclick=guide;d.onclick=()=>{setSnd(!snd);d.textContent="Âm thanh: "+(snd?"Bật":"Tắt")};
+ p.append(a,b,c,d,el("p","mu","Bản mẫu một màn. Câu hỏi là dữ liệu DEMO, giáo viên cần đối chiếu SGK trước khi dùng cho lớp. Điểm là điểm tự luyện, không phải điểm chính thức."));show(p);a.focus()}
+function guide(){const p=el("div","pn");p.append(el("h2",null,"Cách chơi"),el("p",null,"Di chuyển: A/D hoặc mũi tên trái/phải. Giữ Shift để chạy. Nhảy: Space hoặc mũi tên lên. Tương tác với máy tính: phím E. Tạm dừng: Esc. Trên điện thoại dùng các nút tròn ở góc màn hình."),el("p",null,"Chạm pha lê để giải câu đố. Trả lời đúng nhận năng lượng và XP; trả lời sai chỉ nhận gợi ý và được thử lại. Gặp máy tính ở mép vực, trước cánh cửa và cầu thang để sửa chúng. Gom đủ 10 thử thách để mở cổng dịch chuyển."),el("p","mu","Tránh các khối lỗi màu đỏ vì chúng làm giảm năng lượng."));const b=el("button","btn","Quay lại");b.onclick=menu;p.append(b);show(p);b.focus()}
+function go(sv){S=fresh();if(sv){Object.assign(S,{done:sv.done||{},att:sv.att||{},xp:sv.xp||0,en:Math.max(40,sv.en||60),errs:sv.errs||0,cp:sv.cp||100,sec:sv.sec||0});S.x=S.cp}S.y=GY-PH;hide();AC=AC||null;tone(440,.1);cam=Math.max(0,S.x-400)}
+function pause(){if(S.mode!=="play")return;S.mode="pause";const p=el("div","pn");p.append(el("h2",null,"Tạm dừng"));const a=el("button","btn","Tiếp tục"),b=el("button","btn sec","Về menu");a.onclick=()=>{hide();S.mode="play"};b.onclick=menu;p.append(a,b);show(p);a.focus()}
+function ask(c){S.mode="ask";S.rs="think";S.rt=999;const p=el("div","pn"),h=el("h2",null,c.q),body=el("div"),fb=el("div","fb");h.tabIndex=-1;p.append(el("span","chip",O[c.o]),h,body,fb);show(p);h.focus();
+ const no=m=>{S.att[c.id]=(S.att[c.id]||0)+1;S.errs++;fb.className="fb bad";fb.textContent=m;tone(200,.25,"sawtooth");S.en=Math.max(20,S.en-5)};
+ const ok=()=>{const first=!S.att[c.id],xp=first?100:60;S.xp+=xp;S.en=Math.min(100,S.en+20);S.done[c.id]=1;S.rs="correct";S.rt=1.2;jingle([523,659,784]);
+  if(c.id==="t1"||c.id==="t2"||c.id==="t3"){S.cp=c.tx;setTimeout(()=>jingle([392,523,659,880]),300);toast(c.id==="t1"?"Cầu đã được sửa!":c.id==="t2"?"Cánh cửa đã mở!":"Cầu thang đã hiện ra!")}else{burst(c.x,c.y,"#FDE047",24)}
+  save();p.textContent="";const b=el("button","btn","Tiếp tục hành trình");b.onclick=()=>{hide();S.mode="play"};
+  p.append(el("span","chip","Kiến thức vừa học"),el("h2",null,"Đúng rồi! +"+xp+" XP"),el("p",null,c.why),el("p","mu","Ví dụ: "+c.ex),el("p","mu","Nguồn: "+SRC),b);b.focus();
+  if(nDone()===CH.length)toast("Cổng dịch chuyển đã mở. Hãy chạy sang bên phải!")};
+ TY[c.t](c,body,ok,no)}
+function win(){S.mode="win";S.rs="victory";S.rt=999;burst(S.x,S.y-30,"#22D3EE",60);jingle([523,659,784,1047]);
+ const ft=CH.filter(c=>!S.att[c.id]).length,gaps=[...new Set(CH.filter(c=>S.att[c.id]).map(c=>O[c.o]))],dur=Math.round(S.sec);
+ const r={levelId:"z1-m1",lessonId:"DEMO",total:CH.length,correctCount:ft,incorrectCount:S.errs,completed:true,duration:dur,knowledgeGaps:gaps,completedAt:new Date().toISOString()};LMS.send(r);
+ try{localStorage.removeItem(KEY)}catch(e){}
+ const p=el("div","pn"),a=el("button","btn","Chơi lại"),b=el("button","btn sec","Về menu");a.onclick=()=>go(null);b.onclick=menu;
+ p.append(el("span","chip","Hoàn thành màn 1"),el("h1",null,"Thư viện đã sáng trở lại!"),el("p",null,"Điểm tự luyện: "+ft+"/"+CH.length+" thử thách đúng ngay lần đầu · "+S.xp+" XP · "+Math.floor(dur/60)+" phút "+dur%60+" giây."),el("p",null,"Số lần chọn chưa đúng: "+S.errs+"."),el("p",null,gaps.length?"Nên ôn lại: "+gaps.join(", ")+".":"Không có phần kiến thức nào cần ôn lại."),el("p","mu","Điểm chỉ để tham khảo. Điểm chính thức do LMS ghi sau khi kiểm tra phía máy chủ."),a,b);show(p);a.focus()}
+function mv(dx,dy){S.x+=dx;S.y+=dy;if(dy)S.on=0;for(const r of sol()){if(S.x<r[0]+r[2]&&S.x+PW>r[0]&&S.y<r[1]+r[3]&&S.y+PH>r[1]){if(dx>0)S.x=r[0]-PW;else if(dx<0)S.x=r[0]+r[2];if(dy>0){S.y=r[1]-PH;S.vy=0;S.on=1}else if(dy<0){S.y=r[1]+r[3];S.vy=0}if(dx)S.vx=0}}S.x=Math.max(0,Math.min(WW-PW,S.x))}
+const hit=(r,m=0)=>S.x<r[0]+r[2]+m&&S.x+PW>r[0]-m&&S.y<r[1]+r[3]&&S.y+PH>r[1];
+const respawn=m=>{S.x=S.cp;S.y=GY-PH-6;S.vx=S.vy=0;S.en=Math.max(S.en,60);if(m)toast(m)};
+let ePrev=0;
+function upd(dt){const k=dt*60;S.t+=dt;S.sec+=dt;
+ const ax=(K.r-K.l)*3.1*(K.sh?1.55:1);S.vx+=(ax-S.vx)*Math.min(1,.25*k);if(ax)S.f=ax>0?1:-1;
+ if(K.j&&S.on){S.vy=-13.2;S.on=0;tone(420,.1,"square",.04)}
+ S.vy=Math.min(S.vy+.62*k,16);mv(S.vx*k,0);mv(0,S.vy*k);S.ph+=Math.abs(S.vx)*.06*k;S.inv=Math.max(0,S.inv-dt);
+ for(const h of HZ)if(S.inv<=0&&hit(h)){S.en-=15;S.inv=1.2;S.vy=-8;S.vx=-S.f*7;S.rs="wrong";S.rt=.7;tone(160,.2,"sawtooth",.06);burst(S.x+17,S.y+30,"#F87171",10);if(S.en<=0)respawn("Robot hết năng lượng và quay lại điểm cứu hộ")}
+ if(S.y>700){S.en=Math.max(20,S.en-10);respawn("Rơi xuống vực! Hãy tìm cách sửa cầu")}
+ for(const c of CH)if(c.id[0]==="c"&&!S.done[c.id]&&Math.abs(S.x+17-c.x)<30&&Math.abs(S.y+25-c.y)<44){tone(880,.1);ask(c);return}
+ const near=CH.find(c=>c.tx&&!S.done[c.id]&&Math.abs(S.x+17-c.tx)<60);S.near=near;
+ if(K.e&&!ePrev&&near){ePrev=1;ask(near);return}ePrev=K.e;
+ if(hit(GT)){if(nDone()===CH.length){win();return}S.x=GT[0]-PW-4;toast("Cổng cần đủ 10 thử thách. Hiện có "+nDone()+"/10")}
+ if(S.rt>0&&S.rt<900){S.rt-=dt;if(S.rt<=0)S.rs="idle"}
+ const tx=Math.max(0,Math.min(WW-960,S.x-400));cam+=(tx-cam)*(RM?1:Math.min(1,.1*k))}
+function hud(){$("en").style.transform="scaleX("+Math.max(0,S.en)/100+")";$("cr").textContent="Pha lê "+nCry()+"/7";$("xp").textContent="XP "+S.xp;
+ $("obj").textContent=nDone()===CH.length?"Mục tiêu: chạy tới cổng dịch chuyển bên phải":!S.done.t1?"Mục tiêu: sửa cầu bằng máy tính ở mép vực (phím E)":!S.done.t2?"Mục tiêu: mở cánh cửa bằng máy tính bên cạnh (phím E)":!S.done.t3?"Mục tiêu: dùng máy tính để dựng cầu thang lên cao (phím E)":"Mục tiêu: thu thập pha lê còn lại"}
+const rr=(x,y,w,h,r)=>{g.beginPath();g.roundRect(x,y,w,h,r)};
+function robot(){let st=S.rs;if(st==="idle"||!S.rt){st=!S.on?"jump":Math.abs(S.vx)>4.2?"run":Math.abs(S.vx)>.6?"walk":"idle"}
+ const px=S.x+PW/2,py=S.y+PH,sw=Math.sin(S.ph),bl=((S.t*10)|0)%30===0,bob=st==="idle"?Math.sin(S.t*3)*1.5:0,vic=st==="victory";
+ if(st==="run"&&!RM)for(let i=1;i<4;i++){g.globalAlpha=.18/i;g.fillStyle="#22D3EE";rr(px-S.f*i*14-12,py-46,24,40,8);g.fill()}
+ g.globalAlpha=1;g.save();g.translate(px,py+(vic?-Math.abs(Math.sin(S.t*8))*14:0));g.scale(S.f*.88,.88);
+ g.fillStyle="rgba(34,211,238,.35)";g.beginPath();g.ellipse(0,0,18,4,0,0,7);g.fill();
+ g.fillStyle="#1E3A8A";const lg=st==="jump"?4:sw*6;rr(-11+lg,-12,9,12,3);g.fill();rr(2-lg,-12,9,12,3);g.fill();
+ const arm=st==="jump"||vic?-14+Math.sin(S.t*12)*(vic?8:0):-sw*8;g.strokeStyle="#93C5FD";g.lineWidth=5;g.lineCap="round";g.beginPath();g.moveTo(-13,-32);g.lineTo(-19,-22+arm);g.moveTo(13,-32);g.lineTo(19,-22-arm);g.stroke();
+ g.fillStyle="#EFF6FF";rr(-14,-38+bob,28,28,8);g.fill();g.fillStyle="#22D3EE";g.beginPath();g.arc(0,-24+bob,4+(st==="correct"?2:0),0,7);g.fill();
+ g.fillStyle="#DBEAFE";g.strokeStyle="#2563EB";g.lineWidth=2;rr(-19,-66+bob,38,30,10);g.fill();g.stroke();
+ g.strokeStyle="#2563EB";g.beginPath();g.moveTo(0,-66+bob);g.lineTo(0,-74+bob);g.stroke();g.fillStyle=(S.t*4|0)%2?"#22D3EE":"#A5F3FC";g.beginPath();g.arc(0,-76+bob,4,0,7);g.fill();
+ g.fillStyle="#0F2A5E";rr(-14,-62+bob,28,20,7);g.fill();g.fillStyle="#22D3EE";g.strokeStyle="#22D3EE";g.lineWidth=3;
+ const ey=-52+bob;
+ if(bl&&st==="idle"){g.fillRect(-9,ey,6,2);g.fillRect(3,ey,6,2)}
+ else if(st==="correct"||vic||st==="collect"){g.beginPath();g.arc(-6,ey+2,4,Math.PI,0);g.stroke();g.beginPath();g.arc(6,ey+2,4,Math.PI,0);g.stroke()}
+ else if(st==="wrong"){g.beginPath();g.arc(-6,ey,4.5,0,7);g.stroke();g.beginPath();g.arc(6,ey,4.5,0,7);g.stroke()}
+ else{const ly=st==="think"?-2:0;g.beginPath();g.arc(-6,ey+ly,3.5,0,7);g.fill();g.beginPath();g.arc(6,ey+ly,3.5,0,7);g.fill()}
+ if(st==="think"){g.fillStyle="#fff";for(let i=0;i<3;i++){g.globalAlpha=(S.t*3+i)%3<1?1:.3;g.beginPath();g.arc(-8+i*8,-88,2.6,0,7);g.fill()}g.globalAlpha=1}
+ g.restore();if(S.inv>0&&((S.t*12)|0)%2){g.globalAlpha=.4;g.fillStyle="#F87171";rr(S.x,S.y,PW,PH,8);g.fill();g.globalAlpha=1}}
+function draw(dt){g.clearRect(0,0,960,540);const sk=g.createLinearGradient(0,0,0,540);sk.addColorStop(0,"#38BDF8");sk.addColorStop(1,"#E0F2FE");g.fillStyle=sk;g.fillRect(0,0,960,540);
+ g.fillStyle="#FEF3C7";g.beginPath();g.arc(780,90,44,0,7);g.fill();
+ for(const c of cloud){if(!RM)c[0]=(c[0]+c[2]*dt*8)%1200;g.fillStyle="rgba(255,255,255,.85)";const x=((c[0]-cam*.1)%1200+1200)%1200-120;rr(x,c[1],110,26,13);g.fill();rr(x+22,c[1]-14,56,26,13);g.fill()}
+ g.fillStyle="#93C5FD";g.beginPath();g.moveTo(0,540);for(let x=0;x<=960;x+=40)g.lineTo(x,330+Math.sin((x+cam*.2)/150)*34);g.lineTo(960,540);g.fill();
+ for(let i=-1;i<9;i++){const bx=i*150-(cam*.45%150),n=((i+(cam*.45/150|0)+20)*37)%5,h=90+n*34;g.fillStyle="#60A5FA";rr(bx,GY-h,64,h,8);g.fill();g.fillStyle=((S.t*2+i)|0)%2?"#22D3EE":"#BAE6FD";for(let y=GY-h+14;y<GY-10;y+=24)g.fillRect(bx+14,y,8,8),g.fillRect(bx+38,y,8,8)}
+ g.save();g.translate(-cam,0);
+ const gr=(r)=>{g.fillStyle="#0F2A5E";g.fillRect(r[0],r[1],r[2],r[3]);g.fillStyle="#22D3EE";g.fillRect(r[0],r[1],r[2],5);g.fillStyle="rgba(147,197,253,.15)";if(r[3]>40)for(let x=r[0];x<r[0]+r[2];x+=60)g.fillRect(x,r[1]+6,2,r[3])};
+ sol().forEach(r=>r===DR?0:gr(r));
+ if(!S.done.t2){g.fillStyle="#1D4ED8";g.fillRect(DR[0],DR[1],DR[2],DR[3]);g.fillStyle="#FBBF24";g.fillRect(DR[0]+18,DR[1]+70,14,30)}
+ if(!S.done.t1){g.fillStyle="#BFDBFE";g.font="600 15px system-ui";g.textAlign="center";g.fillText("Vực sâu: cần sửa cầu",1630,GY+34);g.textAlign="left"}
+ for(const h of HZ){g.fillStyle="#DC2626";g.beginPath();for(let i=0;i<4;i++){g.moveTo(h[0]+i*14,h[1]+h[3]);g.lineTo(h[0]+i*14+7,h[1]);g.lineTo(h[0]+i*14+14,h[1]+h[3])}g.fill()}
+ for(const c of CH){if(c.tx){g.fillStyle=S.done[c.id]?"#16A34A":"#1E3A8A";rr(c.tx-22,GY-60,44,56,6);g.fill();g.fillStyle=S.done[c.id]?"#BBF7D0":(S.t*3|0)%2?"#22D3EE":"#A5F3FC";rr(c.tx-17,GY-54,34,26,4);g.fill();if(S.near===c&&S.mode==="play"){g.fillStyle="#fff";g.font="700 16px system-ui";g.textAlign="center";g.fillText("Nhấn E",c.tx,GY-72);g.textAlign="left"}}
+  else if(!S.done[c.id]){const w=Math.abs(Math.cos(S.t*2.2))*14+3,y=c.y+Math.sin(S.t*3)*5;g.fillStyle="rgba(250,204,21,.25)";g.beginPath();g.arc(c.x,y,26,0,7);g.fill();g.fillStyle="#FDE047";g.strokeStyle="#CA8A04";g.lineWidth=2;g.beginPath();g.moveTo(c.x,y-20);g.lineTo(c.x+w,y);g.lineTo(c.x,y+20);g.lineTo(c.x-w,y);g.closePath();g.fill();g.stroke()}}
+ const op=nDone()===CH.length;g.fillStyle=op?"rgba(34,211,238,.35)":"#334155";rr(GT[0],GT[1],GT[2],GT[3],30);g.fill();g.strokeStyle=op?"#22D3EE":"#64748B";g.lineWidth=5;g.stroke();if(op){g.fillStyle="rgba(255,255,255,.6)";g.beginPath();g.ellipse(GT[0]+30,GT[1]+75,14+Math.sin(S.t*4)*4,50,0,0,7);g.fill()}
+ robot();
+ P=P.filter(p=>(p.l-=dt*1.2)>0);for(const p of P){p.x+=p.vx*dt*60;p.y+=p.vy*dt*60;p.vy+=.25*dt*60;g.globalAlpha=Math.max(0,p.l);g.fillStyle=p.c;g.fillRect(p.x,p.y,5,5)}g.globalAlpha=1;g.restore()}
+function loop(t){const dt=Math.min(.033,(t-last)/1000||0);last=t;sT+=dt;if(S.mode!=="pause"&&S.mode!=="menu")S.t=S.t||0;
+ if(S.mode==="play")upd(dt);else{S.t+=dt;if(S.mode==="win")S.rt=999}
+ if(S.mode==="menu"){S.t+=0;S.rs="idle"}
+ draw(dt);hud();requestAnimationFrame(loop)}
+const setSnd=v=>{snd=v;$("sd").textContent="Âm thanh: "+(snd?"Bật":"Tắt")};
+$("sd").onclick=()=>setSnd(!snd);$("pz").onclick=pause;
+const kd={KeyA:"l",ArrowLeft:"l",KeyD:"r",ArrowRight:"r",Space:"j",ArrowUp:"j",KeyW:"j",KeyE:"e",ShiftLeft:"sh",ShiftRight:"sh"};
+addEventListener("keydown",e=>{if(e.code==="Escape"){if(S.mode==="play")pause();return}const k=kd[e.code];if(k&&S.mode==="play"){K[k]=1;if(e.code==="Space"||e.code.startsWith("Arrow"))e.preventDefault()}});
+addEventListener("keyup",e=>{const k=kd[e.code];if(k)K[k]=0});
+addEventListener("blur",()=>{K.l=K.r=K.j=K.e=K.sh=0});
+[["bl","l"],["br","r"],["bj","j"],["be","e"]].forEach(([i,k])=>{const b=$(i);b.addEventListener("pointerdown",e=>{e.preventDefault();K[k]=1});["pointerup","pointerleave","pointercancel"].forEach(v=>b.addEventListener(v,()=>K[k]=0))});
+menu();requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>

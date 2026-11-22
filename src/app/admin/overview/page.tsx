@@ -110,14 +110,14 @@ export default async function SuperAdminOverviewPage() {
           actions={
             <>
               <OceanButtonLink
-                href="/quan-tri/nguoi-dung"
+                href="/quan-tri/nguoi-dung?nhap=excel"
                 variant="gradient"
                 icon={<FileSpreadsheet className="w-4 h-4" />}
               >
                 Nhập Excel Học sinh
               </OceanButtonLink>
               <OceanButtonLink
-                href="/admin/settings/integrations"
+                href="/quan-tri/tich-hop"
                 variant="secondary"
                 icon={<Network className="w-4 h-4 text-cyan-600" />}
               >

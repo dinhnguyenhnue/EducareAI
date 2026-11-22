@@ -4,6 +4,7 @@ import React, { useCallback, useEffect, useState } from "react";
 import dynamic from "next/dynamic";
 import { AppShell } from "@/components/layout/AppShell";
 import { Modal, PageHeader } from "@/components/ui";
+import { StudentCreativeTabs } from "@/components/game/StudentCreativeTabs";
 import {
   SAMPLE_QUIZ_10_GAME_HTML,
   SAMPLE_SIMULATION_3_TASKS_HTML,
@@ -15,7 +16,7 @@ const SandboxedHtmlGamePlayer = dynamic(
     ssr: false,
     loading: () => (
       <div className="h-[530px] rounded-2xl border border-indigo-200 bg-indigo-50/40 animate-pulse flex items-center justify-center text-xs font-semibold text-indigo-700">
-        Đang khởi tạo Sandbox trò chơi HTML cô lập...
+        Đang khởi tạo khung chơi thử trò chơi HTML an toàn...
       </div>
     ),
   }
@@ -123,11 +124,23 @@ export default function StudentGameStudioPage() {
   const [changelog, setChangelog] = useState("Phiên bản v1 hoàn chỉnh");
   const [htmlSourceCode, setHtmlSourceCode] = useState(SAMPLE_QUIZ_10_GAME_HTML);
   const [showPreviewSandbox, setShowPreviewSandbox] = useState(false);
+  const [showSubmitReviewModal, setShowSubmitReviewModal] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<{
     type: "success" | "error";
     text: string;
   } | null>(null);
   const [submitting, setSubmitting] = useState(false);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    const tab = params.get("tab");
+    if (tab === "tao") {
+      setActiveTab("MY_STUDIO");
+    } else if (tab === "choi") {
+      setActiveTab("LIBRARY");
+    }
+  }, []);
 
   const loadProjects = useCallback(async () => {
     setLoading(true);
@@ -304,7 +317,7 @@ export default function StudentGameStudioPage() {
         meta={
           <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium bg-indigo-50 text-indigo-800 border border-indigo-200">
             <ShieldCheck className="w-3.5 h-3.5 text-indigo-600" />
-            Thực thi trong Sandbox cô lập
+            Chạy trong khung chơi thử an toàn
           </span>
         }
         actions={
@@ -314,7 +327,7 @@ export default function StudentGameStudioPage() {
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-violet-50 hover:bg-violet-100 text-violet-800 border border-violet-200 transition-colors"
             >
               <Sparkles className="w-4 h-4 text-violet-600" />
-              Mở 8 Prompt & Gem Sáng tạo AI
+              Mở 8 mẫu câu lệnh & Sáng tạo cùng AI
             </Link>
             <button
               type="button"
@@ -325,11 +338,16 @@ export default function StudentGameStudioPage() {
             >
               <Code2 className="w-4 h-4" />
               {activeTab === "LIBRARY"
-                ? "Xưởng của em & Nộp trò chơi HTML"
-                : "Quay lại Thư viện Trò chơi đã duyệt"}
+                ? "Tạo trò chơi của em"
+                : "Quay lại Chơi trò chơi"}
             </button>
           </div>
         }
+      />
+
+      <StudentCreativeTabs
+        activeStudioTab={activeTab}
+        onSelectStudioTab={(t) => setActiveTab(t)}
       />
 
       {/* Mode Switch Tabs */}
@@ -406,11 +424,28 @@ export default function StudentGameStudioPage() {
                     <button
                       key={proj.id}
                       type="button"
-                      onClick={() => setSelectedProject(proj)}
-                      className={`w-full text-left rounded-2xl border p-4 transition-all ${
+                      style={
+                        {
+                          viewTransitionName: `game-card-${proj.id}`,
+                        } as React.CSSProperties
+                      }
+                      onClick={() => {
+                        const docWithVT = document as Document & {
+                          startViewTransition?: (cb: () => void) => void;
+                        };
+                        if (
+                          typeof docWithVT.startViewTransition === "function" &&
+                          document.documentElement.dataset.reducedMotion !== "true"
+                        ) {
+                          docWithVT.startViewTransition(() => setSelectedProject(proj));
+                        } else {
+                          setSelectedProject(proj);
+                        }
+                      }}
+                      className={`w-full text-left rounded-2xl border p-4 transition-all cursor-pointer ${
                         isSelected
                           ? "border-indigo-500 bg-indigo-50/50 shadow-sm ring-1 ring-indigo-400/30"
-                          : "border-slate-200 bg-white hover:border-indigo-300"
+                          : "border-border bg-surface hover:border-indigo-300"
                       }`}
                     >
                       <div className="flex flex-wrap items-center gap-1.5 mb-1.5">
@@ -834,8 +869,8 @@ export default function StudentGameStudioPage() {
                 >
                   <Eye className="w-4 h-4" />
                   {showPreviewSandbox
-                    ? "Ẩn khung chạy thử Sandbox"
-                    : "Chạy thử trong Sandbox cô lập trước khi nộp"}
+                    ? "Ẩn khung chạy thử"
+                    : "Chạy thử an toàn trước khi nộp"}
                 </button>
 
                 <div className="flex items-center gap-2.5">
@@ -846,16 +881,16 @@ export default function StudentGameStudioPage() {
                     className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold bg-slate-200 hover:bg-slate-300 text-slate-800 disabled:opacity-50"
                   >
                     <Clock className="w-4 h-4" />
-                    Lưu bản nháp (DRAFT)
+                    Lưu bản nháp
                   </button>
                   <button
                     type="button"
                     disabled={submitting}
-                    onClick={() => handleSaveOrSubmitProject(true)}
+                    onClick={() => setShowSubmitReviewModal(true)}
                     className="inline-flex items-center gap-1.5 px-5 py-2 rounded-xl text-xs font-semibold bg-ocean-600 hover:bg-ocean-700 active:scale-[0.98] transition-all text-white disabled:opacity-50 shadow-sm"
                   >
                     <Send className="w-4 h-4" />
-                    Gửi Giáo viên duyệt (PENDING_REVIEW)
+                    Gửi Giáo viên duyệt
                   </button>
                 </div>
               </div>
@@ -863,7 +898,7 @@ export default function StudentGameStudioPage() {
 
             {showPreviewSandbox && (
               <SandboxedHtmlGamePlayer
-                title={title || "Bản xem trước trong Sandbox cô lập"}
+                title={title || "Bản xem trước trong khung chạy thử an toàn"}
                 htmlSourceCode={htmlSourceCode}
                 showSecurityInspector={true}
                 height={480}
@@ -872,6 +907,40 @@ export default function StudentGameStudioPage() {
           </div>
         </div>
       )}
+
+      {/* Submit Game for Teacher Review Confirmation Modal */}
+      <Modal
+        open={showSubmitReviewModal}
+        onClose={() => setShowSubmitReviewModal(false)}
+        title="Xác nhận gửi trò chơi cho Giáo viên duyệt"
+        maxWidth="max-w-md"
+      >
+        <div className="space-y-4 text-xs sm:text-sm text-ink">
+          <p className="leading-relaxed">
+            Em có chắc chắn muốn gửi trò chơi{" "}
+            <strong>{title || "Trò chơi HTML mới"}</strong> tới thầy/cô bộ môn thẩm định không?
+          </p>
+          <div className="flex justify-end gap-2 pt-2">
+            <button
+              type="button"
+              onClick={() => setShowSubmitReviewModal(false)}
+              className="min-h-[40px] px-4 py-2 rounded-xl bg-canvas border border-border text-xs font-bold text-ink"
+            >
+              Kiểm tra lại
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setShowSubmitReviewModal(false);
+                void handleSaveOrSubmitProject(true);
+              }}
+              className="min-h-[40px] px-4 py-2 rounded-xl bg-ocean-600 hover:bg-ocean-700 text-white text-xs font-bold"
+            >
+              Xác nhận gửi duyệt
+            </button>
+          </div>
+        </div>
+      </Modal>
 
       {/* Report Modal */}
       <Modal

@@ -92,8 +92,19 @@ export default function TeacherGameModerationPage() {
   );
   const [feedback, setFeedback] = useState("");
   const [showRawCode, setShowRawCode] = useState(false);
+  const [statusFilter, setStatusFilter] = useState<"ALL" | "PENDING_REVIEW">(
+    "ALL"
+  );
   const [statusBanner, setStatusBanner] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("trang-thai") === "cho-duyet") {
+      setStatusFilter("PENDING_REVIEW");
+    }
+  }, []);
 
   const loadModerationData = useCallback(async () => {
     setLoading(true);
@@ -192,7 +203,7 @@ export default function TeacherGameModerationPage() {
             Trung Tâm Kiểm Duyệt Xưởng Trò Chơi & Phiên Bản
           </h1>
           <p className="text-sm text-slate-600">
-            Kiểm tra mã tĩnh, chạy thử sản phẩm học sinh trong khung Sandbox cô lập trước khi công bố. Hỗ trợ duyệt phiên bản mới hoặc khôi phục về phiên bản ổn định trước đó.
+            Kiểm tra mã tĩnh, chạy thử sản phẩm học sinh trong Khung chơi thử an toàn (cô lập bảo mật) trước khi công bố. Hỗ trợ duyệt phiên bản mới hoặc khôi phục về phiên bản ổn định trước đó.
           </p>
         </div>
 
@@ -225,8 +236,34 @@ export default function TeacherGameModerationPage() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         {/* Left List of Student Projects */}
         <div className="lg:col-span-4 space-y-3">
-          <div className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">
-            Danh sách sản phẩm học sinh ({projects.length})
+          <div className="flex items-center justify-between gap-2 px-1">
+            <div className="text-xs font-bold uppercase tracking-wider text-slate-500">
+              Danh sách sản phẩm ({projects.length})
+            </div>
+            <div className="flex items-center gap-1 text-[11px] font-bold">
+              <button
+                type="button"
+                onClick={() => setStatusFilter("ALL")}
+                className={`px-2.5 py-1 rounded-lg ${
+                  statusFilter === "ALL"
+                    ? "bg-ocean-600 text-white"
+                    : "bg-slate-100 text-slate-700"
+                }`}
+              >
+                Tất cả
+              </button>
+              <button
+                type="button"
+                onClick={() => setStatusFilter("PENDING_REVIEW")}
+                className={`px-2.5 py-1 rounded-lg ${
+                  statusFilter === "PENDING_REVIEW"
+                    ? "bg-ocean-600 text-white"
+                    : "bg-slate-100 text-slate-700"
+                }`}
+              >
+                Chờ duyệt
+              </button>
+            </div>
           </div>
           {loading ? (
             <div className="rounded-xl border border-slate-200 bg-white p-6 text-center text-sm text-slate-500">
@@ -237,7 +274,14 @@ export default function TeacherGameModerationPage() {
               Không có sản phẩm nào (Dữ liệu mẫu đã được xóa sạch). Nhấn &quot;Khôi phục dữ liệu mẫu Lớp 7A1&quot; nếu muốn nạp lại bộ thử nghiệm.
             </div>
           ) : (
-            projects.map((proj) => {
+            projects
+              .filter((proj) =>
+                statusFilter === "PENDING_REVIEW"
+                  ? proj.status === "PENDING_REVIEW" ||
+                    proj.versions?.some((v) => v.status === "PENDING_REVIEW")
+                  : true
+              )
+              .map((proj) => {
               const isSelected = selectedProject?.id === proj.id;
               const hasPendingVersion = proj.versions?.some(
                 (v) => v.status === "PENDING_REVIEW"

@@ -136,7 +136,7 @@ export default function TeacherGoogleWorkspacePage() {
     setActionLoading("RECONNECT");
     try {
       const res = await fetch(
-        "/api/auth/google?purpose=workspace&services=DRIVE,SHEETS&callbackUrl=/quan-tri/google-integrations"
+        "/api/auth/google?purpose=workspace&services=DRIVE,SHEETS&callbackUrl=/giao-vien/google-workspace"
       );
       const data = await res.json();
       if (!data.isConfigured || !data.oauthUrl) {

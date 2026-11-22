@@ -93,7 +93,7 @@ export default async function AdminDashboardPage() {
             hint="Drive, Docs, Sheets, Classroom, Calendar"
             icon={<Network className="w-4 h-4" />}
             tone="workspace"
-            href="/quan-tri/google-integrations"
+            href="/quan-tri/tich-hop"
           />
         </div>
 
@@ -114,20 +114,20 @@ export default async function AdminDashboardPage() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
           <FeatureCard
             title="Quản lý & Nhập người dùng"
-            description="Thêm mới, phân quyền RBAC và nhập hàng loạt danh sách học sinh theo khối từ file Excel chuẩn UNIGO."
-            href="/quan-tri/nguoi-dung"
+            description="Thêm mới, phân quyền và nhập hàng loạt danh sách học sinh theo khối từ file Excel chuẩn UNIGO."
+            href="/quan-tri/nguoi-dung?nhap=excel"
             ctaLabel="Mở trang quản lý"
             tone="overview"
-            badge="RBAC"
+            badge="Người dùng"
             icon={<Users className="w-5 h-5" />}
           />
           <FeatureCard
-            title="Tích hợp Google Workspace"
-            description="Kiểm tra kết nối OAuth, hạn ngạch Sheets, Drive Folder phân cấp và trạng thái đồng bộ thực."
-            href="/quan-tri/google-integrations"
-            ctaLabel="Kiểm tra tích hợp"
+            title="Trung tâm Tích hợp Hệ thống"
+            description="Cấu hình kết nối Google Workspace, máy chủ Gemini API và kho Gemini Gems theo lớp/môn."
+            href="/quan-tri/tich-hop"
+            ctaLabel="Mở trung tâm tích hợp"
             tone="workspace"
-            badge="Google API"
+            badge="Tích hợp"
             icon={<Network className="w-5 h-5" />}
           />
           <FeatureCard

@@ -2,7 +2,8 @@
 
 import React, { useState } from "react";
 import { useRouter } from "next/navigation";
-import { Send, Link as LinkIcon, CheckSquare } from "lucide-react";
+import { Send, Link as LinkIcon, CheckSquare, CheckCircle2 } from "lucide-react";
+import { Modal } from "@/components/ui";
 import {
   MultiFileAssetUploader,
   type UploadedAssetItem,
@@ -15,17 +16,23 @@ export function AssignmentSubmissionForm({ assignmentId }: { assignmentId: strin
   const [selfAssessment, setSelfAssessment] = useState("");
   const [uploadedAssets, setUploadedAssets] = useState<UploadedAssetItem[]>([]);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [showConfirmModal, setShowConfirmModal] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [success, setSuccess] = useState(false);
+  const [submittedAtText, setSubmittedAtText] = useState<string | null>(null);
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleRequestSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setErrorMsg(null);
     if (!content.trim() && !driveUrl.trim() && uploadedAssets.length === 0) {
       setErrorMsg("Vui lòng nhập nội dung bài làm, tải tệp đính kèm trực tiếp hoặc dán liên kết sản phẩm.");
       return;
     }
+    setShowConfirmModal(true);
+  };
 
+  const handleConfirmSubmit = async () => {
+    setShowConfirmModal(false);
     setIsSubmitting(true);
     try {
       const primaryAssetUrl =
@@ -47,6 +54,7 @@ export function AssignmentSubmissionForm({ assignmentId }: { assignmentId: strin
       const data = await res.json();
 
       if (res.ok) {
+        setSubmittedAtText(new Date().toLocaleString("vi-VN"));
         setSuccess(true);
         setTimeout(() => {
           router.refresh();
@@ -64,19 +72,31 @@ export function AssignmentSubmissionForm({ assignmentId }: { assignmentId: strin
 
   if (success) {
     return (
-      <div className="p-6 rounded-panel bg-status-success-soft border border-status-success/30 text-center space-y-2">
-        <h3 className="text-base font-bold text-status-success">
-          🎉 Nộp bài tập thành công!
-        </h3>
+      <div
+        role="status"
+        className="p-6 rounded-panel bg-status-success-soft border border-status-success/30 space-y-3"
+      >
+        <div className="flex items-center justify-between flex-wrap gap-2">
+          <h3 className="text-base font-bold text-status-success flex items-center gap-2">
+            <CheckCircle2 className="w-5 h-5" />
+            <span>Đã nộp • Bài làm của em đã được máy chủ ghi nhận!</span>
+          </h3>
+          {submittedAtText && (
+            <span className="text-xs text-ink-muted">
+              Thời gian nộp: {submittedAtText}
+            </span>
+          )}
+        </div>
         <p className="text-sm text-ink-muted">
-          Bài làm đã được chuyển đến Thầy/Cô bộ môn để chấm điểm và gửi phản hồi chi tiết.
+          Bài làm ({uploadedAssets.length} tệp đính kèm) đã được chuyển đến Thầy/Cô bộ môn để chấm điểm và gửi phản hồi chi tiết.
         </p>
       </div>
     );
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-5">
+    <>
+    <form onSubmit={handleRequestSubmit} className="space-y-5">
       {errorMsg && (
         <div className="p-3.5 rounded-xl bg-status-danger-soft border border-status-danger/30 text-sm text-status-danger font-semibold">
           {errorMsg}
@@ -144,6 +164,45 @@ export function AssignmentSubmissionForm({ assignmentId }: { assignmentId: strin
         </button>
       </div>
     </form>
+
+    <Modal
+      open={showConfirmModal}
+      onClose={() => setShowConfirmModal(false)}
+      title="Xác nhận nộp bài tập"
+      maxWidth="max-w-md"
+    >
+      <div className="space-y-4 text-xs sm:text-sm text-ink">
+        <p className="leading-relaxed">
+          Em có chắc chắn muốn nộp bài làm này cho giáo viên bộ môn chấm điểm không?
+        </p>
+        <div className="p-3 rounded-xl bg-canvas border border-border text-xs space-y-1">
+          <div>
+            <strong>Số tệp đính kèm:</strong> {uploadedAssets.length} tệp
+          </div>
+          <div>
+            <strong>Tự đánh giá theo rubric:</strong>{" "}
+            {selfAssessment.trim() ? "Đã điền" : "Chưa điền"}
+          </div>
+        </div>
+        <div className="flex justify-end gap-2 pt-2">
+          <button
+            type="button"
+            onClick={() => setShowConfirmModal(false)}
+            className="min-h-[40px] px-4 py-2 rounded-xl bg-canvas border border-border text-xs font-bold text-ink hover:bg-surface-muted"
+          >
+            Kiểm tra lại
+          </button>
+          <button
+            type="button"
+            onClick={handleConfirmSubmit}
+            className="min-h-[40px] px-4 py-2 rounded-xl bg-ocean-600 hover:bg-ocean-700 text-white text-xs font-bold"
+          >
+            Xác nhận nộp bài
+          </button>
+        </div>
+      </div>
+    </Modal>
+    </>
   );
 }
 

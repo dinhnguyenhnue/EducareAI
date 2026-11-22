@@ -17,7 +17,7 @@ export function PageTransition({
       variants={pageTransitionVariants}
       initial="initial"
       animate="animate"
-      className={cn("will-change-transform", className)}
+      className={cn("will-change-transform min-w-0 max-w-full", className)}
     >
       {children}
     </m.div>

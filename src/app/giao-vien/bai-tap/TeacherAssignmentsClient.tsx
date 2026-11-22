@@ -33,6 +33,14 @@ export function TeacherAssignmentsClient({
   const [syncingId, setSyncingId] = useState<string | null>(null);
   const [bannerMsg, setBannerMsg] = useState<string | null>(null);
 
+  React.useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("tao") === "moi") {
+      setShowModal(true);
+    }
+  }, []);
+
   const handleCreateAssignment = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsCreating(true);
@@ -211,7 +219,7 @@ export function TeacherAssignmentsClient({
                 </button>
 
                 <Link
-                  href="/giao-vien/cham-bai"
+                  href={`/giao-vien/cham-bai?assignmentId=${a.id}&trang-thai=cho-cham`}
                   className="px-4 py-2 rounded-xl bg-ocean-600 text-white text-xs font-semibold hover:bg-ocean-700 transition-colors shadow-sm"
                 >
                   Vào chấm điểm →

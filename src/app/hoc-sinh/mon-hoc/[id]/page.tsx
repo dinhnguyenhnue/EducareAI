@@ -134,8 +134,10 @@ export default async function LessonPlayerPage({ params }: Props) {
     grade: String(lessonGrade),
     className: studentProfile?.schoolClass?.name || `${lessonGrade}A1`,
     subject: lesson.topic.subject.name,
+    mon: lesson.topic.subject.name,
     lessonId: lesson.id,
     lessonTitle: lesson.title,
+    bai: lesson.title,
   }).toString();
 
   return (
@@ -162,9 +164,12 @@ export default async function LessonPlayerPage({ params }: Props) {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           {/* Main Content (8 cols) */}
           <div className="lg:col-span-8 space-y-6">
-            <div className="p-6 sm:p-8 rounded-2xl bg-surface border border-slate-200 shadow-card space-y-6">
+            <div
+              style={{ viewTransitionName: `lesson-card-${lesson.id}` } as React.CSSProperties}
+              className="p-6 sm:p-8 rounded-bento bg-surface border border-border shadow-2 space-y-6"
+            >
               {/* Top Meta + Lesson Title + Short Objective ABOVE materials */}
-              <div className="space-y-3 pb-5 border-b border-slate-100">
+              <div className="space-y-3 pb-5 border-b border-border">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <span className="text-xs font-bold bg-sky-50 text-sky-700 border border-sky-200 px-3 py-1 rounded-full">
                     Khối {lessonGrade} • Môn {lesson.topic.subject.name}
@@ -177,7 +182,7 @@ export default async function LessonPlayerPage({ params }: Props) {
                   </span>
                 </div>
 
-                <h1 className="text-xl sm:text-2xl font-extrabold text-ink tracking-tight">
+                <h1 className="text-fluid-h1 font-extrabold text-ink">
                   {lesson.title}
                 </h1>
 
@@ -265,7 +270,9 @@ export default async function LessonPlayerPage({ params }: Props) {
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   <Link
-                    href={`/hoc-sinh/thi-diem?grade=${lessonGrade}&tab=GAME`}
+                    href={`/hoc-sinh/thi-diem?grade=${lessonGrade}&tab=GAME&returnTo=${encodeURIComponent(
+                      `/hoc-sinh/mon-hoc/${lesson.id}`
+                    )}`}
                     className="min-h-[48px] p-3.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 text-indigo-900 text-xs sm:text-sm font-bold flex items-center justify-center gap-2 transition-colors"
                   >
                     <Gamepad2 className="w-4 h-4 text-indigo-700 shrink-0" />
@@ -281,13 +288,13 @@ export default async function LessonPlayerPage({ params }: Props) {
                   </Link>
 
                   <Link
-                    href={`/hoc-sinh/kiem-tra?mode=EXAM&grade=${lessonGrade}&lessonTitle=${encodeURIComponent(
+                    href={`/hoc-sinh/kiem-tra?tab=kiem-tra&mode=EXAM&grade=${lessonGrade}&bai=${encodeURIComponent(
                       lesson.title
-                    )}`}
+                    )}&lessonTitle=${encodeURIComponent(lesson.title)}`}
                     className="min-h-[48px] p-3.5 rounded-xl bg-ocean-600 hover:bg-ocean-700 text-white text-xs sm:text-sm font-bold flex items-center justify-center gap-2 transition-colors shadow-xs"
                   >
                     <FileCheck2 className="w-4 h-4 shrink-0" />
-                    <span>3. Vào bài kiểm tra</span>
+                    <span>3. Làm bài kiểm tra của bài</span>
                   </Link>
                 </div>
 
@@ -298,7 +305,7 @@ export default async function LessonPlayerPage({ params }: Props) {
                       <strong>{relatedAssessments[0].title}</strong>
                     </span>
                     <Link
-                      href={`/hoc-sinh/kiem-tra?mode=EXAM&assessmentId=${relatedAssessments[0].id}`}
+                      href={`/hoc-sinh/kiem-tra?tab=kiem-tra&mode=EXAM&assessmentId=${relatedAssessments[0].id}`}
                       className="font-bold text-ocean-700 hover:underline"
                     >
                       Mở đề kiểm tra ngay →

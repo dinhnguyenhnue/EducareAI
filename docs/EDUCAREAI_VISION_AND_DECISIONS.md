@@ -46,8 +46,24 @@ Giữ Ocean Blue; nâng chất lượng bố cục, thứ bậc chữ và luồn
 - Chuyển dữ liệu kỹ thuật ra khỏi giao diện học sinh; chỉ giải thích chi tiết ở nơi người dùng thực sự cần cấu hình/quyết định.
 - Hiệu ứng có mục đích, hỗ trợ reduced motion; không đánh đổi tốc độ/khả năng đọc để trang trí.
 
-Đặc tả và prompt hoàn chỉnh: [EDUCAREAI_REDESIGN_PROMPT.md](EDUCAREAI_REDESIGN_PROMPT.md).
+Đặc tả và prompt hoàn chỉnh: [EDUCAREAI_MASTER_REDESIGN_PROMPT.md](EDUCAREAI_MASTER_REDESIGN_PROMPT.md) và [EDUCAREAI_VISUAL_MOTION_OVERHAUL_PROMPT.md](EDUCAREAI_VISUAL_MOTION_OVERHAUL_PROMPT.md).
 
 ## 5. Cách cập nhật bộ nhớ
 
 Chỉ bổ sung quyết định có nguồn/ngày; đánh dấu đề xuất chưa triển khai. Không biến kết quả QA cũ thành chứng nhận hiện hành. Nạp file này khi làm sản phẩm, tài khoản, Workspace, dữ liệu học tập, slide hoặc redesign; không cần nạp cho mọi thay đổi nhỏ.
+
+## 6. Quyết định Phase 0 — Audit & Chốt Kiến trúc Thông tin (22/11/2026)
+
+Đối chiếu mã nguồn tại commit `420eb9d` và xuất bản bản đồ đầy đủ tại [IA_ROUTE_MAP.md](IA_ROUTE_MAP.md):
+
+1. **Dọn dẹp `docs/`**: Đã loại bỏ 5 tài liệu lịch sử/lỗi thời (`EDUCAREAI_REDESIGN_PROMPT.md` bản 15/11, `LMS_MASTER_PROMPT.md`, `LMS_IMPLEMENTATION_REPORT.md`, `LMS_QA_2026-11-12.md`, `PROMPT_TRIEN_KHAI_LUONG_HOC_SINH.md`) để tránh agent nạp lại danh sách lỗi cũ. Giữ lại bộ tài liệu chuẩn: `EDUCAREAI_VISION_AND_DECISIONS.md`, `LMS_DATA_DESIGN.md`, `EDUCAREAI_SYSTEM_AND_UIUX_BRIEF.md`, `IA_ROUTE_MAP.md`, `EDUCAREAI_MASTER_REDESIGN_PROMPT.md`, `EDUCAREAI_VISUAL_MOTION_OVERHAUL_PROMPT.md`, `EDUCAREAI_REDESIGN_PLAN.md`.
+2. **Bảo toàn 100% URL cũ (51 `page.tsx` routes) & Gom nhóm trên `AppSidebar`**:
+   - **Học sinh (5 nhóm, 7 mục Sidebar, 5 mục `BottomNav`)**: Gom `thi-diem` và `on-tap` vào thanh 3 Tab trên `/hoc-sinh/mon-hoc` (nhưng giữ nguyên cả 3 route vật lý để bảo toàn `PilotLearningHub`, `ReviewStudio` và bộ test); gom `san-pham` và `cong-dong` vào thanh 4 Tab của nhóm Sáng tạo (`/hoc-sinh/xuong-tro-choi`); mở rộng `StudentAiCenterTabs` lên 4 Tab chuẩn với mục Sidebar duy nhất là `Trợ lý AI` (`/hoc-sinh/ai-tutor`); hỗ trợ song song `?tab=kiem-tra|luyen-tap` và `?mode=EXAM|PRACTICE` tại `/hoc-sinh/kiem-tra`.
+   - **Giáo viên (5 nhóm, 10 mục Sidebar)**: Gộp `/giao-vien/phan-tich` thành Tab `Phân tích` (`?tab=phan-tich`) bên trong `/giao-vien/lop-hoc` (vẫn giữ route `/giao-vien/phan-tich`); bổ sung nút **Lưu & chấm bài tiếp** tại `/giao-vien/cham-bai`; chuyển form thêm bài giảng từ modal hẹp sang khung biên tập rộng ưu tiên **Dán liên kết Google Drive**.
+   - **Phụ huynh (4 mục Sidebar & `BottomNav`)**: Bổ sung bộ chọn con cố định ở đầu mọi trang (`/phu-huynh/*?studentId=...`).
+   - **Quản trị (6 mục Sidebar, tắt `BottomNav` trên mobile)**: Tạo Hub Tích hợp hợp nhất **`/quan-tri/tich-hop`** mở cho cả `SCHOOL_ADMIN` và `SUPER_ADMIN` (khắc phục khoảng trống quyền trước đây khi `IntegrationsDiagnosticsClient` chỉ đặt ở `/admin/settings/integrations`), gồm 3 thẻ dịch vụ theo quy trình từng bước với đúng 4 mức trạng thái từ server (`Đã lưu cấu hình` → `Chờ cấp quyền` → `Đã kiểm tra kết nối` → `Đồng bộ thành công` hoặc `BLOCKED`). Gộp `/quan-tri/mon-hoc` thành Tab trong `/quan-tri/lop-hoc`.
+3. **Thang chữ, Nhãn hiển thị & Thang điểm**:
+   - Nội dung đọc `16px–18px`, ô nhập mobile `16px` (tránh iOS tự zoom), bảng `14px`, nút `14px–16px` (`min-h-[44px]`), tiêu đề `h1` `24px–32px` (`clamp()`).
+   - Nhãn thay cho "Gem": **`Kỹ năng AI theo môn (Gemini Gem)`** (ghi rõ là liên kết công cụ ngoài, tách biệt với Gia sư AI nội bộ dùng Gemini Server API).
+   - Thang điểm hiển thị chính: **Thang 10** (`tabular-nums`), tách bạch rõ 3 nguồn điểm (**Điểm kiểm tra `EXAM`**, **Điểm bài nộp `Submission`/`Grade`**, **Điểm tự luyện `HTML_GAME_PLAY`/`PRACTICE`**), `null` ≠ `0` (`"Chưa có dữ liệu"`).
+4. **Thứ tự triển khai kế tiếp**: **Phase V** (`EDUCAREAI_VISUAL_MOTION_OVERHAUL_PROMPT.md`: hệ token OKLCH sáng/tối, thang chữ fluid, bento/container queries, View Transitions có fallback, Design Lab, test tương phản `tests/design-tokens-contrast.test.ts`) → **Phase 1** (Nền tảng `AppShell`/`AppSidebar`/`BottomNav`/breadcrumb/redirect) → **Phase 2** (Học sinh) → **Phase 3** (Giáo viên) → **Phase 4** (Phụ huynh & Quản trị) → **Phase 5** (Công khai/Auth + QA toàn diện).

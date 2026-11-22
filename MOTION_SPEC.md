@@ -20,6 +20,14 @@ Toàn bộ hiệu ứng chuyển động trong ứng dụng dùng chung một đ
 | `MOTION_DURATION.chart` | — | `550ms` (`0.55s`) | Thanh tiến độ (`ProgressCard`) và cột biểu đồ (`ChartCard`) khi hiển thị số liệu lần đầu. |
 | `SPRING_GENTLE` | — | `stiffness: 340, damping: 30, mass: 0.85` | Chuyển động trượt chỉ báo đang chọn (`layoutId`) giữa các tab (`Tabs`, `AppSidebar`, tab chọn vai trò `/dang-ky`). |
 
+### 1.1. Bổ sung Phase V (22/11/2026): Token Mới, View Transitions, Scroll-Driven Animations & Công tắc "Giảm hiệu ứng"
+- **Token thời lượng & đường cong bổ sung (`src/lib/motion.ts` & `src/app/globals.css`)**:
+  - Thời lượng: `instant` (`100ms`), `fast` (`160ms`), `base` (`240ms`), `slow` (`360ms`), `page` (`320ms`) (giữ nguyên các alias `micro`, `hover`, `modal`, `sidebar`, `chart`).
+  - Đường cong: `standard` (`cubic-bezier(0.22, 1, 0.36, 1)`), `emphasizedOut` (`cubic-bezier(0.16, 1, 0.3, 1)`), `emphasizedIn` (`cubic-bezier(0.7, 0, 0.84, 0)`), stagger `35ms` (tối đa 5 phần tử/nhóm).
+- **View Transitions API (`runWithViewTransition`)**: Cải tiến dần cho chuyển trang và **shared-element transition** (`view-transition-name: lesson-card-${id}` từ thẻ môn học → `/hoc-sinh/mon-hoc/[id]`, và `game-card-${id}` tại `/hoc-sinh/xuong-tro-choi`). Khi trình duyệt không hỗ trợ hoặc bật giảm chuyển động / đang trong phòng thi (`[data-exam-active="true"]`), hệ thống tự động dự phòng về `PageTransition`.
+- **Scroll-Driven Animations (`.scroll-reading-progress`) & `@starting-style` (`.discrete-overlay`)**: Bọc trong `@supports (animation-timeline: scroll())` và `@supports (transition-behavior: allow-discrete)`.
+- **3 Lớp Bảo vệ Giảm Chuyển động**: (1) `@media (prefers-reduced-motion: reduce)`, (2) `<MotionConfig reducedMotion="user">`, và (3) Công tắc **"Giảm hiệu ứng chuyển động"** trong menu Hồ sơ (`AppHeader.tsx` → `[data-reduced-motion="true"]`) + tự động tắt trong phòng thi (`[data-exam-active="true"]`).
+
 ---
 
 ## 2. Danh mục Hiệu ứng Đang Sử dụng & Mục đích Nghiệp vụ

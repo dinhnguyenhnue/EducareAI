@@ -1,5 +1,6 @@
-import React from "react";
+import React, { Suspense } from "react";
 import { AppShell } from "@/components/layout/AppShell";
+import { StudentLearningTabs } from "@/components/materials/StudentLearningTabs";
 import { getServerSession } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
 import { PilotLearningHub } from "./PilotLearningHub";
@@ -30,10 +31,15 @@ export default async function StudentPilotPage() {
 
   return (
     <AppShell>
-      <PilotLearningHub
-        initialGrade={initialGrade}
-        studentClassName={studentClassName}
-      />
+      <div className="space-y-6">
+        <Suspense fallback={null}>
+          <StudentLearningTabs />
+        </Suspense>
+        <PilotLearningHub
+          initialGrade={initialGrade}
+          studentClassName={studentClassName}
+        />
+      </div>
     </AppShell>
   );
 }

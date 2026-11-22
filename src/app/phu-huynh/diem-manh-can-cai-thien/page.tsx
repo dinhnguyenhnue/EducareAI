@@ -1,6 +1,7 @@
 import React from "react";
 import { AppShell } from "@/components/layout/AppShell";
 import { PageHeader, EmptyState } from "@/components/ui";
+import { ParentChildSwitcher } from "@/components/parent/ParentChildSwitcher";
 import { prisma } from "@/lib/prisma";
 import { getServerSession } from "@/lib/auth";
 import {
@@ -13,7 +14,13 @@ import {
 
 export const dynamic = "force-dynamic";
 
-export default async function ParentStrengthsAndGapsPage() {
+export default async function ParentStrengthsAndGapsPage({
+  searchParams,
+}: {
+  searchParams?: Promise<{ studentId?: string }>;
+}) {
+  const resolvedParams = searchParams ? await searchParams : {};
+  const requestedStudentId = resolvedParams.studentId;
   const session = await getServerSession();
   const isParentSession = session?.user.role === "PARENT" && !session.isSuperAdmin;
 
@@ -43,7 +50,18 @@ export default async function ParentStrengthsAndGapsPage() {
     },
   });
 
-  const child = parentUser?.parentProfile?.children[0]?.student;
+  const verifiedChildren = (parentUser?.parentProfile?.children || []).map(
+    (c) => c.student
+  );
+  const child =
+    verifiedChildren.find((s) => s.id === requestedStudentId) ||
+    verifiedChildren[0];
+  const childrenOptions = verifiedChildren.map((s) => ({
+    studentId: s.id,
+    studentCode: s.studentCode,
+    fullName: s.user.fullName,
+    className: s.schoolClass?.name || "--",
+  }));
   const studentUser = child?.user;
   const progressRecords = child?.progressRecords || [];
 
@@ -60,10 +78,15 @@ export default async function ParentStrengthsAndGapsPage() {
       <div className="space-y-6">
         <PageHeader
           tone="progress"
-          badge="Cổng Phụ huynh • Phân tích Năng lực Đa môn (SRS §3.2 & §4.4)"
+          badge="Cổng Phụ huynh • Phân tích Năng lực Đa môn"
           badgeIcon={<TrendingUp className="w-3.5 h-3.5" />}
           title={`Điểm mạnh & Nội dung Cần Củng cố của ${studentUser?.fullName || "Chưa có dữ liệu"}`}
           description="Báo cáo được tổng hợp từ kết quả làm bài kiểm tra, bài tập dự án và đánh giá của giáo viên bộ môn, diễn giải bằng ngôn ngữ dễ hiểu giúp phụ huynh nắm bắt đúng trọng tâm."
+        />
+
+        <ParentChildSwitcher
+          childrenList={childrenOptions}
+          selectedStudentId={child?.id}
         />
 
         {progressRecords.length === 0 ? (

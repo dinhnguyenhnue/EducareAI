@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { AppShell } from "@/components/layout/AppShell";
 import { PageHeader, StatCard, EmptyState } from "@/components/ui";
+import { StudentCreativeTabs } from "@/components/game/StudentCreativeTabs";
 import { prisma } from "@/lib/prisma";
 import { getServerSession } from "@/lib/auth";
 import {
@@ -50,6 +51,8 @@ export default async function StudentProductsPage() {
             </Link>
           }
         />
+
+        <StudentCreativeTabs />
 
         {/* Portfolio Stats (Real DB Data) */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">

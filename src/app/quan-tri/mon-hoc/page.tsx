@@ -1,6 +1,7 @@
 import React from "react";
 import { AppShell } from "@/components/layout/AppShell";
 import { PageHeader } from "@/components/ui";
+import { AdminSchoolTabs } from "@/components/admin/AdminSchoolTabs";
 import { prisma } from "@/lib/prisma";
 import { BookOpen } from "lucide-react";
 
@@ -24,11 +25,13 @@ export default async function AdminSubjectsPage() {
         <PageHeader
           variant="card"
           tone="materials"
-          badge="Curriculum & Assessment Bank"
+          badge="Chương trình & Danh mục Học liệu"
           badgeIcon={<BookOpen className="w-3.5 h-3.5" />}
           title="Quản lý Môn học, Học liệu & Ngân hàng Đề"
           description="Danh mục môn học, chủ đề, bài giảng số và bài tập gắn Rubric 4 tiêu chí."
         />
+
+        <AdminSchoolTabs />
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {subjects.map((sub) => {

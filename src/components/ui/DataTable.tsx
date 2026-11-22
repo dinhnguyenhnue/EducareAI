@@ -52,14 +52,14 @@ export function DataTable<T>({
   return (
     <div
       className={cn(
-        "rounded-panel bg-surface border border-border shadow-card overflow-hidden",
+        "cq-card rounded-panel bg-surface border border-border shadow-1 overflow-hidden",
         className
       )}
     >
       {(searchFilter || toolbarExtra) && (
         <div className="p-4 border-b border-border flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-canvas/50">
           {searchFilter && (
-            <div className="relative w-full sm:w-72">
+            <div className="relative w-full sm:w-80">
               <Search className="w-4 h-4 text-ink-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
               <input
                 type="search"
@@ -67,7 +67,7 @@ export function DataTable<T>({
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder={searchPlaceholder}
-                className="w-full pl-9 pr-3 py-2 rounded-button bg-surface border border-border focus:border-ocean-600 focus:ring-2 focus:ring-ocean-light text-sm text-ink outline-none transition-all"
+                className="w-full min-h-[42px] pl-9 pr-3 py-2 rounded-button bg-surface border border-border-strong/60 focus:border-ocean-600 focus:ring-2 focus:ring-ocean-light text-base sm:text-sm text-ink outline-none transition-all"
               />
             </div>
           )}
@@ -83,9 +83,9 @@ export function DataTable<T>({
         </div>
       ) : (
         <div className="overflow-x-auto">
-          <table className="w-full text-left border-collapse text-sm">
+          <table className="w-full text-left border-collapse text-sm tabular-nums">
             <thead>
-              <tr className="bg-surface-muted/75 border-b border-border text-xs font-bold uppercase tracking-wider text-ink-muted">
+              <tr className="bg-surface-muted/80 border-b border-border text-xs font-bold uppercase tracking-wider text-ink-muted">
                 {columns.map((col) => (
                   <th
                     key={col.key}
@@ -108,7 +108,7 @@ export function DataTable<T>({
               {filtered.map((row) => (
                 <tr
                   key={rowKey(row)}
-                  className="hover:bg-ocean-50/45 transition-colors"
+                  className="hover:bg-surface-muted/60 transition-colors"
                 >
                   {columns.map((col) => (
                     <td
@@ -135,4 +135,3 @@ export function DataTable<T>({
     </div>
   );
 }
-

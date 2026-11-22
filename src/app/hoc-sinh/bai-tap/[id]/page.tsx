@@ -126,7 +126,7 @@ export default async function StudentAssignmentDetailPage({ params }: Props) {
               )}
 
               {/* Submission Status or Form */}
-              <div className="mt-8 pt-6 border-t border-border">
+              <div id="nop-bai" className="mt-8 pt-6 border-t border-border scroll-mt-24">
                 {submission ? (
                   <div className="space-y-4">
                     <div className="p-5 rounded-panel bg-status-success-soft border border-status-success/30">
@@ -136,7 +136,7 @@ export default async function StudentAssignmentDetailPage({ params }: Props) {
                           <span>
                             {submission.status === "GRADED"
                               ? `Đã chấm: ${submission.score}/10`
-                              : "Bài nộp đã ghi nhận • Chờ giáo viên chấm"}
+                              : "Đã nộp • Bài làm đã ghi nhận, chờ giáo viên chấm"}
                           </span>
                         </div>
                         <span className="text-xs text-ink-muted">
@@ -150,7 +150,7 @@ export default async function StudentAssignmentDetailPage({ params }: Props) {
                             Nhận xét của {submission.gradedBy || "Giáo viên"}:
                           </span>
                           <p className="text-xs text-ink mt-1 italic">
-                            "{submission.teacherComment}"
+                            &quot;{submission.teacherComment}&quot;
                           </p>
                         </div>
                       )}
@@ -170,7 +170,7 @@ export default async function StudentAssignmentDetailPage({ params }: Props) {
           </div>
 
           {/* Rubric & Self-Evaluation Guide (5 cols) */}
-          <div className="lg:col-span-5 space-y-6">
+          <div id="phan-hoi" className="lg:col-span-5 space-y-6 scroll-mt-24">
             <div className="p-6 rounded-2xl bg-surface border border-slate-200 shadow-card">
               <div className="flex items-center justify-between pb-3 border-b border-slate-100">
                 <div className="flex items-center gap-2">

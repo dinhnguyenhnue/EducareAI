@@ -78,6 +78,17 @@ export function UserManagementTable({
   const [oneTimeTitle, setOneTimeTitle] = useState<string>("");
   const [copiedNotice, setCopiedNotice] = useState(false);
 
+  React.useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("nhap") === "excel") {
+      setShowImportModal(true);
+    } else if (params.get("tao") === "hoc-sinh") {
+      setNewUserRole("STUDENT");
+      setShowCreateModal(true);
+    }
+  }, []);
+
   const downloadCredentialsCsv = (items: IssuedCredentialItem[]) => {
     const header = "MaDangNhap_MaHS,HoVaTen,Lop,MatKhauTamMotLan\n";
     const body = items

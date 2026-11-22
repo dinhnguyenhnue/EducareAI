@@ -11,11 +11,14 @@
 2. **Restrained Canvas + Semantic Module Accents**:
    - Nền trang (`--canvas`: `#F8FAFC`) và bề mặt thẻ (`--surface`: `#FFFFFF`) giữ sự tinh khiết, thoáng đãng để nội dung bài giảng, câu hỏi và bảng điểm luôn nổi bật.
    - Màu sắc phân hệ (`MODULE_THEMES` trong [src/lib/theme.ts](file:///d:/Educare_AI/src/lib/theme.ts)) chỉ xuất hiện có kiểm soát ở huy hiệu đầu trang (`PageHeader`), ô biểu tượng (`w-9 h-9 rounded-xl`), và thanh tiến độ.
-3. **Chống giao diện rập khuôn (Anti-AI-Slop)**:
-   - Không dùng chữ tô chuyển sắc (`bg-clip-text text-transparent`).
-   - Không dùng viền lệch 1 cạnh (`border-l-4`) trên thẻ thông tin.
-   - Không lạm dụng hiệu ứng kính mờ (`backdrop-blur`) trên các thẻ dữ liệu tĩnh.
-   - Không bo góc quá đà (`> 16px` cho panel nội dung).
+3. **Chống giao diện rập khuôn (Anti-AI-Slop) & Các Luật Nới/Giữ trong Phase V (22/11/2026)**:
+   - **Giữ nguyên cấm**: Không dùng chữ tô chuyển sắc (`bg-clip-text text-transparent` — làm mờ dấu thanh tiếng Việt); không dùng viền lệch 1 cạnh (`border-l-4`) trang trí; không dùng `window.alert()`/`confirm()`; không bịa số liệu mẫu.
+   - **Nới có kiểm soát (Phase V Overhaul)**:
+     - Cho phép tối đa **1 vùng gradient/mesh tĩnh** (`--grad-hero`, `.bg-ocean-mesh`, ≤ 2 điểm dừng cùng họ hue) trên mỗi màn hình cho Hero hoặc thẻ Bento chính.
+     - Cho phép `backdrop-blur` qua lớp `.surface-glass` chỉ trên `AppHeader`, `BottomNav`, popover/lớp phủ — bắt buộc có nền đặc dự phòng (`@supports not (backdrop-filter...)` và `@media (prefers-reduced-transparency: reduce)`).
+     - Mở rộng thang bo góc **4 cấp**: `8px` (`rounded-sm`) · `12px` (`rounded-button`) · `16px` (`rounded-panel`) · `24px` (`rounded-bento`, chỉ cho Hero và thẻ Bento lớn).
+     - Bổ sung **Chế độ Tối (`[data-theme="dark"]`)** với 3 lựa chọn (`Sáng` / `Tối` / `Hệ thống`), script khởi tạo trước khi vẽ chống chớp trắng (zero-FOUC), và **4 sắc độ vai trò (`[data-role="student|teacher|parent|admin"]`)**: Học sinh (`#2563EB`), Giáo viên (`#4F46E5` Indigo), Phụ huynh (`#0F766E` Teal), Quản trị (`#1D4ED8` Deep Ocean & Slate).
+     - Toàn bộ cặp màu Sáng/Tối và 4 vai trò được bảo vệ tự động bởi `tests/design-tokens-contrast.test.ts` (WCAG 2.2 AA `>= 4.5:1` cho văn bản thường, `>= 3.0:1` cho control/focus ring) và có trang thử nghiệm `/design-lab` (chỉ mở ở môi trường dev).
 
 ---
 

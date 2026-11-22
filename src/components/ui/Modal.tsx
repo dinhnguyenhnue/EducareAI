@@ -195,7 +195,7 @@ export function Modal({
                 </button>
               </div>
             )}
-            <div className="p-5 max-h-[75vh] overflow-y-auto">{children}</div>
+            <div className="p-5 max-h-[75dvh] overflow-y-auto overscroll-contain">{children}</div>
             {footer && (
               <div className="px-5 py-3.5 bg-canvas border-t border-border flex items-center justify-end gap-2">
                 {footer}

@@ -14,8 +14,6 @@ import {
   BookOpen,
   ClipboardList,
   Sparkles,
-  Compass,
-  FolderKanban,
   Users,
   LineChart,
   FileEdit,
@@ -32,7 +30,7 @@ import {
   FileCheck2,
 } from "lucide-react";
 
-interface NavItem {
+export interface NavItem {
   label: string;
   href: string;
   icon: React.ReactNode;
@@ -46,22 +44,21 @@ export interface NavGroup {
   items: NavItem[];
 }
 
-export function AppSidebar({
-  mobileOpen = false,
-  onCloseMobile,
-}: {
-  mobileOpen?: boolean;
-  onCloseMobile?: () => void;
-}) {
-  const { role, isSuperAdmin, sidebarCollapsed, setSidebarCollapsed } = useRole();
-  const pathname = usePathname();
-
+/**
+ * Canonical Phase 1 Information Architecture Navigation Groups (<= 6 groups, each <= 4 items)
+ * Exported for automated verification in tests/phase1-ia-navigation.test.ts
+ */
+export function buildNavigationGroups(isSuperAdmin: boolean): Record<
+  "STUDENT" | "TEACHER" | "PARENT" | "ADMIN",
+  NavGroup[]
+> {
+  // Học sinh: 16 routes consolidated into 5 groups, 7 sidebar items (zero technical jargon)
   const studentGroups: NavGroup[] = [
     {
       groupLabel: "Hôm nay",
       items: [
         {
-          label: "Tổng quan học tập",
+          label: "Tổng quan",
           href: "/hoc-sinh/tong-quan",
           icon: <LayoutDashboard className="w-4 h-4" />,
           tone: "overview",
@@ -72,33 +69,24 @@ export function AppSidebar({
       groupLabel: "Học tập",
       items: [
         {
-          label: "Học tập thí điểm (6–8)",
-          href: "/hoc-sinh/thi-diem",
-          icon: <Sparkles className="w-4 h-4" />,
-          tone: "materials",
-          badge: "Thí điểm",
-        },
-        {
-          label: "Lớp học & Bài giảng",
+          label: "Môn học & bài học",
           href: "/hoc-sinh/mon-hoc",
+          matchPaths: [
+            "/hoc-sinh/mon-hoc",
+            "/hoc-sinh/thi-diem",
+            "/hoc-sinh/on-tap",
+          ],
           icon: <BookOpen className="w-4 h-4" />,
           tone: "materials",
         },
         {
-          label: "Ôn tập lớp 6 (KNTT)",
-          href: "/hoc-sinh/on-tap",
-          icon: <BookOpen className="w-4 h-4" />,
-          tone: "materials",
-          badge: "Mới",
-        },
-        {
-          label: "Bài tập & Nộp bài",
+          label: "Bài tập & nộp bài",
           href: "/hoc-sinh/bai-tap",
           icon: <ClipboardList className="w-4 h-4" />,
           tone: "assignments",
         },
         {
-          label: "Luyện tập & Kiểm tra",
+          label: "Luyện tập & kiểm tra",
           href: "/hoc-sinh/kiem-tra",
           icon: <FileCheck2 className="w-4 h-4" />,
           tone: "assessments",
@@ -109,22 +97,15 @@ export function AppSidebar({
       groupLabel: "Sáng tạo",
       items: [
         {
-          label: "Xưởng trò chơi",
+          label: "Trò chơi",
           href: "/hoc-sinh/xuong-tro-choi",
+          matchPaths: [
+            "/hoc-sinh/xuong-tro-choi",
+            "/hoc-sinh/san-pham",
+            "/hoc-sinh/cong-dong",
+          ],
           icon: <Gamepad2 className="w-4 h-4" />,
           tone: "games",
-        },
-        {
-          label: "Sản phẩm của em",
-          href: "/hoc-sinh/san-pham",
-          icon: <FolderKanban className="w-4 h-4" />,
-          tone: "achievements",
-        },
-        {
-          label: "Cộng đồng học tập",
-          href: "/hoc-sinh/cong-dong",
-          icon: <Compass className="w-4 h-4" />,
-          tone: "community",
         },
       ],
     },
@@ -132,19 +113,14 @@ export function AppSidebar({
       groupLabel: "Trợ lý AI",
       items: [
         {
-          label: "Trợ lý sáng tạo & Prompt",
-          href: "/hoc-sinh/sang-tao-cung-ai",
+          label: "Trợ lý AI",
+          href: "/hoc-sinh/ai-tutor",
           matchPaths: [
-            "/hoc-sinh/sang-tao-cung-ai",
+            "/hoc-sinh/ai-tutor",
             "/hoc-sinh/prompt-lab",
             "/hoc-sinh/gemini-gems",
+            "/hoc-sinh/sang-tao-cung-ai",
           ],
-          icon: <Sparkles className="w-4 h-4" />,
-          tone: "promptLab",
-        },
-        {
-          label: "Gia sư Socratic",
-          href: "/hoc-sinh/ai-tutor",
           icon: <Flame className="w-4 h-4" />,
           tone: "aiTutor",
         },
@@ -154,7 +130,7 @@ export function AppSidebar({
       groupLabel: "Tiến bộ",
       items: [
         {
-          label: "Hồ sơ năng lực & Tiến bộ",
+          label: "Hồ sơ năng lực",
           href: "/hoc-sinh/ho-so-nang-luc",
           icon: <LineChart className="w-4 h-4" />,
           tone: "progress",
@@ -163,12 +139,13 @@ export function AppSidebar({
     },
   ];
 
+  // Giáo viên: 11 routes consolidated into 5 groups, 10 items (max 3 items per group)
   const teacherGroups: NavGroup[] = [
     {
       groupLabel: "Hôm nay",
       items: [
         {
-          label: "Bàn làm việc sư phạm",
+          label: "Tổng quan",
           href: "/giao-vien/tong-quan",
           icon: <LayoutDashboard className="w-4 h-4" />,
           tone: "overview",
@@ -179,31 +156,31 @@ export function AppSidebar({
       groupLabel: "Lớp học",
       items: [
         {
-          label: "Quản lý Lớp & HS",
+          label: "Lớp & phân tích",
           href: "/giao-vien/lop-hoc",
+          matchPaths: ["/giao-vien/lop-hoc", "/giao-vien/phan-tich"],
           icon: <Users className="w-4 h-4" />,
           tone: "overview",
         },
       ],
     },
     {
-      groupLabel: "Học liệu & Đề thi",
+      groupLabel: "Học liệu",
       items: [
         {
-          label: "Bài giảng & Học liệu",
+          label: "Bài giảng",
           href: "/giao-vien/bai-giang",
           icon: <BookOpen className="w-4 h-4" />,
           tone: "materials",
         },
         {
-          label: "SGK & Sinh đề ôn tập",
+          label: "Ôn tập",
           href: "/giao-vien/on-tap",
           icon: <BookOpen className="w-4 h-4" />,
           tone: "materials",
-          badge: "Mới",
         },
         {
-          label: "Ngân hàng câu hỏi & Đề",
+          label: "Ngân hàng câu hỏi",
           href: "/giao-vien/ngan-hang-cau-hoi",
           icon: <Database className="w-4 h-4" />,
           tone: "assessments",
@@ -211,36 +188,19 @@ export function AppSidebar({
       ],
     },
     {
-      groupLabel: "Giao & Chấm bài",
+      groupLabel: "Giao & chấm",
       items: [
         {
-          label: "Giao bài & Bài tập",
+          label: "Giao bài",
           href: "/giao-vien/bai-tap",
           icon: <FileEdit className="w-4 h-4" />,
           tone: "assignments",
         },
         {
-          label: "Chấm bài & Rubric",
+          label: "Chấm bài",
           href: "/giao-vien/cham-bai",
           icon: <CheckSquare className="w-4 h-4" />,
           tone: "assignments",
-        },
-        {
-          label: "Duyệt Trò chơi HTML",
-          href: "/giao-vien/duyet-tro-choi",
-          icon: <Gamepad2 className="w-4 h-4" />,
-          tone: "games",
-        },
-      ],
-    },
-    {
-      groupLabel: "Phân tích",
-      items: [
-        {
-          label: "Phân tích học tập",
-          href: "/giao-vien/phan-tich",
-          icon: <LineChart className="w-4 h-4" />,
-          tone: "progress",
         },
       ],
     },
@@ -248,112 +208,34 @@ export function AppSidebar({
       groupLabel: "Công cụ",
       items: [
         {
-          label: "Google Workspace Hub",
-          href: "/giao-vien/google-workspace",
-          icon: <Network className="w-4 h-4" />,
-          tone: "workspace",
+          label: "Duyệt trò chơi",
+          href: "/giao-vien/duyet-tro-choi",
+          icon: <Gamepad2 className="w-4 h-4" />,
+          tone: "games",
         },
         {
-          label: "Thư viện Prompt",
+          label: "Thư viện gợi ý AI",
           href: "/giao-vien/prompt-library",
           icon: <MessageSquareQuote className="w-4 h-4" />,
           tone: "aiTutor",
         },
-      ],
-    },
-  ];
-
-  const adminGroups: NavGroup[] = [
-    {
-      groupLabel: "Tổng quan",
-      items: [
-        ...(isSuperAdmin
-          ? [
-              {
-                label: "Super Admin Overview",
-                href: "/admin/overview",
-                icon: <ShieldCheck className="w-4 h-4" />,
-                tone: "security" as ModuleToneKey,
-              },
-            ]
-          : []),
         {
-          label: "Tổng quan hệ thống",
-          href: "/quan-tri/tong-quan",
-          icon: <LayoutDashboard className="w-4 h-4" />,
-          tone: "overview",
-        },
-      ],
-    },
-    {
-      groupLabel: "Người dùng & Lớp học",
-      items: [
-        {
-          label: "Người dùng & Nhập học sinh",
-          href: "/quan-tri/nguoi-dung",
-          icon: <Users className="w-4 h-4" />,
-          tone: "overview",
-        },
-        {
-          label: "Năm học & Lớp học",
-          href: "/quan-tri/lop-hoc",
-          icon: <Layers className="w-4 h-4" />,
-          tone: "progress",
-        },
-        {
-          label: "Môn học & Học liệu",
-          href: "/quan-tri/mon-hoc",
-          icon: <BookOpen className="w-4 h-4" />,
-          tone: "materials",
-        },
-      ],
-    },
-    {
-      groupLabel: "Tích hợp & AI",
-      items: [
-        ...(isSuperAdmin
-          ? [
-              {
-                label: "Cấu hình Google & Gemini",
-                href: "/admin/settings/integrations",
-                icon: <Network className="w-4 h-4" />,
-                tone: "workspace" as ModuleToneKey,
-              },
-            ]
-          : []),
-        {
-          label: "Google Workspace Hub",
-          href: "/quan-tri/google-integrations",
+          label: "Đồng bộ lớp",
+          href: "/giao-vien/google-workspace",
           icon: <Network className="w-4 h-4" />,
           tone: "workspace",
         },
-        {
-          label: "Cấu hình Gemini & Prompt",
-          href: "/quan-tri/gemini-config",
-          icon: <Sparkles className="w-4 h-4" />,
-          tone: "aiTutor",
-        },
-      ],
-    },
-    {
-      groupLabel: "Nhật ký & Giám sát",
-      items: [
-        {
-          label: "Audit Logs & Nhật ký",
-          href: "/quan-tri/nhat-ky",
-          icon: <Database className="w-4 h-4" />,
-          tone: "assessments",
-        },
       ],
     },
   ];
 
+  // Phụ huynh: 4 groups, 4 items
   const parentGroups: NavGroup[] = [
     {
       groupLabel: "Hôm nay",
       items: [
         {
-          label: "Tổng quan tiến độ con",
+          label: "Tổng quan",
           href: "/phu-huynh/tong-quan",
           icon: <LayoutDashboard className="w-4 h-4" />,
           tone: "overview",
@@ -364,7 +246,7 @@ export function AppSidebar({
       groupLabel: "Học tập",
       items: [
         {
-          label: "Bài tập & Kết quả",
+          label: "Bài tập & kiểm tra",
           href: "/phu-huynh/bai-tap-kiem-tra",
           icon: <ClipboardList className="w-4 h-4" />,
           tone: "assignments",
@@ -375,7 +257,7 @@ export function AppSidebar({
       groupLabel: "Tiến bộ",
       items: [
         {
-          label: "Điểm mạnh & Cần cải thiện",
+          label: "Điểm mạnh & cần cải thiện",
           href: "/phu-huynh/diem-manh-can-cai-thien",
           icon: <LineChart className="w-4 h-4" />,
           tone: "progress",
@@ -386,7 +268,7 @@ export function AppSidebar({
       groupLabel: "Đồng hành",
       items: [
         {
-          label: "Gợi ý đồng hành cùng con",
+          label: "Gợi ý đồng hành",
           href: "/phu-huynh/goi-y-dong-hanh",
           icon: <Sparkles className="w-4 h-4" />,
           tone: "aiTutor",
@@ -395,21 +277,104 @@ export function AppSidebar({
     },
   ];
 
-  const groupMap = {
+  // Quản trị: 9 routes consolidated into 4 groups, 6 items (with unified /quan-tri/tich-hop Hub)
+  const adminGroups: NavGroup[] = [
+    {
+      groupLabel: "Tổng quan",
+      items: [
+        {
+          label: "Tổng quan",
+          href: "/quan-tri/tong-quan",
+          icon: <LayoutDashboard className="w-4 h-4" />,
+          tone: "overview",
+        },
+        ...(isSuperAdmin
+          ? [
+              {
+                label: "Tổng quan hệ thống",
+                href: "/admin/overview",
+                icon: <ShieldCheck className="w-4 h-4" />,
+                tone: "security" as ModuleToneKey,
+              },
+            ]
+          : []),
+      ],
+    },
+    {
+      groupLabel: "Trường học",
+      items: [
+        {
+          label: "Người dùng",
+          href: "/quan-tri/nguoi-dung",
+          icon: <Users className="w-4 h-4" />,
+          tone: "overview",
+        },
+        {
+          label: "Lớp & năm học",
+          href: "/quan-tri/lop-hoc",
+          matchPaths: ["/quan-tri/lop-hoc", "/quan-tri/mon-hoc"],
+          icon: <Layers className="w-4 h-4" />,
+          tone: "progress",
+        },
+      ],
+    },
+    {
+      groupLabel: "Kết nối",
+      items: [
+        {
+          label: "Tích hợp",
+          href: "/quan-tri/tich-hop",
+          matchPaths: [
+            "/quan-tri/tich-hop",
+            "/quan-tri/google-integrations",
+            "/quan-tri/gemini-config",
+            "/admin/settings/integrations",
+          ],
+          icon: <Network className="w-4 h-4" />,
+          tone: "workspace",
+        },
+      ],
+    },
+    {
+      groupLabel: "Giám sát",
+      items: [
+        {
+          label: "Nhật ký",
+          href: "/quan-tri/nhat-ky",
+          icon: <Database className="w-4 h-4" />,
+          tone: "assessments",
+        },
+      ],
+    },
+  ];
+
+  return {
     STUDENT: studentGroups,
     TEACHER: teacherGroups,
-    ADMIN: adminGroups,
     PARENT: parentGroups,
+    ADMIN: adminGroups,
   };
+}
 
-  const currentGroups = groupMap[role] || studentGroups;
+export function AppSidebar({
+  mobileOpen = false,
+  onCloseMobile,
+}: {
+  mobileOpen?: boolean;
+  onCloseMobile?: () => void;
+}) {
+  const { role, isSuperAdmin, sidebarCollapsed, setSidebarCollapsed } = useRole();
+  const pathname = usePathname();
+
+  const groupMap = buildNavigationGroups(isSuperAdmin);
+  const currentGroups = groupMap[role] || groupMap.STUDENT;
 
   const renderLinks = (collapsed: boolean, idSuffix: string) => (
     <nav aria-label="Điều hướng chính" className="px-2.5 space-y-4">
       {currentGroups.map((group, gIdx) => (
         <div key={group.groupLabel || gIdx} className="space-y-1">
           {!collapsed && group.groupLabel && (
-            <div className="px-3 pt-2 pb-1 text-[11px] font-bold text-ink-muted uppercase tracking-wider whitespace-nowrap">
+            <div className="px-3 pt-2 pb-1 text-xs font-bold text-ink-muted uppercase tracking-wider whitespace-nowrap">
               {group.groupLabel}
             </div>
           )}
@@ -432,7 +397,7 @@ export function AppSidebar({
                   if (onCloseMobile) onCloseMobile();
                 }}
                 className={cn(
-                  "group relative flex items-center rounded-button py-2 text-sm font-medium transition-colors duration-150 min-h-[40px]",
+                  "group relative flex items-center rounded-button py-2.5 text-sm font-medium transition-colors duration-150 min-h-[44px]",
                   collapsed ? "justify-center px-2" : "justify-between px-3",
                   isActive
                     ? "text-ocean-deep font-bold"
@@ -443,7 +408,7 @@ export function AppSidebar({
                   <m.span
                     layoutId={`sidebar-active-pill-${idSuffix}`}
                     transition={SPRING_GENTLE}
-                    className="absolute inset-0 rounded-button bg-ocean-light/85 border border-ocean-200/80 shadow-2xs"
+                    className="absolute inset-0 rounded-button bg-ocean-light/85 border border-ocean-200/80 shadow-1"
                   />
                 )}
 
@@ -453,20 +418,20 @@ export function AppSidebar({
                       "w-6 h-6 rounded-lg flex items-center justify-center shrink-0 transition-transform duration-150 group-hover:scale-105",
                       isActive
                         ? theme.iconBg
-                        : cn("bg-transparent", theme.text, "opacity-80 group-hover:opacity-100")
+                        : cn("bg-transparent", theme.text, "opacity-85 group-hover:opacity-100")
                     )}
                   >
                     {item.icon}
                   </span>
                   {!collapsed && (
-                    <span className="truncate whitespace-nowrap text-[13.5px]">{item.label}</span>
+                    <span className="truncate whitespace-nowrap text-sm">{item.label}</span>
                   )}
                 </div>
 
                 {!collapsed && item.badge && (
                   <span
                     className={cn(
-                      "relative z-10 text-[10px] font-bold px-2 py-0.5 rounded-full border shrink-0",
+                      "relative z-10 text-xs font-bold px-2 py-0.5 rounded-full border shrink-0",
                       theme.bgSoft,
                       theme.text,
                       theme.border
@@ -488,7 +453,7 @@ export function AppSidebar({
       {/* Desktop Collapsible Sidebar (256px expanded / 72px collapsed) */}
       <aside
         className={cn(
-          "hidden lg:flex flex-col justify-between shrink-0 bg-surface border-r border-border min-h-[calc(100vh-4rem)] py-4 transition-[width] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] overflow-hidden",
+          "hidden lg:flex flex-col justify-between shrink-0 bg-surface border-r border-border min-h-[calc(100dvh-4rem)] py-4 transition-[width] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] overflow-hidden",
           sidebarCollapsed ? "w-[72px]" : "w-[256px]"
         )}
       >
@@ -501,13 +466,13 @@ export function AppSidebar({
             aria-label={sidebarCollapsed ? "Mở rộng menu điều hướng" : "Thu gọn menu điều hướng"}
             aria-expanded={!sidebarCollapsed}
             className={cn(
-              "w-full flex items-center px-2.5 py-2 rounded-button hover:bg-surface-muted text-ink-muted hover:text-ink transition-colors cursor-pointer",
+              "w-full min-h-[40px] flex items-center px-2.5 py-2 rounded-button hover:bg-surface-muted text-ink-muted hover:text-ink transition-colors cursor-pointer",
               sidebarCollapsed ? "justify-center" : "justify-between"
             )}
             title={sidebarCollapsed ? "Mở rộng menu" : "Thu gọn menu"}
           >
             {!sidebarCollapsed && (
-              <span className="text-[11px] font-semibold whitespace-nowrap">
+              <span className="text-xs font-semibold whitespace-nowrap">
                 Thu gọn thanh bên
               </span>
             )}
@@ -520,13 +485,13 @@ export function AppSidebar({
 
           {!sidebarCollapsed && (
             <>
-              <div className="px-2 flex items-center justify-between text-[11px] whitespace-nowrap">
-                <span>Phiên bản:</span>
-                <span className="font-mono font-bold text-ocean-700 bg-ocean-light px-1.5 py-0.5 rounded">
-                  v3.0 Ocean
+              <div className="px-2 flex items-center justify-between text-xs whitespace-nowrap">
+                <span>Năm học:</span>
+                <span className="font-mono font-bold text-ocean-deep bg-ocean-light px-2 py-0.5 rounded">
+                  2026–2027
                 </span>
               </div>
-              <div className="px-2 pt-1.5 border-t border-border/60 flex items-center justify-between text-[11px] whitespace-nowrap">
+              <div className="px-2 pt-1.5 border-t border-border/60 flex items-center justify-between text-xs whitespace-nowrap">
                 <Link href="/chinh-sach-bao-mat" className="hover:text-ocean-600 transition-colors">
                   Bảo mật
                 </Link>
@@ -547,7 +512,7 @@ export function AppSidebar({
         open={mobileOpen}
         onClose={() => onCloseMobile && onCloseMobile()}
         side="left"
-        title={<BrandLogo href="/" subtitle="UNIGO Ecosystem" size="sm" />}
+        title={<BrandLogo href="/" subtitle="Trường TH & THCS UNIGO" size="sm" />}
         widthClass="w-[272px]"
       >
         <div className="py-4">{renderLinks(false, "mobile")}</div>

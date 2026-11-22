@@ -76,12 +76,12 @@ export function IntegrationsDiagnosticsClient({
   } | null>(
     initialOauthState
       ? {
-          isConfigured: initialOauthState.isConfigured,
-          source: initialOauthState.source,
-          hasClientSecret: initialOauthState.hasClientSecret,
-          oauthStatus: "NOT_CONNECTED",
-          connectedGoogleEmail: null,
-        }
+        isConfigured: initialOauthState.isConfigured,
+        source: initialOauthState.source,
+        hasClientSecret: initialOauthState.hasClientSecret,
+        oauthStatus: "NOT_CONNECTED",
+        connectedGoogleEmail: null,
+      }
       : null
   );
 
@@ -96,10 +96,10 @@ export function IntegrationsDiagnosticsClient({
   } | null>(
     initialGeminiState
       ? {
-          isConfigured: initialGeminiState.isConfigured,
-          source: initialGeminiState.source,
-          hasApiKey: initialGeminiState.hasApiKey,
-        }
+        isConfigured: initialGeminiState.isConfigured,
+        source: initialGeminiState.source,
+        hasApiKey: initialGeminiState.hasApiKey,
+      }
       : null
   );
 
@@ -232,7 +232,7 @@ export function IntegrationsDiagnosticsClient({
     setActionBanner(null);
     try {
       const res = await fetch(
-        "/api/auth/google?purpose=workspace&services=DRIVE,SHEETS&callbackUrl=/admin/settings/integrations"
+        "/api/auth/google?purpose=workspace&services=DRIVE,SHEETS&callbackUrl=/quan-tri/tich-hop"
       );
       const data = await res.json();
       if (!data.isConfigured || !data.oauthUrl) {
@@ -280,10 +280,10 @@ export function IntegrationsDiagnosticsClient({
         prev.map((s) =>
           s.slotKey === slotKey
             ? {
-                ...s,
-                externalUrl: urlValue || null,
-                status: urlValue ? "CONNECTED" : "UNCONFIGURED",
-              }
+              ...s,
+              externalUrl: urlValue || null,
+              status: urlValue ? "CONNECTED" : "UNCONFIGURED",
+            }
             : s
         )
       );
@@ -327,11 +327,11 @@ export function IntegrationsDiagnosticsClient({
         prev.map((item) =>
           item.serviceCode === serviceCode
             ? {
-                ...item,
-                status: result.status,
-                statusLabel: result.statusLabel,
-                lastSyncAt: result.lastSyncAt,
-              }
+              ...item,
+              status: result.status,
+              statusLabel: result.statusLabel,
+              lastSyncAt: result.lastSyncAt,
+            }
             : item
         )
       );
@@ -395,17 +395,16 @@ export function IntegrationsDiagnosticsClient({
   };
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-6 min-w-0 max-w-full">
       {actionBanner && (
         <div
           role="status"
-          className={`p-3.5 rounded-xl border text-xs font-medium flex items-start gap-2.5 ${
-            actionBanner.tone === "success"
-              ? "bg-status-success-soft border-emerald-200 text-status-success"
-              : actionBanner.tone === "warning"
+          className={`p-3.5 rounded-xl border text-xs font-medium flex items-start gap-2.5 ${actionBanner.tone === "success"
+            ? "bg-status-success-soft border-emerald-200 text-status-success"
+            : actionBanner.tone === "warning"
               ? "bg-amber-50 border-amber-200 text-amber-900"
               : "bg-sky-50 border-ocean-200 text-ocean-800"
-          }`}
+            }`}
         >
           <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" />
           <span>{actionBanner.message}</span>
@@ -427,11 +426,10 @@ export function IntegrationsDiagnosticsClient({
             </div>
           </div>
           <span
-            className={`px-2.5 py-1 rounded-full text-[11px] font-bold border ${
-              hasEncryptionKey
-                ? "bg-status-success-soft text-status-success border-emerald-200"
-                : "bg-amber-50 text-amber-900 border-amber-200"
-            }`}
+            className={`px-2.5 py-1 rounded-full text-[11px] font-bold border ${hasEncryptionKey
+              ? "bg-status-success-soft text-status-success border-emerald-200"
+              : "bg-amber-50 text-amber-900 border-amber-200"
+              }`}
           >
             {hasEncryptionKey
               ? "✓ APP_ENCRYPTION_KEY sẵn sàng"
@@ -637,19 +635,19 @@ export function IntegrationsDiagnosticsClient({
           </button>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 min-w-0">
           {services.map((svc) => (
             <div
               key={svc.serviceCode}
-              className="p-4 rounded-xl bg-canvas border border-border flex flex-col justify-between space-y-3 text-xs"
+              className="min-w-0 p-4 rounded-xl bg-canvas border border-border flex flex-col justify-between space-y-3 text-xs"
             >
-              <div className="space-y-2">
-                <div className="flex items-start justify-between gap-2">
-                  <div>
-                    <span className="font-bold text-ink text-sm block">
+              <div className="space-y-2 min-w-0">
+                <div className="flex flex-wrap items-start justify-between gap-2">
+                  <div className="min-w-0">
+                    <span className="font-bold text-ink text-sm block break-words">
                       {svc.serviceName}
                     </span>
-                    <span className="text-[11px] font-mono text-ink-muted">
+                    <span className="text-[11px] font-mono text-ink-muted break-all">
                       Mã dịch vụ: {svc.serviceCode}
                     </span>
                   </div>
@@ -662,19 +660,19 @@ export function IntegrationsDiagnosticsClient({
                   </span>
                 </div>
 
-                <p className="text-ink-muted leading-relaxed">
+                <p className="text-ink-muted leading-relaxed break-words">
                   {svc.setupGuide}
                 </p>
 
-                <div className="space-y-1 pt-1">
+                <div className="space-y-1 pt-1 min-w-0">
                   <div className="text-[11px] font-semibold text-ink">
                     Phạm vi quyền tối thiểu (Minimal OAuth Scopes):
                   </div>
-                  <div className="flex flex-wrap gap-1">
+                  <div className="flex flex-wrap gap-1 min-w-0">
                     {svc.requiredScopes.map((sc) => (
                       <span
                         key={sc}
-                        className="px-2 py-0.5 rounded bg-surface border border-border font-mono text-[10px] text-ocean-700"
+                        className="px-2 py-0.5 rounded bg-surface border border-border font-mono text-[10px] text-ocean-700 break-all"
                       >
                         {sc.replace("https://www.googleapis.com/auth/", "")}
                       </span>
@@ -682,10 +680,10 @@ export function IntegrationsDiagnosticsClient({
                   </div>
                 </div>
 
-                <div className="text-[11px] text-ink-muted space-y-0.5 pt-1">
-                  <div>
+                <div className="text-[11px] text-ink-muted space-y-0.5 pt-1 min-w-0">
+                  <div className="break-words">
                     <strong>Biến môi trường cần có:</strong>{" "}
-                    <span className="font-mono">
+                    <span className="font-mono break-all">
                       {svc.requiredEnvVars.join(", ")}
                     </span>
                   </div>
@@ -712,9 +710,8 @@ export function IntegrationsDiagnosticsClient({
                   className="px-3 py-1.5 rounded-lg bg-ocean-600 hover:bg-ocean-700 text-white font-semibold inline-flex items-center gap-1.5 transition-colors disabled:opacity-60"
                 >
                   <RefreshCw
-                    className={`w-3.5 h-3.5 ${
-                      testingCode === svc.serviceCode ? "animate-spin" : ""
-                    }`}
+                    className={`w-3.5 h-3.5 ${testingCode === svc.serviceCode ? "animate-spin" : ""
+                      }`}
                   />
                   <span>
                     {testingCode === svc.serviceCode
@@ -767,7 +764,7 @@ export function IntegrationsDiagnosticsClient({
           </div>
         </div>
 
-        <div className="border border-border rounded-xl overflow-hidden">
+        <div className="w-full max-w-full min-w-0 border border-border rounded-xl overflow-x-auto">
           <table className="w-full text-left text-xs border-collapse">
             <thead>
               <tr className="bg-canvas border-b border-border font-bold text-ink">
@@ -790,11 +787,10 @@ export function IntegrationsDiagnosticsClient({
                   </td>
                   <td className="py-2 px-3">
                     <span
-                      className={`px-2 py-0.5 rounded text-[10px] font-bold ${
-                        slot.status === "CONNECTED"
-                          ? "bg-status-success-soft text-status-success"
-                          : "bg-canvas border border-border text-ink-muted"
-                      }`}
+                      className={`px-2 py-0.5 rounded text-[10px] font-bold ${slot.status === "CONNECTED"
+                        ? "bg-status-success-soft text-status-success"
+                        : "bg-canvas border border-border text-ink-muted"
+                        }`}
                     >
                       {slot.status === "CONNECTED"
                         ? "Đã gắn link Gem"

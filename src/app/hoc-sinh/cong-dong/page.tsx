@@ -3,6 +3,7 @@
 import React, { useRef, useState } from "react";
 import { AppShell } from "@/components/layout/AppShell";
 import { Modal, OceanButton, PageHeader, useToast } from "@/components/ui";
+import { StudentCreativeTabs } from "@/components/game/StudentCreativeTabs";
 import {
   Compass,
   MessageSquare,
@@ -173,6 +174,8 @@ export default function StudentCommunityPage() {
             </OceanButton>
           }
         />
+
+        <StudentCreativeTabs />
 
         {lastSubmittedTitle && (
           <div

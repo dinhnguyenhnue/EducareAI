@@ -1,13 +1,24 @@
 import React from "react";
 import Link from "next/link";
+import { redirect } from "next/navigation";
 import { AppShell } from "@/components/layout/AppShell";
 import { PageHeader, StatCard } from "@/components/ui";
+import { AdminSchoolTabs } from "@/components/admin/AdminSchoolTabs";
 import { prisma } from "@/lib/prisma";
 import { Layers, Users, Calendar, FileSpreadsheet } from "lucide-react";
 
 export const dynamic = "force-dynamic";
 
-export default async function AdminClassesPage() {
+export default async function AdminClassesPage({
+  searchParams,
+}: {
+  searchParams?: Promise<{ tab?: string }>;
+}) {
+  const resolvedParams = searchParams ? await searchParams : {};
+  if (resolvedParams.tab === "mon-hoc") {
+    redirect("/quan-tri/mon-hoc");
+  }
+
   const academicYears = await prisma.academicYear.findMany({
     orderBy: { startYear: "desc" },
   });
@@ -34,7 +45,7 @@ export default async function AdminClassesPage() {
           description={`Danh sách các khối lớp thực tế trong CSDL (Năm học ${academicYears[0]?.name || "2026-2027"}).`}
           actions={
             <Link
-              href="/quan-tri/nguoi-dung"
+              href="/quan-tri/nguoi-dung?nhap=excel"
               className="px-4 py-2.5 rounded-xl bg-ocean-600 text-white text-xs font-semibold hover:bg-ocean-700 shadow-sm transition-colors flex items-center gap-2"
             >
               <FileSpreadsheet className="w-4 h-4" />
@@ -42,6 +53,8 @@ export default async function AdminClassesPage() {
             </Link>
           }
         />
+
+        <AdminSchoolTabs />
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           {[6, 7, 8].map((grade) => {

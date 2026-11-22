@@ -219,8 +219,8 @@ export function TeacherLessonsClient({
       <Modal
         open={showModal}
         onClose={() => setShowModal(false)}
-        title="Soạn Bài giảng & Đính kèm Học liệu Google Drive"
-        maxWidth="max-w-2xl"
+        title="Soạn Bài giảng & Đính kèm Học liệu Google Drive (Khung soạn bài mở rộng)"
+        maxWidth="max-w-4xl"
       >
         <form onSubmit={handleCreateLesson} className="space-y-4 text-xs">
           {formError && (

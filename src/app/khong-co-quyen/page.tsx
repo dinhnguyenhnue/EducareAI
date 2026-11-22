@@ -20,7 +20,7 @@ function ForbiddenContent() {
         Chuyển đến nội dung chính
       </a>
       <header className="h-16 px-6 sm:px-10 flex items-center justify-between border-b border-border bg-surface/85 backdrop-blur-md">
-        <BrandLogo href="/" subtitle="Bảo vệ RBAC" size="sm" />
+        <BrandLogo href="/" subtitle="Bảo vệ phân quyền" size="sm" />
       </header>
 
       <main id="main-content" tabIndex={-1} className="flex-1 flex items-center justify-center p-6 focus:outline-none">
@@ -33,7 +33,7 @@ function ForbiddenContent() {
             <div className="space-y-2">
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-red-50 border border-red-200 text-[11px] font-bold text-red-700">
                 <Lock className="w-3 h-3" />
-                <span>HTTP 403 • RBAC Access Control</span>
+                <span>Hạn chế truy cập theo vai trò (403)</span>
               </div>
               <h1 className="text-xl font-extrabold text-ink">
                 Không đủ quyền truy cập không gian này
@@ -43,7 +43,7 @@ function ForbiddenContent() {
                 <code className="font-mono text-ink bg-surface-muted px-1.5 py-0.5 rounded border border-border">
                   {fromPath}
                 </code>
-                . Mọi yêu cầu truy cập trái quyền đều được kiểm soát bởi hệ thống phân quyền RBAC của EDUCARE AI.
+                . Vui lòng quay về không gian làm việc đúng vai trò của bạn hoặc đăng nhập bằng tài khoản có thẩm quyền.
               </p>
             </div>
 

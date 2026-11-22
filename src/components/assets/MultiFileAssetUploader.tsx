@@ -29,12 +29,21 @@ export interface UploadedAssetItem {
 interface FileQueueItem {
   localId: string;
   file: File;
-  status: "UPLOADING" | "SUCCESS" | "ERROR";
+  status: "SELECTED" | "UPLOADING" | "PROCESSING" | "SUCCESS" | "ERROR" | "BLOCKED";
   progress: number;
   errorMessage?: string;
   errorCode?: string;
   asset?: UploadedAssetItem;
 }
+
+export const UPLOAD_STATE_LABELS: Record<FileQueueItem["status"], string> = {
+  SELECTED: "Đã chọn",
+  UPLOADING: "Đang tải lên",
+  PROCESSING: "Đang xử lý kiểm tra",
+  SUCCESS: "Hoàn tất",
+  ERROR: "Lỗi tải lên",
+  BLOCKED: "Bị chặn an toàn",
+};
 
 export function MultiFileAssetUploader({
   classId,
@@ -84,15 +93,25 @@ export function MultiFileAssetUploader({
         method: "POST",
         body: formData,
       });
+
+      setQueue((prev) =>
+        prev.map((q) =>
+          q.localId === localId
+            ? { ...q, status: "PROCESSING", progress: 80 }
+            : q
+        )
+      );
+
       const data = await res.json();
 
       if (!res.ok) {
+        const isSecurityBlock = Boolean(data.code);
         setQueue((prev) => {
           const updated = prev.map((q) =>
             q.localId === localId
               ? {
                   ...q,
-                  status: "ERROR" as const,
+                  status: (isSecurityBlock ? "BLOCKED" : "ERROR") as FileQueueItem["status"],
                   progress: 0,
                   errorMessage: data.error || "Tải tệp thất bại.",
                   errorCode: data.code,
@@ -142,7 +161,7 @@ export function MultiFileAssetUploader({
     const incoming: FileQueueItem[] = Array.from(fileList).map((file) => ({
       localId: `${file.name}-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
       file,
-      status: "UPLOADING",
+      status: "SELECTED",
       progress: 10,
     }));
 
@@ -172,11 +191,11 @@ export function MultiFileAssetUploader({
         <label className="block text-xs font-bold text-ink">{label}</label>
         <span className="inline-flex items-center gap-1 text-[11px] text-sky-700 font-semibold">
           <ShieldCheck className="w-3.5 h-3.5" />
-          Kiểm tra Magic Bytes & chống Zip Slip
+          Tự động kiểm tra tệp an toàn
         </span>
       </div>
 
-      {/* Dropzone */}
+      {/* Dropzone with explicit "Chọn tệp" button */}
       <div
         onDragOver={(e) => {
           e.preventDefault();
@@ -189,7 +208,7 @@ export function MultiFileAssetUploader({
           handleFilesSelected(e.dataTransfer.files);
         }}
         onClick={() => fileInputRef.current?.click()}
-        className={`p-5 rounded-2xl border-2 border-dashed cursor-pointer transition-all text-center space-y-1.5 ${
+        className={`p-5 rounded-2xl border-2 border-dashed cursor-pointer transition-all text-center space-y-2 ${
           isDragging
             ? "border-sky-500 bg-sky-50"
             : "border-border bg-canvas hover:border-sky-400 hover:bg-sky-50/40"
@@ -207,11 +226,23 @@ export function MultiFileAssetUploader({
           }}
         />
         <UploadCloud className="w-6 h-6 text-sky-600 mx-auto" />
-        <p className="text-xs font-semibold text-ink">
-          Kéo thả nhiều tệp vào đây hoặc nhấn để chọn tệp từ máy tính
-        </p>
+        <div className="flex flex-wrap items-center justify-center gap-2">
+          <p className="text-xs font-semibold text-ink">
+            Kéo thả tệp bài làm vào đây hoặc
+          </p>
+          <button
+            type="button"
+            onClick={(e) => {
+              e.stopPropagation();
+              fileInputRef.current?.click();
+            }}
+            className="min-h-[36px] px-3.5 py-1.5 rounded-xl bg-ocean-600 hover:bg-ocean-700 text-white text-xs font-bold transition-colors shadow-xs"
+          >
+            Chọn tệp từ máy
+          </button>
+        </div>
         <p className="text-[11px] text-ink-muted">
-          Hỗ trợ: PDF, DOCX, PPTX, XLSX, CSV, TXT, PNG/JPG/WEBP, MP3/WAV, MP4/WEBM, HTML (Sandbox), ZIP (kiểm tra an toàn). Từ chối mọi tệp thực thi (.exe, .bat, .ps1, .js...).
+          Hỗ trợ: PDF, DOCX, PPTX, XLSX, CSV, TXT, PNG/JPG/WEBP, MP3/WAV, MP4/WEBM, HTML, ZIP. Hệ thống tự động chặn tệp thực thi nguy hiểm (.exe, .bat, .ps1, .js...).
         </p>
       </div>
 
@@ -233,9 +264,11 @@ export function MultiFileAssetUploader({
                     </span>
                   </div>
 
-                  {item.status === "UPLOADING" && (
+                  {(item.status === "SELECTED" ||
+                    item.status === "UPLOADING" ||
+                    item.status === "PROCESSING") && (
                     <div className="text-[11px] text-sky-700 font-medium">
-                      Đang kiểm tra chữ ký nhị phân & tải lên ({item.progress}%)...
+                      {UPLOAD_STATE_LABELS[item.status]} ({item.progress}%)...
                     </div>
                   )}
 
@@ -243,23 +276,23 @@ export function MultiFileAssetUploader({
                     <div className="flex flex-wrap items-center gap-2 text-[11px]">
                       <span className="text-status-success font-semibold flex items-center gap-1">
                         <CheckCircle2 className="w-3 h-3" />
-                        Đã lưu kho an toàn
+                        {UPLOAD_STATE_LABELS.SUCCESS} • Đã lưu an toàn
                       </span>
                       <span className="px-1.5 py-0.5 rounded bg-canvas border border-border text-ink-muted font-mono text-[10px]">
                         {item.asset.previewMode === "INLINE_PREVIEW"
                           ? "Xem trực tiếp"
                           : item.asset.previewMode === "SANDBOX_HTML"
-                          ? "Chạy trong Sandbox CSP"
+                          ? "Mở trong khung chạy thử an toàn"
                           : "Tải về máy"}
                       </span>
                     </div>
                   )}
 
-                  {item.status === "ERROR" && (
+                  {(item.status === "ERROR" || item.status === "BLOCKED") && (
                     <div className="text-[11px] text-status-danger font-medium flex items-center gap-1">
                       <AlertTriangle className="w-3 h-3 shrink-0" />
                       <span>
-                        {item.errorCode ? `[${item.errorCode}] ` : ""}
+                        <strong>{UPLOAD_STATE_LABELS[item.status]}:</strong>{" "}
                         {item.errorMessage}
                       </span>
                     </div>

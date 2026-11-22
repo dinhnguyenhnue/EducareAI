@@ -1,6 +1,7 @@
 import React from "react";
 import { AppShell } from "@/components/layout/AppShell";
 import { PageHeader, EmptyState } from "@/components/ui";
+import { ParentChildSwitcher } from "@/components/parent/ParentChildSwitcher";
 import { prisma } from "@/lib/prisma";
 import { getServerSession } from "@/lib/auth";
 import {
@@ -13,7 +14,13 @@ import {
 
 export const dynamic = "force-dynamic";
 
-export default async function ParentAssignmentsExamsPage() {
+export default async function ParentAssignmentsExamsPage({
+  searchParams,
+}: {
+  searchParams?: Promise<{ studentId?: string }>;
+}) {
+  const resolvedParams = searchParams ? await searchParams : {};
+  const requestedStudentId = resolvedParams.studentId;
   const session = await getServerSession();
   const isParentSession = session?.user.role === "PARENT" && !session.isSuperAdmin;
 
@@ -44,7 +51,18 @@ export default async function ParentAssignmentsExamsPage() {
     },
   });
 
-  const child = parentUser?.parentProfile?.children[0]?.student;
+  const verifiedChildren = (parentUser?.parentProfile?.children || []).map(
+    (c) => c.student
+  );
+  const child =
+    verifiedChildren.find((s) => s.id === requestedStudentId) ||
+    verifiedChildren[0];
+  const childrenOptions = verifiedChildren.map((s) => ({
+    studentId: s.id,
+    studentCode: s.studentCode,
+    fullName: s.user.fullName,
+    className: s.schoolClass?.name || "--",
+  }));
   const studentUser = child?.user;
 
   const [attempts, upcomingAssignments] = await Promise.all([
@@ -83,6 +101,11 @@ export default async function ParentAssignmentsExamsPage() {
               </div>
             </div>
           }
+        />
+
+        <ParentChildSwitcher
+          childrenList={childrenOptions}
+          selectedStudentId={child?.id}
         />
 
         {/* Section 1: Online Assessments & Practice Attempts */}

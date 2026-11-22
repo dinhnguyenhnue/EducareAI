@@ -9,6 +9,7 @@ import { useRole } from "@/context/RoleContext";
 import { RoleSwitcher, ROLE_META } from "./RoleSwitcher";
 import { BrandLogo, Modal } from "@/components/ui";
 import { modalPanelVariants } from "@/lib/motion";
+import type { ThemeMode } from "@/lib/theme";
 import { cn } from "@/lib/utils";
 import {
   Bell,
@@ -23,44 +24,60 @@ import {
   ChevronRight,
   Command,
   ShieldCheck,
+  Sun,
+  Moon,
+  Monitor,
+  Sparkles,
 } from "lucide-react";
 
 const BREADCRUMB_MAP: Record<string, string> = {
-  admin: "Super Admin",
-  overview: "Tổng quan Điều hành",
+  admin: "Quản trị tối cao",
+  overview: "Tổng quan hệ thống",
   settings: "Cài đặt",
-  integrations: "Tích hợp Google & Bảo mật",
-  "quan-tri": "Quản trị Hệ thống",
+  integrations: "Tích hợp hệ thống",
+  "quan-tri": "Quản trị",
   "tong-quan": "Tổng quan",
-  "nguoi-dung": "Người dùng & Phân quyền",
-  "lop-hoc": "Năm học & Lớp học",
-  "mon-hoc": "Môn học & Học liệu",
-  "google-integrations": "Google Workspace",
-  "gemini-config": "Cấu hình AI & Prompt",
-  "nhat-ky": "Audit Logs & Nhật ký",
+  "nguoi-dung": "Người dùng",
+  "lop-hoc": "Lớp & năm học",
+  "mon-hoc": "Môn học & bài học",
+  "tich-hop": "Tích hợp hệ thống",
+  "google-integrations": "Tích hợp Google",
+  "gemini-config": "Cấu hình AI",
+  "nhat-ky": "Nhật ký hệ thống",
   "giao-vien": "Giáo viên",
-  "bai-giang": "Bài giảng & Học liệu",
-  "bai-tap": "Giao bài & Bài tập",
-  "cham-bai": "Chấm bài & Rubric",
-  "phan-tich": "Phân tích Học tập",
-  "google-workspace": "Google Workspace",
-  "prompt-library": "Thư viện Prompt",
-  "ngan-hang-cau-hoi": "Ngân hàng Câu hỏi",
-  "duyet-tro-choi": "Duyệt Trò chơi HTML",
+  "bai-giang": "Bài giảng",
+  "on-tap": "Ôn tập",
+  "bai-tap": "Bài tập & nộp bài",
+  "cham-bai": "Chấm bài",
+  "phan-tich": "Phân tích lớp học",
+  "google-workspace": "Đồng bộ lớp",
+  "prompt-library": "Thư viện gợi ý AI",
+  "ngan-hang-cau-hoi": "Ngân hàng câu hỏi",
+  "duyet-tro-choi": "Duyệt trò chơi",
   "hoc-sinh": "Học sinh",
-  "ai-tutor": "AI Tutor (Gia sư)",
-  "gemini-gems": "Gemini Gems",
-  "prompt-lab": "Prompt Lab",
+  "thi-diem": "Học tập thí điểm (6–8)",
+  "ai-tutor": "Trợ lý AI",
+  "gemini-gems": "Kỹ năng AI theo môn",
+  "prompt-lab": "Gợi ý câu hỏi",
   "sang-tao-cung-ai": "Sáng tạo cùng AI",
-  "xuong-tro-choi": "Xưởng Trò chơi HTML",
-  "kiem-tra": "Luyện tập & Kiểm tra",
-  "san-pham": "Sản phẩm Học tập",
-  "cong-dong": "Cộng đồng Học tập",
-  "ho-so-nang-luc": "Hồ sơ Năng lực",
+  "xuong-tro-choi": "Trò chơi",
+  "kiem-tra": "Luyện tập & kiểm tra",
+  "san-pham": "Sản phẩm của em",
+  "cong-dong": "Cộng đồng học tập",
+  "ho-so-nang-luc": "Hồ sơ năng lực",
   "phu-huynh": "Phụ huynh",
-  "bai-tap-kiem-tra": "Bài tập & Kết quả",
-  "diem-manh-can-cai-thien": "Điểm mạnh & Cần cải thiện",
-  "goi-y-dong-hanh": "Gợi ý Đồng hành",
+  "bai-tap-kiem-tra": "Bài tập & kiểm tra",
+  "diem-manh-can-cai-thien": "Điểm mạnh & cần cải thiện",
+  "goi-y-dong-hanh": "Gợi ý đồng hành",
+  "design-lab": "Phòng thử nghiệm thiết kế",
+};
+
+const PORTAL_ROOT_HREF: Record<string, string> = {
+  "hoc-sinh": "/hoc-sinh/tong-quan",
+  "giao-vien": "/giao-vien/tong-quan",
+  "phu-huynh": "/phu-huynh/tong-quan",
+  "quan-tri": "/quan-tri/tong-quan",
+  admin: "/admin/overview",
 };
 
 export function AppHeader({
@@ -76,6 +93,10 @@ export function AppHeader({
     isSuperAdmin,
     sidebarCollapsed,
     setSidebarCollapsed,
+    themeMode,
+    setThemeMode,
+    userReducedMotion,
+    setUserReducedMotion,
     setRole,
     logout,
   } = useRole();
@@ -116,8 +137,8 @@ export function AppHeader({
   const segments = pathname.split("/").filter(Boolean);
 
   const quickCommands = [
-    { label: "Super Admin Overview", href: "/admin/overview", group: "Quản trị" },
-    { label: "Bảo mật & Tích hợp Google", href: "/admin/settings/integrations", group: "Quản trị" },
+    { label: "Trung tâm Quản trị Nhà trường", href: "/quan-tri/tong-quan", group: "Quản trị" },
+    { label: "Hub Tích hợp Hệ thống (Google & Gemini)", href: "/quan-tri/tich-hop", group: "Quản trị" },
     { label: "Quản lý Người dùng & Nhập Excel UNIGO", href: "/quan-tri/nguoi-dung", group: "Quản trị" },
     { label: "Quản lý Năm học & Lớp học", href: "/quan-tri/lop-hoc", group: "Quản trị" },
     { label: "Nhật ký Bảo mật & Audit Logs", href: "/quan-tri/nhat-ky", group: "Quản trị" },
@@ -125,8 +146,9 @@ export function AppHeader({
     { label: "Biên soạn Bài giảng & Học liệu", href: "/giao-vien/bai-giang", group: "Giáo viên" },
     { label: "Chấm bài & Đánh giá Rubric", href: "/giao-vien/cham-bai", group: "Giáo viên" },
     { label: "Không gian Học tập Học sinh", href: "/hoc-sinh/tong-quan", group: "Học sinh" },
-    { label: "AI Tutor Socratic & Prompt Lab", href: "/hoc-sinh/ai-tutor", group: "Học sinh" },
-    { label: "Xưởng Trò chơi HTML Sandbox", href: "/hoc-sinh/xuong-tro-choi", group: "Học sinh" },
+    { label: "Luyện tập & Kiểm tra Trực tuyến", href: "/hoc-sinh/kiem-tra", group: "Học sinh" },
+    { label: "Gia sư Socratic & Trợ lý AI", href: "/hoc-sinh/ai-tutor", group: "Học sinh" },
+    { label: "Xưởng Trò chơi & Sáng tạo", href: "/hoc-sinh/xuong-tro-choi", group: "Học sinh" },
     { label: "Cổng Đồng hành Phụ huynh", href: "/phu-huynh/tong-quan", group: "Phụ huynh" },
   ].filter(
     (item) =>
@@ -143,6 +165,12 @@ export function AppHeader({
     .toUpperCase()
     .slice(0, 2);
 
+  const themeOptions: Array<{ id: ThemeMode; label: string; icon: React.ReactNode }> = [
+    { id: "light", label: "Sáng", icon: <Sun className="w-3.5 h-3.5" /> },
+    { id: "dark", label: "Tối", icon: <Moon className="w-3.5 h-3.5" /> },
+    { id: "system", label: "Hệ thống", icon: <Monitor className="w-3.5 h-3.5" /> },
+  ];
+
   return (
     <>
       {/* Super Admin Multi-View Isolation Banner */}
@@ -151,8 +179,7 @@ export function AppHeader({
           <div className="flex items-center gap-2 min-w-0">
             <Eye className="w-3.5 h-3.5 shrink-0" />
             <span className="truncate sm:whitespace-normal">
-              <strong>Chế độ Kiểm tra Giao diện (Super Admin Multi-View):</strong> Đang xem dưới góc nhìn{" "}
-              <strong className="underline">{ROLE_META[role].label}</strong> ({user.email}). Không giả danh danh tính người dùng thật.
+              <strong>Đang xem với vai trò {ROLE_META[role].label}</strong> ({user.email}). Chế độ xem trước của Quản trị tối cao — không cấp thêm quyền hay giả danh người dùng thật.
             </span>
           </div>
           <button
@@ -160,12 +187,12 @@ export function AppHeader({
             onClick={() => setRole("ADMIN")}
             className="px-3 py-1 rounded-lg bg-white/20 hover:bg-white/30 text-white font-semibold transition-colors text-[11px] shrink-0"
           >
-            Quay về Admin View
+            Quay về Quản trị
           </button>
         </div>
       )}
 
-      <header className="sticky top-0 z-40 h-16 bg-surface/90 backdrop-blur-md border-b border-border px-4 sm:px-6 flex items-center justify-between shadow-xs">
+      <header className="sticky top-0 z-40 h-16 surface-glass border-b border-border px-4 sm:px-6 flex items-center justify-between shadow-1">
         {/* Left: Sidebar Toggle, Brand & Breadcrumb */}
         <div className="flex items-center gap-3 min-w-0">
           <button
@@ -202,35 +229,54 @@ export function AppHeader({
             className="flex sm:hidden"
           />
 
-          {/* Dynamic Breadcrumb */}
+          {/* Dynamic Breadcrumb (Max 3 levels, clickable root/intermediate links) */}
           {segments.length > 0 && (
             <nav
               aria-label="Breadcrumb"
-              className="hidden xl:flex items-center gap-1.5 pl-3 ml-1 border-l border-border text-xs text-ink-muted truncate"
+              className="hidden xl:flex items-center gap-1.5 pl-3 ml-1 border-l border-border text-xs text-ink-muted min-w-0 max-w-[280px] truncate"
             >
-              {segments.slice(0, 2).map((seg, idx) => (
-                <React.Fragment key={seg + idx}>
-                  {idx > 0 && (
-                    <ChevronRight className="w-3.5 h-3.5 text-ink-muted/60 shrink-0" />
-                  )}
-                  <span
-                    className={cn(
-                      "truncate",
-                      idx === segments.slice(0, 2).length - 1
-                        ? "font-bold text-ink"
-                        : "text-ink-muted"
+              {segments.slice(0, 3).map((seg, idx, arr) => {
+                const isLast = idx === arr.length - 1;
+                const segHref =
+                  PORTAL_ROOT_HREF[seg] ||
+                  `/${segments.slice(0, idx + 1).join("/")}`;
+                const label = BREADCRUMB_MAP[seg] || seg;
+                return (
+                  <React.Fragment key={seg + idx}>
+                    {idx > 0 && (
+                      <ChevronRight className="w-3.5 h-3.5 text-ink-muted/60 shrink-0" />
                     )}
-                  >
-                    {BREADCRUMB_MAP[seg] || seg}
-                  </span>
-                </React.Fragment>
-              ))}
+                    {isLast ? (
+                      <span
+                        aria-current="page"
+                        className="truncate font-bold text-ink"
+                      >
+                        {label}
+                      </span>
+                    ) : (
+                      <Link
+                        href={segHref}
+                        className="truncate text-ink-muted hover:text-ocean-600 transition-colors"
+                      >
+                        {label}
+                      </Link>
+                    )}
+                  </React.Fragment>
+                );
+              })}
             </nav>
           )}
         </div>
 
         {/* Right Controls */}
-        <div className="flex items-center gap-2 sm:gap-2.5">
+        <div className="flex items-center gap-1.5 sm:gap-2 shrink-0 min-w-0">
+          {/* Fixed Class / Academic Year Context Pill */}
+          <span
+            data-testid="header-scope-pill"
+            className="hidden 2xl:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-muted border border-border text-xs font-semibold text-ink max-w-[200px] truncate shrink-0"
+          >
+            <span className="truncate">{user.badge || "Năm học 2026–2027"}</span>
+          </span>
           {/* Quick Search Trigger (Mobile + Desktop) */}
           <button
             type="button"
@@ -250,20 +296,20 @@ export function AppHeader({
           <Link
             href={
               role === "ADMIN"
-                ? "/quan-tri/google-integrations"
+                ? "/quan-tri/tich-hop"
                 : "/giao-vien/google-workspace"
             }
-            className="hidden lg:flex items-center gap-1.5 px-2.5 py-1.5 rounded-button bg-cyan-50/70 hover:bg-cyan-50 border border-cyan-200/80 text-[11px] font-semibold text-cyan-800 transition-colors"
+            className="hidden lg:flex items-center gap-1.5 px-2.5 py-1.5 rounded-button bg-surface-muted hover:bg-ocean-light/40 border border-border text-[11px] font-semibold text-ink transition-colors"
             title="Trạng thái kết nối Google Workspace"
           >
-            <Network className="w-3.5 h-3.5 text-cyan-600" />
+            <Network className="w-3.5 h-3.5 text-ocean-600" />
             <span
               className={cn(
                 "w-1.5 h-1.5 rounded-full",
                 user.googleConnected ? "bg-emerald-500" : "bg-amber-500"
               )}
             />
-            <span>Workspace</span>
+            <span>{user.googleConnected ? "Đã kiểm tra kết nối" : "Chờ cấp quyền"}</span>
           </Link>
 
           {/* Role View Switcher (Strictly for SUPER_ADMIN) */}
@@ -317,24 +363,24 @@ export function AppHeader({
                       </span>
                     </div>
                     <div className="space-y-2.5">
-                      <div className="p-3 rounded-xl bg-ocean-50/60 border border-ocean-200/70 flex items-start gap-2.5">
+                      <div className="p-3 rounded-xl bg-surface-muted border border-border flex items-start gap-2.5">
                         <ShieldCheck className="w-4 h-4 text-ocean-600 shrink-0 mt-0.5" />
                         <div>
                           <p className="font-semibold text-ink">
-                            Bảo mật RBAC & Phiên HttpOnly đang bật
+                            Bảo mật phân quyền & Phiên HttpOnly đang bật
                           </p>
                           <p className="text-[11px] text-ink-muted mt-0.5 leading-relaxed">
-                            Mọi thao tác quản trị và chuyển góc nhìn đều được ghi nhận trong AuditLog.
+                            Mọi thao tác quản trị và chuyển góc nhìn đều được ghi nhận trong Nhật ký hệ thống.
                           </p>
                         </div>
                       </div>
                       {user.mfaRecommended && (
-                        <div className="p-3 rounded-xl bg-amber-50/70 border border-amber-200 text-amber-900">
-                          <p className="font-semibold text-amber-800">
-                            Khuyến nghị bảo mật Super Admin
+                        <div className="p-3 rounded-xl bg-status-warning-soft border border-status-warning-border text-status-warning">
+                          <p className="font-semibold">
+                            Khuyến nghị bảo mật Quản trị viên
                           </p>
                           <p className="text-[11px] mt-0.5 leading-relaxed">
-                            Vui lòng duy trì Google 2-Step Verification cho tài khoản {user.email}.
+                            Vui lòng duy trì xác thực 2 bước (Google 2-Step Verification) cho tài khoản {user.email}.
                           </p>
                         </div>
                       )}
@@ -345,7 +391,7 @@ export function AppHeader({
             </AnimatePresence>
           </div>
 
-          {/* Profile Menu */}
+          {/* Profile Menu (includes Theme Mode & Reduced Motion Controls per Phase V Section 6.6 & 7) */}
           <div className="relative pl-2 border-l border-border">
             <button
               ref={profileBtnRef}
@@ -396,29 +442,93 @@ export function AppHeader({
                     initial="initial"
                     animate="animate"
                     exit="exit"
-                    className="absolute right-0 mt-2 w-72 bg-surface rounded-panel border border-border shadow-dialog z-30 py-2 text-xs overflow-hidden"
+                    className="absolute right-0 mt-2 w-80 bg-surface rounded-panel border border-border shadow-dialog z-30 py-2 text-xs overflow-hidden"
                   >
-                    <div className="px-4 py-3 bg-ocean-50/50 border-b border-border space-y-1.5">
-                      <p className="font-bold text-ink">{user.name}</p>
+                    <div className="px-4 py-3 bg-surface-muted/60 border-b border-border space-y-1.5">
+                      <p className="font-bold text-ink text-sm">{user.name}</p>
                       <p className="text-[11px] font-mono text-ink-muted break-all">
-                        {user.email}
+                        {user.subTitle || user.email}
                       </p>
                       <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
-                        <span className="text-[10px] font-bold bg-ocean-light text-ocean-700 px-2 py-0.5 rounded-full">
-                          Role: {user.systemRole}
+                        <span className="text-[10px] font-bold bg-ocean-light text-ocean-deep px-2 py-0.5 rounded-full">
+                          Vai trò: {user.systemRole}
                         </span>
                         <span
                           className={cn(
                             "text-[10px] font-semibold px-2 py-0.5 rounded-full",
                             user.accountStatus === "PENDING_ACTIVATION"
-                              ? "bg-amber-100 text-amber-800"
-                              : "bg-emerald-100 text-emerald-800"
+                              ? "bg-status-warning-soft text-status-warning"
+                              : "bg-status-success-soft text-status-success"
                           )}
                         >
                           {user.accountStatus === "PENDING_ACTIVATION"
-                            ? "Chờ kích hoạt OIDC"
-                            : "Đã kích hoạt"}
+                            ? "Chờ kích hoạt"
+                            : "Đang hoạt động"}
                         </span>
+                      </div>
+                    </div>
+
+                    {/* Phase V Section 7: 3-Mode Theme Switcher (Sáng / Tối / Hệ thống) */}
+                    <div className="px-4 py-3 border-b border-border space-y-2">
+                      <div className="text-[11px] font-bold text-ink-muted uppercase tracking-wider">
+                        Giao diện hiển thị
+                      </div>
+                      <div
+                        role="group"
+                        aria-label="Chọn chế độ màu giao diện"
+                        className="grid grid-cols-3 gap-1 p-1 rounded-xl bg-surface-muted border border-border"
+                      >
+                        {themeOptions.map((opt) => {
+                          const active = themeMode === opt.id;
+                          return (
+                            <button
+                              key={opt.id}
+                              type="button"
+                              aria-pressed={active}
+                              onClick={() => setThemeMode(opt.id)}
+                              className={cn(
+                                "flex items-center justify-center gap-1.5 py-1.5 px-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer",
+                                active
+                                  ? "bg-surface text-ocean-600 shadow-1 border border-border"
+                                  : "text-ink-muted hover:text-ink"
+                              )}
+                            >
+                              {opt.icon}
+                              <span>{opt.label}</span>
+                            </button>
+                          );
+                        })}
+                      </div>
+
+                      {/* Phase V Section 6.6: User Reduced Motion Toggle ("Giảm hiệu ứng") */}
+                      <div className="pt-1.5 flex items-center justify-between gap-2">
+                        <label
+                          htmlFor="toggle-reduced-motion"
+                          className="flex items-center gap-2 text-xs font-medium text-ink cursor-pointer"
+                        >
+                          <Sparkles className="w-3.5 h-3.5 text-ocean-600 shrink-0" />
+                          <span>Giảm hiệu ứng chuyển động</span>
+                        </label>
+                        <button
+                          id="toggle-reduced-motion"
+                          type="button"
+                          role="switch"
+                          aria-checked={userReducedMotion}
+                          data-testid="toggle-reduced-motion"
+                          onClick={() => setUserReducedMotion(!userReducedMotion)}
+                          className={cn(
+                            "relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-150",
+                            userReducedMotion ? "bg-ocean-600" : "bg-surface-3"
+                          )}
+                        >
+                          <span
+                            aria-hidden="true"
+                            className={cn(
+                              "pointer-events-none inline-block h-5 w-5 rounded-full bg-white shadow-sm transition-transform duration-150",
+                              userReducedMotion ? "translate-x-5" : "translate-x-0"
+                            )}
+                          />
+                        </button>
                       </div>
                     </div>
 
@@ -426,32 +536,32 @@ export function AppHeader({
                       <div className="px-4 py-2.5 bg-canvas border-b border-border text-[11px] text-ink-muted flex items-start gap-2">
                         <KeyRound className="w-3.5 h-3.5 text-ocean-600 shrink-0 mt-0.5" />
                         <span>
-                          Khuyến nghị bật <strong>Google 2-Step Verification (MFA)</strong> cho tài khoản quản trị cao nhất.
+                          Khuyến nghị bật <strong>Google 2-Step Verification (MFA)</strong> cho tài khoản quản trị.
                         </span>
                       </div>
                     )}
 
-                    {(isSuperAdmin || role === "TEACHER") && (
+                    {(isSuperAdmin || role === "ADMIN" || role === "TEACHER") && (
                       <nav aria-label="Liên kết tài khoản" className="py-1.5">
                         <ul className="space-y-0.5">
-                          {isSuperAdmin && (
+                          {(isSuperAdmin || role === "ADMIN") && (
                             <>
                               <li>
                                 <Link
                                   href="/quan-tri/nhat-ky"
                                   onClick={() => setProfileOpen(false)}
-                                  className="block px-4 py-2 text-ink hover:bg-ocean-50 hover:text-ocean-700 transition-colors"
+                                  className="block px-4 py-2 text-ink hover:bg-surface-muted transition-colors"
                                 >
-                                  Nhật ký đăng nhập & phiên (Audit Log)
+                                  Nhật ký hệ thống (Audit Log)
                                 </Link>
                               </li>
                               <li>
                                 <Link
-                                  href="/admin/settings/integrations"
+                                  href="/quan-tri/tich-hop"
                                   onClick={() => setProfileOpen(false)}
-                                  className="block px-4 py-2 text-ink hover:bg-ocean-50 hover:text-ocean-700 transition-colors"
+                                  className="block px-4 py-2 text-ink hover:bg-surface-muted transition-colors"
                                 >
-                                  Cấu hình OAuth & Quyền kết nối
+                                  Cấu hình kết nối & Tích hợp
                                 </Link>
                               </li>
                             </>
@@ -461,9 +571,9 @@ export function AppHeader({
                               <Link
                                 href="/giao-vien/google-workspace"
                                 onClick={() => setProfileOpen(false)}
-                                className="block px-4 py-2 text-ink hover:bg-ocean-50 hover:text-ocean-700 transition-colors"
+                                className="block px-4 py-2 text-ink hover:bg-surface-muted transition-colors"
                               >
-                                Quản lý kết nối Google Workspace
+                                Đồng bộ lớp với Google Sheets
                               </Link>
                             </li>
                           )}
@@ -479,7 +589,7 @@ export function AppHeader({
                           setProfileOpen(false);
                           await logout();
                         }}
-                        className="w-full px-4 py-2.5 text-left text-red-700 font-semibold hover:bg-red-50 transition-colors flex items-center gap-2"
+                        className="w-full px-4 py-2.5 text-left text-status-danger font-semibold hover:bg-status-danger-soft transition-colors flex items-center gap-2 cursor-pointer"
                       >
                         <LogOut className="w-3.5 h-3.5" />
                         <span>Đăng xuất khỏi hệ thống</span>
@@ -509,12 +619,12 @@ export function AppHeader({
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Nhập tên phân hệ, lớp học, hoặc công cụ cần mở..."
-              className="flex-1 bg-transparent text-xs sm:text-sm text-ink focus:outline-none"
+              className="flex-1 bg-transparent text-base sm:text-sm text-ink focus:outline-none"
             />
           </div>
           <div className="max-h-72 overflow-y-auto divide-y divide-border/50">
             {quickCommands.length === 0 ? (
-              <div className="py-6 text-center text-xs text-ink-muted">
+              <div className="py-6 text-center text-sm text-ink-muted">
                 Không tìm thấy phân hệ khớp với từ khóa &ldquo;{searchQuery}&rdquo;.
               </div>
             ) : (
@@ -526,10 +636,10 @@ export function AppHeader({
                     setSearchOpen(false);
                     router.push(cmd.href);
                   }}
-                  className="w-full px-3 py-2.5 text-left rounded-button hover:bg-ocean-50 flex items-center justify-between text-xs transition-colors cursor-pointer"
+                  className="w-full px-3 py-2.5 text-left rounded-button hover:bg-surface-muted flex items-center justify-between text-sm transition-colors cursor-pointer"
                 >
                   <span className="font-semibold text-ink">{cmd.label}</span>
-                  <span className="text-[10px] font-bold bg-ocean-light text-ocean-700 px-2 py-0.5 rounded-full shrink-0">
+                  <span className="text-[11px] font-bold bg-ocean-light text-ocean-deep px-2 py-0.5 rounded-full shrink-0">
                     {cmd.group}
                   </span>
                 </button>

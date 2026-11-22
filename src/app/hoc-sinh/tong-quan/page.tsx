@@ -108,12 +108,12 @@ export default async function StudentDashboardPage() {
           actions={
             <div className="flex flex-wrap items-center gap-2.5">
               <OceanButtonLink
-                href="/hoc-sinh/kiem-tra?mode=EXAM"
+                href="/hoc-sinh/kiem-tra?tab=kiem-tra&mode=EXAM"
                 variant="primary"
                 size="md"
                 icon={<FileCheck2 className="w-4 h-4" />}
               >
-                Kiểm tra
+                Làm kiểm tra
               </OceanButtonLink>
               <OceanButtonLink
                 href={
@@ -123,6 +123,7 @@ export default async function StudentDashboardPage() {
                 }
                 variant="secondary"
                 size="md"
+                viewTransition
                 icon={<BookOpen className="w-4 h-4" />}
               >
                 Học tiếp
@@ -172,9 +173,9 @@ export default async function StudentDashboardPage() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
+          <div className="bento-grid">
             {/* Spotlight 1: Tiếp tục bài học gần nhất (5 cols) */}
-            <div className="lg:col-span-5 p-5 rounded-panel bg-gradient-to-br from-sky-50/70 via-surface to-ocean-50/40 border border-sky-200 shadow-xs flex flex-col justify-between space-y-4">
+            <div className="md:col-span-5 p-5 rounded-bento bg-surface border border-border shadow-2 flex flex-col justify-between space-y-4">
               <div className="space-y-2">
                 <span className="inline-flex items-center gap-1.5 text-xs font-bold text-sky-700 bg-sky-100/70 px-2.5 py-0.5 rounded-full border border-sky-200">
                   <BookOpen className="w-3.5 h-3.5" />
@@ -210,6 +211,7 @@ export default async function StudentDashboardPage() {
                   }
                   variant="primary"
                   size="md"
+                  viewTransition
                   icon={<ArrowRight className="w-4 h-4" />}
                 >
                   Học tiếp bài này
@@ -218,6 +220,7 @@ export default async function StudentDashboardPage() {
                   href={`/hoc-sinh/thi-diem?grade=${studentGrade}`}
                   variant="secondary"
                   size="md"
+                  viewTransition
                   icon={<Gamepad2 className="w-4 h-4" />}
                 >
                   Học liệu & Trò chơi Khối {studentGrade}
@@ -226,7 +229,7 @@ export default async function StudentDashboardPage() {
             </div>
 
             {/* Spotlight 2: Danh sách nhiệm vụ cần nộp (7 cols) */}
-            <div className="lg:col-span-7 p-5 rounded-panel bg-surface border border-border shadow-xs space-y-3">
+            <div className="md:col-span-7 p-5 rounded-bento bg-surface border border-border shadow-1 space-y-3">
               <div className="flex items-center justify-between pb-2 border-b border-border">
                 <span className="text-xs font-bold uppercase tracking-wider text-ink-muted flex items-center gap-1.5">
                   <Clock className="w-3.5 h-3.5 text-orange-500" />
@@ -284,7 +287,7 @@ export default async function StudentDashboardPage() {
                             </span>
                           ) : (
                             <OceanButtonLink
-                              href={`/hoc-sinh/bai-tap/${a.id}`}
+                              href={`/hoc-sinh/bai-tap/${a.id}#nop-bai`}
                               variant="primary"
                               size="sm"
                             >
@@ -301,7 +304,7 @@ export default async function StudentDashboardPage() {
           </div>
 
           {/* Spotlight 3: Đề kiểm tra được giao (Tách biệt rõ với Luyện tập & Bài tập tự luận) */}
-          <div className="p-5 rounded-panel bg-surface border border-slate-200 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="p-5 rounded-panel bg-surface border border-border shadow-1 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div className="space-y-1">
               <div className="flex flex-wrap items-center gap-2">
                 <span className="inline-flex items-center gap-1.5 text-xs font-bold text-rose-700 bg-rose-50 px-2.5 py-0.5 rounded-full border border-rose-200">
@@ -324,36 +327,36 @@ export default async function StudentDashboardPage() {
             </div>
             <div className="flex flex-wrap items-center gap-2 shrink-0">
               <OceanButtonLink
-                href="/hoc-sinh/kiem-tra?mode=EXAM"
+                href="/hoc-sinh/kiem-tra?tab=kiem-tra&mode=EXAM"
                 variant="primary"
                 size="sm"
                 icon={<FileCheck2 className="w-4 h-4" />}
               >
-                Vào danh sách Kiểm tra
+                Làm kiểm tra
               </OceanButtonLink>
               <OceanButtonLink
-                href="/hoc-sinh/kiem-tra?mode=PRACTICE"
+                href="/hoc-sinh/kiem-tra?tab=luyen-tap&mode=PRACTICE"
                 variant="secondary"
                 size="sm"
               >
-                Bài tự luyện
+                Luyện tập
               </OceanButtonLink>
             </div>
           </div>
 
           {/* Phản hồi mới nhất từ giáo viên (nếu có) */}
           {latestGraded && (
-            <div className="p-4 sm:p-5 rounded-panel bg-emerald-50/60 border border-emerald-200 shadow-2xs flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div className="p-4 sm:p-5 rounded-panel bg-status-success-soft border border-status-success-border shadow-1 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div className="flex items-start gap-3 min-w-0">
                 <span className="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5">
                   <MessageSquare className="w-4 h-4" />
                 </span>
                 <div className="space-y-0.5 min-w-0">
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="text-xs font-bold text-emerald-800 uppercase tracking-wide">
+                    <span className="text-xs font-bold text-status-success uppercase tracking-wide">
                       Phản hồi mới nhất từ Thầy/Cô
                     </span>
-                    <span className="text-xs text-emerald-700">
+                    <span className="text-xs text-status-success">
                       • Bài: {latestGraded.assignment.title}
                     </span>
                   </div>
@@ -362,19 +365,19 @@ export default async function StudentDashboardPage() {
                       `"${latestGraded.teacherComment}"`
                     ) : (
                       <span className="text-ink-muted">
-                        Bài đã được chấm đạt <strong>{latestGraded.score}/{latestGraded.assignment.maxScore}</strong> điểm theo Rubric.
+                        Bài đã được chấm đạt <strong>{latestGraded.score}/{latestGraded.assignment.maxScore}</strong> điểm theo tiêu chí đánh giá.
                       </span>
                     )}
                   </p>
                 </div>
               </div>
               <OceanButtonLink
-                href={`/hoc-sinh/bai-tap/${latestGraded.assignmentId}`}
+                href={`/hoc-sinh/bai-tap/${latestGraded.assignmentId}#phan-hoi`}
                 variant="secondary"
                 size="sm"
                 className="shrink-0"
               >
-                Xem chi tiết nhận xét
+                Xem phản hồi
               </OceanButtonLink>
             </div>
           )}
@@ -413,6 +416,7 @@ export default async function StudentDashboardPage() {
                       topicName={l.topic.name}
                       title={l.title}
                       href={`/hoc-sinh/mon-hoc/${l.id}`}
+                      viewTransitionName={`lesson-card-${l.id}`}
                     />
                   ))}
                 </div>

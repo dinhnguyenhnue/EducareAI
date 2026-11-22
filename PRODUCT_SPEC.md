@@ -88,3 +88,25 @@ Trong mã nguồn hiện tại ([src/lib/session-token.ts](file:///d:/Educare_AI
 3. Không còn mẫu `bg-clip-text text-transparent` trên tiêu đề trang chủ.
 4. `pnpm exec prisma validate`, `pnpm exec tsc --noEmit`, `pnpm test`, và `pnpm build` đều **PASS 100%**.
 5. Mọi hạng mục trong `AUDIT_REPORT.md` được chấm điểm trước/sau minh bạch bằng bằng chứng thực tế.
+
+
+---
+
+## 5. Cập nhật Kiến trúc Thông tin (IA) & Hệ thống Thị giác Ocean Blue OKLCH (2026-11-22)
+
+Thực thi theo `docs/EDUCAREAI_MASTER_REDESIGN_PROMPT.md`, `docs/EDUCAREAI_VISUAL_MOTION_OVERHAUL_PROMPT.md` và `docs/IA_ROUTE_MAP.md`:
+
+1. **Tái cấu trúc Thanh bên (`AppSidebar.tsx`) & Đồng bộ Vai trò theo URL (`RoleContext.tsx`)**:
+   - **Cổng Học sinh**: 5 nhóm, 7 mục điều hướng (0 thuật ngữ kỹ thuật như `Sandbox`, `RBAC`, `Ocean Blue`).
+   - **Cổng Giáo viên**: 5 nhóm, 10 mục điều hướng.
+   - **Cổng Phụ huynh**: 4 nhóm, 4 mục điều hướng + bộ chọn con cố định `ParentChildSwitcher` (`?studentId=...`).
+   - **Cổng Quản trị**: 4 nhóm, 6 mục điều hướng (ẩn `BottomNav` trên mobile để tối ưu diện tích bảng dữ liệu).
+   - Tự động suy luận góc nhìn (`inferViewRoleFromPathname`) để `AppSidebar`, `Breadcrumb`, `BottomNav` và `data-role="student|teacher|parent|admin"` luôn khớp 100% với phân hệ đang mở.
+2. **7 Cặp Gộp Trang Bằng Tab Điều hướng Mà Vẫn Bảo Toàn 100% URL Cũ (`M-01` → `M-07`)**:
+   - `M-01`: `StudentLearningTabs` trên `/hoc-sinh/mon-hoc`, `/hoc-sinh/thi-diem`, `/hoc-sinh/on-tap`.
+   - `M-02`: `StudentCreativeTabs` trên `/hoc-sinh/xuong-tro-choi`, `/hoc-sinh/san-pham`, `/hoc-sinh/cong-dong`.
+   - `M-03`: `StudentAiCenterTabs` (4 tab chuẩn) trên `/hoc-sinh/ai-tutor`, `/hoc-sinh/prompt-lab`, `/hoc-sinh/gemini-gems`, `/hoc-sinh/sang-tao-cung-ai`.
+   - `M-04`: `TeacherClassAnalyticsTabs` trên `/giao-vien/lop-hoc` và `/giao-vien/phan-tich` (kèm `TeacherInsightReviewList` để giáo viên duyệt/sửa gợi ý AI).
+   - `M-05`: `AdminSchoolTabs` trên `/quan-tri/lop-hoc` và `/quan-tri/mon-hoc`.
+   - `M-06`: Hub Tích hợp hợp nhất `/quan-tri/tich-hop` (chuyển hướng an toàn từ `/quan-tri/google-integrations`, `/quan-tri/gemini-config`, `/admin/settings/integrations`).
+   - `M-07`: Chuẩn hóa liên kết pháp lý tiếng Việt `/chinh-sach-bao-mat` và `/dieu-khoan-su-dung` (giữ nguyên `/privacy` và `/terms`).
