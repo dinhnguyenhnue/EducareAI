@@ -1,4 +1,9 @@
-# HANDOFF CHECKPOINT — EDUCARE AI (Cập nhật: 2026-11-22 14:30 +07:00 bởi gemini-4-argon)
+# HANDOFF CHECKPOINT — EDUCARE AI (Cập nhật: 2026-12-01 bởi Claude; redesign 22/11 bởi gemini-4-argon)
+
+## 0. Đang làm / tiếp theo (01/12/2026)
+- A1 rà soát: **complete** — `docs/AUDIT_A1_2026-12-01.md`. Kiểm tra: prisma validate PASS, tsc PASS, pnpm test 95/95 PASS.
+- A2: **complete (chưa commit, chưa deploy)** — bỏ nhánh `GOOGLE_ID_TOKEN` ở `/api/auth/session`; GET `/api/google/workspace` chỉ cho TEACHER/SCHOOL_ADMIN/SUPER_ADMIN, chỉ trả trường cần hiển thị, bỏ `fallbackConnection`; `getSessionSecret` ném lỗi ở production khi thiếu `NEXTAUTH_SECRET`. Test mới `tests/a2-security-regressions.test.ts` (13 ca; 7 ca fail trên mã cũ). tsc PASS, pnpm test 108/108 PASS, pnpm build PASS.
+- **Tiếp theo:** xác nhận `NEXTAUTH_SECRET` có trên Vercel → commit + deploy; thu hồi AuthSession cũ nếu nghi bị khai thác; P2 trong báo cáo A1.
 
 ## 1. Trạng thái tổng thể
 - **HOÀN TẤT 100% (`complete`) toàn bộ lộ trình Tái cấu trúc Tổng thể IA & Visual/Motion Overhaul (Phase 0 → Phase V → Phase 1 → Phase 2 → Phase 3 → Phase 4 → Phase 5)** theo `docs/EDUCAREAI_MASTER_REDESIGN_PROMPT.md`, `docs/EDUCAREAI_VISUAL_MOTION_OVERHAUL_PROMPT.md`, `docs/EDUCAREAI_REDESIGN_PLAN.md` và `docs/IA_ROUTE_MAP.md`.
@@ -18,3 +23,11 @@
 - `pnpm test`: **95/95 tests PASS** trên 16 file test trong `tests/`
 - `pnpm build`: **PASS** (`First Load JS shared by all = 103 kB`)
 - Playwright Live Browser (`verify-phasev-browser.ts`): **24/24 Light/Dark viewports PASS (`overflowX = false`)**, Reflow `320px` **PASS**, Zoom `200%` **PASS**.
+
+## 4. Tài liệu trình bày (làm trên máy D:\Educare_AI, gộp lại 2026-12-01)
+
+### 20/11/2026 — Đề cương và thuyết trình EDUCARE AI
+Hoàn tất De_cuong_de_tai_EDUCARE_AI_Unigo.docx và Thuyet_trinh_de_tai_EDUCARE_AI_Unigo.pptx trong Trinhbay_EducareAI. Hai tệp dùng chung bài minh họa Tin học 6. Đã duyệt bố cục 9 trang và 12 slide. Các phép đo lớp học là kế hoạch thí điểm.
+
+### Slide theo đề cương hoàn chỉnh (20/11/2026)
+Hoàn tất Trinhbay_EducareAI/Thuyet_trinh_EDUCARE_AI_theo_de_cuong_hoan_chinh.pptx: 53 slide theo bản Word hoàn chỉnh, gồm 4 ảnh gốc, chi phí, KPI, tài liệu tham khảo và phụ lục A–D. Đã kiểm tra bản xuất bằng PowerPoint.

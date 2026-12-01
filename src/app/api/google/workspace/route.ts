@@ -23,6 +23,12 @@ import {
   type GoogleAccountMode,
 } from "@/lib/google-workspace";
 
+const WORKSPACE_STAFF_ROLES: ReadonlySet<string> = new Set([
+  "TEACHER",
+  "SCHOOL_ADMIN",
+  "SUPER_ADMIN",
+]);
+
 export async function GET() {
   try {
     const session = await getServerSession();
@@ -33,8 +39,15 @@ export async function GET() {
       );
     }
 
+    // Workspace data covers every class, sync history and backups: staff only (same rule as POST).
+    if (!WORKSPACE_STAFF_ROLES.has(session.role)) {
+      return NextResponse.json(
+        { error: "FORBIDDEN: Chỉ giáo viên và quản trị viên được xem dữ liệu Workspace." },
+        { status: 403 }
+      );
+    }
+
     const [
-      fallbackConnection,
       assignments,
       syncLogs,
       driveFolderNodes,
@@ -42,17 +55,26 @@ export async function GET() {
       backupRecords,
       servicesStatus,
     ] = await Promise.all([
-      prisma.googleConnection
-        .findFirst({
-          orderBy: { createdAt: "desc" },
-        })
-        .catch(() => null),
       prisma.assignment.findMany({
-        include: { subject: true, schoolClass: true, submissions: true },
+        select: {
+          id: true,
+          title: true,
+          dueAt: true,
+          classroomCourseworkId: true,
+          subject: { select: { id: true, name: true } },
+          schoolClass: { select: { id: true, name: true } },
+        },
         orderBy: { dueAt: "asc" },
       }),
       prisma.syncLog.findMany({
-        include: { user: true },
+        select: {
+          id: true,
+          createdAt: true,
+          service: true,
+          action: true,
+          resourceId: true,
+          status: true,
+        },
         orderBy: { createdAt: "desc" },
         take: 25,
       }),
@@ -82,7 +104,15 @@ export async function GET() {
         modelName: geminiConfig.modelName,
       },
       servicesStatus,
-      connection: session.user.googleConnection || fallbackConnection || null,
+      // Only the caller's own connection, and never the stored token fields.
+      connection: session.user.googleConnection
+        ? {
+            googleEmail: session.user.googleConnection.googleEmail,
+            status: session.user.googleConnection.status,
+            scopesGranted: session.user.googleConnection.scopesGranted,
+            lastSyncAt: session.user.googleConnection.lastSyncAt,
+          }
+        : null,
       driveFolders: UNIGO_DRIVE_FOLDERS,
       driveFolderTreeTemplate: EDUCARE_DRIVE_FOLDER_TREE,
       driveFolderNodes,
@@ -107,11 +137,7 @@ export async function POST(req: Request) {
       );
     }
 
-    if (
-      session.role !== "TEACHER" &&
-      session.role !== "SCHOOL_ADMIN" &&
-      session.role !== "SUPER_ADMIN"
-    ) {
+    if (!WORKSPACE_STAFF_ROLES.has(session.role)) {
       return NextResponse.json(
         {
           error:

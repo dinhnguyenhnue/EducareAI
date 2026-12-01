@@ -63,3 +63,7 @@
    - Quản trị: Đơn giản hóa quy trình cấp tài khoản học sinh bằng mã và trung tâm tích hợp Google Workspace / Gemini có hướng dẫn rõ ràng.
 
 - 18/11/2026 — Đối chiếu tĩnh cho prompt luồng học sinh: sidebar đã trỏ /hoc-sinh/kiem-tra, trang ai-tutor dùng phản hồi định sẵn phía client, TeacherLessonsClient đã có driveFileUrl và syncClassTrackingSheet xuất dữ liệu theo lớp. Chưa kiểm thử dịch vụ thực trong tác vụ soạn tài liệu.
+- 20/11/2026 | Đề cương và slide: khóa luận K72K cung cấp cấu trúc ba chương; mã nguồn có ba bài Tin học 6–8, nhánh trả lời AI dự phòng và hai bảng báo cáo chi tiết/tổng hợp. Các số liệu hiệu quả trong hồ sơ cũ chưa dùng làm kết quả thực nghiệm.
+
+- 2026-12-01 | A1: Claim của Codex "auth nhận claims chưa ký" đúng ở `/api/auth/session` mode GOOGLE_ID_TOKEN (không phải cookie phiên — cookie có HMAC và getServerSession đối chiếu AuthSession trong DB). `/api/auth/google/callback` xác minh qua tokeninfo nên an toàn. GET `/api/google/workspace` trả `syncLog.user` đủ cột passwordHash và `fallbackConnection` của user khác.
+- 2026-12-01 | A2: route.ts của Next.js không cho export tên ngoài handler → hằng WORKSPACE_STAFF_ROLES để không export. Production thiếu NEXTAUTH_SECRET giờ làm đăng nhập lỗi 500 (cố ý) — phải có biến này trên Vercel trước khi deploy. Chưa lọc GET workspace theo lớp được phân công của giáo viên (giáo viên vẫn thấy mọi lớp như trước).

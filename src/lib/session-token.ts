@@ -27,11 +27,24 @@ export interface SessionTokenPayload {
 export const SESSION_COOKIE_NAME = "educare_session";
 export const CSRF_COOKIE_NAME = "educare_csrf";
 
+const DEV_ONLY_FALLBACK_SECRET = "educare-ai-unigo-super-secret-key-2026-phase-2-5";
+
+/**
+ * The fallback key is public (it lives in the repo), so it must never sign production cookies.
+ * In production a missing NEXTAUTH_SECRET makes signing/verifying fail closed: no one can log in,
+ * instead of everyone being able to forge a session.
+ */
+export function getSessionSecret(env: Record<string, string | undefined> = process.env): string {
+  const configured = env.NEXTAUTH_SECRET?.trim();
+  if (configured) return configured;
+  if (env.NODE_ENV === "production") {
+    throw new Error("MISSING_NEXTAUTH_SECRET: NEXTAUTH_SECRET must be set in production.");
+  }
+  return DEV_ONLY_FALLBACK_SECRET;
+}
+
 function getSecretKeyString(): string {
-  return (
-    process.env.NEXTAUTH_SECRET ||
-    "educare-ai-unigo-super-secret-key-2026-phase-2-5"
-  );
+  return getSessionSecret();
 }
 
 function base64UrlEncode(bytes: Uint8Array): string {

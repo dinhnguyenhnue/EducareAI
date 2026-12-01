@@ -2,8 +2,6 @@ import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import {
   getServerSession,
-  validateGoogleIdTokenClaims,
-  authenticateVerifiedGoogleUser,
   createAuthenticatedSession,
 } from "@/lib/auth";
 import {
@@ -12,7 +10,6 @@ import {
   getDefaultHomePathForRole,
   type ViewRole,
 } from "@/lib/session-token";
-import { getGoogleOAuthConfig } from "@/lib/google-workspace";
 import {
   verifyPassword,
   isMustChangePassword,
@@ -68,7 +65,6 @@ export async function POST(req: Request) {
       studentCode,
       password,
       rememberMe,
-      idTokenClaims,
       initialViewRole,
     } = body;
     const clientIp = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "127.0.0.1";
@@ -282,76 +278,9 @@ export async function POST(req: Request) {
       return response;
     }
 
-    // MODE 2: Real Google OAuth / OIDC ID Token Verification
-    if (mode === "GOOGLE_ID_TOKEN") {
-      const oauthConfig = getGoogleOAuthConfig();
-
-      if (!oauthConfig.isConfigured) {
-        return NextResponse.json(
-          {
-            error: "Không thể kết nối với Google. Vui lòng thử lại sau hoặc liên hệ quản trị viên.",
-          },
-          { status: 503 }
-        );
-      }
-
-      const validation = validateGoogleIdTokenClaims(idTokenClaims || {}, oauthConfig.clientId);
-      if (!validation.valid || !validation.normalized) {
-        return NextResponse.json(
-          { error: "Phiên xác thực Google không hợp lệ hoặc đã hết hạn." },
-          { status: 401 }
-        );
-      }
-
-      const verifiedUser = await authenticateVerifiedGoogleUser(
-        validation.normalized,
-        undefined,
-        clientIp
-      );
-
-      const sessionData = await createAuthenticatedSession({
-        userId: verifiedUser.id,
-        authMethod: "GOOGLE_OIDC",
-        initialViewRole: initialViewRole as ViewRole | undefined,
-      });
-
-      const redirectUrl = getDefaultHomePathForRole(
-        verifiedUser.role,
-        sessionData.payload.activeViewRole
-      );
-
-      const response = NextResponse.json({
-        success: true,
-        authMethod: "GOOGLE_OIDC",
-        user: {
-          id: verifiedUser.id,
-          email: verifiedUser.email,
-          fullName: verifiedUser.fullName,
-          role: verifiedUser.role,
-          accountStatus: verifiedUser.accountStatus,
-        },
-        activeViewRole: sessionData.payload.activeViewRole,
-        redirectUrl,
-      });
-
-      response.cookies.set(SESSION_COOKIE_NAME, sessionData.signedCookieValue, {
-        httpOnly: true,
-        sameSite: "lax",
-        secure: process.env.NODE_ENV === "production",
-        path: "/",
-        maxAge: 60 * 60 * 24 * 7,
-      });
-
-      response.cookies.set(CSRF_COOKIE_NAME, sessionData.csrfToken, {
-        httpOnly: false,
-        sameSite: "lax",
-        secure: process.env.NODE_ENV === "production",
-        path: "/",
-        maxAge: 60 * 60 * 24 * 7,
-      });
-
-      return response;
-    }
+    // Google sign-in only goes through /api/auth/google/callback, which verifies the
+    // id_token with Google server-side. Claims posted by the browser are never trusted,
+    // so the old GOOGLE_ID_TOKEN mode is rejected below like any other unknown mode.
 
     // Reject all other bypass / legacy modes
     return NextResponse.json(

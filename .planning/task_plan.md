@@ -123,6 +123,11 @@
   - Đã viết `tests/student-journey-e2e.test.ts` kiểm chứng cả 5 mục: `prisma validate` PASS, `tsc --noEmit` PASS (0 lỗi), `pnpm test` **67/67 PASS (10 suites)**, `pnpm build` **PASS (28/28 routes, shared JS 103 kB)**.
   - Đã chạy kiểm chứng E2E trực tiếp trên CSDL với tài khoản học sinh thí điểm (`HS26-6A1-01`, `HS26-7A1-01`), xác nhận đối soát 2 lượt làm bài (`6/10` rồi `8/10`) + 1 lượt chơi game tự luyện sang `tab7_ChiTietLuotNop` và `tab8_TongHopKetQua`.
 
+- [x] Tạo bộ slide, prompt và gói SKU cho quy trình ghi điểm, đếm lượt nộp và chuyển lớp (complete).
+- [x] Tạo logo EDUCARE AI dùng trên website (complete).
+- [x] Soạn đề cương đề tài và bộ slide EDUCARE AI từ mã nguồn và tài liệu tham khảo (complete).
+- [x] Dựng PowerPoint chữ lớn theo De_cuong_de_tai_EDUCARE_AI_hoan_chinh.docx (complete).
+
 ---
 
 # Kế hoạch Tái cấu trúc Tổng thể EDUCARE AI (Master Redesign & Visual Motion Overhaul — 2026-11-22)
@@ -155,4 +160,5 @@
   - Đã viết bộ test `tests/phase5-public-auth-and-full-ia.test.ts` và chạy toàn bộ kiểm chứng CLI (`prisma validate`, `tsc --noEmit`, `pnpm test` **95/95 PASS**, `pnpm build` **PASS — First Load JS = 103 kB**) & Playwright `320/375/768/1440` + `200% zoom` (**24/24 Light/Dark viewports PASS**).
 
 ## AUDIT-2026-11-22 — Rà soát toàn website và đề xuất
-- [ ] **A1** (in_progress): Rà soát mã hiện tại, kiểm chứng local với dữ liệu cô lập, tổng hợp phát hiện và lộ trình ưu tiên; không sửa mã ứng dụng trong lượt audit.
+- [x] **A1** (complete 2026-12-01): Rà soát mã hiện tại, kiểm chứng local với dữ liệu cô lập, tổng hợp phát hiện và lộ trình ưu tiên; không sửa mã ứng dụng trong lượt audit. Báo cáo: `docs/AUDIT_A1_2026-12-01.md`.
+- [x] **A2** (complete 2026-12-01, chưa commit/deploy): Sửa P0-1 (claims Google không ký ở `/api/auth/session`) và P0-2 (`GET /api/google/workspace` thiếu RBAC, lộ token/hash) kèm test hồi quy; sau đó P1-1 (fallback `NEXTAUTH_SECRET`).
