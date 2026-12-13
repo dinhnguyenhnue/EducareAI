@@ -11,6 +11,45 @@ import {
   Award,
 } from "lucide-react";
 
+export const DEFAULT_RUBRIC_SCORES = {
+  crit1: 2.5,
+  crit2: 2.5,
+  crit3: 2.0,
+  crit4: 1.0,
+};
+
+function clampRubricCriterion(value: unknown, max: number, fallback: number): number {
+  const num = typeof value === "number" ? value : Number(value);
+  if (!Number.isFinite(num)) return fallback;
+  return Number(Math.min(max, Math.max(0, num)).toFixed(1));
+}
+
+export function extractRubricScores(
+  sub: { rubricScores?: string | Record<string, unknown> | null } | null | undefined
+): { crit1: number; crit2: number; crit3: number; crit4: number } {
+  if (!sub?.rubricScores) {
+    return { ...DEFAULT_RUBRIC_SCORES };
+  }
+  try {
+    const parsed =
+      typeof sub.rubricScores === "string"
+        ? JSON.parse(sub.rubricScores)
+        : sub.rubricScores;
+    if (!parsed || typeof parsed !== "object") {
+      return { ...DEFAULT_RUBRIC_SCORES };
+    }
+    const obj = parsed as Record<string, unknown>;
+    return {
+      crit1: clampRubricCriterion(obj.crit_1, 3.0, DEFAULT_RUBRIC_SCORES.crit1),
+      crit2: clampRubricCriterion(obj.crit_2, 3.0, DEFAULT_RUBRIC_SCORES.crit2),
+      crit3: clampRubricCriterion(obj.crit_3, 2.5, DEFAULT_RUBRIC_SCORES.crit3),
+      crit4: clampRubricCriterion(obj.crit_4, 1.5, DEFAULT_RUBRIC_SCORES.crit4),
+    };
+  } catch {
+    return { ...DEFAULT_RUBRIC_SCORES };
+  }
+}
+
 export function TeacherGradingWorkspace({
   initialSubmissions,
 }: {
@@ -66,19 +105,33 @@ export function TeacherGradingWorkspace({
     submissions.find((s) => s.id === selectedId) ||
     submissions[0];
 
-  // Rubric Scores State
-  const [crit1, setCrit1] = useState<number>(2.5);
-  const [crit2, setCrit2] = useState<number>(2.5);
-  const [crit3, setCrit3] = useState<number>(2.0);
-  const [crit4, setCrit4] = useState<number>(1.0);
+  // Rubric Scores State (always initialized & synced to selectedSub)
+  const initialRubric = extractRubricScores(selectedSub);
+  const [crit1, setCrit1] = useState<number>(initialRubric.crit1);
+  const [crit2, setCrit2] = useState<number>(initialRubric.crit2);
+  const [crit3, setCrit3] = useState<number>(initialRubric.crit3);
+  const [crit4, setCrit4] = useState<number>(initialRubric.crit4);
   const [comment, setComment] = useState<string>(
     selectedSub?.teacherComment || ""
   );
   const [isSaving, setIsSaving] = useState<boolean>(false);
+  const [isGeneratingAI, setIsGeneratingAI] = useState<boolean>(false);
   const [savedSuccess, setSavedSuccess] = useState<boolean>(false);
   const [actionError, setActionError] = useState<string | null>(null);
   const [isSyncingSheets, setIsSyncingSheets] = useState<boolean>(false);
   const [sheetsSyncMsg, setSheetsSyncMsg] = useState<string | null>(null);
+
+  React.useEffect(() => {
+    const scores = extractRubricScores(selectedSub);
+    setCrit1(scores.crit1);
+    setCrit2(scores.crit2);
+    setCrit3(scores.crit3);
+    setCrit4(scores.crit4);
+    setComment(selectedSub?.teacherComment || "");
+    setActionError(null);
+    setSavedSuccess(false);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [selectedSub?.id]);
 
   const totalScore = Math.min(
     10,
@@ -131,10 +184,56 @@ export function TeacherGradingWorkspace({
     }
   };
 
-  const handleGenerateAISuggestion = () => {
-    const studentName = selectedSub?.student?.user?.fullName || "Học sinh";
-    const suggestion = `Giáo viên đánh giá rất cao tinh thần tự nghiên cứu và tính sáng tạo của em ${studentName}. Sản phẩm có bố cục mạch lạc và truyền tải đúng thông điệp an toàn số. Về phần tự đánh giá, em đã nhìn nhận rất khách quan. Em hãy tiếp tục phát huy ở dự án tiếp theo nhé!`;
-    setComment(suggestion);
+  const handleGenerateAISuggestion = async () => {
+    if (!selectedSub || isGeneratingAI) return;
+    setIsGeneratingAI(true);
+    setActionError(null);
+    try {
+      const res = await fetch("/api/grading", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          action: "SUGGEST_FEEDBACK",
+          submissionId: selectedSub.id,
+          rubricScores: {
+            crit_1: crit1,
+            crit_2: crit2,
+            crit_3: crit3,
+            crit_4: crit4,
+          },
+        }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && typeof data.suggestion === "string" && data.suggestion.trim()) {
+        setComment(data.suggestion.trim());
+        pushToast({
+          variant: "success",
+          title: "Đã tạo gợi ý nhận xét từ bài nộp",
+          description: "Thầy/Cô vui lòng rà soát và chỉnh sửa trước khi bấm Lưu điểm.",
+        });
+      } else {
+        const errText =
+          data.error ||
+          "Không thể tạo gợi ý nhận xét AI từ bài nộp lúc này. Thầy/Cô vui lòng nhập nhận xét trực tiếp.";
+        setActionError(errText);
+        pushToast({
+          variant: "error",
+          title: "Chưa tạo được gợi ý AI",
+          description: errText,
+        });
+      }
+    } catch {
+      const netErr =
+        "Lỗi kết nối máy chủ khi tạo gợi ý nhận xét AI. Vui lòng thử lại hoặc nhập nhận xét trực tiếp.";
+      setActionError(netErr);
+      pushToast({
+        variant: "error",
+        title: "Lỗi kết nối AI",
+        description: netErr,
+      });
+    } finally {
+      setIsGeneratingAI(false);
+    }
   };
 
   const handleSaveGrade = async (advanceToNext = false) => {
@@ -169,6 +268,12 @@ export function TeacherGradingWorkspace({
                 ...s,
                 score: totalScore,
                 teacherComment: comment,
+                rubricScores: JSON.stringify({
+                  crit_1: crit1,
+                  crit_2: crit2,
+                  crit_3: crit3,
+                  crit_4: crit4,
+                }),
                 status: "GRADED",
               }
             : s
@@ -527,10 +632,15 @@ export function TeacherGradingWorkspace({
                 <button
                   type="button"
                   onClick={handleGenerateAISuggestion}
-                  className="px-3 py-1.5 rounded-lg bg-violet-100 text-violet-700 hover:bg-violet-200/70 text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer"
+                  disabled={isGeneratingAI}
+                  className="px-3 py-1.5 rounded-lg bg-violet-100 text-violet-700 hover:bg-violet-200/70 text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer disabled:opacity-60"
                 >
                   <Sparkles className="w-3.5 h-3.5" />
-                  <span>AI Gợi ý nhận xét</span>
+                  <span>
+                    {isGeneratingAI
+                      ? "Đang tạo gợi ý từ bài nộp..."
+                      : "AI Gợi ý nhận xét"}
+                  </span>
                 </button>
               </div>
 

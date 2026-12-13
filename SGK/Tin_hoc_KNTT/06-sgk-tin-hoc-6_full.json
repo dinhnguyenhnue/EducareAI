@@ -1,0 +1,958 @@
+{
+  "book": {
+    "book_id": "06-sgk-tin-hoc-6",
+    "grade": 6,
+    "subject_slug": "tin-hoc",
+    "subject_vi": "Tin học",
+    "track": "kntt",
+    "variant": null,
+    "volume": null,
+    "priority": null,
+    "lesson_count": 17,
+    "lesson_ids": [
+      "VN_GDPT2018_G6_TINHOC_BAI01",
+      "VN_GDPT2018_G6_TINHOC_BAI02",
+      "VN_GDPT2018_G6_TINHOC_BAI03",
+      "VN_GDPT2018_G6_TINHOC_BAI04",
+      "VN_GDPT2018_G6_TINHOC_BAI05",
+      "VN_GDPT2018_G6_TINHOC_BAI06",
+      "VN_GDPT2018_G6_TINHOC_BAI07",
+      "VN_GDPT2018_G6_TINHOC_BAI08",
+      "VN_GDPT2018_G6_TINHOC_BAI09",
+      "VN_GDPT2018_G6_TINHOC_BAI10",
+      "VN_GDPT2018_G6_TINHOC_BAI11",
+      "VN_GDPT2018_G6_TINHOC_BAI12",
+      "VN_GDPT2018_G6_TINHOC_BAI13",
+      "VN_GDPT2018_G6_TINHOC_BAI14",
+      "VN_GDPT2018_G6_TINHOC_BAI15",
+      "VN_GDPT2018_G6_TINHOC_BAI16",
+      "VN_GDPT2018_G6_TINHOC_BAI17"
+    ],
+    "transcript_lesson_count": 17,
+    "transcript_note": null,
+    "source_registry_dir": "data/curriculum_registry/tin-hoc/6/06-sgk-tin-hoc-6",
+    "exported_at": "2026-10-10T22:46:30.119403+00:00",
+    "provenance": {
+      "generated_by": [
+        "textbook-scan-structurer 0.2.0",
+        "curriculum-knowledge-lookup 0.4.0"
+      ],
+      "usage_note": "Derived from copyrighted SGK-GDPT source textbooks via a transformative, neutral-language extraction pipeline (see textbook-scan-structurer/SKILL.md 'Copyright posture'). For internal/personal use only -- not cleared for external distribution (see docs/DECISIONS_PENDING.md item 16). Real, verified content: every 'done' book passed independent spot-check against the original scanned page images, not just an automated pass."
+    },
+    "book_json_path": "06/06-sgk-tin-hoc-6/06-sgk-tin-hoc-6_book.json",
+    "full_json_path": "06/06-sgk-tin-hoc-6/06-sgk-tin-hoc-6_full.json",
+    "full_json_flat_path": "full/06-sgk-tin-hoc-6_full.json"
+  },
+  "lessons": [
+    {
+      "metadata": {
+        "grade": 6,
+        "subject": "Tin học",
+        "strand": "Máy tính và cộng đồng",
+        "topic": "Chủ đề 1: Máy tính và cộng đồng",
+        "lesson_title": "Thông tin và dữ liệu",
+        "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI01",
+        "curriculum": "GDPT 2018",
+        "book_id": "06-sgk-tin-hoc-6",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết được sự khác nhau giữa thông tin và dữ liệu.",
+        "Phân biệt được thông tin và vật mang tin.",
+        "Nêu được ví dụ minh hoạ mối quan hệ giữa thông tin và dữ liệu.",
+        "Nêu được ví dụ minh hoạ tầm quan trọng của thông tin trong đời sống."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Thông tin",
+          "type": "definition",
+          "statement": "Thông tin là toàn bộ những hiểu biết, tri thức mà con người tiếp nhận và xử lí về thế giới xung quanh cũng như về chính bản thân mình."
+        },
+        {
+          "concept": "Dữ liệu",
+          "type": "definition",
+          "statement": "Dữ liệu là hình thức biểu diễn của thông tin khi được lưu trữ hay ghi nhận trên các phương tiện vật chất, thường tồn tại dưới dạng văn bản, số liệu, hình ảnh hoặc âm thanh."
+        },
+        {
+          "concept": "Vật mang tin",
+          "type": "definition",
+          "statement": "Vật mang tin là vật thể hoặc phương tiện chứa đựng và truyền tải dữ liệu, ví dụ như trang giấy, bảng thông báo, đĩa quang, thẻ nhớ hay USB."
+        },
+        {
+          "concept": "Mối quan hệ và tầm quan trọng",
+          "type": "fact",
+          "statement": "Thông tin thu nhận chính xác giúp con người hiểu biết đúng đắn, từ đó đưa ra những quyết định và hành động phù hợp, mang lại hiệu quả cao trong học tập và đời sống."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Đồng nhất khái niệm dữ liệu và thông tin là một.",
+          "remediation": "Dữ liệu là các con số, kí hiệu thô chưa qua xử lí; chỉ khi con người đọc hiểu và tiếp nhận ý nghĩa của dữ liệu đó thì nó mới trở thành thông tin hữu ích."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Phân biệt dữ liệu, vật mang tin và thông tin",
+          "code": "Bảng ghi điểm số học kì (giấy in):\n- Con số '9.5': Dữ liệu số\n- Tờ giấy in bảng điểm: Vật mang tin\n- Hiểu biết 'học sinh đạt kết quả học tập xuất sắc môn Toán': Thông tin",
+          "explanation": "Dữ liệu là dãy kí hiệu được lưu giữ trên vật mang tin, khi đọc hiểu dữ liệu con người tiếp nhận được thông tin có ý nghĩa."
+        }
+      ],
+      "full_transcript": "## Bài 1. Thông tin và dữ liệu\n\n:::objectives\n- Nhận biết được sự khác nhau giữa thông tin và dữ liệu.\n- Phân biệt được thông tin và vật mang tin.\n- Nêu được ví dụ minh hoạ mối quan hệ giữa thông tin và dữ liệu.\n- Nêu được ví dụ minh hoạ tầm quan trọng của thông tin.\n:::\n\nTrong cuộc sống hằng ngày, em nhìn thấy những con số, những dòng chữ, những hình ảnh trong sách; em nghe thấy tiếng chim hót, tiếng xe cộ đi lại trên đường. Tất cả những thứ đó được các giác quan của em thu nhận và não xử lí để trở thành những hiểu biết của em về thế giới xung quanh.\n\n### 1. THÔNG TIN VÀ DỮ LIỆU\n\n:::activity title=\"Thấy gì? Biết gì?\"\nEm hãy đọc đoạn văn sau và cho biết: Bạn Minh đã thấy những gì và biết được điều gì để quyết định nhanh chóng qua đường?\n\"Trên đường từ nhà đến trường, Minh phải đi qua nhiều ngã tư đông đúc. Để đi qua các ngã tư này, Minh phải chú ý quan sát các đèn giao thông. Khi thấy đèn có màu xanh theo hướng di chuyển của mình và các xe bên chiều đèn đỏ dừng lại hẳn, Minh biết có thể qua đường an toàn và quyết định nhanh chóng qua đường trước khi đèn chuyển sang màu đỏ.\"\n:::\n\nTrong đoạn văn ở Hoạt động 1, bạn Minh đã thấy đèn giao thông đổi sang màu xanh và các xe chiều đèn đỏ đã dừng lại. Nhờ đó Minh biết có thể qua đường an toàn. Những gì Minh thấy là dữ liệu, điều Minh biết là thông tin. Đèn giao thông khi đó được gọi là vật mang tin.\n\nTa xét một ví dụ khác. Bạn An xem mục dự báo thời tiết trên ti vi. An thấy các con số, văn bản, hình ảnh và âm thanh. Đó là dữ liệu. An biết rằng hôm nay trời nắng. Điều An biết là thông tin. Những hiểu biết của chúng ta đều có được từ sự lắng nghe, quan sát và trải nghiệm.\n\n**Mối quan hệ giữa thông tin và dữ liệu**\n\nVì dữ liệu đem lại thông tin nên đôi khi \"dữ liệu\" cũng được thay bằng \"thông tin\". Chẳng hạn, vật chứa dữ liệu còn được gọi là vật mang tin. Một ví dụ khác, máy tính chỉ xử lí dữ liệu nhưng đôi khi người ta cũng nói là máy tính xử lí thông tin. Tuy vậy, thông tin và dữ liệu vẫn có những điểm khác nhau.\n\nVới bạn An, khi đọc dữ liệu trong bản tin dự báo thời tiết sẽ hiểu được thông tin \"hôm nay trời nắng\". Tuy nhiên, với một em bé 5 tuổi chưa đọc được bản tin dự báo thời tiết thì dữ liệu thời tiết không có ý nghĩa. Khi đó, với em bé, dữ liệu đã cho không đem lại thông tin. Vì vậy, sự hiểu biết mà thông tin đem lại luôn phụ thuộc vào người tiếp nhận thông tin đó.\n\n<!-- page:7 -->\nMột trung tâm dịch vụ muốn truyền đạt thông tin đến khách du lịch: \"Giá vé đi ra Đảo Cò là 40 000 đồng và hành trình mất 35 phút bằng xuồng máy\", họ đã viết lên bảng \"Đảo Cò, xuồng máy, 40 000đ, 35 phút\". Những số và chữ trên bảng là dữ liệu. Tấm bảng là vật mang tin.\n\n:::note\n- Thông tin là những gì đem lại hiểu biết cho con người về thế giới xung quanh và về chính bản thân mình.\n- Thông tin được ghi lên vật mang tin trở thành dữ liệu. Dữ liệu được thể hiện dưới dạng những con số, văn bản, hình ảnh và âm thanh.\n- Vật mang tin là phương tiện được dùng để lưu trữ và truyền tải thông tin, ví dụ như giấy viết, đĩa CD, thẻ nhớ,...\n:::\n\n:::question\n1. Em hãy ghép mỗi mục ở cột A với một mục phù hợp ở cột B.\n- Cột A: 1) Thông tin; 2) Dữ liệu; 3) Vật mang tin.\n- Cột B: a) Các số, văn bản, hình ảnh, âm thanh,...; b) Những gì đem lại hiểu biết cho con người về thế giới xung quanh và chính bản thân mình; c) Vật chứa dữ liệu.\n\n2. Mỗi dòng sau đây là thông tin hay dữ liệu?\n- 16:00\n- 0123456789\n- Hãy gọi cho tôi lúc 16 giờ theo số điện thoại 0123456789!\n:::\n\n### 2. TẦM QUAN TRỌNG CỦA THÔNG TIN\n\nBài học lịch sử về Chiến dịch Điện Biên Phủ có nhiều thông tin về địa điểm, thời gian, diễn biến trận đánh,... qua đó em biết được tinh thần dũng cảm của quân và dân ta, biết được truyền thống chiến đấu chống giặc ngoại xâm của dân tộc ta. Vì vậy, thông tin đem lại hiểu biết cho con người.\n\nChuẩn bị đi sang nhà bạn Minh để học nhóm, An nghe mẹ nói: \"Trời sắp mưa đấy nhé\". Thông tin đó làm cho An quay vào nhà cầm theo chiếc ô. Như vậy, ta thấy thông tin có khả năng làm thay đổi hành động của con người.\n\n:::note\n- Thông tin đem lại hiểu biết cho con người. Hầu hết hoạt động của con người đều cần đến thông tin.\n- Thông tin đúng giúp con người đưa ra những lựa chọn tốt, giúp cho hoạt động của con người đạt hiệu quả.\n:::\n\n<!-- page:8 -->\n:::activity title=\"Hỏi để có thông tin\"\nLớp em sắp tổ chức một buổi dã ngoại. Hãy thảo luận nhóm để đưa ra các câu hỏi giúp tìm thông tin để chuẩn bị cho buổi dã ngoại đó.\n:::\n\n:::question\n**LUYỆN TẬP**\nBảng 1.1 cho biết lượng mưa trung bình hàng tháng (theo đơn vị mm) của hai năm 2017, 2018 ở một số địa phương (theo Cục Thống kê).\nEm hãy xem Bảng 1.1 và trả lời các câu hỏi sau:\na) Các con số trong bảng là thông tin hay dữ liệu?\nb) Phát biểu \"Tháng 6, Đà Nẵng ít mưa nhất so với các thành phố Hà Nội, Huế\" là thông tin hay dữ liệu?\nc) Trả lời câu hỏi: \"Huế ít mưa nhất vào tháng nào trong năm?\". Câu trả lời là thông tin hay dữ liệu?\nd) Câu trả lời cho câu hỏi c) có ảnh hưởng đến việc lựa chọn thời gian và địa điểm du lịch không?\n:::\n\n:::question\n**VẬN DỤNG**\n1. Em hãy nêu ví dụ cho thấy thông tin giúp em:\na) Có những lựa chọn trang phục phù hợp hơn.\nb) Đảm bảo an toàn khi tham gia giao thông.\n2. Em hãy nêu ví dụ về vật mang tin giúp ích cho việc học tập của em.\n:::\n\n<!-- page:9 -->"
+    },
+    {
+      "metadata": {
+        "grade": 6,
+        "subject": "Tin học",
+        "strand": "Máy tính và cộng đồng",
+        "topic": "Chủ đề 1: Máy tính và cộng đồng",
+        "lesson_title": "Xử lí thông tin",
+        "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI02",
+        "curriculum": "GDPT 2018",
+        "book_id": "06-sgk-tin-hoc-6",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nêu được các hoạt động cơ bản trong quá trình xử lí thông tin.",
+        "Giải thích được máy tính là công cụ hỗ trợ xử lí thông tin hiệu quả và đưa ra ví dụ minh hoạ."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Các hoạt động xử lí thông tin",
+          "type": "procedure",
+          "statement": "Quá trình xử lí thông tin bao gồm bốn hoạt động cơ bản diễn ra liên tục: thu nhận thông tin, lưu trữ thông tin, xử lí (biến đổi, suy luận) thông tin và truyền thông tin ra bên ngoài."
+        },
+        {
+          "concept": "Các thành phần xử lí thông tin của máy tính",
+          "type": "fact",
+          "statement": "Máy tính thực hiện bốn hoạt động xử lí thông tin thông qua các bộ phận: thiết bị vào để thu nhận, bộ nhớ để lưu trữ, CPU để xử lí tính toán, và thiết bị ra để hiển thị, truyền tải dữ liệu."
+        },
+        {
+          "concept": "Ưu điểm của máy tính",
+          "type": "fact",
+          "statement": "Máy tính có khả năng tính toán với tốc độ cực nhanh, độ chuẩn xác cao, dung lượng lưu trữ khổng lồ và làm việc liên tục bền bỉ mà không mệt mỏi."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng máy tính có thể tự nhận biết và suy nghĩ hoàn toàn độc lập như não bộ con người.",
+          "remediation": "Máy tính là công cụ trợ giúp xử lí dữ liệu theo các chương trình được lập trình sẵn bởi con người, không có cảm xúc hay ý thức tự thân."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Minh hoạ 4 bước xử lí thông tin trong đời sống",
+          "code": "Tình huống: Học sinh giải bài toán từ đề kiểm tra:\n1. Thu nhận: Đọc đề bài bằng mắt\n2. Lưu trữ: Ghi nhớ các giả thiết vào trí nhớ ngắn hạn hoặc nháp\n3. Xử lí: Vận dụng công thức và tính toán tìm kết quả\n4. Truyền: Viết lời giải và đáp số vào bài thi",
+          "explanation": "Mọi quá trình giải quyết bài toán của con người đều tuân theo chu trình 4 bước thu nhận, lưu trữ, xử lí và truyền đạt."
+        }
+      ],
+      "full_transcript": "## Bài 2. Xử lí thông tin\n\n:::objectives\n- Nêu được các hoạt động cơ bản trong xử lí thông tin.\n- Giải thích được máy tính là công cụ hiệu quả để xử lí thông tin. Nêu được ví dụ minh hoạ cụ thể.\n:::\n\nMinh thích xem bóng đá và nhớ mãi một quả phạt đền. Khi cầu thủ thực hiện quả phạt, mắt anh ấy liên tục quan sát thủ môn và đoán xem góc nào của khung thành là sơ hở nhất. Sải bước, tạo đà, anh ấy đã khéo léo chiến thắng thủ môn bằng một cú sút rất mạnh vào góc cao của khung thành.\n\n### 1. XỬ LÍ THÔNG TIN\n\nTrong trường hợp của cầu thủ bóng đá trên, bàn thắng xảy ra trong chớp mắt, nhưng trong thời gian rất ngắn đó, trí óc của cầu thủ đã thực hiện một loạt hoạt động phức tạp như sau:\n- Mắt theo dõi vị trí thủ môn và thông tin đó được chuyển lên não.\n- Não phân tích, đánh giá, suy luận,... chuyển hoá thông tin thu được thành ý định của cầu thủ: sút bóng vào góc cao của khung thành.\n- Ý định đó được thực hiện bằng cách điều khiển chân sút thành công quả phạt.\n\nThực ra, não còn thực hiện một hoạt động thông tin nữa. Đó là ghi nhớ kết quả của hoạt động trước để thực hiện hoạt động sau.\nKhông ai nhìn thấy bộ não làm việc như thế nào, nhưng trong mọi hoạt động có ý thức của con người, bộ não đều phải thực hiện một nhiệm vụ rất quan trọng: xử lí thông tin. Vậy quá trình xử lí thông tin được diễn ra như thế nào?\n\n:::activity title=\"Xử lí thông tin\"\nEm hãy xem xét tình huống cầu thủ ghi bàn và trả lời các câu hỏi sau:\n1. Bộ não của cầu thủ nhận được thông tin từ những giác quan nào?\n2. Thông tin nào được bộ não ghi nhớ và sử dụng khi đá phạt?\n3. Bộ não xử lí thông tin nhận được thành thông tin gì?\n4. Bộ não chuyển thông tin điều khiển thành thao tác nào của cầu thủ?\n5. Quá trình xử lí thông tin của bộ não gồm những hoạt động nào?\n:::\n\n<!-- page:10 -->\nQuá trình xử lí thông tin gồm bốn hoạt động cơ bản:\n- Thu nhận thông tin: Nhờ các giác quan, con người nhận được thông tin của thế giới bên ngoài như âm thanh, hình ảnh, màu sắc, ánh sáng, nhiệt độ, mùi vị,...\n- Lưu trữ thông tin: Sau khi nhận được thông tin, bộ não ghi nhớ lại. Nếu não không ghi nhận được, thông tin sẽ bị mất và các thao tác khác sẽ không thể thực hiện được. Thông tin không chỉ được nhớ trong não mà còn được con người lưu trữ bằng cách ghi chép.\n- Xử lí thông tin: Bộ não liên kết các thông tin đã có, so sánh, phân tích, thống kê, suy luận, giải thích,... từ đó đưa ra kết luận, quyết định,... Đó là quá trình biến đổi thông tin ban đầu thành thông tin mới.\n- Truyền thông tin: Thông tin được truyền đến các bộ phận cơ thể chuyển hoá thành hành vi hoặc được chia sẻ với người khác. Thông tin được nhân rộng qua quá trình chia sẻ.\n\n:::figure ref=\"Hình 1.1\" caption=\"Các hoạt động xử lí thông tin của con người: Thu nhận thông tin, Lưu trữ thông tin, Xử lí thông tin, Truyền thông tin.\"\n:::\n\n:::note\nCác hoạt động xử lí thông tin bao gồm:\n- Thu nhận thông tin.\n- Lưu trữ thông tin.\n- Xử lí thông tin.\n- Truyền thông tin.\n:::\n\n:::question\nMỗi việc dưới đây thuộc hoạt động nào trong quá trình xử lí thông tin? Giải thích tại sao?\na) Em đang nghe chương trình ca nhạc trên Đài tiếng nói Việt Nam.\nb) Bố em xem chương trình thời sự trên ti vi.\nc) Em chép bài trên bảng vào vở.\nd) Em thực hiện một phép tính nhẩm.\n:::\n\n<!-- page:11 -->\n### 2. XỬ LÍ THÔNG TIN TRONG MÁY TÍNH\n\nNgày nay, thông tin không chỉ là sự hiểu biết của cá nhân mà đã trở thành tài nguyên của xã hội loài người, đem lại lợi ích to lớn. Chiếc máy kì diệu giúp con người xử lí nguồn tài nguyên đó chính là máy tính. Vậy em có muốn biết máy tính gồm những thành phần nào và hoạt động ra sao không?\nMáy tính có đủ thành phần để có thể thực hiện được các hoạt động của quá trình xử lí thông tin: thu nhận, lưu trữ, biến đổi và truyền thông tin:\n- Thiết bị vào để thu nhận thông tin: bàn phím, chuột, máy quét,...\n- Thiết bị ra để truyền hoặc chia sẻ thông tin: màn hình, máy in,...\n- Bộ xử lí để xử lí thông tin bằng cách thực hiện chương trình máy tính do con người viết ra.\n- Bộ nhớ để lưu trữ thông tin: đĩa quang, đĩa từ, thẻ nhớ,...\n\n:::figure ref=\"Hình 1.2\" caption=\"Các hoạt động xử lí thông tin của máy tính: Thiết bị vào thu nhận thông tin, Bộ xử lí CPU xử lí thông tin kết hợp Bộ nhớ lưu trữ thông tin, Thiết bị ra truyền thông tin.\"\n:::\n\n:::question\n1. Máy tính gồm mấy thành phần để có thể thực hiện được các hoạt động xử lí thông tin?\nA. 3.\nB. 4.\nC. 5.\nD. 6.\n2. Chức năng của bộ nhớ máy tính là gì?\nA. Thu nhận thông tin.\nB. Hiển thị thông tin.\nC. Lưu trữ thông tin.\nD. Xử lí thông tin.\n:::\n\n:::activity title=\"Hiệu quả thực hiện xử lí thông tin của máy tính\"\nEm hãy nêu ví dụ về việc máy tính giúp con người trong các hoạt động sau và so sánh hiệu quả thực hiện việc đó khi có sử dụng và khi không sử dụng máy tính:\na) Thu nhận thông tin.\nb) Lưu trữ thông tin.\nc) Xử lí thông tin.\nd) Truyền thông tin.\n:::\n\n<!-- page:12 -->\nMáy tính là một công cụ hiệu quả để thu nhận, lưu trữ, xử lí và truyền thông tin.\n- Máy tính giúp con người thu nhận thông tin dễ dàng, đa dạng và nhanh chóng. Ví dụ, để chuẩn bị thông tin cho một bài trình bày, em có thể sử dụng máy quét, máy ảnh số, điện thoại thông minh,... hay tìm kiếm trên mạng để có được các thông tin dạng văn bản, hình ảnh, âm thanh, phim,...\n- Máy tính xử lí thông tin, thực hiện tính toán với tốc độ cao, chính xác, bền bỉ. Ngày nay, máy tính có thể thực hiện hàng trăm tỉ phép tính trong một giây, có thể biểu diễn được gần đúng số Pi với hàng nghìn tỉ chữ số ở phần thập phân. Máy tính còn có thể làm việc liên tục không ngừng suốt ngày đêm.\n- Máy tính có thể lưu trữ lượng thông tin rất lớn. Ví dụ, chỉ với một chiếc thẻ nhớ nhỏ bằng đầu chiếc bút cũng có thể lưu trữ nội dung của hàng nghìn cuốn sách,...\n- Với khả năng kết nối mạng, máy tính không chỉ giúp em trao đổi thông tin với mọi người ở khắp nơi mà còn giúp em kết nối với kho tri thức khổng lồ. Ví dụ, em có thể dùng điện thoại thông minh truy cập vào Internet để tìm thông tin về bất cứ lĩnh vực nào.\n\n:::note\n- Máy tính có đủ bốn thành phần thực hiện các hoạt động xử lí thông tin: Thiết bị vào (thu nhận thông tin), bộ nhớ (lưu trữ thông tin), bộ xử lí (xử lí thông tin) và thiết bị ra (truyền, chia sẻ thông tin).\n- Máy tính là thiết bị hỗ trợ con người xử lí thông tin một cách hiệu quả do nó có thể thực hiện nhanh các lệnh, tính toán chính xác, xử lí nhiều dạng thông tin, lưu trữ thông tin với dung lượng lớn và hoạt động bền bỉ.\n:::\n\n:::question\nMáy tính giúp con người nâng cao hiệu quả trong những hoạt động nào của quá trình xử lí thông tin?\n:::\n\n:::question\n**LUYỆN TẬP**\n1. Vật mang tin xuất hiện trong hoạt động nào của quá trình xử lí thông tin? Bộ nhớ có là vật mang tin không?\n2. Em hãy phân loại những công việc sau đây theo các hoạt động của quá trình xử lí thông tin:\na) Quan sát đường đi của một chiếc tàu biển.\nb) Ghi chép các sự kiện của một chuyến tham quan.\nc) Chuyển thể một bài văn xuôi thành văn vần.\nd) Thuyết trình chủ đề tình bạn trước lớp.\n:::\n\n:::question\n**VẬN DỤNG**\n1. Giả sử em được đi chơi xa nhà, em hãy phân tích các hoạt động xử lí thông tin liên quan đến việc lên kế hoạch cho chuyến đi.\n2. Em hãy liệt kê những lợi ích của máy tính ở một trong các lĩnh vực sau đây để thấy rõ hiệu quả của việc xử lí thông tin bằng máy tính:\na) Y tế.\nb) Giáo dục.\nc) Âm nhạc.\nd) Hội hoạ.\ne) Xây dựng.\nf) Nông nghiệp.\ng) Thương mại.\nh) Du lịch.\n:::\n\n<!-- page:13 -->"
+    },
+    {
+      "metadata": {
+        "grade": 6,
+        "subject": "Tin học",
+        "strand": "Máy tính và cộng đồng",
+        "topic": "Chủ đề 1: Máy tính và cộng đồng",
+        "lesson_title": "Thông tin trong máy tính",
+        "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI03",
+        "curriculum": "GDPT 2018",
+        "book_id": "06-sgk-tin-hoc-6",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Giải thích được nguyên lí biểu diễn mọi thông tin trong máy tính chỉ bằng hai kí hiệu 0 và 1.",
+        "Biết được bit là đơn vị nhỏ nhất trong lưu trữ thông tin.",
+        "Nêu được tên và độ lớn của các đơn vị đo dung lượng thông tin cơ bản.",
+        "Ước lượng được dung lượng lưu trữ của các thiết bị nhớ phổ biến."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Biểu diễn thông tin bằng bit",
+          "type": "fact",
+          "statement": "Mọi dạng thông tin gồm số, văn bản, âm thanh hay hình ảnh đều được chuyển đổi thành các dãy bit (chỉ chứa các kí hiệu 0 và 1) để máy tính lưu trữ và tính toán."
+        },
+        {
+          "concept": "Bit",
+          "type": "definition",
+          "statement": "Bit (viết tắt của binary digit) là đơn vị cơ bản và nhỏ nhất dùng để đo lượng thông tin trong ngành tin học, nhận một trong hai giá trị 0 hoặc 1."
+        },
+        {
+          "concept": "Đơn vị đo dung lượng thông tin",
+          "type": "rule",
+          "statement": "Hệ thống đơn vị đo dung lượng dữ liệu gồm: Byte (1 Byte = 8 bit), Kilobyte (1 KB = 1024 B), Megabyte (1 MB = 1024 KB), Gigabyte (1 GB = 1024 MB), Terabyte (1 TB = 1024 GB), Petabyte (1 PB = 1024 TB)."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng 1 KB chính xác bằng 1000 Byte như hệ đo lường thập phân.",
+          "remediation": "Trong kiến trúc bộ nhớ máy tính sử dụng hệ nhị phân, 1 KB tương ứng với 2^10 = 1024 Byte (dù trong thực tế thương mại một số nhà sản xuất làm tròn 1000)."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Quy đổi dung lượng lưu trữ",
+          "code": "Tính số bức ảnh dung lượng 4 MB có thể chứa trong thẻ nhớ 8 GB:\n- 8 GB = 8 * 1024 MB = 8192 MB\n- Số ảnh ước tính = 8192 / 4 = 2048 bức ảnh.",
+          "explanation": "Quy đổi đơn vị lớn (GB) về đơn vị nhỏ hơn (MB) trước khi thực hiện phép chia để tìm sức chứa của thiết bị nhớ."
+        }
+      ],
+      "full_transcript": "## Bài 3. Thông tin trong máy tính\n\n:::objectives\n- Giải thích được việc có thể biểu diễn thông tin chỉ với hai kí hiệu 0 và 1.\n- Biết được bit là đơn vị nhỏ nhất trong lưu trữ thông tin.\n- Nêu được tên và độ lớn của các đơn vị cơ bản đo dung lượng thông tin.\n- Ước lượng được khả năng lưu trữ của các thiết bị nhớ thông dụng như đĩa quang, đĩa từ, thẻ nhớ,...\n:::\n\nTrong bài trước, chúng ta đã biết rằng máy tính có thể xử lí được thông tin nhưng làm thế nào để máy tính có thể hiểu được những dữ liệu chúng ta chuyển cho nó xử lí?\nCon người dùng các chữ số, chữ cái và kí hiệu để diễn đạt suy nghĩ của mình cho người khác hiểu, tuy nhiên máy tính thông dụng hiện nay chỉ làm việc với hai kí hiệu là 0 và 1.\n\n:::activity title=\"Mã hoá\"\n1. Cho các số từ 0 đến 7 được viết thành dãy tăng dần từ trái sang phải. Em hãy quan sát Hình 1.3 và đọc hướng dẫn để biết cách mã hoá số 4 thành dãy các kí hiệu 0 và 1.\nHướng dẫn:\nBước 1. Thu gọn dãy số bằng cách sau:\n- Chia dãy số thành hai nửa (trái, phải) đều nhau.\n- Kiểm tra xem số 4 thuộc nửa trái hay phải.\n- Ghi lại vị trí của số 4 (trái hoặc phải).\n- Bỏ đi nửa dãy số không chứa số 4. Giữ lại nửa dãy số chứa số 4.\nSau mỗi lần thực hiện, dãy số được thu gọn còn một nửa. Thực hiện thu gọn dãy số ba lần cho đến khi còn lại số 4.\nBước 2. Chuyển dãy vị trí thu được (phải, trái, trái) thành dãy 0, 1 theo quy tắc: trái thành 0, phải thành 1. Như vậy số 4 được mã hoá thành 100.\n2. Hãy mã hoá số 3 và số 6 theo cách như trên. Hai dãy kí hiệu nhận được có giống nhau không?\n:::\n\n### 1. BIỂU DIỄN THÔNG TIN TRONG MÁY TÍNH\n\n**Biểu diễn số**\n\nTrong Hoạt động 1, mỗi số từ 0 đến 7 có thể được chuyển thành một dãy gồm ba kí hiệu 0 và 1 như sau:\n0: 000; 1: 001; 2: 010; 3: 011; 4: 100; 5: 101; 6: 110; 7: 111.\nBằng cách mã hoá như trên, nếu dãy đã cho dài gấp đôi (từ 0 đến 15) thì mỗi số sẽ được chuyển thành một dãy gồm bốn kí hiệu 0 và 1.\nMỗi dãy các kí hiệu 0 và 1 như vậy được gọi là dãy bit. Mỗi kí hiệu của dãy bit được gọi là một bit (viết tắt từ Binary digiT). Bằng cách tương tự, người ta có thể chuyển một số bất kì thành một dãy bit.\n\n<!-- page:14 -->\n**Biểu diễn văn bản**\n\nVăn bản gồm các chữ cái (cả chữ hoa và chữ thường), các chữ số, dấu câu, kí hiệu,... được gọi chung là các kí tự. Văn bản được chuyển thành dãy bit bằng cách chuyển từng kí tự một. Bảng 1.2 cho thấy một phần của bảng mã. Theo bảng mã từ CAFE được chuyển thành dãy bit như sau:\nCAFE -> 01000011 01000001 01000110 01000101\n\n**Biểu diễn hình ảnh**\n\nHình ảnh cũng cần được chuyển đổi thành dãy bit để máy tính có thể xử lí được và có thể hiển thị trên màn hình. Hình ảnh kĩ thuật số được tạo thành từ các điểm ảnh (pixel). Mỗi pixel trong một ảnh đen trắng được biểu thị bằng một bit. Để chuyển hình ảnh thành dãy bit, trước hết phải kẻ một lưới chữ nhật, với số ô mỗi chiều được định trước, mỗi ô vuông là một pixel và được tô một màu (đen hoặc trắng). Chẳng hạn, ta cần chuyển hình ảnh chữ A trong một lưới 8x8 thành dãy bit. Ta kí hiệu màu đen là 1 và màu trắng là 0. Khi đó, hình ảnh đen trắng của chữ A được chuyển thành dãy bit. Với ảnh màu, mỗi pixel được biểu diễn bằng nhiều bit hơn.\n\n:::figure ref=\"Hình 1.4\" caption=\"Một cách biểu diễn hình ảnh chữ A thành dãy bit qua ma trận điểm ảnh 8x8.\"\n:::\n\n**Biểu diễn âm thanh**\n\nTương tự văn bản và hình ảnh, âm thanh cũng cần phải được chuyển đổi thành dãy bit để máy tính có thể xử lí được. Âm thanh phát ra nhờ sự rung lên của màng loa, của dây đàn, của thanh quản,... Khi dây đàn rung lên, nó rung càng nhanh âm thanh phát ra sẽ càng cao. Chẳng hạn, nếu một sợi dây của cây đàn rung 440 lần mỗi giây thì nó sẽ phát ra nốt La chuẩn. Tốc độ rung này được ghi lại dưới dạng giá trị số, từ đó chuyển thành dãy bit (Ví dụ tần số 440 chuyển thành dãy bit 110111000).\n\n:::figure ref=\"Hình 1.5\" caption=\"Biểu diễn âm thanh nốt La (440 Hz) thành dãy bit 110111000.\"\n:::\n\n<!-- page:15 -->\nNhư vậy, trong máy tính, tất cả thông tin dạng văn bản, hình ảnh, âm thanh,... đều được chuyển thành dãy bit. Bit cũng là đơn vị nhỏ nhất trong lưu trữ thông tin.\n\n:::caution\nEM CÓ BIẾT?\nSố nhị phân là số được viết từ chỉ hai kí hiệu 0 và 1, chẳng hạn 1011101010.\n:::\n\n:::activity title=\"Viết dãy bit\"\nTrong hình vuông mỗi chiều 8 ô, vẽ hình một trái tim như Hình 1.6.\n1. Em hãy chuyển mỗi dòng trong hình vẽ thành một dãy bit.\n2. Em hãy chuyển cả hình vẽ thành dãy bit bằng cách nối các dãy bit của các dòng lại với nhau (từ trên xuống dưới).\n:::\n\n:::note\n- Thông tin được biểu diễn trong máy tính bằng dãy các bit. Mỗi bit là một kí hiệu 0 hoặc 1, hay còn được gọi là chữ số nhị phân.\n- Bit là đơn vị đo nhỏ nhất trong lưu trữ thông tin.\n:::\n\n:::question\n1. Dãy bit là gì?\nA. Là dãy những kí hiệu 0 và 1.\nB. Là âm thanh phát ra từ máy tính.\nC. Là một dãy chỉ gồm chữ số 2.\nD. Là dãy những chữ số từ 0 đến 9.\n2. Máy tính sử dụng dãy bit để làm gì?\nA. Biểu diễn các số.\nB. Biểu diễn văn bản.\nC. Biểu diễn hình ảnh, âm thanh.\nD. Biểu diễn số, văn bản, hình ảnh, âm thanh.\n:::\n\n### 2. ĐƠN VỊ ĐO THÔNG TIN\n\nThông tin trong máy tính được tổ chức dưới dạng các tệp (tệp văn bản, tệp hình ảnh, tệp video,...). Các tệp được lưu trữ trong các thiết bị nhớ như thẻ nhớ, đĩa cứng,...\nTrong thực tế, người ta thường đo dung lượng thông tin (tệp, các thiết bị lưu trữ,...) bằng đơn vị byte (dãy 8 bit liên tục) và các đơn vị lớn hơn như sau:\n\n| Đơn vị | Cách đọc | Kí hiệu | Giá trị | Xấp xỉ |\n|---|---|---|---|---|\n| byte | Bai | B | 1 B | |\n| kilobyte | Ki-lô-bai | KB | 1024 B | 1 nghìn byte |\n| megabyte | Mê-ga-bai | MB | 1024 KB | 1 triệu byte |\n| gigabyte | Gi-ga-bai | GB | 1024 MB | 1 tỉ byte |\n| terabyte | Tê-ra-bai | TB | 1024 GB | 1 nghìn tỉ byte |\n\n<!-- page:16 -->\nTuỳ theo chức năng của các bộ nhớ, dung lượng của chúng cũng khác nhau. Ví dụ, bộ nhớ trong của máy tính cá nhân, thông thường có dung lượng từ 2 GB đến 16 GB. Những máy tính chuyên dùng cho đồ hoạ hoặc phim ảnh có dung lượng bộ nhớ trong lớn hơn.\nNgoài bộ nhớ trong, máy tính còn trao đổi dữ liệu với các bộ nhớ ngoài như thẻ nhớ, đĩa quang, đĩa cứng,... Đĩa quang loại compact (CD) thường có dung lượng khoảng 700 MB. Đĩa quang kĩ thuật số (DVD) thường được dùng để lưu trữ video, có dung lượng từ 4,7 GB đến 17 GB. Các ổ đĩa cứng hiện nay có dung lượng từ vài trăm GB đến vài TB được dùng để lưu trữ dữ liệu đa dạng. Thẻ nhớ là loại bộ nhớ được người sử dụng ưa thích vì chúng nhỏ gọn mà lưu trữ được nhiều dữ liệu. Ví dụ, thẻ nhớ có thể lưu trữ được hàng trăm GB hoặc cao hơn.\n\n:::question\n1. Em hãy quan sát hình sau và cho biết thông tin về dung lượng của từng ổ đĩa.\n(Local Disk C: 37.9 GB free of 109 GB; Local Disk E: 48.2 GB free of 111 GB; Local Disk F: 153 GB free of 169 GB; DATA2 G: 27.2 GB free of 186 GB)\n2. Em hãy quan sát hình sau và cho biết dung lượng của mỗi tệp.\n(IMG_0013.jpg: 372 KB; IMG_0014.jpg: 408 KB; IMG_0023.jpg: 482 KB; IMG_0024.jpg: 512 KB; IMG_0038.jpg: 1,095 KB; IMG_0039.jpg: 1,108 KB; IMG_0041.jpg: 846 KB; IMG_0046.jpg: 488 KB)\n:::\n\n:::question\n**LUYỆN TẬP**\n1. Một GB xấp xỉ bao nhiêu byte?\nA. Một nghìn byte.\nB. Một triệu byte.\nC. Một tỉ byte.\nD. Một nghìn tỉ byte.\n2. Giả sử một bức ảnh được chụp bằng một máy ảnh chuyên nghiệp có dung lượng khoảng 12 MB. Em hãy cho biết một thẻ nhớ 16 GB có thể chứa bao nhiêu bức ảnh như vậy?\n:::\n\n:::question\n**VẬN DỤNG**\n1. Em hãy kiểm tra và ghi lại dung lượng các ổ đĩa của máy tính mà em đang sử dụng.\n2. Thực hiện tương tự như Hoạt động 1 với dãy các số từ 0 đến 15, mã hoá các số từ 8 đến 15 và đưa ra nhận xét.\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 6,
+        "subject": "Tin học",
+        "strand": "Mạng máy tính và Internet",
+        "topic": "Chủ đề 2: Mạng máy tính và Internet",
+        "lesson_title": "Mạng máy tính",
+        "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI04",
+        "curriculum": "GDPT 2018",
+        "book_id": "06-sgk-tin-hoc-6",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nêu được khái niệm mạng máy tính và lợi ích thiết thực trong đời sống.",
+        "Kể tên được ba thành phần cơ bản tạo nên một mạng máy tính.",
+        "Chỉ ra được trường hợp kết nối mạng không dây thuận tiện và linh hoạt hơn mạng có dây."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Mạng máy tính",
+          "type": "definition",
+          "statement": "Mạng máy tính là một tập hợp gồm từ hai hay nhiều thiết bị máy tính kết nối với nhau bằng các phương tiện truyền dẫn nhằm trao đổi dữ liệu và chia sẻ tài nguyên chung."
+        },
+        {
+          "concept": "Lợi ích của mạng máy tính",
+          "type": "fact",
+          "statement": "Mạng máy tính cho phép người dùng liên lạc, gửi nhận thông điệp nhanh chóng, chia sẻ tệp dữ liệu dùng chung và tiết kiệm chi phí thông qua việc chia sẻ thiết bị phần cứng như máy in, máy quét."
+        },
+        {
+          "concept": "Thành phần mạng máy tính",
+          "type": "fact",
+          "statement": "Một hệ thống mạng máy tính gồm ba thành phần chính: các thiết bị đầu cuối (máy tính, máy in, smartphone), thiết bị kết nối (cáp mạng, Switch, Access Point, Router) và phần mềm mạng."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng phải có kết nối Internet thì mới hình thành nên mạng máy tính.",
+          "remediation": "Mạng máy tính cục bộ (LAN) có thể hoạt động hoàn toàn độc lập mà không cần kết nối ra mạng Internet toàn cầu."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Phân loại thành phần mạng trong phòng máy tính trường học",
+          "code": "Hệ thống phòng tin học 24 máy:\n- Thiết bị đầu cuối: 24 máy tính để bàn học sinh, 1 máy tính giáo viên, 1 máy in dùng chung.\n- Thiết bị kết nối: Cáp mạng xoắn đôi, 1 Switch 24 cổng, 1 Bộ định tuyến (Router).\n- Phần mềm mạng: Trình quản trị phòng máy, giao thức mạng tích hợp trong hệ điều hành.",
+          "explanation": "Mỗi thành phần đảm nhận vai trò riêng: thiết bị đầu cuối gửi nhận nội dung, thiết bị kết nối chuyển tiếp tín hiệu, phần mềm điều phối liên lạc."
+        }
+      ],
+      "full_transcript": "## Bài 4. Mạng máy tính\n\n:::objectives\n- Nêu được mạng máy tính là gì và lợi ích của nó trong cuộc sống.\n- Kể được tên những thành phần chính của một mạng máy tính.\n- Nêu được ví dụ cụ thể về trường hợp mạng không dây tiện dụng hơn mạng có dây.\n:::\n\nAn: Tại sao những nơi có đường đi qua thường trù phú hơn những nơi khác?\nKhoa: Đường làm nên sự kì diệu. Đường nối các ngôi nhà, làng mạc, thành phố,... với nhau, làm xa trở nên gần. Đường đưa mọi người đến với nhau, làm cho thế giới trở nên thân thiện hơn.\nAn: Như vậy, đường không chỉ là nơi đi lại mà còn là sự kết nối, phải không?\nKhoa: Các con đường đan với nhau thành mạng lưới. Nhiều mạng nhỏ được nối với nhau thành mạng lớn hơn,... Cứ như thế, mạng giao thông mở rộng ra khắp nơi trên Trái Đất. Hơn thế nữa, còn có cả những đường không nhìn thấy như đường của máy bay trên không trung và đường của tàu trên sông, biển.\nAn: Thế thì làm sao để giao thông được thông suốt?\nKhoa: Nơi giao nhau của những con đường có biển báo, có đèn giao thông, thậm chí phải có cảnh sát giao thông điều khiển xe trên các tuyến đường.\nAn: Tớ hiểu rồi! Mỗi người một cách đi nhưng nếu có kỉ luật thì ai cũng sẽ đến được đích của mình. Giao thông có kỉ luật thật là tuyệt vời!\n\n:::activity title=\"Mạng lưới\"\n1. Em hãy kể ra một số mạng lưới, giống như mạng giao thông đường bộ.\n2. Những gì được vận chuyển trên mạng lưới đó?\n3. Em hãy chọn các phương án trả lời đúng. Điểm chung của những mạng lưới đó là gì?\nA. Có nhiều thành viên.\nB. Chia sẻ tài nguyên.\nC. Kết nối các thành viên.\nD. Có nhiều đường cắt nhau.\n:::\n\n<!-- page:18 -->\n### 1. MẠNG MÁY TÍNH LÀ GÌ?\n\nKhông chỉ đường bộ mà nhiều loại đường khác cũng được nối thành mạng lưới như mạng đường sắt, mạng đường thuỷ, mạng ống nước, mạng tải điện, mạng điện thoại,... Đặc điểm chung của các mạng lưới là:\n- Kết nối: Nếu một đoạn đường bị sạt lở thì giao thông sẽ bị ngưng trệ. Điều đó có nghĩa là mạng sẽ chỉ hoạt động nếu được kết nối.\n- Chia sẻ: Đường giúp em đi đến trường, đường cũng giúp các bạn khác đến trường. Điều đó có nghĩa là mạng chia sẻ tài nguyên cho nhiều người.\n\n:::activity title=\"Mạng máy tính\"\n1. Mạng máy tính chia sẻ những gì?\n2. Em hãy nêu một số ví dụ về lợi ích của mạng máy tính.\n:::\n\nGiống như mạng giao thông, các máy tính cũng được kết nối với nhau để tạo thành mạng máy tính. Chỉ cần hai máy tính kết nối với nhau là có một mạng máy tính.\nNgười sử dụng mạng có thể trao đổi dữ liệu với nhau. Chẳng hạn, bạn Minh có thể gửi một tệp ảnh từ máy tính của mình đến máy tính của bạn An nếu hai máy tính đó được kết nối với nhau. Đó là trao đổi dữ liệu.\nCác thiết bị trên mạng có thể được chia sẻ. Chẳng hạn, chỉ có một máy in nhưng nếu có kết nối mạng thì ta có thể in từ một máy tính bất kì trong mạng. Điều đó có nghĩa là máy in đó được chia sẻ và chúng ta có thể dùng chung.\n\n:::note\n- Hai hay nhiều máy tính và các thiết bị được kết nối để truyền thông tin cho nhau tạo thành một mạng máy tính.\n- Lợi ích của mạng máy tính: Người sử dụng có thể liên lạc với nhau để trao đổi thông tin, chia sẻ dữ liệu và dùng chung các thiết bị trên mạng.\n:::\n\n:::question\nEm hãy thảo luận với bạn về lợi ích của mạng máy tính.\n:::\n\n<!-- page:19 -->\n### 2. CÁC THÀNH PHẦN CỦA MẠNG MÁY TÍNH\n\n:::activity title=\"Thành phần mạng\"\n1. Quan sát Hình 2.1 và cho biết những thiết bị nào đang được nối vào mạng?\n2. Các thiết bị đó được nối với nhau như thế nào? Qua các thiết bị trung gian nào?\n:::\n\n:::figure ref=\"Hình 2.1\" caption=\"Các thiết bị được nối vào mạng: Máy tính để bàn, máy quét, máy chủ, máy in, máy tính xách tay, điện thoại di động được kết nối qua Bộ chuyển mạch và Bộ định tuyến không dây.\"\n:::\n\nMột mạng máy tính thường gồm những thành phần chủ yếu sau:\n- Các thiết bị đầu cuối giống như điểm xuất phát hoặc đích đến trong mạng giao thông. Các thiết bị đầu cuối có thể là máy tính để bàn, máy tính xách tay, điện thoại thông minh, máy ảnh, máy in, máy quét,...\n- Các thiết bị kết nối được dùng để nối các thiết bị đầu cuối lại với nhau giống như con đường, nhà ga, sân bay,... Các thiết bị này bao gồm đường truyền (có dây và không dây), bộ chia (Hub), bộ chuyển mạch (Switch), bộ định tuyến (Router), bộ định tuyến không dây (Wireless Router), điểm truy cập không dây (Access Point),...\n- Phần mềm mạng có vai trò như hệ thống duy trì luật lệ giao thông để các phương tiện có thể đi đến nơi cần đến. Phần mềm mạng gồm ứng dụng truyền thông trên các thiết bị đầu cuối và phần mềm điều khiển quá trình truyền dữ liệu trên các thiết bị kết nối.\n\n:::caution\nMáy tính được nói tới trong mạng máy tính bao gồm cả những thiết bị có thể xử lí thông tin như máy tính bảng, điện thoại thông minh, máy ảnh,...\n:::\n\n:::note\nMạng máy tính gồm:\n- Các thiết bị đầu cuối (máy tính, điện thoại, máy in, máy ảnh,...).\n- Các thiết bị kết nối (đường truyền dữ liệu, bộ chia, bộ chuyển mạch, bộ định tuyến,...).\n- Phần mềm mạng (ứng dụng truyền thông và phần mềm điều khiển quá trình truyền dữ liệu).\n:::\n\n<!-- page:20 -->\nĐường truyền dữ liệu giống như đường vận chuyển trong mạng giao thông, có đường nhìn thấy và không nhìn thấy. Đường truyền dữ liệu nhìn thấy sử dụng dây dẫn mạng. Đường truyền dữ liệu không nhìn thấy sử dụng sóng vô tuyến như wifi, bluetooth,...\nKết nối không dây thường được sử dụng trong các thiết bị di động như máy tính xách tay, điện thoại thông minh, tai nghe không dây,... Kết nối không dây giúp cho việc kết nối mạng trở nên thuận tiện hơn. Các thiết bị trong mạng có thể linh hoạt thay đổi vị trí mà vẫn duy trì kết nối mạng. Chẳng hạn, khi đang di chuyển trên xe khách, hành khách có thể sử dụng điện thoại di động để truy cập Internet mà không cần dây nối. Việc lắp đặt và mở rộng mạng không dây thuận lợi hơn vì không cần phải đi dây và khoan đục tường. Việc không sử dụng dây trong kết nối mạng còn tránh được những sự cố như đứt dây do mưa bão hay đơn giản hơn là chuột cắn làm đường dây bị hư hại. Ngày nay, mạng không dây (có phí hoặc miễn phí) được cung cấp ở rất nhiều nơi, đặc biệt là những nơi công cộng như sân bay, nhà ga, trung tâm thương mại, trường học,... Người sử dụng có thể truy cập mạng một cách nhanh chóng và dễ dàng.\n\n:::question\n1. Em hãy quan sát Hình 2.1 và cho biết:\na) Tên các thiết bị đầu cuối.\nb) Tên các thiết bị kết nối.\n2. Em hãy kể tên một số cách kết nối không dây mà em biết.\n3. Em hãy nêu ví dụ cho thấy kết nối không dây thuận tiện hơn kết nối có dây.\n:::\n\n:::question\n**LUYỆN TẬP**\n1. Em hãy chọn các phương án đúng.\nMáy tính kết nối với nhau để:\nA. Chia sẻ các thiết bị.\nB. Tiết kiệm điện.\nC. Trao đổi dữ liệu.\nD. Thuận lợi cho việc sửa chữa.\n2. Em hãy chọn các phương án đúng.\nThiết bị có kết nối không dây ở Hình 2.2 là:\nA. Máy tính để bàn.\nB. Máy tính xách tay.\nC. Điện thoại di động.\nD. Bộ định tuyến.\n:::\n\n:::question\n**VẬN DỤNG**\n1. Phòng thư viện của trường có 5 máy tính cần kết nối thành một mạng. Có thể có nhiều cách kết nối, ví dụ như Hình 2.3. Em hãy vẽ hai cách khác để kết nối chúng thành một mạng.\n2. Nhà bạn An có điện thoại di động của bố, của mẹ và một máy tính xách tay đang cùng truy cập mạng Internet. Theo em, các thiết bị đó có đang được kết nối thành một mạng máy tính không? Nếu có, em hãy chỉ ra các thiết bị đầu cuối và thiết bị kết nối.\n:::\n\n<!-- page:21 -->"
+    },
+    {
+      "metadata": {
+        "grade": 6,
+        "subject": "Tin học",
+        "strand": "Mạng máy tính và Internet",
+        "topic": "Chủ đề 2: Mạng máy tính và Internet",
+        "lesson_title": "Internet",
+        "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI05",
+        "curriculum": "GDPT 2018",
+        "book_id": "06-sgk-tin-hoc-6",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Hiểu được bản chất của Internet là mạng của các mạng máy tính toàn cầu.",
+        "Nêu được bốn đặc điểm căn bản của môi trường Internet.",
+        "Trình bày được những lợi ích to lớn của Internet trong học tập, công việc và giải trí."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Internet",
+          "type": "definition",
+          "statement": "Internet là một hệ thống thông tin toàn cầu kết nối hàng triệu mạng máy tính độc lập thuộc các tổ chức, doanh nghiệp, trường học và cá nhân trên khắp thế giới thông qua hạ tầng viễn thông."
+        },
+        {
+          "concept": "Đặc điểm của Internet",
+          "type": "fact",
+          "statement": "Internet có bốn đặc tính nổi bật: tính toàn cầu (phủ sóng mọi nơi), tính tương tác cao (trao đổi hai chiều tức thì), tính dễ tiếp cận (kết nối đa thiết bị) và tính không có chủ sở hữu duy nhất."
+        },
+        {
+          "concept": "Lợi ích của Internet",
+          "type": "fact",
+          "statement": "Internet cung cấp kho tri thức nhân loại phong phú, hỗ trợ học tập trực tuyến, kết nối thương mại điện tử, thanh toán không tiền mặt và giải trí số đa phương tiện."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Cho rằng một công ty công nghệ lớn hoặc một quốc gia sở hữu toàn bộ mạng Internet.",
+          "remediation": "Không có một cá nhân, tập đoàn hay chính phủ nào làm chủ Internet; mạng lưới này duy trì nhờ các giao thức chuẩn hoá quốc tế và sự hợp tác giữa nhiều tổ chức."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Mô tả kết nối Internet trong gia đình",
+          "code": "Sơ đồ luồng tín hiệu mạng gia đình:\n[Nhà cung cấp dịch vụ ISP (Viettel/VNPT/FPT)]\n                     |\n             [Modem quang / ONT]\n                     |\n           [Router Wi-Fi gia đình]\n            /        |          \\\n[Điện thoại]   [Laptop]     [Smart TV]",
+          "explanation": "Người dùng cá nhân kết nối vào không gian Internet thông qua dịch vụ của một ISP trung gian và thiết bị Modem/Router."
+        }
+      ],
+      "full_transcript": "## Bài 5. Internet\n\n:::objectives\n- Biết Internet là gì.\n- Nêu được một số đặc điểm chính của Internet.\n- Nêu được một số lợi ích chính của Internet.\n:::\n\nAn: Mẹ tớ có việc gấp cần đi công tác ngay nhưng bận quá chưa đến phòng vé máy bay được.\nMinh: Quá đơn giản! Mẹ bạn có thể đặt vé trên Internet mà không cần phải đến phòng vé.\nAn: Vậy sao?\nMinh: Các hãng hàng không đăng tin về các chuyến bay, giờ bay, giá vé trên Internet. Nếu có kết nối Internet, mẹ bạn có thể tìm thông tin, đặt vé và thanh toán.\nAn: Thật tuyệt! Tớ sẽ nói với mẹ ngay.\n\n### 1. INTERNET\n\n:::activity title=\"Internet\"\n1. Em hiểu Internet là gì?\n2. Người sử dụng có thể làm được những gì khi truy cập Internet?\n:::\n\nCác tổ chức và cá nhân trên khắp thế giới có thể cung cấp và tiếp nhận thông tin bằng cách kết nối máy tính của họ thành một mạng. Internet là một mạng toàn cầu được tạo ra để liên kết những mạng máy tính như thế.\nMuốn truy cập Internet thì máy tính của người sử dụng cần có kết nối với Internet. Người sử dụng cần đăng kí với nhà cung cấp dịch vụ Internet (Internet Service Provider - ISP) để được hỗ trợ cài đặt và cấp quyền truy cập Internet.\nNgười sử dụng truy cập Internet để tìm kiếm, chia sẻ và trao đổi thông tin.\nCác dịch vụ thông tin phổ biến trên Internet gồm: mạng thông tin toàn cầu (World Wide Web - WWW), tìm kiếm, thư điện tử, điện thoại, phát thanh, truyền hình, mạng xã hội, lưu trữ, trao đổi dữ liệu, kinh doanh,...\n\n:::caution\nInternet là mạng của các mạng máy tính.\n:::\n\n:::note\n- Internet là mạng liên kết các mạng máy tính trên khắp thế giới.\n- Máy tính có thể được kết nối với Internet thông qua một nhà cung cấp dịch vụ Internet.\n- Người sử dụng truy cập Internet để tìm kiếm, chia sẻ, lưu trữ và trao đổi thông tin.\n- Có nhiều dịch vụ thông tin khác nhau trên Internet: WWW, tìm kiếm, thư điện tử,...\n:::\n\n<!-- page:22 -->\n:::question\nEm hãy thay các số trong mỗi câu bằng một từ hoặc cụm từ thích hợp: chia sẻ, liên kết, thông tin, dịch vụ, mạng.\na) Internet là mạng ...(1)... các ...(2)... máy tính trên khắp thế giới.\nb) Người sử dụng truy cập Internet để tìm kiếm, ...(3)..., lưu trữ và trao đổi ...(4)....\nc) Có nhiều ...(5)... thông tin khác nhau trên Internet.\n:::\n\n### 2. ĐẶC ĐIỂM CỦA INTERNET\n\n:::activity title=\"Đặc điểm của Internet\"\nTheo em Internet có những đặc điểm gì?\n:::\n\nInternet có các đặc điểm chính sau:\n- Tính toàn cầu: Năm 2020 có khoảng hơn một phần ba dân số trên thế giới ở hầu hết các quốc gia đang sử dụng Internet.\n- Tính tương tác: Người sử dụng có thể tức thời nhận và gửi thông tin, khác với cách truyền thông một chiều của sách báo, phát thanh, truyền hình truyền thống.\n- Tính dễ tiếp cận: Người sử dụng có thể tìm kiếm, lưu trữ, trao đổi và chia sẻ thông tin một cách thuận lợi, nhanh chóng ở mọi lúc, mọi nơi trên thế giới.\n- Tính không chủ sở hữu: Internet là một mạng máy tính công cộng toàn cầu, không thuộc sở hữu hay do bất kì một tổ chức hoặc cá nhân nào điều hành.\n\nNgoài những đặc điểm chính kể trên, Internet còn có một số đặc điểm khác như:\n- Tính cập nhật: Thông tin được cập nhật thường xuyên.\n- Tính lưu trữ: Thông tin được lưu trữ thường trực, có thể sao chép nhanh và dễ dàng.\n- Tính đa dạng: Truyền tải thông tin dạng văn bản, âm thanh, hình ảnh, video,...\n- Tính ẩn danh: Người sử dụng truy cập Internet có thể dùng bí danh thay cho tên thật.\n\n:::note\nĐặc điểm chính của Internet: tính toàn cầu, tính tương tác, tính dễ tiếp cận, tính không chủ sở hữu.\n:::\n\n:::question\n1. Em hãy chọn các phương án trả lời đúng.\nInternet có những đặc điểm chính nào dưới đây?\nA. Tính toàn cầu.\nB. Tính tương tác.\nC. Tính lưu trữ.\nD. Tính dễ tiếp cận.\nE. Tính đa dạng.\nF. Tính không chủ sở hữu.\n2. Trong các đặc điểm của Internet, em thích đặc điểm nào nhất? Vì sao?\n:::\n\n### 3. MỘT SỐ LỢI ÍCH CỦA INTERNET\n\n:::activity title=\"Lợi ích của Internet\"\n1. Em thường truy cập Internet để làm những việc gì?\n2. Internet có những lợi ích gì?\n:::\n\n<!-- page:23 -->\nNgày nay, Internet có vai trò rất quan trọng trong mọi hoạt động của xã hội, từ các lĩnh vực sản xuất cho đến khoa học kĩ thuật, y tế, giáo dục, văn hoá, giải trí,... Có được vai trò quan trọng đó vì Internet cung cấp nhiều dịch vụ thông tin như: WWW, tìm kiếm, thư điện tử, điện thoại, phát thanh, truyền hình, mạng xã hội, lưu trữ, trao đổi dữ liệu, kinh doanh,... Ngoài ra, Internet còn cung cấp môi trường làm việc từ xa như: viết sách báo, học tập, dạy học, hội họp,... Nhờ vậy, Internet góp phần thúc đẩy xã hội phát triển.\n\n:::caution\nKhông nên truy cập Internet liên tục trong nhiều giờ.\n:::\n\n:::note\nLỢI ÍCH CỦA INTERNET\n- Trao đổi thông tin nhanh chóng, hiệu quả.\n- Học tập và làm việc trực tuyến.\n- Cung cấp nguồn tài liệu phong phú.\n- Cung cấp các tiện ích phục vụ đời sống.\n- Là phương tiện vui chơi, giải trí.\n:::\n\n:::question\nEm hãy chọn những việc mà em có thể làm với Internet:\na) Học ngoại ngữ trực tuyến với người nước ngoài.\nb) Nghe nhạc, xem phim trực tuyến.\nc) Chơi đá bóng để nâng cao sức khỏe.\nd) Tìm kiếm tài liệu học tập.\ne) Gửi thư điện tử.\n:::\n\n:::question\n**LUYỆN TẬP**\n1. Em hãy chọn phương án đúng.\nInternet là mạng:\nA. Kết nối hai máy tính với nhau.\nB. Kết nối các máy tính trong một nước.\nC. Kết nối nhiều mạng máy tính trên phạm vi toàn cầu.\nD. Kết nối các máy tính trong một thành phố.\n2. Để máy tính kết nối được Internet ta cần làm gì?\n:::\n\n:::question\n**VẬN DỤNG**\n1. Em hãy lấy ví dụ cho thấy Internet mang lại lợi ích cho việc học tập và giải trí.\n2. Em hãy giải thích tại sao Internet lại được sử dụng rộng rãi và ngày càng phát triển.\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 6,
+        "subject": "Tin học",
+        "strand": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "topic": "Chủ đề 3: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson_title": "Mạng thông tin toàn cầu",
+        "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI06",
+        "curriculum": "GDPT 2018",
+        "book_id": "06-sgk-tin-hoc-6",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Trình bày được các khái niệm cơ bản: World Wide Web (WWW), website, trang web, địa chỉ website và trình duyệt web.",
+        "Đọc và nhận biết được các thành phần thông tin cơ bản trên một trang web cụ thể.",
+        "Thực hiện việc sử dụng trình duyệt để truy cập và tra cứu thông tin học tập thông thường."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "World Wide Web (WWW)",
+          "type": "definition",
+          "statement": "World Wide Web (WWW hay Web) là không gian thông tin toàn cầu gồm vô số tài liệu siêu văn bản liên kết chặt chẽ với nhau, được vận hành trên nền tảng hạ tầng Internet."
+        },
+        {
+          "concept": "Website và Trang web",
+          "type": "definition",
+          "statement": "Trang web (webpage) là văn bản đa phương tiện chứa văn bản, hình ảnh, âm thanh và các liên kết (hyperlink). Website là một tập hợp các trang web liên quan được truy cập thông qua một địa chỉ mạng chung."
+        },
+        {
+          "concept": "Trình duyệt web",
+          "type": "definition",
+          "statement": "Trình duyệt web là phần mềm ứng dụng chuyên dụng cho phép hiển thị và điều hướng giữa các trang siêu văn bản trên Web (ví dụ: Google Chrome, Mozilla Firefox, Microsoft Edge, Safari)."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Xem World Wide Web và Internet là một khái niệm hoàn toàn tương đương.",
+          "remediation": "Internet là hạ tầng mạng lưới vật lí kết nối các thiết bị, còn WWW chỉ là một trong nhiều dịch vụ chạy trên nền tảng Internet (bên cạnh email, FTP, VoIP,...)."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Cấu trúc địa chỉ website (URL)",
+          "code": "Cấu trúc: https://nxbgd.vn/tin-tuc\n- Giao thức: https:// (truyền siêu văn bản an toàn)\n- Tên miền website (Domain): nxbgd.vn\n- Đường dẫn trang con: /tin-tuc",
+          "explanation": "Địa chỉ trang chủ của website đóng vai trò định danh để trình duyệt tìm và tải đúng tài nguyên về máy khách."
+        }
+      ],
+      "full_transcript": "## Bài 6. Mạng thông tin toàn cầu\n\n:::objectives\n- Trình bày sơ lược được các khái niệm World Wide Web, website, địa chỉ của website, trình duyệt.\n- Xem và nêu được các thông tin chính trên trang web cho trước.\n- Khai thác được thông tin trên một số trang web thông dụng: tra từ điển, xem tin thời tiết, thời sự,...\n:::\n\nKhi truy cập Internet, em sẽ bước vào một thế giới thông tin vô cùng rộng lớn. Các trang thông tin trên Internet sẽ đưa em đi từ những câu chuyện hấp dẫn đến những bản nhạc du dương, từ những hình ảnh đẹp đến những kho tri thức quý giá. Các trang thông tin được nối với nhau tạo thành một mạng giống như mạng nhện khổng lồ bao trùm lên cả thế giới nên nó được gọi là World Wide Web hay mạng thông tin toàn cầu. Đối với người sử dụng, mạng thông tin toàn cầu là một dịch vụ trên Internet.\n\n### 1. TỔ CHỨC THÔNG TIN TRÊN INTERNET\n\n:::activity title=\"Tìm hiểu cách tổ chức thông tin\"\nThảo luận với bạn:\n1. Thông tin trong một cuốn sách được tổ chức như thế nào?\n2. Em đã xem thông tin trên Internet chưa? Trên Internet có những dạng thông tin gì?\n:::\n\nKho thông tin khổng lồ trên Internet được tạo nên từ nhiều trang web.\n- Trang siêu văn bản (Hypertext) là trang văn bản đặc biệt, tích hợp nhiều dạng dữ liệu khác nhau như văn bản, hình ảnh, âm thanh, video,... và các siêu liên kết (còn gọi là liên kết) trỏ đến vị trí khác trong trang hay các trang web khác.\n- Mỗi trang web là một trang siêu văn bản được gán cho một địa chỉ truy cập trên Internet.\n- Mỗi website là tập hợp các trang web liên quan và được truy cập thông qua một địa chỉ.\n\n:::figure ref=\"Hình 3.1\" caption=\"Hình minh hoạ một website gồm nhiều trang web (siêu văn bản) được kết nối với nhau qua liên kết, trong đó có một Trang chủ.\"\n:::\n\n<!-- page:25 -->\n- Mỗi website do một người hoặc một tổ chức quản lí. Trang chủ (homepage) của website là trang được mở ra đầu tiên khi truy cập website đó. Địa chỉ của trang chủ chính là địa chỉ của website.\n- Hệ thống các website trên Internet tạo thành Mạng thông tin toàn cầu.\nVí dụ:\n`http://thieunien.vn` là địa chỉ của website báo Thiếu niên Tiền phong.\n`https://vi.wikipedia.org` là địa chỉ trang chủ của website Bách khoa toàn thư mở tiếng Việt.\n`https://vi.wikipedia.org/wiki/Internet` là địa chỉ của trang web về Internet trong website Bách khoa toàn thư mở tiếng Việt.\n\n:::note\n- Thông tin trên Internet được tạo nên từ nhiều trang web kết nối với nhau bởi các liên kết. Mỗi trang web có địa chỉ truy cập riêng.\n- Website là một tập hợp các trang web liên quan được truy cập thông qua một địa chỉ. Địa chỉ của trang chủ là địa chỉ của website.\n- World Wide Web là mạng thông tin toàn cầu, liên kết các website trên Internet.\n:::\n\n:::question\n1. Em hãy chọn phương án đúng.\nTrang siêu văn bản là:\nA. Trang văn bản thông thường không chứa liên kết.\nB. Trang văn bản đặc biệt tích hợp nhiều dạng dữ liệu khác nhau và chứa các liên kết.\nC. Trang văn bản đặc biệt tích hợp nhiều dạng dữ liệu khác nhau không chứa liên kết.\n2. Hãy nêu địa chỉ một số website có nội dung phục vụ việc học tập.\n:::\n\n### 2. TRÌNH DUYỆT\n\n- Người sử dụng muốn truy cập các website thì cần phải sử dụng một phần mềm ứng dụng được gọi là trình duyệt (web browser).\n- Một số trình duyệt được dùng phổ biến là Mozilla Firefox, Google Chrome, Safari, Cốc cốc, Microsoft Edge,...\n- Các trình duyệt có các chức năng chính và cách sử dụng tương tự nhau. Người sử dụng có thể cài đặt và sử dụng nhiều trình duyệt trên một máy tính.\n- Để truy cập một trang web, ta có thể nhập địa chỉ của trang đó vào thanh địa chỉ của trình duyệt.\n- Trang web có chứa các liên kết chỉ dẫn tới các trang web khác. Nháy chuột vào liên kết để chuyển tới trang web được xác định bởi liên kết đó. Hoạt động di chuyển theo các liên kết được gọi là duyệt web. Quá trình này cho phép người sử dụng xem các trang web để lấy thông tin.\n- Khi di chuyển con trỏ chuột vào liên kết, biểu tượng con trỏ chuột thường chuyển thành hình bàn tay.\n\n<!-- page:26 -->\n:::note\n- Trình duyệt là phần mềm giúp người sử dụng truy cập các trang web trên Internet.\n- Người sử dụng có thể theo các liên kết để khai thác thông tin từ các trang web.\n:::\n\n:::question\n1. Em hãy kể tên một số trình duyệt mà em biết.\n2. Để truy cập một trang web ta cần làm thế nào?\n:::\n\n### 3. THỰC HÀNH: KHAI THÁC THÔNG TIN TRÊN TRANG WEB\n\n**Nhiệm vụ**\n- Sử dụng trình duyệt truy cập vào trang Bách khoa toàn thư mở tiếng Việt có địa chỉ `https://vi.wikipedia.org` để xem và tra cứu thông tin.\n- Khai thác thông tin trên một số trang web thông dụng.\n\n**Hướng dẫn**\n(Các hướng dẫn sau đây sử dụng trình duyệt Google Chrome để minh hoạ.)\n\n**a) Truy cập trang web**\n- Nháy đúp chuột vào biểu tượng trình duyệt.\n- Nhập địa chỉ trang web vào ô địa chỉ.\n- Nhấn phím Enter.\nTrang Bách khoa toàn thư mở tiếng Việt được hiển thị như Hình 3.2.\n\n:::figure ref=\"Hình 3.2\" caption=\"Trang Bách khoa toàn thư mở tiếng Việt trên trình duyệt.\"\n:::\n\n<!-- page:27 -->\n**b) Xem tin thời tiết, thời sự**\n- Để xem tin thời tiết: Nhập `nchmf.gov.vn` rồi nhấn phím Enter. Có thể nháy chuột vào nút đánh dấu (Bookmark) để lưu địa chỉ trang web.\n- Để xem bản tin thời sự: Nhập `vtvgo.vn`, rồi nhấn phím Enter. Nháy chuột vào mục tương ứng để xem bản tin thời sự.\n\n:::figure ref=\"Hình 3.3\" caption=\"Trang thông tin thời tiết của Trung tâm Dự báo Khí tượng Thuỷ văn Quốc gia.\"\n:::\n\n:::figure ref=\"Hình 3.4\" caption=\"Trang thông tin của Đài Truyền hình Việt Nam.\"\n:::\n\n<!-- page:28 -->\n:::caution\nLưu ý:\n- Em có thể lưu địa chỉ trang web vào thanh đánh dấu (Bookmarks bar) của trình duyệt để truy cập lại khi cần.\n- Khi muốn truy cập lại trang web, nháy chuột vào tên trang web đó trên thanh đánh dấu.\n:::\n\n:::question\n**LUYỆN TẬP**\n1. Thông tin trên Internet được tổ chức như thế nào?\nA. Tương tự như thông tin trong cuốn sách.\nB. Thành từng văn bản rời rạc.\nC. Thành các trang siêu văn bản kết nối với nhau bởi các liên kết.\nD. Một cách tuỳ ý.\n2. Em hãy ghép mỗi nội dung ở cột A với một nội dung phù hợp ở cột B.\nA:\n1) Website là tập hợp\n2) Khi duyệt web, muốn chuyển đến một nội dung hoặc một trang web khác thì ta nháy chuột vào\n3) Để truy cập các trang web ta cần\n4) WWW là hệ thống các\nB:\na) sử dụng trình duyệt web.\nb) website trên Internet.\nc) các trang web liên quan được truy cập thông qua một địa chỉ.\nd) liên kết trỏ đến đó.\n:::\n\n:::question\n**VẬN DỤNG**\n1. Có điểm gì khác nhau giữa cách tổ chức thông tin trong cuốn sách với cách tổ chức thông tin trên Internet?\n2. Em hãy sử dụng trình duyệt web để truy cập vào trang web có địa chỉ: `https://hoahoctro.tienphong.vn` và `https://vtv7.vtv.vn` để xem thông tin có trên trang web (tên, biểu tượng, các mục chính,...) và theo các liên kết trỏ đến các trang web khác. Lưu địa chỉ các trang web em thích vào thanh đánh dấu.\n:::\n\n<!-- page:29 -->"
+    },
+    {
+      "metadata": {
+        "grade": 6,
+        "subject": "Tin học",
+        "strand": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "topic": "Chủ đề 3: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson_title": "Tìm kiếm thông tin trên Internet",
+        "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI07",
+        "curriculum": "GDPT 2018",
+        "book_id": "06-sgk-tin-hoc-6",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nêu rõ công dụng của máy tìm kiếm trên mạng Internet.",
+        "Biết cách lựa chọn và xây dựng từ khoá phù hợp với mục tiêu tra cứu.",
+        "Thực hiện thành thạo thao tác tìm kiếm thông tin bằng máy tìm kiếm thông dụng."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Máy tìm kiếm",
+          "type": "definition",
+          "statement": "Máy tìm kiếm (search engine) là một hệ thống phần mềm trực tuyến thu thập, lập chỉ mục và cung cấp công cụ truy vấn thông tin theo từ khoá trên không gian mạng."
+        },
+        {
+          "concept": "Từ khoá tìm kiếm",
+          "type": "definition",
+          "statement": "Từ khoá (keyword) là từ hoặc cụm từ then chốt, ngắn gọn và khái quát phản ánh chính xác chủ đề hoặc nội dung cần tra cứu."
+        },
+        {
+          "concept": "Kĩ thuật tìm kiếm hiệu quả",
+          "type": "procedure",
+          "statement": "Để thu hẹp và nâng cao độ chuẩn xác của kết quả, cần chọn từ khoá cụ thể, sử dụng dấu ngoặc kép \"...\" để tìm chính xác cả cụm từ, và sử dụng các bộ lọc chuyên biệt (hình ảnh, video, thời gian)."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng gõ câu hỏi dài dòng như văn nói vào ô tìm kiếm sẽ luôn cho kết quả tốt nhất.",
+          "remediation": "Máy tìm kiếm xử lí tối ưu nhất khi nhận các từ khoá cô đọng chứa đúng danh từ hoặc thuật ngữ chuyên môn quan trọng."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Xây dựng từ khoá tìm kiếm tài liệu học tập",
+          "code": "Yêu cầu: Tìm sách giáo khoa môn Tin học lớp 6 bộ Kết nối tri thức dạng PDF\n- Từ khoá chưa tối ưu: sách tin học cho học sinh lớp sáu\n- Từ khoá tối ưu: \"Tin học 6\" \"Kết nối tri thức\" pdf",
+          "explanation": "Việc kết hợp từ khoá chính xác kèm dấu ngoặc kép giúp lọc bỏ hàng nghìn trang kết quả không liên quan."
+        }
+      ],
+      "full_transcript": "## Bài 7. Tìm kiếm thông tin trên Internet\n\n:::objectives\n- Nêu được công dụng của máy tìm kiếm.\n- Xác định được từ khoá ứng với mục đích tìm kiếm cho trước.\n- Thực hiện được việc tìm kiếm và khai thác thông tin trên Internet.\n:::\n\nMặc dù WWW là kho thông tin khổng lồ nhưng việc tìm kiếm trên đó có thể được thực hiện rất nhanh chóng và thuận tiện. Chẳng hạn, em chỉ cần nhớ vài câu trong một bài hát, em sẽ tìm thấy cả bài hát đó trên Internet với những video trình diễn của nhiều ca sĩ khác nhau. Bài học này sẽ giới thiệu với em máy tìm kiếm trên Internet và cách sử dụng nó.\n\n### 1. TÌM KIẾM THÔNG TIN TRÊN INTERNET\n\n:::activity title=\"Tìm kiếm thông tin trên Internet\"\n1. Em đã bao giờ tìm kiếm thông tin trên Internet chưa? Em đã tìm gì? Kết quả có như em mong muốn không?\n2. Em biết gì về máy tìm kiếm? Sử dụng máy tìm kiếm để tìm kiếm thông tin em thấy có thuận lợi và khó khăn gì?\n:::\n\nTìm kiếm thông tin là một trong các dịch vụ phổ biến của Internet.\n- **Máy tìm kiếm**:\nNgười sử dụng có thể tìm kiếm thông tin trên Internet bằng cách dùng chức năng của một số website đặc biệt gọi là máy tìm kiếm (search engine).\nCó nhiều máy tìm kiếm như `www.yahoo.com`, `www.google.com`, `www.bing.com`, `www.coccoc.com`,... Nhìn chung, cách dùng các máy tìm kiếm tương tự như nhau.\nNhờ máy tìm kiếm, người sử dụng dễ dàng tìm được thông tin dựa vào các từ khoá. Kết quả tìm kiếm là danh sách liên kết trỏ đến các trang web có chứa từ khoá đó.\n\n:::caution\n- Internet là xa lộ thông tin giống như đường cao tốc nên khi sử dụng cần phải tuân thủ một số quy định của pháp luật.\n- Trên Internet có thông tin bổ ích và có cả thông tin độc hại. Vì vậy, em cần hỏi ý kiến bố mẹ trước khi truy cập Internet.\n- Thận trọng khi chia sẻ thông tin cá nhân trên Internet.\n:::\n\n<!-- page:30 -->\n- **Từ khoá**:\nTừ khoá là một từ hoặc cụm từ liên quan đến nội dung cần tìm kiếm do người sử dụng cung cấp.\nChọn từ khoá phù hợp sẽ giúp cho việc tìm kiếm đạt hiệu quả. Có thể đặt từ khoá trong dấu ngoặc kép (\" \") để thu hẹp phạm vi tìm kiếm.\nVí dụ: Để tìm kiếm thông tin về vai trò của tầng ozon, nếu ta nhập từ khoá `vai trò của tầng ozon` thì kết quả sẽ là danh sách với số lượng rất nhiều các liên kết. Còn nếu ta nhập từ khoá `\"vai trò của tầng ozon\"`, kết quả hiển thị là danh sách với số lượng các liên kết ít hơn.\n\n:::caution\nCó thể dùng dấu cộng (+) hoặc trừ (-) để thêm hoặc bớt từ khoá (gia tăng hoặc thu hẹp phạm vi tìm kiếm thông tin).\n:::\n\n:::figure ref=\"Hình 3.5\" caption=\"Kết quả tìm kiếm khi không dùng và có dùng dấu ngoặc kép.\"\n:::\n\n:::note\n- Máy tìm kiếm là một website đặc biệt, giúp người sử dụng tìm kiếm thông tin trên Internet một cách nhanh chóng, hiệu quả thông qua các từ khoá.\n- Kết quả tìm kiếm là danh sách các liên kết. Các liên kết có thể là văn bản, hình ảnh hoặc video.\n- Từ khoá tìm kiếm rất quan trọng. Lựa chọn từ khoá phù hợp sẽ giúp tìm kiếm thông tin nhanh và chính xác.\n:::\n\n:::question\n1. Em hãy thay các số trong mỗi câu bằng một cụm từ thích hợp: từ khoá, liên kết, tìm kiếm thông tin.\na) Máy tìm kiếm là công cụ hỗ trợ ...(1)... trên Internet theo yêu cầu của người sử dụng.\nb) Kết quả tìm kiếm là danh sách các ...(2)....\nc) Cần chọn ...(3)... phù hợp.\n2. Sử dụng máy tìm kiếm em sẽ nhận được kết quả là gì?\nA. Danh sách liên kết trỏ đến các trang web có chứa từ khoá.\nB. Nội dung thông tin cần tìm trên một trang web.\nC. Danh sách địa chỉ các trang web có chứa thông tin cần tìm.\nD. Danh sách liên kết dạng văn bản.\n:::\n\n<!-- page:31 -->\n### 2. THỰC HÀNH: TÌM KIẾM VÀ KHAI THÁC THÔNG TIN TRÊN INTERNET\n\n**Nhiệm vụ**\nTìm kiếm thông tin và hình minh hoạ về vai trò của tầng ozon.\n\n**Hướng dẫn**\n(Các hướng dẫn sau đây sử dụng máy tìm kiếm `www.google.com` để minh hoạ.)\n\n- Nhập `www.google.com` rồi nhấn phím Enter.\n- Nhập từ khoá rồi nhấn phím Enter.\nThực hiện tìm kiếm lần lượt với từ khoá `vai trò của tầng ozon` và từ khoá `\"vai trò của tầng ozon\"`. Các kết quả tìm kiếm được hiển thị dưới dạng danh sách liên kết. So sánh hai kết quả tìm được.\n- Có thể nháy chọn vào mục lọc kết quả dạng hình ảnh, tin tức, hoặc video.\n\n:::figure ref=\"Hình 3.6\" caption=\"Tìm kiếm với từ khoá vai trò của tầng ozon trên Google.\"\n:::\n\n:::figure ref=\"Hình 3.7\" caption=\"Lọc kết quả tìm kiếm theo Tất cả, Hình ảnh, Tin tức, Video.\"\n:::\n\n<!-- page:32 -->\n:::caution\nLưu ý: Các trang web có nội dung liên quan nhất đến từ khoá thường xuất hiện ở đầu danh sách kết quả. Em cần chọn lọc những thông tin chính xác, phù hợp để sử dụng.\nNháy chuột vào một liên kết dạng tin tức để xem nội dung và sao chép thông tin dạng văn bản về máy tính:\n- Chọn nội dung cần sao chép, nhấn tổ hợp phím Ctrl + C.\n- Mở tệp văn bản, nhấn tổ hợp phím Ctrl + V.\nNháy chuột vào một liên kết dạng hình ảnh để xem và lưu về máy tính:\n- Nháy nút phải chuột vào hình ảnh trên trang web, xuất hiện bảng chọn tắt, chọn lệnh Lưu hình ảnh thành... để lưu hình ảnh thành tệp trên máy tính.\n:::\n\n:::figure ref=\"Hình 3.8\" caption=\"Bảng chọn tắt khi nháy nút phải chuột vào hình ảnh để lưu hình ảnh.\"\n:::\n\n:::question\n**LUYỆN TẬP**\n1. Khi tìm kiếm thông tin bằng máy tìm kiếm, kết quả là danh sách liên kết dưới dạng nào?\nA. Văn bản.\nB. Hình ảnh.\nC. Video.\nD. Văn bản, hình ảnh, video.\n2. Để tìm kiếm thông tin về lớp vỏ Trái Đất, em sử dụng từ khoá nào sau đây để thu hẹp phạm vi tìm kiếm?\nA. Trái Đất.\nB. Lớp vỏ Trái Đất.\nC. “lớp vỏ Trái Đất”.\nD. “lớp vỏ” + “Trái Đất”.\n:::\n\n:::question\n**VẬN DỤNG**\n1. Em hãy tìm thông tin về Văn Miếu – Quốc Tử Giám trên mạng Internet.\n2. Gia đình em có kế hoạch đi du lịch Hạ Long. Mẹ nhờ em tìm thông tin về thời tiết và một số địa danh ở đó để tham quan. Em hãy sử dụng máy tìm kiếm để:\na) Tìm thông tin về thời tiết ở Hạ Long trong tuần này.\nb) Tìm những điểm tham quan đẹp ở Hạ Long.\nc) Sao chép và lưu các thông tin, hình ảnh vào một tệp văn bản để giới thiệu với các thành viên trong gia đình.\n:::\n\n<!-- page:33 -->"
+    },
+    {
+      "metadata": {
+        "grade": 6,
+        "subject": "Tin học",
+        "strand": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "topic": "Chủ đề 3: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson_title": "Thư điện tử",
+        "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI08",
+        "curriculum": "GDPT 2018",
+        "book_id": "06-sgk-tin-hoc-6",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Biết được khái niệm thư điện tử (email) và ưu điểm so với thư gửi truyền thống.",
+        "Nhận biết được cấu trúc chuẩn của một địa chỉ hộp thư điện tử.",
+        "Nắm vững quy trình cơ bản để tạo, gửi và nhận thư điện tử."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Thư điện tử",
+          "type": "definition",
+          "statement": "Thư điện tử (electronic mail hay email) là dịch vụ chuyển phát thư từ và tệp đính kèm dưới dạng tín hiệu số qua mạng Internet một cách nhanh chóng và tin cậy."
+        },
+        {
+          "concept": "Ưu điểm của thư điện tử",
+          "type": "fact",
+          "statement": "So với bưu phẩm truyền thống, thư điện tử có chi phí cực thấp, tốc độ chuyển phát gần như tức thời, có thể gửi đồng thời tới nhiều người và đính kèm nhiều định dạng tệp đa phương tiện."
+        },
+        {
+          "concept": "Cấu trúc địa chỉ email",
+          "type": "rule",
+          "statement": "Địa chỉ thư điện tử có dạng chuẩn: `<tên người dùng>@<tên máy chủ dịch vụ>`, trong đó tên người dùng mang tính duy nhất trong hệ thống máy chủ và không chứa khoảng trắng."
+        },
+        {
+          "concept": "Bảo mật tài khoản thư điện tử",
+          "type": "rule",
+          "statement": "Mỗi tài khoản thư gắn liền với một mật khẩu bí mật; người dùng cần đăng xuất khỏi tài khoản sau khi dùng xong trên máy tính công cộng để tránh lộ lọt thông tin cá nhân."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng có thể gửi thư điện tử tới địa chỉ email mà không cần nhập kí hiệu @.",
+          "remediation": "Kí hiệu @ là thành phần phân cách bắt buộc giữa định danh hộp thư người dùng và miền quản lí dịch vụ lưu trữ."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Phân tích địa chỉ thư điện tử",
+          "code": "Địa chỉ: nguyenvanan.lop6a@gmail.com\n- Tên người dùng: nguyenvanan.lop6a\n- Kí tự phân cách: @\n- Nhà cung cấp dịch vụ máy chủ thư: gmail.com",
+          "explanation": "Địa chỉ email chuẩn xác giúp hệ thống máy chủ định tuyến thư tới đúng hòm thư cá nhân của người nhận."
+        }
+      ],
+      "full_transcript": "## Bài 8. Thư điện tử\n\n:::objectives\n- Biết thư điện tử là gì; biết ưu điểm và nhược điểm cơ bản của dịch vụ thư điện tử so với các phương thức liên lạc khác.\n- Biết tài khoản thư điện tử, hộp thư điện tử, thành phần của địa chỉ thư điện tử.\n- Biết cách đăng kí tài khoản thư điện tử và thực hiện được việc đăng nhập, soạn, gửi, đăng xuất hộp thư điện tử.\n:::\n\n:::activity title=\"Khởi động\"\nBa hình ảnh sau cho em biết điều gì? (Bồ câu đưa thư, hòm thư bưu điện, máy tính gửi thư điện tử).\n:::\n\n### 1. THƯ ĐIỆN TỬ. TÀI KHOẢN THƯ ĐIỆN TỬ\n\n:::activity title=\"Thư điện tử\"\n1. Để soạn và gửi một bức thư qua đường bưu điện đến tay người nhận thì cần những gì và thực hiện như thế nào?\n2. Em biết gì về thư điện tử? Tài khoản thư điện tử?\n:::\n\n- Thư điện tử (email hay e-mail) là thư được gửi và nhận bằng phương tiện điện tử. Thư điện tử là một trong những hình thức trao đổi thông tin được rất nhiều người sử dụng.\n- Dịch vụ thư điện tử là dịch vụ cung cấp các chức năng soạn thảo, gửi, nhận, chuyển tiếp, lưu trữ và quản lí thư điện tử cho người sử dụng.\n- Người sử dụng đăng kí với nhà cung cấp dịch vụ thư điện tử để mở tài khoản thư điện tử. Người sử dụng có thể dùng dịch vụ thư điện tử trả phí hoặc miễn phí. Một số nhà cung cấp dịch vụ thư điện tử miễn phí: Google, Yahoo, Microsoft,...\n\n<!-- page:34 -->\nKhi có tài khoản thư điện tử, người sử dụng sẽ được cấp một hộp thư điện tử trên máy chủ thư điện tử cùng tên đăng nhập và mật khẩu. Hộp thư được gắn với một địa chỉ thư điện tử.\nĐịa chỉ thư điện tử có dạng: `<tên đăng nhập>@<địa chỉ máy chủ thư điện tử>`.\nLưu ý:\n- `<Tên đăng nhập>`: Do người sử dụng tự chọn khi đăng kí tài khoản thư điện tử.\n- `<Địa chỉ máy chủ thư điện tử>`: Do nhà cung cấp dịch vụ quy định.\n- `<Mật khẩu>`: Do người sử dụng tự chọn khi đăng kí.\n\n:::caution\nMỗi địa chỉ thư điện tử là duy nhất trên toàn cầu.\n:::\n\n:::figure ref=\"Hình 3.9\" caption=\"Các thành phần của địa chỉ thư điện tử: haiha1704200@gmail.com (Tên đăng nhập: haiha1704200, Kí tự bắt buộc: @, Địa chỉ máy chủ thư điện tử: gmail.com).\"\n:::\n\n:::note\n- Thư điện tử là thư được gửi và nhận bằng phương tiện điện tử.\n- Khi đăng kí tài khoản thư điện tử, người sử dụng có một hộp thư điện tử cùng địa chỉ thư và mật khẩu.\n- Địa chỉ thư điện tử có dạng: `<tên đăng nhập>@<địa chỉ máy chủ thư điện tử>`.\n- Dịch vụ thư điện tử cung cấp các chức năng để soạn, gửi, nhận, chuyển tiếp, lưu trữ và quản lí thư điện tử cho người sử dụng.\n:::\n\n:::question\n1. Dịch vụ thư điện tử là gì?\n2. Địa chỉ thư điện tử nào sau đây không đúng? Tại sao?\nA. `khoa123@gmail.com`\nB. `minhtuan.gmail.com`\nC. `nmha@hnmu.edu.vn`\nD. `thuyk39@yahoo.com`\n:::\n\n### 2. ƯU ĐIỂM VÀ NHƯỢC ĐIỂM CỦA DỊCH VỤ THƯ ĐIỆN TỬ\n\n:::activity title=\"Ưu điểm và nhược điểm của dịch vụ thư điện tử\"\nTheo em dịch vụ thư điện tử có những ưu điểm và nhược điểm gì so với các phương thức liên lạc khác?\n:::\n\nTừ khi ra đời, dịch vụ thư điện tử được nhiều cá nhân và các tổ chức sử dụng. So với các phương thức liên lạc khác, dịch vụ này có nhiều ưu điểm và cũng có một số nhược điểm.\n- **Ưu điểm**:\n  - Thời gian gửi và nhận nhanh, kịp thời.\n  - Có thể gửi thư cùng lúc cho nhiều người.\n  - Có thể gửi kèm được các tệp thông tin khác nhau như văn bản, âm thanh, hình ảnh,...\n  - Lưu trữ và tìm kiếm các thư đã gửi hoặc nhận một cách dễ dàng.\n  - Chi phí thấp, có nhiều dịch vụ thư điện tử miễn phí.\n- **Nhược điểm**:\n  - Phải kết nối mạng mới sử dụng được.\n  - Có thể kèm theo virus máy tính.\n  - Có thể bị làm phiền với các thư rác.\n  - Có thể bị lừa đảo bởi các thư giả mạo.\n\n<!-- page:35 -->\n:::note\n- Ưu điểm của dịch vụ thư điện tử: chi phí thấp, tiết kiệm thời gian, thuận tiện,...\n- Nhược điểm của dịch vụ thư điện tử: phải sử dụng phương tiện điện tử kết nối mạng, có thể gặp một số nguy cơ, phiền toái.\n:::\n\n:::question\nEm hãy nêu các ưu điểm và hạn chế của dịch vụ thư truyền thống. Các điểm đó đã thay đổi thế nào khi ta sử dụng dịch vụ thư điện tử?\n:::\n\n### 3. THỰC HÀNH: ĐĂNG KÍ TÀI KHOẢN, ĐĂNG NHẬP, ĐĂNG XUẤT VÀ GỬI THƯ ĐIỆN TỬ\n\nHiện nay có nhiều website cung cấp miễn phí dịch vụ thư điện tử cho người sử dụng. Các thao tác cần thực hiện để tạo tài khoản và sử dụng hộp thư trên các website là tương tự nhau.\n**Nhiệm vụ**: Tạo một tài khoản thư điện tử mới trên website `mail.google.com` (hay `gmail.com`). Đăng nhập hộp thư, xem nội dung, soạn thư mới và gửi thư.\n\n**Hướng dẫn**\n**a) Tạo tài khoản thư điện tử**\n1. Truy cập trang `mail.google.com`.\n2. Nháy chuột vào nút Tạo tài khoản.\n3. Nhập đầy đủ thông tin vào các dòng trên cửa sổ theo hướng dẫn.\n4. Nháy chuột vào nút Tiếp theo.\n5. Xác nhận số điện thoại (nếu có).\n6. Thực hiện theo hướng dẫn.\nLưu ý: Theo quy định của Google, trẻ vị thành niên cần có sự đồng ý, trợ giúp và quản lí của phụ huynh nếu muốn đăng kí tài khoản thư điện tử.\n7. Cuối cùng xuất hiện thông báo Chào mừng bạn!.\n\n:::caution\nEm cần ghi nhớ tên đăng nhập và mật khẩu truy cập.\n:::\n\n:::figure ref=\"Hình 3.10\" caption=\"Tạo tài khoản Google.\"\n:::\n\n**b) Đăng nhập hộp thư điện tử, xem nội dung thư, đăng xuất**\n1. Truy cập vào trang `mail.google.com`.\n2. Đăng nhập vào hộp thư: Chọn tên đăng nhập, nhập mật khẩu, nháy nút Tiếp theo.\n3. Hộp thư mở ra với danh sách các thư trong Hộp thư đến.\n\n:::figure ref=\"Hình 3.11\" caption=\"Đăng nhập hộp thư.\"\n:::\n\n<!-- page:36 -->\n:::figure ref=\"Hình 3.12\" caption=\"Xem nội dung thư, đăng xuất.\"\n:::\n\n4. Nháy chuột vào Tên người gửi hoặc Tiêu đề thư để mở thư.\n5. Nháy chuột vào nút Đăng xuất để ra khỏi hộp thư điện tử.\n\n:::caution\nĐăng xuất khi không dùng hộp thư điện tử để tránh bị người khác sử dụng.\n:::\n\n**c) Soạn thư mới và gửi**\n1. Nháy chuột vào đây để soạn thư mới (nút Soạn thư).\n2. Nhập địa chỉ hộp thư người nhận.\n3. Nhập tiêu đề thư.\n4. Nhập nội dung thư.\n5. Nháy chuột vào nút Gửi để gửi thư (hoặc nháy Đính kèm tệp nếu có gửi kèm tệp).\n\n:::figure ref=\"Hình 3.13\" caption=\"Soạn thư mới và gửi.\"\n:::\n\n<!-- page:37 -->\n:::question\n**LUYỆN TẬP**\n1. Thư điện tử có hạn chế nào dưới đây so với các hình thức gửi thư khác?\nA. Không đồng thời gửi được cho nhiều người.\nB. Thời gian gửi thư lâu.\nC. Phải phòng tránh virus, thư rác.\nD. Chi phí thấp.\n2. Một người có thể mở được nhiều tài khoản thư điện tử không?\n3. Khi tạo tài khoản thư điện tử em không cần khai báo gì?\nA. Họ và tên.\nB. Ngày sinh.\nC. Địa chỉ nhà.\nD. Hộp thư của phụ huynh.\n:::\n\n:::question\n**VẬN DỤNG**\n1. Em hãy xác định xem thư nào có thể là thư rác trong các thư điện tử với tiêu đề như sau:\nA. Cơ hội đầu tư kiếm được nhiều tiền hơn.\nB. Danh sách học sinh tham gia thi học sinh giỏi môn Tin học.\nC. Quà tặng miễn phí, hãy nháy chuột nhanh.\nD. Bạn đã trúng một chuyến đi miễn phí đến Mĩ.\nE. Ảnh tập thể lớp 6A ngày khai trường.\nF. Khuyến mãi, ưu đãi giá rẻ cho bạn.\n2. Em hãy soạn một thư điện tử có gửi kèm ảnh (hoặc tệp văn bản, thiệp chúc mừng,...) cho bạn hoặc người thân của em.\n:::\n\n:::activity title=\"Trò chơi: Giải ô chữ\"\nHãy tìm từ khoá (tiếng Việt không dấu) trong cột màu xanh trong ô chữ.\n1. Để có hộp thư điện tử người sử dụng cần đăng kí (?) thư điện tử với nhà cung cấp dịch vụ thư điện tử. -> TAI KHOAN\n2. Để bảo mật cho tài khoản thư thì người sử dụng cần đặt (?). -> MAT KHAU\n3. Khi gửi thư, ta cần ghi rõ địa chỉ của (?). -> NGUOI NHAN\n4. Muốn vào hộp thư thì người sử dụng cần (?). -> DANG NHAP\n5. Mỗi hộp thư điện tử được gắn với một (?). -> DIA CHI\n6. Nháy nút Đính kèm nếu có gửi kèm (?). -> TEP\n7. Nháy nút (?) để ra khỏi hộp thư điện tử. -> DANG XUAT\n8. Sau khi tạo tài khoản, người sử dụng sẽ có một (?). -> HOP THU\n9. Nháy nút (?) để thư được chuyển đi. -> GUI\nTừ khoá hàng dọc: INTERNET\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 6,
+        "subject": "Tin học",
+        "strand": "Đạo đức, pháp luật và văn hoá trong môi trường số",
+        "topic": "Chủ đề 4: Đạo đức, pháp luật và văn hoá trong môi trường số",
+        "lesson_title": "An toàn thông tin trên Internet",
+        "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI09",
+        "curriculum": "GDPT 2018",
+        "book_id": "06-sgk-tin-hoc-6",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết được những mối hiểm hoạ và nguy cơ tiềm ẩn khi truy cập không gian số.",
+        "Nắm vững các quy tắc an toàn căn bản để bảo vệ danh tính cá nhân và thiết bị số.",
+        "Hình thành ý thức văn hoá ứng xử lành mạnh, lịch sự và cảnh giác khi giao tiếp trên môi trường mạng."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Nguy cơ mất an toàn trên mạng",
+          "type": "fact",
+          "statement": "Các nguy cơ phổ biến trên Internet gồm có: bị đánh cắp danh tính hoặc rò rỉ dữ liệu cá nhân, thiết bị lây nhiễm phần mềm độc hại, gặp lừa đảo tài chính, bị đe doạ hoặc quấy rối trực tuyến, và tiếp xúc với nội dung xấu độc."
+        },
+        {
+          "concept": "Bảo vệ thông tin cá nhân",
+          "type": "rule",
+          "statement": "Không bao giờ công khai hoặc cung cấp thông tin nhạy cảm (như mật khẩu, số điện thoại, địa chỉ nhà, số CCCD/CMND) cho người lạ hoặc các trang mạng không xác thực."
+        },
+        {
+          "concept": "Quy tắc an toàn khi dùng Internet",
+          "type": "rule",
+          "statement": "Đặt mật khẩu mạnh khó đoán; không nhấp chuột vào liên kết lạ hoặc mở tệp đính kèm không rõ nguồn gốc; tuyệt đối không đồng ý gặp mặt trực tiếp người chỉ quen qua mạng mà không có sự đồng ý và giám sát của cha mẹ."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Tin rằng các phần mềm chống virus bảo vệ máy tính an toàn 100% trước mọi thủ đoạn lừa đảo.",
+          "remediation": "Phần mềm bảo mật chỉ ngăn chặn mã độc kỹ thuật; nhận thức, thói quen cẩn trọng và sự cảnh giác của người dùng mới là yếu tố quyết định trước các chiêu trò lừa đảo xã hội (social engineering)."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Tạo mật khẩu mạnh an toàn",
+          "code": "Mật khẩu yếu: 123456, lop6a, password\nMật khẩu mạnh ví dụ: T1nH0c@L0p6! (độ dài trên 8 kí tự, kết hợp chữ hoa, chữ thường, chữ số và kí hiệu đặc biệt)",
+          "explanation": "Mật khẩu phức tạp ngăn chặn hiệu quả các cuộc tấn công quét mật khẩu tự động."
+        }
+      ],
+      "full_transcript": "## Bài 9. An toàn thông tin trên Internet\n\n:::objectives\n- Biết một số tác hại và nguy cơ khi sử dụng Internet. Nêu và thực hiện được một số biện pháp phòng ngừa.\n- Trình bày được tầm quan trọng của sự an toàn và hợp pháp của thông tin cá nhân và tập thể.\n- Bảo vệ được thông tin và tài khoản cá nhân với sự hỗ trợ của người lớn.\n- Nêu được một vài cách thông dụng để chia sẻ thông tin của bản thân và tập thể sao cho an toàn và hợp pháp.\n- Nhận diện được một số thông điệp lừa đảo hoặc mang nội dung xấu.\n:::\n\nMột buổi sáng, Minh đến lớp với vẻ mặt buồn thiu tìm An để nói chuyện.\nMinh: Bạn biết không, tối qua tớ làm hỏng máy tính rồi. Tớ lo là các tệp ảnh chụp hôm đi dã ngoại trong máy bị mất.\nAn: Bạn đã làm gì để xảy ra sự cố này?\nMinh: Tớ tải một phần mềm trò chơi trên mạng và cài đặt, máy tính khởi động lại rồi bị treo luôn.\nAn: Máy tính của bạn có cài phần mềm chống virus không?\nMinh: Có! Nhưng vì háo hức muốn chơi nên tớ đã bỏ qua cảnh báo khi cài đặt.\nAn: Vấn đề là ở chỗ ấy đấy! Máy tính nhà bạn có thể đã bị nhiễm virus hoặc mã độc rồi. Bạn nên nói với bố mẹ nhờ chuyên gia máy tính kiểm tra xem sao.\n\n### 1. TÁC HẠI VÀ NGUY CƠ KHI SỬ DỤNG INTERNET\n\n:::activity title=\"Tác hại và nguy cơ\"\n1. Bạn Minh đã gặp rắc rối gì?\n2. Thảo luận nhóm: Tác hại và nguy cơ khi dùng Internet.\n:::\n\nInternet có thể là một công cụ tuyệt vời và hữu ích khi chúng ta biết cách sử dụng và khai thác nhưng cũng có thể có một số tác hại và nguy cơ như sau:\n- Thông tin cá nhân bị lộ hoặc bị đánh cắp: Khi sử dụng Internet, nếu không biết cách bảo mật thì thông tin cá nhân có thể bị lộ hoặc bị kẻ xấu đánh cắp và lợi dụng. Kẻ xấu có thể dùng những thông tin đó để bôi nhọ danh dự, để dụ dỗ, lừa đảo, tống tiền, khống chế chính bản thân người sử dụng.\n- Máy tính bị nhiễm virus hay mã độc: Dữ liệu trên máy tính bị mất hoặc bị sai lệch.\n\n<!-- page:39 -->\n- Bị lừa đảo, dụ dỗ, đe doạ, bắt nạt trên mạng: Kẻ xấu lừa đảo, dụ dỗ trên mạng với nhiều mục đích khác nhau. Chẳng hạn, có những kẻ dụ dỗ tiếp xúc với các nội dung không lành mạnh; kẻ muốn lôi kéo người khác vào con đường phạm tội thì cho xem nội dung bạo lực, ma tuý,... Có những trường hợp kẻ xấu dụ dỗ rồi đe doạ, bắt nạt nạn nhân khiến họ cảm thấy xấu hổ hoặc sợ hãi, ảnh hưởng đến sức khoẻ và tâm lí.\n- Thông tin không chính xác: Thông tin trên mạng đến từ nhiều nguồn khác nhau, có nhiều thông tin không được kiểm duyệt nên không chính xác. Có những kẻ lợi dụng mạng để đưa các tài liệu mang tính bạo lực, khuyến khích các hoạt động bất hợp pháp,... nhằm phục vụ cho lợi ích của chúng. Vì vậy chúng ta phải luôn cảnh giác và sáng suốt trong việc lựa chọn thông tin trên mạng.\n- Nghiện Internet, nghiện trò chơi trên mạng: Nhiều bạn trẻ bỏ rất nhiều thời gian vào mạng xã hội và chơi trò chơi trên mạng làm ảnh hưởng xấu đến tâm lí, sức khoẻ và hành vi dẫn đến bị căng thẳng, lo lắng, trầm cảm, bỏ bê việc học tập,...\n\n:::note\nTÁC HẠI, NGUY CƠ KHI DÙNG INTERNET\n- Thông tin cá nhân bị lộ hoặc bị đánh cắp.\n- Máy tính bị nhiễm virus hay mã độc.\n- Bị lừa đảo, dụ dỗ, đe doạ, bắt nạt trên mạng.\n- Tiếp nhận thông tin không chính xác.\n- Nghiện Internet, nghiện trò chơi trên mạng.\n:::\n\n:::question\n1. Em hãy tìm phương án sai.\nKhi dùng Internet có thể:\nA. Bị lôi kéo vào các hoạt động không lành mạnh.\nB. Máy tính bị nhiễm virus hoặc mã độc.\nC. Tin tưởng mọi nguồn thông tin trên mạng.\nD. Bị lừa đảo hoặc lợi dụng.\n2. Việc làm nào được khuyến khích khi sử dụng các dịch vụ trên Internet?\nA. Mở thư điện tử do người lạ gửi.\nB. Tải các phần mềm miễn phí trên Internet không có kiểm duyệt.\nC. Liên tục vào các trang xã hội để cập nhật thông tin.\nD. Vào trang web tìm kiếm để tìm tư liệu làm bài tập về nhà.\n:::\n\n### 2. MỘT SỐ QUY TẮC AN TOÀN KHI SỬ DỤNG INTERNET\n\n:::activity title=\"Quy tắc an toàn\"\n1. Em đã từng sử dụng Internet chưa? Em đã bao giờ gặp phải một trong những nguy cơ như trên chưa? Nếu gặp phải, em sẽ làm gì?\n2. Thảo luận nhóm: Em cần làm gì để phòng tránh những nguy cơ và tác hại có thể gặp phải khi sử dụng Internet?\n:::\n\n<!-- page:40 -->\n- GIỮ AN TOÀN: Bảo mật thông tin cá nhân và gia đình, không tiết lộ thông tin cá nhân trên mạng xã hội và cho người lạ.\n- KHÔNG GẶP GỠ: Không được một mình gặp gỡ người mà bạn chỉ quen biết qua mạng vì có thể bị nguy hiểm nếu gặp phải kẻ xấu. Đi cùng người lớn trong gia đình bạn nếu muốn gặp.\n- ĐỪNG CHẤP NHẬN: Chỉ mở thư điện tử và tin nhắn từ người mà bạn biết. Từ chối các lời mời vào hội nhóm trên mạng mà mình không biết. Cảnh giác với virus và tin nhắn rác.\n- KIỂM TRA ĐỘ TIN CẬY: Chỉ nên tìm kiếm thông tin từ các nguồn có sự kiểm duyệt hoặc các tổ chức, công ti có nguồn gốc và uy tín. Kiểm tra độ tin cậy của thông tin qua sự trợ giúp của người lớn trong gia đình hoặc thầy cô giáo.\n- HÃY NÓI RA: Khi gặp phải tình huống bị bắt nạt, đe doạ, lừa đảo hoặc dụ dỗ trên mạng, hãy chia sẻ với người tin cậy như thầy cô giáo, người lớn trong gia đình.\n\n:::note\nThông tin phải giữ AN TOÀN.\nChớ nên GẶP GỠ bạn vừa mới quen.\nKhông CHẤP NHẬN, chớ có quên.\nTăng độ TIN CẬY, điều nên giữ gìn.\nNÓI RA với người bạn tin.\nNăm quy tắc đó nên in vào lòng.\n:::\n\n:::caution\nGóc cha mẹ: Hãy làm bạn với con trong thế giới thông tin trên mạng Internet.\n:::\n\n:::question\n1. Em có thể đưa ra một số giải pháp để giữ bí mật thông tin cá nhân không?\n2. Trong 5 quy tắc trên, em thấy quy tắc nào quan trọng nhất? Tại sao?\n:::\n\n### 3. AN TOÀN THÔNG TIN\n\n:::activity title=\"Bảo vệ thông tin cá nhân\"\n1. Sau giờ thực hành ở phòng máy, bạn Minh quên đăng xuất tài khoản thư điện tử của mình và một ai đó đã dùng tài khoản thư điện tử của Minh để gửi nội dung không hay cho những người khác. Theo em, điều gì có thể xảy ra với Minh?\n2. Nếu thấy đường liên kết hoặc thư điện tử có chủ đề gây tò mò được gửi từ một người không quen biết thì em sẽ làm gì?\n3. Em hãy nêu một vài cách để bảo vệ tài khoản thư điện tử.\n:::\n\n<!-- page:41 -->\n- **Tầm quan trọng của sự an toàn và hợp pháp của thông tin cá nhân và tập thể**: Trong tình huống ở Hoạt động 3, tài khoản cá nhân của Minh đã bị người khác sử dụng với mục đích xấu. Cá nhân, tập thể có thể bị lợi dụng hoặc gặp nguy hiểm nếu thông tin của họ rơi vào tay kẻ xấu. Em cần biết thông tin cá nhân, tập thể được pháp luật bảo vệ, nếu cần thiết em có thể yêu cầu pháp luật can thiệp.\n- **Bảo vệ thông tin và tài khoản cá nhân với sự giúp đỡ của người lớn**: Để bảo vệ thông tin cá nhân, em cần thực hiện một số biện pháp như: Đăng xuất các tài khoản khi đã dùng xong. Đặt mật khẩu mạnh (đủ dài, gồm chữ cái viết hoa và viết thường, chữ số, kí tự đặc biệt) để khó bị phát hiện bởi các chương trình máy tính hay bị người khác đoán biết. Bảo vệ mật khẩu khi nhập, tránh bị người khác nhìn thấy hoặc đánh cắp. Nhờ người lớn hoặc chuyên gia cài đặt chương trình diệt virus cho máy tính. Tránh dùng mạng công cộng vì các mạng này thường bảo mật không tốt. Không truy cập vào các liên kết lạ; không mở thư điện tử và tệp đính kèm gửi từ những người không quen; không kết bạn và nhắn tin cho người lạ; không đồng ý tham gia các câu lạc bộ chưa rõ nguồn gốc trên mạng.\n- **Nhận diện một số thông điệp lừa đảo hoặc mang nội dung xấu**: Để bảo vệ thông tin và tài khoản cá nhân, em cần biết một số thông điệp lừa đảo hoặc mang nội dung xấu. Những kẻ lừa đảo qua mạng thường dùng thư điện tử, tin nhắn giả mạo, yêu cầu kết bạn hoặc mời tham gia các câu lạc bộ,... để dụ dỗ em chia sẻ thông tin cá nhân, đánh cắp tài khoản và mật khẩu.\n\n:::activity title=\"Chia sẻ thông tin an toàn\"\n1. Một bạn quen trên mạng xin số điện thoại và địa chỉ của em để gặp nhau nói chuyện. Em có nên cho không? Tại sao?\n2. Em được một bạn gửi qua mạng cho một số thông tin không tốt về một bạn khác cùng lớp. Em có nên đăng lên mạng để mọi người cùng biết không?\n:::\n\nThông tin cá nhân chỉ nên chia sẻ cho người mình biết rõ và tin tưởng ở thế giới thực trong các trường hợp cần thiết. Một trong các đặc điểm của Internet là tính ẩn danh, không ai có thể biết được thực chất người đứng sau một tài khoản trên mạng là ai. Ngay cả khi em nhận được tin nhắn qua mạng hỏi thông tin cá nhân từ tài khoản của người mình tin tưởng thì cũng cần xác nhận lại xem có đúng là người đó hỏi không bằng cách gọi điện thoại hoặc gặp trực tiếp chứ không nên chia sẻ ngay.\nNên chặn tài khoản của kẻ xấu và thông báo với bố mẹ hoặc thầy cô giáo để nhận được sự giúp đỡ.\nThông tin trên mạng đến từ nhiều nguồn khác nhau, không có ai kiểm chứng. Em cần tiếp nhận thông tin có chọn lọc, không chia sẻ thông tin từ những nguồn không tin tưởng. Chỉ nên chia sẻ thông tin từ các cơ quan, tổ chức chính thống. Không chia sẻ và lan truyền tin giả làm tổn thương đến người khác.\n\n<!-- page:42 -->\n:::note\nMỘT SỐ BIỆN PHÁP BẢO VỆ THÔNG TIN, TÀI KHOẢN CÁ NHÂN VÀ CHIA SẺ THÔNG TIN AN TOÀN.\n- Cài đặt và cập nhật phần mềm chống virus.\n- Đặt mật khẩu mạnh. Bảo vệ mật khẩu.\n- Đăng xuất các tài khoản khi đã dùng xong.\n- Tránh dùng mạng công cộng.\n- Không truy cập vào các liên kết lạ; không mở thư điện tử và tệp đính kèm gửi từ những người không quen; không kết bạn và nhắn tin cho người lạ.\n- Không chia sẻ thông tin cá nhân và những thông tin chưa được kiểm chứng trên Internet; không lan truyền tin giả làm tổn thương người khác.\n:::\n\n:::question\nLời khuyên nào sai khi em muốn bảo vệ máy tính của mình?\nA. Đừng bao giờ mở thư điện tử và mở tệp đính kèm thư từ những người không quen biết.\nB. Luôn nhớ đăng xuất khi sử dụng xong máy tính, thư điện tử.\nC. Chẳng cần làm gì vì máy tính đã được cài đặt sẵn các thiết bị bảo vệ từ nhà sản xuất.\nD. Nên cài đặt phần mềm bảo vệ máy tính khỏi virus và thường xuyên cập nhật phần mềm bảo vệ.\n:::\n\n:::question\n**LUYỆN TẬP**\n1. Khi sử dụng Internet, những việc làm nào sau đây có thể khiến em gặp nguy cơ bị hại?\nA. Tải phần mềm, tệp miễn phí trên Internet.\nB. Mở liên kết được cung cấp trong thư điện tử không biết rõ nguồn gốc.\nC. Định kì thay đổi mật khẩu của tài khoản cá nhân trên mạng xã hội và thư điện tử.\nD. Khi có kẻ đe doạ mình trên mạng không cho bố mẹ hoặc thầy cô giáo biết.\nE. Làm theo các lời khuyên và bài hướng dẫn sử dụng thuốc trên mạng.\n2. Theo em, những tình huống nào sau đây là rủi ro khi sử dụng Internet?\nA. Máy tính bị hỏng do nhiễm virus hoặc mã độc.\nB. Thông tin cá nhân hoặc tập thể bị đánh cắp.\nC. Tài khoản ngân hàng bị mất tiền.\nD. Bị bạn quen trên mạng lừa đảo.\nE. Nghiện mạng xã hội, nghiện trò chơi trên mạng.\nF. Hoàn thành chương trình học ngoại ngữ trực tuyến.\n:::\n\n:::question\n**VẬN DỤNG**\n1. Em hãy đưa ra một số cách nhận diện những trò lừa đảo trên Internet.\n2. Em sẽ làm gì khi phát hiện bạn bè hoặc người thân có nguy cơ bị hại khi truy cập mạng?\n3. Em nên làm gì để bảo vệ thông tin và tài khoản cá nhân?\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 6,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 5: Ứng dụng tin học",
+        "lesson_title": "Sơ đồ tư duy",
+        "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI10",
+        "curriculum": "GDPT 2018",
+        "book_id": "06-sgk-tin-hoc-6",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Hiểu bản chất và phương pháp tổ chức ý tưởng dưới dạng sơ đồ tư duy.",
+        "Giải thích được lợi ích của việc sử dụng sơ đồ tư duy và ưu thế khi tạo sơ đồ bằng phần mềm máy tính.",
+        "Tạo dựng được sơ đồ tư duy cơ bản thông qua phần mềm chuyên dụng."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Sơ đồ tư duy",
+          "type": "definition",
+          "statement": "Sơ đồ tư duy (mind map) là phương pháp ghi chép và tổ chức thông tin trực quan theo mô hình nhánh phân cấp, kết hợp từ khoá, hình ảnh gợi nhớ và đường nối nhằm kích thích não bộ phát triển tư duy sáng tạo."
+        },
+        {
+          "concept": "Cấu trúc sơ đồ tư duy",
+          "type": "fact",
+          "statement": "Sơ đồ tư duy bắt đầu bằng một chủ đề chính đặt ở trung tâm, sau đó phát triển toả ra các chủ đề nhánh cấp 1, cấp 2 và các nhánh chi tiết bổ sung."
+        },
+        {
+          "concept": "Ưu điểm của phần mềm tạo sơ đồ tư duy",
+          "type": "fact",
+          "statement": "So với vẽ thủ công trên giấy, phần mềm vẽ sơ đồ tư duy giúp dễ dàng chỉnh sửa, chèn thêm nhánh, thay đổi bố cục linh hoạt, lưu trữ lâu dài và chia sẻ nhanh qua môi trường số."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng sơ đồ tư duy phải chép trọn vẹn cả đoạn văn dài vào từng nhánh.",
+          "remediation": "Sơ đồ tư duy chỉ sử dụng từ khoá cô đọng và biểu tượng hình ảnh để gợi mở liên tưởng, không phải là nơi sao chép nguyên văn."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Cấu trúc nhánh của sơ đồ tư duy",
+          "code": "Chủ đề chính: KẾ HOẠCH HÈ\n├── Nhánh 1: Học tập (Đọc sách, Tiếng Anh)\n├── Nhánh 2: Thể thao (Bơi lội, Cầu lông)\n└── Nhánh 3: Du lịch (Quê ngoại, Biển Sầm Sơn)",
+          "explanation": "Các ý tưởng phân cấp rõ ràng từ chủ đề trung tâm toả ra các nhánh chủ đề con giúp bao quát toàn diện kế hoạch."
+        }
+      ],
+      "full_transcript": "## BÀI 10. SƠ ĐỒ TƯ DUY\n\n:::objectives\n**SAU BÀI NÀY EM SẼ:**\n- Sắp xếp được một cách lôgic và trình bày được dưới dạng sơ đồ tư duy các ý tưởng, khái niệm.\n- Giải thích được lợi ích của sơ đồ tư duy, nêu được nhu cầu sử dụng phần mềm sơ đồ tư duy trong học tập và trao đổi thông tin.\n- Tạo được sơ đồ tư duy đơn giản bằng phần mềm.\n:::\n\nCỗ máy thời gian đưa An, Minh và Khoa gặp nhau ở tương lai, khi cả ba bạn đã 50 tuổi.\n**Minh:** Ngày xưa lớp mình cũng hăng hái tham gia nhiều hoạt động nhỉ.\n**An:** Ừ, vì thế mà chúng mình có rất nhiều kỉ niệm.\n**Khoa:** Này các bạn, nhiều lúc nhớ về những kỉ niệm xưa, khi chúng ta học cùng nhau, tớ lục tìm tư liệu mà chẳng lưu giữ được gì. Giá hồi đó lớp mình làm một cuốn sổ lưu niệm của lớp, ghi lại các hình ảnh, thông tin, kỉ niệm,... thì tốt quá!\n\n:::activity\n### Hoạt động 1: Sổ lưu niệm của lớp\n1. Hãy tưởng tượng khi 50 tuổi, em tìm thấy cuốn sổ lưu niệm đã cũ của lớp mình. Hãy viết ra ba điều mà cuốn sổ lưu niệm làm em thích thú, một điều làm em hạnh phúc và một điều gợi lại cho em kỉ niệm buồn.\n2. Theo em sổ lưu niệm sẽ gồm những thông tin gì?\n:::\n\n### 1. SƠ ĐỒ TƯ DUY\n\nĐể ghi lại thông tin về một chủ đề nào đó, chúng ta có rất nhiều cách, ví dụ như: liệt kê bằng văn bản, dùng bảng biểu, dùng sơ đồ,... Một trong các cách đó là dùng sơ đồ tư duy.\n\nNội dung văn bản ở Hình 5.1 được biểu diễn bằng sơ đồ tư duy ở Hình 5.2.\n\n:::note\n*Tony Buzan (sinh năm 1942 tại Luân Đôn, Anh) là người sáng tạo ra sơ đồ tư duy. Sơ đồ tư duy là một phương pháp ghi nhớ, sắp xếp và lưu trữ thông tin. Thông tin được chia thành các chủ đề chính, chủ đề nhánh có mối quan hệ, liên kết với nhau. Sơ đồ tư duy dùng các từ khoá, hình ảnh để gợi nhớ và các đường nối để biểu diễn thông tin. Mỗi hình ảnh và từ khoá trong sơ đồ tư duy giúp ghi nhớ thông tin, làm nảy sinh những ý tưởng mới, thúc đẩy tư duy và tăng khả năng sáng tạo.*\n\n*Nhờ sơ đồ tư duy, người xem có được cái nhìn tổng thể về vấn đề, nhanh chóng và dễ dàng nắm bắt thông tin, do đó dễ dàng ghi nhớ và tiết kiệm thời gian.*\n:::\n\n:::figure\nHình 5.1. Giới thiệu sơ đồ tư duy\n:::\n\n<!-- page:44 -->\n:::figure\nHình 5.2. Sơ đồ tư duy\n:::\n\n:::activity\n### Hoạt động 2: Sơ đồ tư duy\nEm hãy quan sát sơ đồ tư duy ở Hình 5.2 và trả lời các câu hỏi sau:\n1. Cách biểu diễn nào (văn bản, sơ đồ tư duy) dễ hiểu, dễ nhớ và thú vị hơn?\n2. Sử dụng sơ đồ tư duy có lợi ích gì?\n3. Tên của chủ đề chính là gì? Tên của các chủ đề nhánh (triển khai từ chủ đề chính) là gì?\n4. Các ý chi tiết của chủ đề nhánh \"Thành phần\" là gì?\n:::\n\n:::note\n- Sơ đồ tư duy là phương pháp trình bày thông tin một cách trực quan bằng cách sử dụng văn bản, hình ảnh và các đường nối.\n- Sơ đồ tư duy tận dụng tối đa khả năng ghi nhận hình ảnh của bộ não, giúp chúng ta dễ dàng ghi nhớ chi tiết, tổng hợp hay phân tích vấn đề.\n:::\n\n:::question\nEm hãy chọn các phương án đúng.\n1. Sơ đồ tư duy giúp chúng ta:\nA. Ghi nhớ tốt hơn.\nB. Giải các bài toán.\nC. Sáng tạo hơn.\nD. Nhìn thấy bức tranh tổng thể.\n\n2. Sơ đồ tư duy là:\nA. Một công cụ tổ chức thông tin phù hợp với quá trình tư duy.\nB. Một phương pháp chuyển tải thông tin.\nC. Một cách ghi chép sáng tạo.\nD. Một công cụ soạn thảo văn bản.\n:::\n\n<!-- page:45 -->\n### 2. CÁCH TẠO SƠ ĐỒ TƯ DUY\n\nĐể tạo sơ đồ tư duy, em có thể vẽ thủ công hoặc sử dụng phần mềm trên máy tính. Dù thực hiện theo cách nào thì việc tạo sơ đồ tư duy cũng thực hiện theo các bước sau đây:\n- Viết chủ đề chính ở giữa tờ giấy. Dùng hình chữ nhật, elip hay bất cứ hình gì em muốn bao xung quanh chủ đề chính.\n- Từ chủ đề chính, vẽ các chủ đề nhánh.\n- Phát triển thông tin chi tiết cho mỗi chủ đề nhánh, lưu ý sử dụng từ khoá hoặc hình ảnh.\n- Có thể tạo thêm nhánh con khi bổ sung thông tin vì sơ đồ tư duy có thể mở rộng về mọi phía.\n\n:::note\nNên sử dụng màu sắc khi tạo sơ đồ tư duy vì màu sắc có tác dụng kích thích não bộ.\n:::\n\n:::activity\n### Hoạt động 3: Nội dung cuốn sổ lưu niệm\n1. Em và các bạn cùng thảo luận nhóm để bàn về nội dung cuốn sổ lưu niệm của lớp, sau đó tạo sơ đồ tư duy trên giấy để ghi lại kết quả thảo luận theo gợi ý trong Hình 5.3.\n2. Theo em vẽ sơ đồ tư duy thủ công trên giấy có hạn chế gì?\n:::\n\n:::figure\nHình 5.3. Sơ đồ tư duy ghi lại các nội dung có trong cuốn sổ lưu niệm lớp 6A\n:::\n\n<!-- page:46 -->\n:::question\nEm hãy chọn phương án trả lời đúng cho câu hỏi sau:\nƯu điểm của việc tạo sơ đồ tư duy thủ công trên giấy là gì?\nA. Dễ sắp xếp, bố trí, thay đổi, thêm bớt nội dung.\nB. Sản phẩm tạo ra dễ dàng sử dụng cho các mục đích khác nhau như: đưa vào bài trình chiếu, gửi cho bạn qua thư điện tử,...\nC. Sản phẩm tạo ra nhanh chóng, dễ dàng chia sẻ cho nhiều người ở các địa điểm khác nhau.\nD. Có thể thực hiện ở bất cứ đâu, chỉ cần giấy và bút. Thể hiện được phong cách riêng của người tạo.\n:::\n\n### 3. THỰC HÀNH: TẠO SƠ ĐỒ TƯ DUY BẰNG PHẦN MỀM MÁY TÍNH\n\nCó nhiều cách giúp chúng ta tạo sơ đồ tư duy trên máy tính như: sử dụng các công cụ chèn hình khối, sơ đồ trong phần mềm soạn thảo văn bản, công cụ vẽ hình trong các phần mềm xử lí ảnh,... Tuy nhiên, có nhiều phần mềm chuyên dùng cho việc tạo sơ đồ tư duy như: MindMaple Lite, FreeMind, iMindMap, MindMaple, Mind Manager,... Các phần mềm này cho phép chúng ta tạo sơ đồ tư duy dễ dàng, chính xác và nhanh chóng.\n\n**Nhiệm vụ**\nSử dụng phần mềm sơ đồ tư duy để tạo sơ đồ tư duy ghi lại các nội dung có trong cuốn sổ lưu niệm của lớp đã được hoàn thành ở Hoạt động 3.\n\n**Hướng dẫn**\n*(Hướng dẫn sau đây sử dụng phần mềm MindMaple Lite để minh hoạ. Thao tác với các phần mềm tạo sơ đồ tư duy khác cũng tương tự.)*\n\n**a) Khởi động phần mềm**\n- Sau khi khởi động, giao diện phần mềm được mở ra như hình sau:\n\n:::figure\nGiao diện phần mềm MindMaple Lite\n:::\n\n<!-- page:47 -->\n**b) Tạo sơ đồ tư duy**\n- Thực hiện các bước tạo sơ đồ tư duy theo hướng dẫn trong hình sau:\n1. Nháy chuột vào File\n2. Chọn New\n3. Chọn một mẫu\n4. Nháy chuột vào Create\n\nSơ đồ tư duy được tạo ra với chủ đề chính là một khung `Central Topic`. Nháy chuột vào khung để nhập tên chủ đề chính `SỔ LƯU NIỆM LỚP 6A`.\n\n**c) Tạo các chủ đề nhánh**\n- Nháy chuột vào ô `SỔ LƯU NIỆM LỚP 6A` để chọn chủ đề chính.\n- Chọn **Insert/Subtopic**.\nMột chủ đề nhánh được tạo ra và nối với chủ đề chính vừa chọn.\n- Nháy chuột vào chủ đề nhánh vừa tạo để nhập tên: `Giới thiệu thành viên`.\n- Thực hiện tương tự để tạo các chủ đề nhánh khác của sơ đồ tư duy.\n\n:::note\n*Chú ý: Tạo chủ đề nhánh cho chủ đề nào thì nháy chuột chọn chủ đề đó trước khi tạo.*\n:::\n\n:::figure\nSơ đồ tư duy Sổ lưu niệm lớp 6A đang hoàn thiện nhánh\n:::\n\n<!-- page:48 -->\n**d) Ghi lại kết quả**\n- Thực hiện các bước cần thiết để hoàn thành sơ đồ tư duy ghi lại nội dung cuốn sổ lưu niệm của lớp em.\n- Sau khi tạo xong chọn **File/Save** và lưu tệp với tên `SoLuuNiem.emm`.\n\n:::note\nSau khi vẽ sơ đồ tư duy thủ công trên giấy và thực hành tạo sơ đồ tư duy bằng phần mềm máy tính, em có thể so sánh và thấy ngay được ưu điểm của việc tạo sơ đồ tư duy bằng phần mềm máy tính. Phần mềm máy tính giúp em tạo sơ đồ tư duy dễ dàng, nhanh chóng; dễ sửa chữa và điều chỉnh; nhanh chóng chia sẻ và trao đổi.\nEm có thể sử dụng phần mềm tạo sơ đồ tư duy để ghi lại nội dung kiến thức các môn học như Toán, Ngữ văn, Lịch sử và Địa lí,... hoặc kế hoạch hoạt động ngoại khoá, kế hoạch đi du lịch,... Nhờ các sơ đồ tư duy đó em có thể ghi nhớ thông tin nhanh hơn, lâu hơn,... và dễ dàng nhớ lại khi cần thiết. Em có thể in sơ đồ tư duy trong máy tính ra giấy, có thể chia sẻ, trao đổi sơ đồ tư duy với thầy cô và bạn bè qua Internet.\n:::\n\n:::activity\n### Luyện tập\nEm hãy thực hiện các công việc sau đây cho sơ đồ tư duy ghi lại nội dung cuốn sổ lưu niệm của lớp em:\na) Bổ sung các nhánh nội dung cho sơ đồ tư duy (nếu cần).\nb) Chỉnh sửa màu sắc và kiểu đường nối. Bổ sung hình ảnh, biểu tượng,... để tăng hiệu quả trình bày cho sơ đồ tư duy.\nc) Chia sẻ sơ đồ tư duy cho thầy cô giáo và các bạn để cả lớp trao đổi, thống nhất nội dung của cuốn sổ lưu niệm.\n:::\n\n:::activity\n### Vận dụng\nEm hãy dùng sơ đồ tư duy (vẽ trên giấy hoặc tạo bằng phần mềm) trình bày tóm tắt nội dung Bài 9. An toàn thông tin trên Internet.\n:::\n\n<!-- page:49 -->"
+    },
+    {
+      "metadata": {
+        "grade": 6,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 5: Ứng dụng tin học",
+        "lesson_title": "Định dạng văn bản",
+        "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI11",
+        "curriculum": "GDPT 2018",
+        "book_id": "06-sgk-tin-hoc-6",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nêu được các chức năng đặc trưng của phần mềm soạn thảo văn bản.",
+        "Trình bày tác dụng của các công cụ căn lề, định dạng đoạn và định dạng trang.",
+        "Thực hiện được các thao tác định dạng đoạn văn bản, bố trí hướng trang, lề trang và lệnh in văn bản."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Chức năng phần mềm soạn thảo",
+          "type": "fact",
+          "statement": "Phần mềm soạn thảo văn bản cung cấp các khả năng: tạo lập, chỉnh sửa, định dạng chữ/đoạn/trang, lưu trữ tệp tin trên đĩa hoặc đám mây, và xuất in văn bản ra giấy."
+        },
+        {
+          "concept": "Định dạng đoạn văn bản",
+          "type": "procedure",
+          "statement": "Định dạng đoạn thực hiện thông qua nhóm lệnh Paragraph: căn lề (trái, phải, giữa, đều hai bên), tăng giảm mức thụt lề đầu dòng, thiết lập khoảng cách giữa các dòng và giữa các đoạn."
+        },
+        {
+          "concept": "Định dạng trang văn bản",
+          "type": "procedure",
+          "statement": "Định dạng trang được cấu hình trong Page Setup gồm: hướng trang (đứng Portrait hoặc ngang Landscape), kích thước lề trang (lề trên, dưới, trái, phải) và khổ giấy (phổ biến là A4)."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Dùng phím cách (Spacebar) lặp lại nhiều lần để căn giữa tiêu đề hoặc thụt đầu dòng đoạn văn.",
+          "remediation": "Cách làm này gây sai lệch bố cục khi thay đổi kích cỡ chữ; phải sử dụng công cụ căn lề giữa (Center) và thụt lề chuẩn trong nhóm lệnh Paragraph."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Thao tác định dạng văn bản chuẩn trong Word",
+          "code": "1. Chọn khối văn bản cần định dạng.\n2. Thẻ Home -> Nhóm Paragraph: chọn Justify (căn đều hai bên) cho nội dung, Center (căn giữa) cho tiêu đề.\n3. Thẻ Page Layout -> Margins: chọn Normal (Top 2.54cm, Bottom 2.54cm, Left 2.54cm, Right 2.54cm).\n4. Thẻ Page Layout -> Orientation: chọn Portrait (hướng đứng).",
+          "explanation": "Quy trình thiết lập chuẩn giúp trang tài liệu cân đối, đẹp mắt và phù hợp tiêu chuẩn in ấn."
+        }
+      ],
+      "full_transcript": "## BÀI 11. ĐỊNH DẠNG VĂN BẢN\n\n:::objectives\n**SAU BÀI NÀY EM SẼ:**\n- Nêu được các chức năng đặc trưng của những phần mềm soạn thảo văn bản.\n- Trình bày được tác dụng của công cụ căn lề, định dạng văn bản.\n- Thực hiện được việc định dạng văn bản, trình bày trang văn bản và in.\n:::\n\nBa bạn An, Minh và Khoa đã bàn về nội dung cuốn sổ lưu niệm của lớp. Nhưng còn một câu hỏi phải trả lời là dùng công cụ gì để làm cuốn sổ này.\n**An:** Nội dung cuốn sổ gồm những bài viết cảm nghĩ, ảnh chụp, danh sách các bạn trong lớp,... Tớ nghĩ mình mua một cuốn sổ để viết và dán ảnh vào đó.\n**Minh:** Thử cân nhắc làm trên máy tính xem sao. Những năm ở Tiểu học, chúng mình đã học sử dụng nhiều phần mềm trên máy tính.\n**Khoa:** Nếu làm trên máy tính, mình có thể gửi cho thầy cô và các bạn xem trước để góp ý, khi cần sửa lại cũng thuận tiện. Hơn nữa, ngoài cuốn sổ lưu niệm in ra cho mỗi bạn, mình vẫn còn tệp lưu trữ trong máy tính để phòng khi cuốn sổ đã in bị hỏng hoặc thất lạc.\n\n### 1. PHẦN MỀM SOẠN THẢO VĂN BẢN\n\n:::activity\n### Hoạt động 1: Phần mềm soạn thảo văn bản\n1. Dựa vào sơ đồ tư duy trình bày nội dung cuốn sổ lưu niệm ở Bài 10, em hãy lựa chọn các phần mềm cần sử dụng để tạo nội dung cho cuốn sổ trên máy tính.\n2. Các phần mềm đó cần có chức năng gì để giúp em hoàn thành công việc?\n:::\n\n:::note\nPhần mềm soạn thảo văn bản có thể được cài đặt trên máy tính hoặc chạy trực tuyến trên Internet,... Có nhiều loại phần mềm soạn thảo văn bản khác nhau, chúng đều có các chức năng cơ bản sau đây:\n- Tạo và định dạng văn bản.\n- Biên tập, chỉnh sửa nội dung.\n- Lưu trữ văn bản.\n- In văn bản.\n\nĐể nâng cao hiệu quả sử dụng, phần mềm soạn thảo còn có một số chức năng nâng cao khác:\n- Xem lại và theo dõi sự thay đổi của tài liệu.\n- Lưu trữ tài liệu nhờ công nghệ đám mây để có thể đồng bộ và lấy tài liệu từ máy tính, điện thoại di động hay máy tính bảng.\n- Làm việc cộng tác với người khác trên cùng một tài liệu mọi lúc mọi nơi.\n\nVới những chức năng này, chúng ta có thể sử dụng phần mềm soạn thảo văn bản để tạo ra các tài liệu khác nhau như cuốn sách, bài viết, báo cáo, bản tin, tờ rơi,...\n:::\n\n:::question\nEm sẽ sử dụng những chức năng nào của phần mềm soạn thảo văn bản để tạo nội dung cho cuốn sổ lưu niệm?\n:::\n\n<!-- page:50 -->\n### 2. ĐỊNH DẠNG VĂN BẢN VÀ IN\n\nỞ cấp Tiểu học, chúng ta đã học cách tạo văn bản chứa kí tự và định dạng kí tự. Để văn bản được trình bày đẹp, dễ đọc, dễ nhớ thì ngoài việc định dạng kí tự, chúng ta cần định dạng đoạn và định dạng trang văn bản.\n\n**a) Định dạng đoạn văn bản**\nTrong phần mềm soạn thảo văn bản, đoạn là phần văn bản thường được phân cách bởi dấu ngắt đoạn. Dấu ngắt đoạn xuất hiện khi chúng ta nhấn phím **Enter**. Việc định dạng giúp chúng ta thay đổi cách trình bày của đoạn trong văn bản. Ví dụ: tăng, giảm lề của đoạn, căn chỉnh lề, đặt khoảng cách giữa các dòng trong đoạn,... Các lệnh định dạng đoạn nằm trong thẻ **Home**, ở nhóm lệnh **Paragraph**.\n\n:::figure\nHình 5.4. Các lệnh định dạng đoạn văn bản\n:::\n\n:::figure\nHình 5.5. Đoạn văn bản sau khi được định dạng\n:::\n\n**b) Định dạng trang văn bản**\nMỗi cuốn sách có hình dạng và kích thước khác nhau phụ thuộc vào việc định dạng trang văn bản. Để văn bản đẹp và có bố cục hài hoà, em cần định dạng trang văn bản. Các lệnh định dạng trang văn bản nằm trong thẻ **Page Layout**, ở nhóm lệnh **Page Setup**. Các yêu cầu cơ bản khi trình bày trang văn bản gồm:\n- Chọn hướng trang (Orientation): trang đứng (Portrait) hay trang ngang (Landscape).\n- Đặt lề trang (Margins): lề trái (Left), lề phải (Right), lề trên (Top) và lề dưới (Bottom).\n- Lựa chọn khổ giấy (Size): khổ giấy phổ biến là khổ A4.\n\n<!-- page:51 -->\n:::figure\nHình 5.6. Trình bày trang văn bản\n:::\n\n**c) In văn bản**\nSau khi hoàn thành việc tạo văn bản, em có thể in văn bản ra giấy. Để thực hiện công việc này, trong thẻ **File**, em chọn lệnh **Print**.\n\n:::figure\nHình 5.7. Các lệnh để in văn bản\n:::\n\n<!-- page:52 -->\n### 3. THỰC HÀNH: ĐỊNH DẠNG VĂN BẢN\n\n**Nhiệm vụ**\nCuốn sổ lưu niệm của lớp chứa những bài viết cảm nghĩ về bạn bè, thầy cô và mái trường. Hình 5.8 là bài viết *Cảm nghĩ về nhóm bạn thân lớp 6A* của bạn An. Em hãy tham khảo bài viết này để soạn một bài viết cảm nghĩ của em trên phần mềm soạn thảo văn bản. Bài viết của em sẽ là một trang trong cuốn sổ lưu niệm của lớp.\nMột số công việc em cần làm:\n- Nhập nội dung văn bản, chèn hình ảnh.\n- Căn lề các đoạn văn bản.\n- Chọn hướng trang, chọn lề trang.\n- Xem trang in để điều chỉnh lại việc căn lề đoạn và căn lề trang (nếu cần).\n- Lưu tệp văn bản.\n\n:::figure\nHình 5.8. Bài viết của bạn An\n:::\n\n**Hướng dẫn**\n*(Hướng dẫn sau đây sử dụng phần mềm Microsoft Word để minh hoạ.)*\n\n**a) Khởi động phần mềm và nhập nội dung**\n- Nháy đúp chuột vào biểu tượng phần mềm trên màn hình nền.\n- Nhập nội dung văn bản.\n- Chọn **Insert/Picture** để mở hộp thoại **Insert Picture** và chèn ảnh.\n\n**b) Căn lề đoạn văn bản**\nTrong bài viết của An, phần tiêu đề, hình ảnh và giới thiệu tên của An được căn lề giữa, phần văn bản còn lại được căn đều hai bên. Để thực hiện căn lề, em làm như sau:\n- Chọn dòng tiêu đề *Cảm nghĩ về nhóm bạn thân lớp 6A*, hình ảnh và dòng *Tớ là An*.\n- Nháy chuột vào thẻ **Home** và chọn biểu tượng căn giữa để căn lề giữa.\n- Thực hiện tương tự để căn lề cho các đoạn văn trong bài viết.\n\n**c) Chọn hướng trang, lề trang**\nGiả sử em muốn chọn hướng trang bài viết *Cảm nghĩ về nhóm bạn thân lớp 6A* của bạn An là hướng đứng (Portrait), mẫu đặt lề trang là Normal, khi đó em thực hiện theo các bước sau:\n\n<!-- page:53 -->\n- **Chọn hướng trang (Orientation):**\n1. Nháy chuột chọn **Page Layout**\n2. Tìm **Page Setup**\n3. Nháy chuột chọn **Orientation** và chọn hướng trang đứng **Portrait**\n\n:::figure\nHình 5.9. Cách thay đổi hướng trang\n:::\n\n- **Chọn lề trang (Margins):**\n1. Nháy chuột chọn **Page Layout**\n2. Tìm **Page Setup**\n3. Nháy chuột chọn **Margins** và chọn mẫu đặt lề trang là **Normal**\n\n:::figure\nHình 5.10. Cách thay đổi lề trang\n:::\n\n**d) Lưu tệp**\n- Chọn **File/Save** để lưu tệp văn bản với tên `CamNghiVeBan.docx`.\n\n:::activity\n### Luyện tập\n1. Em hãy chọn hướng trang phù hợp cho các văn bản sau:\na) Đơn xin nghỉ học.\nb) Báo cáo tổng kết năm học của lớp.\nc) Sổ lưu niệm của lớp.\nd) Sách ảnh chứa ảnh phong cảnh.\n2. Em chọn loại căn lề nào khi trình bày nội dung bài thơ lục bát trên phần mềm soạn thảo văn bản? Tại sao?\n3. Em hãy soạn thảo *Đơn xin nghỉ học* và thực hiện các thao tác định dạng hợp lí.\n:::\n\n:::activity\n### Vận dụng\nTrong bài học trước, em đã cùng các bạn sử dụng sơ đồ tư duy để trình bày kết quả thảo luận về nội dung cuốn sổ lưu niệm của lớp. Em hãy thực hiện các công việc sau:\na) Soạn thảo thêm nội dung cho cuốn sổ lưu niệm (bài viết cảm nghĩ, bài viết giới thiệu hoạt động, sự kiện,...).\nb) Chèn thêm hình ảnh minh hoạ.\nc) Căn lề và định dạng trang để có được bố cục hợp lí và đẹp.\nd) Lưu lại tệp để dùng cho việc tạo cuốn sổ lưu niệm của lớp.\n:::\n\n<!-- page:54 -->"
+    },
+    {
+      "metadata": {
+        "grade": 6,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 5: Ứng dụng tin học",
+        "lesson_title": "Trình bày thông tin ở dạng bảng",
+        "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI12",
+        "curriculum": "GDPT 2018",
+        "book_id": "06-sgk-tin-hoc-6",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Hiểu được ưu thế vượt trội của việc biểu diễn thông tin bằng bảng biểu.",
+        "Tạo lập và tuỳ biến bảng dữ liệu bằng phần mềm soạn thảo văn bản.",
+        "Thực hiện các thao tác căn chỉnh ô, gộp tách ô, và chỉnh sửa kích thước hàng/cột."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Ưu điểm của dạng bảng",
+          "type": "fact",
+          "statement": "Trình bày thông tin dưới dạng bảng giúp nội dung trở nên cô đọng, rõ ràng, dễ đối chiếu so sánh, tổng hợp và tìm kiếm dữ liệu thống kê một cách khoa học."
+        },
+        {
+          "concept": "Cấu trúc của bảng",
+          "type": "definition",
+          "statement": "Bảng được hình thành từ lưới các hàng (rows) và cột (columns), giao điểm giữa một hàng và một cột tạo thành một ô (cell) để chứa văn bản, số hoặc hình ảnh."
+        },
+        {
+          "concept": "Thao tác quản trị bảng",
+          "type": "procedure",
+          "statement": "Các thao tác với bảng trong thẻ Table Tools gồm: chèn/xoá hàng và cột, gộp nhiều ô thành một ô (Merge Cells), căn lề văn bản trong ô, và kéo thả biên để thay đổi kích cỡ hàng cột."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng ô trong bảng chỉ có thể chứa văn bản thuần tuý chứ không chứa được hình ảnh.",
+          "remediation": "Ô trong bảng có thể chứa văn bản, kí hiệu, biểu tượng và hình ảnh minh hoạ một cách linh hoạt."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Tạo bảng thời khoá biểu lớp học",
+          "code": "Thao tác trong Microsoft Word:\n1. Đặt con trỏ -> Thẻ Insert -> Chọn Table -> Di chuột chọn ma trận 6 cột x 5 hàng (hoặc chọn Insert Table và nhập 6 columns, 5 rows).\n2. Điền tiêu đề hàng đầu: Thứ 2 | Thứ 3 | Thứ 4 | Thứ 5 | Thứ 6 | Thứ 7.\n3. Thẻ Layout -> Alignment: chọn Align Center (căn giữa theo cả chiều ngang và chiều dọc).",
+          "explanation": "Việc tạo bảng với số hàng cột chuẩn xác giúp trình bày lịch trình gọn gàng, mạch lạc."
+        }
+      ],
+      "full_transcript": "## BÀI 12. TRÌNH BÀY THÔNG TIN Ở DẠNG BẢNG\n\n:::objectives\n**SAU BÀI NÀY EM SẼ:**\n- Biết được ưu điểm của việc trình bày thông tin ở dạng bảng.\n- Trình bày được thông tin ở dạng bảng bằng phần mềm soạn thảo văn bản.\n:::\n\nCuốn sổ lưu niệm mà ba bạn An, Minh và Khoa đang làm cần bổ sung danh sách gồm ảnh và thông tin ngắn về các bạn trong lớp. Ba bạn đang băn khoăn không biết nên trình bày như thế nào cho đẹp và khoa học.\n**An:** Tớ đã mất khá nhiều thời gian để soạn thảo danh sách trên mấy trang văn bản. Các bạn xem thế đã được chưa?\n**Minh:** Tớ có tham khảo cách trình bày của một số cuốn sổ lưu niệm. Họ để danh sách vào một bảng, nhìn rất đầy đủ mà cô đọng.\n**Khoa:** Nhưng bảng vừa chứa hình ảnh, vừa chứa chữ có được không? Có lẽ chúng ta phải nhờ thầy cô hướng dẫn thêm.\n\n:::figure\nHình 5.11. Danh sách lớp\n:::\n\n:::activity\n### Hoạt động 1: Danh sách học sinh\n1. Hình 5.11 cho thấy hai cách trình bày danh sách học sinh trong cuốn sổ lưu niệm. Trang bên trái sử dụng bảng, trang bên phải liệt kê lần lượt danh sách các thành viên. Em hãy nhận xét về hai cách trình bày.\n2. Em sẽ lựa chọn cách nào để trình bày danh sách học sinh trong cuốn sổ lưu niệm của lớp em? Tại sao?\n:::\n\n<!-- page:55 -->\n### 1. TRÌNH BÀY THÔNG TIN Ở DẠNG BẢNG\n\nMột phiếu khảo sát về sở thích đối với các trò chơi tập thể đã được phát cho học sinh trong lớp. Kết quả trả lời của các phiếu khảo sát được thống kê trong bảng sau:\n\n| STT | Tên trò chơi | Số bạn nam thích | Số bạn nữ thích |\n| :---: | :--- | :---: | :---: |\n| 1 | Kéo co | 19 | 16 |\n| 2 | Ném bóng trúng đích | 12 | 15 |\n| 3 | Lò cò tiếp sức | 16 | 18 |\n| 4 | Trốn tìm | 8 | 10 |\n\n:::activity\n### Hoạt động 2: Bảng\nDựa vào bảng thống kê kết quả, em hãy trả lời các câu hỏi sau:\n1. Bảng trên gồm mấy cột, mấy hàng?\n2. Trò chơi nào được nhiều bạn nam yêu thích nhất? Trò chơi nào được nhiều bạn nữ yêu thích nhất? Trò chơi nào được học sinh của lớp yêu thích nhất?\n3. Nếu không dùng bảng biểu diễn thì việc so sánh và tìm kiếm có dễ không?\n:::\n\n:::note\nChúng ta có thể sử dụng bảng để trình bày thông tin một cách cô đọng. Bảng cũng thường được sử dụng để ghi lại dữ liệu của công việc thống kê, điều tra, khảo sát,... Từ bảng dữ liệu, em có thể dễ dàng tìm kiếm, so sánh, tổng hợp được thông tin.\n:::\n\n### 2. TẠO BẢNG\n\nTrong phần mềm soạn thảo văn bản, các lệnh tạo bảng nằm trong nhóm lệnh **Tables** của thẻ **Insert**.\n- Để tạo bảng, em chọn lệnh **Table** trong thẻ **Insert** như Hình 5.12. Kéo thả chuột để chọn số hàng, số cột của bảng như minh hoạ ở Hình 5.13. Bảng mới tạo sẽ được chèn vào vị trí của con trỏ soạn thảo.\n- Để đưa dữ liệu vào bảng, em đặt con trỏ soạn thảo vào ô và nhập dữ liệu. Ô của bảng có thể chứa tất cả các loại dữ liệu như: văn bản, hình ảnh,...\n- Để di chuyển con trỏ soạn thảo, em sử dụng các phím mũi tên ↑, ↓, →, ← trên bàn phím hoặc sử dụng chuột.\n- Căn chỉnh lề cho dữ liệu trong ô cũng tương tự như căn lề cho văn bản.\n\n:::figure\nHình 5.12. Tạo bảng\n:::\n\n:::figure\nHình 5.13. Chọn số cột, hàng của bảng\n:::\n\n<!-- page:56 -->\nLưu ý: Cách tạo bảng như trên chỉ tạo được bảng có tối đa 10 cột, 8 hàng. Nếu muốn tạo bảng có nhiều hàng, cột hơn, em thực hiện như sau:\n- Chọn **Insert/Table/Insert Table**.\n- Nhập số cột, số hàng của bảng. Ví dụ, bảng có 4 cột, 10 hàng như Hình 5.14.\n\n:::figure\nHình 5.14. Nhập số cột, hàng\n:::\n\n:::question\n1. Em hãy sắp xếp lại thứ tự các bước để được thao tác tạo bảng đúng:\na) Chọn mũi tên nhỏ bên dưới Table.\nb) Di chuyển chuột để chọn số hàng, số cột.\nc) Chọn Insert.\n\n2. Bạn An đã nhập số hàng, số cột như Hình 5.15 để tạo bảng. Bảng được tạo sẽ có:\nA. 4 cột, 35 hàng.\nB. 35 cột, 35 hàng.\nC. 35 cột, 4 hàng.\nD. 4 cột, 4 hàng.\n:::\n\n:::figure\nHình 5.15. Nhập số cột, số hàng\n:::\n\n### 3. ĐỊNH DẠNG BẢNG\n\nKhi em đặt con trỏ soạn thảo trong bảng, nhóm thẻ **Table Tools** sẽ xuất hiện giúp em định dạng bảng. Để chỉnh sửa bảng, em chọn thẻ **Layout**. Các nhóm lệnh để chỉnh sửa bảng được chú thích trong Hình 5.16:\n- Xoá bảng, xoá hàng, cột (Delete)\n- Chèn thêm hàng, cột (Rows & Columns)\n- Gộp, tách ô, tách bảng (Merge)\n- Điều chỉnh kích thước ô (Cell Size)\n- Căn chỉnh lề, hướng của văn bản trong ô (Alignment)\n\n:::figure\nHình 5.16. Chỉnh sửa bảng\n:::\n\n:::question\nMuốn xoá một số hàng trong bảng, sau khi chọn các hàng cần xoá, em thực hiện lệnh nào sau đây?\nA. Delete Cells.\nB. Delete Columns.\nC. Delete Rows.\nD. Delete Table.\n:::\n\n### 4. THỰC HÀNH: TẠO BẢNG\n\n**Nhiệm vụ**\n- Tạo bảng danh sách thành viên của lớp như minh hoạ trong Hình 5.11.\n- Nhập dữ liệu gồm: Họ tên, ngày sinh và ảnh của giáo viên chủ nhiệm và từng thành viên trong lớp.\n- Chỉnh sửa, định dạng bảng.\n\n<!-- page:57 -->\n**Hướng dẫn**\n**a) Tạo bảng**\n- Xác định số cột, số hàng của bảng: trong minh hoạ ở Hình 5.11, bảng chứa thông tin của giáo viên chủ nhiệm và các học sinh trong lớp, bảng này gồm 4 cột và 4 hàng.\n- Em có thể ước tính số cột, số hàng của bảng dựa trên số thành viên của lớp. Cũng có thể tạo hai bảng, bảng danh sách giáo viên và bảng danh sách học sinh. Phần hướng dẫn thực hành sau đây tạo bảng 4 hàng 4 cột như minh hoạ trong Hình 5.11.\n\n:::figure\nHình 5.17. Kết quả sau khi tạo bảng\n:::\n\n**b) Chỉnh sửa bảng**\n- Ở Hình 5.11, phần chứa thông tin của giáo viên chủ nhiệm được trình bày trong một ô to, được gộp từ 4 ô nhỏ của bảng. Do đó, cần chỉnh sửa lại bảng để tạo một ô to từ các ô nhỏ.\n- Kéo thả chuột để chọn bốn ô của bảng.\n\n:::figure\nHình 5.18. Chọn ô\n:::\n\n- Trong nhóm thẻ **Table Tools**, chọn thẻ **Layout**.\n- Trong nhóm lệnh **Merge**, chọn **Merge Cells**.\n\n:::figure\nHình 5.19. Chọn lệnh gộp ô\n:::\n\n- Kết quả:\n\n:::figure\nHình 5.20. Kết quả gộp ô\n:::\n\n- Để chỉnh sửa độ rộng của cột hay độ cao của hàng, di chuyển con trỏ chuột vào đường biên của cột (hay hàng) cần thay đổi cho đến khi con trỏ chuyển thành dạng mũi tên hai chiều thì kéo thả chuột để điều chỉnh.\n\n:::figure\nHình 5.21. Thay đổi kích cỡ cột và hàng\n:::\n\n<!-- page:58 -->\n**c) Nhập thông tin**\n- Nhập thông tin của các thành viên vào ô của bảng, thông tin gồm: ảnh, họ tên, ngày sinh.\n- Em có thể bổ sung thêm thông tin khác cho các thành viên như địa chỉ, sở thích,...\n- Em có thể chèn thêm hàng, cột để tạo bảng chứa đầy đủ các thành viên trong lớp.\n\n:::activity\n### Luyện tập\n1. Em hãy soạn thảo bảng kết quả khảo sát trò chơi tập thể yêu thích ở Mục 1. Nếu cần bổ sung cột Tổng số để điền số học sinh cả lớp thích trò chơi tương ứng (bằng số học sinh nam cộng số học sinh nữ cùng thích trò chơi này) thì em sẽ chèn cột này vào vị trí nào của bảng? Em hãy chèn và điền số liệu cho cột Tổng số này.\n2. Bản tin sau đây nói về kết quả thực hiện phong trào đọc sách của học sinh khối 6.\n*Bản tin \"Phong trào đọc sách\"*\n*Trong những năm gần đây, số học sinh khối 6 của nhà trường yêu thích đọc sách đã tăng lên rõ rệt. Kết quả khảo sát của năm 2017 cho thấy, số học sinh yêu thích đọc sách là 230 em, chiếm 52% tổng số học sinh của khối. Số liệu này của các năm 2018 và 2019 lần lượt là 256 em (chiếm 64%) và 345 em (chiếm 78%). Phong trào đọc sách đang ngày càng được nhiều học sinh tích cực hưởng ứng.*\na) Em hãy tạo một bảng để trình bày cô đọng nội dung của bản tin trên.\nb) Hãy bổ sung thông tin sau vào bảng: \"Năm 2016, kết quả khảo sát học sinh khối 6 của nhà trường cho thấy có 175 em học sinh yêu thích đọc sách, chiếm 45% tổng số học sinh của khối.\"\n:::\n\n:::activity\n### Vận dụng\n1. Em hãy trình bày các nội dung sau dưới dạng bảng:\na) Thời khoá biểu của lớp.\nb) Thời gian biểu hoạt động các ngày trong tuần của em.\n2. Em hãy xem lại nội dung cuốn sổ lưu niệm và cân nhắc xem phần nội dung nào nên được trình bày ở dạng bảng thì hợp lí hơn. Hãy trình bày lại nội dung đó.\n:::\n\n<!-- page:59 -->"
+    },
+    {
+      "metadata": {
+        "grade": 6,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 5: Ứng dụng tin học",
+        "lesson_title": "Thực hành: Tìm kiếm và thay thế",
+        "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI13",
+        "curriculum": "GDPT 2018",
+        "book_id": "06-sgk-tin-hoc-6",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Trình bày tác dụng thiết thực của công cụ Tìm kiếm và Thay thế trong biên tập tài liệu.",
+        "Sử dụng thành thạo tính năng Find và Replace trong phần mềm soạn thảo văn bản."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Công cụ Tìm kiếm (Find)",
+          "type": "fact",
+          "statement": "Tính năng Find hỗ trợ rà soát nhanh chóng và chính xác vị trí xuất hiện của một từ hoặc cụm từ bất kì trong toàn bộ tài liệu nhiều trang mà không tốn công đọc thủ công."
+        },
+        {
+          "concept": "Công cụ Thay thế (Replace)",
+          "type": "procedure",
+          "statement": "Tính năng Replace tự động tìm các từ khoá chỉ định và đổi thành từ hoặc cụm từ mới; cho phép người dùng phê duyệt thay đổi từng vị trí (Replace) hoặc đổi hàng loạt toàn văn (Replace All)."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Lạm dụng chức năng 'Replace All' mà không kiểm tra kĩ có thể dẫn đến việc đổi nhầm các từ có chứa cụm từ đó làm biến dạng nghĩa văn bản.",
+          "remediation": "Cần thận trọng khi dùng Replace All; nên xem trước hoặc chọn duyệt lần lượt từng vị trí nếu cụm từ tìm kiếm ngắn hoặc dễ trùng lặp một phần với từ khác."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Quy trình thay thế cụm từ trong tài liệu Word",
+          "code": "Yêu cầu: Đổi cụm từ \"dưa hấu\" thành \"xoài\"\n1. Nhấn tổ hợp phím Ctrl + H (hoặc Home -> Editing -> Replace).\n2. Ô 'Find what': nhập \"dưa hấu\".\n3. Ô 'Replace with': nhập \"xoài\".\n4. Nhấn 'Find Next' để xác nhận từng từ, rồi nhấn 'Replace' hoặc nhấn 'Replace All' để thay thế đồng loạt.",
+          "explanation": "Sử dụng hộp thoại Find and Replace giúp tiết kiệm đáng kể thời gian sửa tài liệu dài."
+        }
+      ],
+      "full_transcript": "## BÀI 13. THỰC HÀNH: TÌM KIẾM VÀ THAY THẾ\n\n:::objectives\n**SAU BÀI NÀY EM SẼ:**\n- Trình bày được tác dụng của công cụ tìm kiếm, thay thế trong phần mềm soạn thảo văn bản.\n- Sử dụng được công cụ tìm kiếm và thay thế của phần mềm soạn thảo văn bản.\n:::\n\nAn đã học được cách làm kem sữa chua dưa hấu rất ngon. An đã làm thành công món kem này để mời hai bạn Khoa, Minh cùng thưởng thức. An đã dùng phần mềm soạn thảo văn bản để lưu lại công thức. Minh xin An công thức làm kem nhưng muốn đổi thành món kem sữa chua xoài. Em giúp An sửa công thức làm kem sữa chua dưa hấu thành công thức làm kem sữa chua xoài nhé.\n\n### 1. TẠI SAO PHẢI TÌM KIẾM VÀ THAY THẾ VĂN BẢN?\n\n:::activity\n### Hoạt động 1: Đổi công thức làm kem\n1. Từ công thức làm kem sữa chua dưa hấu, muốn thành công thức làm kem sữa chua xoài em làm thế nào?\n2. Trong phần mềm soạn thảo văn bản, em thực hiện những thao tác nào để giúp An chỉnh sửa tệp văn bản công thức làm kem?\n3. Em có biết cách nào chỉnh sửa tệp văn bản nhanh hơn không?\n:::\n\n:::figure\nHình 5.22. Công thức làm kem sữa chua dưa hấu\n:::\n\nTrong quá trình soạn thảo văn bản, nhu cầu tìm kiếm một từ hoặc cụm từ, hay thay thế một từ hoặc cụm từ này bằng một từ hoặc cụm từ khác thường xảy ra. Với các văn bản ngắn thì việc tìm kiếm và thay thế dễ dàng và nhanh chóng. Tuy nhiên, với các văn bản dài, hàng trăm trang, thì việc tìm kiếm và thay thế không còn dễ dàng và nhanh chóng nữa.\nCác phần mềm soạn thảo văn bản có công cụ **Tìm kiếm** và **Thay thế** để tìm kiếm và thay thế các từ hoặc cụm từ trong văn bản. Công cụ này giúp chúng ta thực hiện tìm kiếm, thay thế nhanh chóng và chính xác, vì vậy tiết kiệm thời gian và quan trọng là không bỏ sót bất cứ từ nào. Ví dụ, cần thay \"dưa hấu\" bằng \"xoài\" trong công thức làm kem, sử dụng công cụ Tìm kiếm và Thay thế, tất cả các từ \"dưa hấu\" xuất hiện trong văn bản sẽ được thay bằng từ \"xoài\".\n\n<!-- page:60 -->\n:::note\n**TÌM KIẾM VÀ THAY THẾ**\nCông cụ Tìm kiếm và Thay thế giúp tìm kiếm, thay thế từ hoặc cụm từ theo yêu cầu một cách nhanh chóng và chính xác.\n:::\n\n### 2. SỬ DỤNG CÔNG CỤ TÌM KIẾM VÀ THAY THẾ\n\n**Nhiệm vụ**\nNhập nội dung công thức làm kem sữa chua dưa hấu của An và định dạng văn bản như Hình 5.22 rồi lưu lại với tên `kemsuachua-duahau.docx`. Thực hành tìm kiếm cụm từ \"dưa hấu\" và thay thế bằng từ \"xoài\" trong công thức rồi lưu lại tệp với tên `kemsuachua-xoai.docx`.\n\n**Hướng dẫn**\n- Khởi động phần mềm Microsoft Word, nhập nội dung công thức làm kem sữa chua dưa hấu.\n- Thực hiện các thao tác định dạng để có kết quả như Hình 5.22 (xem hướng dẫn cụ thể ở phần thực hành của Bài 11).\n- Lưu lại tệp bằng tên `kemsuachua-duahau.docx`.\n\n**a) Tìm kiếm**\nThao tác tìm kiếm được thực hiện theo ba bước sau đây:\n1. Nháy chuột vào thẻ **Home**\n2. Trong nhóm lệnh **Editing**, chọn **Find**\n3. Gõ từ, cụm từ cần tìm rồi nhấn phím **Enter**\n\n:::figure\nHình 5.23. Tìm kiếm\n:::\n\n<!-- page:61 -->\n**b) Thay thế**\nTrong văn bản, thay thế cụm từ \"dưa hấu\" bằng từ \"xoài\" được thực hiện theo bốn bước như sau:\n1. Trong nhóm lệnh **Editing**, chọn **Replace**\n2. Gõ từ, cụm từ cần tìm\n3. Gõ từ, cụm từ thay thế\n4. Nháy chuột vào nút:\n- **Replace** để thay thế lần lượt từng từ hoặc cụm từ tìm kiếm được.\n- Hoặc **Replace All** để thay thế tất cả các từ hoặc cụm từ tìm kiếm được trong toàn bộ văn bản.\n\n:::figure\nHình 5.24. Tìm kiếm và thay thế\n:::\n\n:::activity\n### Luyện tập\n1. Tệp văn bản chứa các bài viết cảm nghĩ của An về trường, lớp, thầy cô và các bạn gồm nhiều trang. An muốn xem lại nội dung bài viết về nhóm bạn thân lớp 6A, nhưng không nhớ rõ ở trang nào. Vì vậy, An thực hiện thao tác tìm kiếm cụm từ \"nhóm bạn thân\" trong tệp văn bản. An phải thực hiện thao tác gì để xem lần lượt các kết quả tìm thấy?\n2. Em hãy sắp xếp lại các bước sau đây theo thứ tự đúng để thực hiện thao tác thay thế một từ hoặc cụm từ trong phần mềm soạn thảo văn bản.\na) Gõ từ, cụm từ cần thay thế.\nb) Nháy chuột vào thẻ Home.\nc) Trong nhóm lệnh Editing, chọn Replace.\nd) Gõ từ, cụm từ cần tìm.\ne) Nháy chuột vào nút Replace để thay thế lần lượt từng từ hoặc cụm từ.\n:::\n\n:::activity\n### Vận dụng\nTrong các bài học trước, em đã tạo ra một số tệp văn bản cho cuốn sổ lưu niệm. Em hãy xem lại các tệp văn bản này để rà soát lỗi chính tả. Em có thể sử dụng chức năng Tìm kiếm và Thay thế để chỉnh sửa các lỗi chính tả, thay thế các từ viết tắt,... để các tệp văn bản hoàn chỉnh hơn.\n:::\n\n<!-- page:62 -->"
+    },
+    {
+      "metadata": {
+        "grade": 6,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 5: Ứng dụng tin học",
+        "lesson_title": "Thực hành tổng hợp: Hoàn thiện sổ lưu niệm",
+        "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI14",
+        "curriculum": "GDPT 2018",
+        "book_id": "06-sgk-tin-hoc-6",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Biết cách tổng hợp, tích hợp các tài liệu thành phần vào một tài liệu hoàn chỉnh.",
+        "Tạo lập trang bìa cho tài liệu bằng công cụ mẫu trang bìa (Cover Page).",
+        "Vận dụng tổng hợp các kĩ năng soạn thảo: định dạng phông, căn lề, chèn bảng và chèn hình ảnh để hoàn thiện sản phẩm số."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Tập hợp văn bản từ nhiều nguồn",
+          "type": "procedure",
+          "statement": "Có thể tích hợp nhanh các tệp văn bản thành phần vào một tệp chung bằng tính năng Insert -> Object -> Text from File mà không cần mở từng tệp để sao chép thủ công."
+        },
+        {
+          "concept": "Tạo trang bìa",
+          "type": "procedure",
+          "statement": "Tính năng Cover Page trong thẻ Insert cung cấp các mẫu thiết kế trang đầu chuyên nghiệp, cho phép nhập tiêu đề, phụ đề, tác giả và bổ sung hình ảnh đại diện của tập thể."
+        },
+        {
+          "concept": "Quy trình hoàn thiện ấn phẩm số",
+          "type": "procedure",
+          "statement": "Hoàn thiện ấn phẩm gồm các giai đoạn: tập hợp văn bản, bổ sung minh hoạ, rà soát chính tả bằng Find & Replace, căn chỉnh tính thẩm mĩ của bố cục và kiểm tra tổng thể trước khi lưu hoặc in ấn."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng hoàn thiện tài liệu chỉ đơn thuần là gộp các file lại với nhau mà không cần đồng bộ hoá phong cách định dạng.",
+          "remediation": "Sau khi gộp nội dung, bắt buộc phải căn chỉnh đồng bộ phông chữ, cỡ chữ, lề trang và khoảng cách đoạn để toàn bộ tài liệu có tính thẩm mĩ và chuyên nghiệp thống nhất."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Chèn trang bìa cho tập kỉ yếu lớp học",
+          "code": "1. Mở tệp văn bản tổng hợp Soluuniem.docx.\n2. Chọn thẻ Insert -> Nhóm Pages -> Nhấn Cover Page.\n3. Chọn kiểu mẫu bìa ưng ý (ví dụ mẫu Motion hoặc Grid).\n4. Chỉnh sửa văn bản hiển thị trên trang bìa thành: SỔ LƯU NIỆM LỚP 6A, năm học 2021-2022.\n5. Chèn thêm ảnh chụp tập thể lớp vào khung ảnh bìa.",
+          "explanation": "Tính năng Cover Page giúp tạo trang mở đầu trang trọng mà không làm xáo trộn cách đánh số trang và lề của các trang nội dung phía sau."
+        }
+      ],
+      "full_transcript": "## BÀI 14. THỰC HÀNH TỔNG HỢP: HOÀN THIỆN SỔ LƯU NIỆM\n\n:::objectives\n**SAU BÀI NÀY EM SẼ:**\nBiết cách tổng hợp, sắp xếp các nội dung đã có thành một sản phẩm hoàn chỉnh.\n:::\n\n**NHIỆM VỤ**\nTừ các kết quả thực hành trong chủ đề này, các nhóm (từ 3 – 5 em) hãy tập hợp và bổ sung thêm nội dung để hoàn thiện cuốn sổ lưu niệm của lớp.\n\n**HƯỚNG DẪN**\n**Bước 1. Tập hợp các nội dung đã có**\n- Trong các bài học trước, các em đã tạo các tệp văn bản chứa nội dung cuốn sổ lưu niệm của lớp như: bài viết cảm nghĩ, danh sách thành viên,... Các em hãy tập hợp các nội dung đó vào một tệp văn bản có tên `Soluuniem.docx`.\n- Để thực hiện nhiệm vụ này, em hãy khởi tạo tệp văn bản mới và thực hiện các bước sau đây:\n1. Nháy chuột vào thẻ **Insert**\n2. Trong nhóm lệnh **Text**, chọn **Object**\n3. Chọn **Text from File...**\n\n:::figure\nHình 5.25. Tập hợp nội dung vào một tệp\n:::\n\n**Bước 2. Bổ sung thêm nội dung**\n- Xem lại sơ đồ tư duy trình bày nội dung cuốn sổ lưu niệm các em đã tạo ở Bài 10 để rà soát lại nội dung xem đã đầy đủ chưa. Phân công các bạn trong nhóm thu thập thông tin, hình ảnh để bổ sung, đặc biệt là thông tin về các thầy cô giáo, các hoạt động mà lớp đã thực hiện như: hoạt động thể thao, văn hoá, văn nghệ, tham quan,...\n- Soạn thảo các nội dung bổ sung. Chú ý thực hiện các thao tác định dạng để văn bản được trình bày với bố cục hợp lí và đẹp mắt:\n  - Định dạng chữ (màu sắc, cỡ chữ,...).\n  - Căn chỉnh lề đoạn văn bản.\n  - Định dạng hướng trang, lề trang.\n  - Bổ sung hình ảnh.\n  - Chèn bảng (nếu cần).\n  - Sử dụng chức năng Tìm kiếm và Thay thế để chỉnh sửa văn bản (nếu cần).\n\n<!-- page:63 -->\n**Bước 3. Tạo trang bìa cho cuốn sổ**\nĐể tạo trang bìa cho cuốn sổ lưu niệm, em thực hiện theo các bước sau:\n1. Nháy chuột vào thẻ **Insert**\n2. Trong nhóm lệnh **Pages**, chọn **Cover Page**\n3. Chọn một mẫu trang bìa\n4. Sửa lại nội dung và thay hình trang bìa\n\n:::figure\nHình 5.26. Tạo trang bìa\n:::\n\n**Bước 4. Xem lại nội dung**\nHãy tưởng tượng các em đã là người lớn. Cả lớp gặp lại nhau trong một lần họp lớp ở tương lai khi đã 50 tuổi. Hãy cùng xem lại cuốn sổ lưu niệm và nghĩ về câu hỏi \"Tại sao chúng ta lại đưa nội dung này vào sổ?\". Các nhóm hãy chia sẻ với cả lớp sản phẩm của mình và cả lớp cùng thảo luận để cuốn sổ lưu niệm chung của cả lớp có nội dung đầy đủ và trình bày đẹp nhất.\n\n:::figure\nHình 5.27. Cuốn sổ lưu niệm\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 6,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson_title": "Thuật toán",
+        "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI15",
+        "curriculum": "GDPT 2018",
+        "book_id": "06-sgk-tin-hoc-6",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Diễn tả được khái niệm thuật toán, đầu vào (Input) và đầu ra (Output).",
+        "Nêu được các ví dụ về thuật toán trong đời sống hằng ngày.",
+        "Biết được hai phương pháp mô tả thuật toán cơ bản: liệt kê bằng ngôn ngữ tự nhiên và mô tả bằng sơ đồ khối."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Thuật toán",
+          "type": "definition",
+          "statement": "Thuật toán là một dãy các chỉ dẫn rõ ràng, có trình tự tuần tự chặt chẽ sao cho khi thực hiện đầy đủ các chỉ dẫn này từ các dữ liệu ban đầu, người ta giải quyết được vấn đề hoặc nhiệm vụ đã đặt ra."
+        },
+        {
+          "concept": "Đầu vào (Input) và Đầu ra (Output)",
+          "type": "definition",
+          "statement": "Đầu vào (Input) là các điều kiện, dữ liệu xuất phát ban đầu được cung cấp cho thuật toán; Đầu ra (Output) là kết quả nhận được sau khi hoàn thành toàn bộ các bước xử lí của thuật toán."
+        },
+        {
+          "concept": "Quy ước sơ đồ khối thuật toán",
+          "type": "rule",
+          "statement": "Trong sơ đồ khối: Hình ô van biểu diễn Bắt đầu/Kết thúc; Hình bình hành biểu diễn Đầu vào/Đầu ra; Hình chữ nhật biểu diễn Thao tác xử lí tính toán; Hình thoi biểu diễn Khâu kiểm tra điều kiện; Đường có mũi tên chỉ hướng thực hiện tiếp theo."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng thuật toán chỉ tồn tại trong lập trình phần mềm máy tính phức tạp.",
+          "remediation": "Thuật toán hiện diện khắp mọi nơi trong đời sống: từ công thức nấu ăn, quy trình pha trà, hướng dẫn gấp giấy thủ công cho đến các bước giải toán."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Mô tả thuật toán tính trung bình cộng của 2 số a và b",
+          "code": "Mô tả dạng liệt kê:\n- Bước 1 (Input): Nhập hai số a và b.\n- Bước 2 (Xử lí): Tính Tổng = a + b.\n- Bước 3 (Xử lí): Tính TrungBinhCong = Tổng / 2.\n- Bước 4 (Output): Xuất giá trị TrungBinhCong ra màn hình.\n- Bước 5: Kết thúc.",
+          "explanation": "Thuật toán xác định tường minh đầu vào, các thao tác tính toán tuần tự và đưa ra kết quả đầu ra theo yêu cầu."
+        }
+      ],
+      "full_transcript": "## BÀI 15. THUẬT TOÁN\n\n:::objectives\n**SAU BÀI NÀY EM SẼ:**\n- Diễn tả được sơ lược khái niệm thuật toán, nêu được một vài ví dụ minh hoạ.\n- Biết thuật toán có thể được mô tả dưới dạng liệt kê hoặc sơ đồ khối.\n:::\n\nGấp hình trò chơi Đông-Tây-Nam-Bắc.\n\nHướng dẫn:\n1. Gấp hai đường chéo của tờ giấy hình vuông để tạo nếp gấp, mở tờ giấy ra.\n2. Gấp bốn góc của tờ giấy vào tâm.\n3. Lật mặt bên kia.\n4. Tiếp tục gấp bốn góc vào tâm.\n5. Đặt tờ giấy đã gấp nằm ngang, luồn ngón cái và ngón trỏ của hai tay vào bốn góc ở mặt dưới.\n6. Chỉnh sửa các nếp gấp.\n\n:::figure\nHình 6.1. Minh hoạ cách gấp hình trò chơi Đông-Tây-Nam-Bắc\n:::\n\n### 1. THUẬT TOÁN\n\n:::activity\n### Hoạt động 1: Khái niệm thuật toán\n1. Nếu đảo thứ tự của bước 3 và bước 4 trong hướng dẫn trên thì em có gấp được hình trò chơi Đông-Tây-Nam-Bắc không? Tại sao?\n2. Trước khi thực hiện theo hướng dẫn trên, em cần có gì? Sau khi thực hiện lần lượt sáu bước theo hướng dẫn, em nhận được kết quả là gì?\n:::\n\n<!-- page:65 -->\nTừ một tờ giấy hình vuông, thực hiện lần lượt sáu bước như hướng dẫn ở phần khởi động, em sẽ có kết quả là hình gấp trò chơi Đông-Tây-Nam-Bắc. Một bạn khác thực hiện đúng các bước đó cũng được kết quả giống em. Khi thực hiện, nếu em bỏ qua một bước hoặc thay đổi thứ tự các bước thì kết quả sẽ khác. Chỉ khi thực hiện đúng trình tự các bước thì em mới nhận được kết quả là hình gấp trò chơi.\nHướng dẫn gấp hình trò chơi Đông-Tây-Nam-Bắc gồm sáu bước chính là một thuật toán. Trong thuật toán này, tờ giấy hình vuông được gọi là đầu vào (Input); hình gấp trò chơi Đông-Tây-Nam-Bắc được gọi là đầu ra (Output). Chỉ dẫn ở mỗi bước cần phải cụ thể, rõ ràng. Trình tự các bước rất quan trọng. Nếu thực hiện không đúng trình tự sẽ không nhận được kết quả đúng.\nTrong cuộc sống hằng ngày, nếu để ý em sẽ thấy các thuật toán có ở khắp nơi. Một quy trình để chế biến món ăn với những chỉ dẫn cụ thể là một thuật toán, cách giải một bài toán là một thuật toán, quy trình gấp một chiếc áo là một thuật toán.\n\n:::note\nThuật toán là một dãy các chỉ dẫn rõ ràng, có trình tự sao cho khi thực hiện những chỉ dẫn này người ta giải quyết được vấn đề hoặc nhiệm vụ đã cho.\n:::\n\n:::question\n1. Thuật toán là gì?\nA. Một dãy các cách giải quyết một nhiệm vụ.\nB. Một dãy các kết quả nhận được khi giải quyết một nhiệm vụ.\nC. Một dãy các chỉ dẫn rõ ràng, có trình tự sao cho khi thực hiện những chỉ dẫn này người ta giải quyết được vấn đề hoặc nhiệm vụ đã cho.\nD. Một dãy các dữ liệu đầu vào để giải quyết một nhiệm vụ.\n\n2. Em hãy chọn các câu đúng.\nA. Thuật toán có đầu ra là kết quả nhận được sau khi thực hiện các bước của thuật toán.\nB. Thuật toán có đầu vào là các dữ liệu ban đầu.\nC. Thuật toán có đầu vào là kết quả nhận được sau khi thực hiện các bước của thuật toán.\nD. Thuật toán có đầu ra là các dữ liệu ban đầu.\n:::\n\n### 2. MÔ TẢ THUẬT TOÁN\n\n:::activity\n### Hoạt động 2: Mô tả thuật toán\nNgoài cách trình bày thuật toán bằng ngôn ngữ tự nhiên, em còn biết cách nào khác không? Cách đó có hiệu quả không? Vì sao?\n:::\n\nNgoài cách mô tả thuật toán bằng việc dùng ngôn ngữ tự nhiên để liệt kê các bước, người ta còn mô tả thuật toán bằng cách sử dụng sơ đồ khối. Hướng dẫn cách gấp hình trò chơi Đông-Tây-Nam-Bắc theo các bước ở phần khởi động là mô tả thuật toán ở dạng liệt kê bằng ngôn ngữ tự nhiên.\nSơ đồ khối của thuật toán gồm một số hình mô tả các bước và đường có mũi tên để chỉ trình tự thực hiện các bước của thuật toán.\n\n<!-- page:66 -->\nHình 6.2 là sơ đồ khối mô tả thuật toán gấp hình trò chơi Đông-Tây-Nam-Bắc.\n\nQuy ước:\n- Hình ôvan: Bắt đầu hoặc Kết thúc\n- Hình bình hành: Đầu vào hoặc Đầu ra\n- Hình chữ nhật: Bước xử lí\n- Hình thoi: Bước kiểm tra điều kiện\n- Mũi tên: Chỉ hướng thực hiện tiếp theo\n\n:::figure\nHình 6.2. Sơ đồ khối mô tả cách gấp hình trò chơi Đông-Tây-Nam-Bắc\n:::\n\n:::note\n**MÔ TẢ THUẬT TOÁN**\n- Liệt kê các bước bằng ngôn ngữ tự nhiên và sử dụng sơ đồ khối là những cách mô tả thuật toán.\n- Sơ đồ khối của thuật toán là một sơ đồ gồm các hình mô tả các bước và đường có mũi tên để chỉ hướng thực hiện.\n:::\n\n:::question\n1. Câu nào sau đây sai khi nói về vai trò của mũi tên trong sơ đồ khối của thuật toán?\nA. Hướng mũi tên cho thấy hướng đi trong sơ đồ khối.\nB. Mũi tên được sử dụng để chỉ hướng thực hiện tiếp theo.\nC. Mũi tên được sử dụng chỉ để kết nối các hình khối trong sơ đồ khối.\n\n2. Em hãy ghép mỗi mục ở cột bên phải với một mục phù hợp ở cột bên trái khi nói về sơ đồ khối của thuật toán.\n1) Hình ôvan - a) Bắt đầu hoặc Kết thúc\n2) Hình bình hành - c) Đầu vào hoặc Đầu ra\n3) Hình chữ nhật - d) Bước xử lí\n4) Mũi tên - b) Chỉ hướng thực hiện tiếp theo\n:::\n\n<!-- page:67 -->\n:::activity\n### Luyện tập\n1. Em hãy tìm đầu vào, đầu ra của các thuật toán sau đây:\na) Thuật toán tính trung bình cộng của hai số a, b.\nb) Thuật toán tìm ước chung lớn nhất của hai số tự nhiên a và b.\n2. Em hãy quan sát sơ đồ khối ở Hình 6.3 và cho biết sơ đồ khối mô tả thuật toán gì? Xác định đầu vào và đầu ra của thuật toán. Mô tả lại thuật toán dưới dạng liệt kê.\n3. Em hãy sắp xếp các phần được đánh số trong Hình 6.4 để được thuật toán tính trung bình cộng của hai số a và b.\n:::\n\n:::figure\nHình 6.3. Sơ đồ khối tính tổng hai số a, b\n:::\n\n:::figure\nHình 6.4. Các hình trong sơ đồ khối biểu diễn thuật toán tính trung bình cộng của hai số\n:::\n\n:::activity\n### Vận dụng\n1. Bạn An đã sửa công thức làm kem sữa chua dưa hấu thành công thức làm kem sữa chua xoài như Hình 6.5.\na) Phần hướng dẫn làm kem sữa chua xoài gồm 7 bước là một thuật toán. Em hãy xác định đầu vào và đầu ra của thuật toán làm kem sữa chua xoài.\nb) Em hãy dùng sơ đồ khối để thể hiện thuật toán đó.\n2. Em hãy mô tả thuật toán tính điểm trung bình ba môn Toán, Ngữ văn, Ngoại ngữ theo hai cách: liệt kê các bước và sơ đồ khối.\n3. Em hãy nêu ví dụ về thuật toán giải quyết một nhiệm vụ trong thực tế. Hãy xác định đầu vào, đầu ra và các bước thực hiện thuật toán để giải quyết nhiệm vụ đó.\n:::\n\n:::figure\nHình 6.5. Công thức làm kem sữa chua xoài\n:::\n\n<!-- page:68 -->"
+    },
+    {
+      "metadata": {
+        "grade": 6,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson_title": "Các cấu trúc điều khiển",
+        "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI16",
+        "curriculum": "GDPT 2018",
+        "book_id": "06-sgk-tin-hoc-6",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Hiểu bản chất ba cấu trúc điều khiển nền tảng: cấu trúc tuần tự, cấu trúc rẽ nhánh và cấu trúc lặp.",
+        "Phân biệt cấu trúc rẽ nhánh dạng thiếu và cấu trúc rẽ nhánh dạng đủ.",
+        "Mô tả được thuật toán đơn giản chứa các cấu trúc điều khiển bằng ngôn ngữ tự nhiên hoặc sơ đồ khối."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Cấu trúc tuần tự",
+          "type": "definition",
+          "statement": "Cấu trúc tuần tự thực hiện lần lượt các câu lệnh hoặc thao tác theo đúng thứ tự xuất hiện, từ bước bắt đầu đến khi kết thúc."
+        },
+        {
+          "concept": "Cấu trúc rẽ nhánh",
+          "type": "definition",
+          "statement": "Cấu trúc rẽ nhánh quyết định luồng thực thi dựa trên kết quả kiểm tra điều kiện. Dạng thiếu: 'Nếu Điều kiện Đúng thì thực hiện Lệnh'; Dạng đủ: 'Nếu Điều kiện Đúng thì thực hiện Lệnh 1, ngược lại thì thực hiện Lệnh 2'."
+        },
+        {
+          "concept": "Cấu trúc lặp",
+          "type": "definition",
+          "statement": "Cấu trúc lặp thực hiện lặp đi lặp lại một nhóm thao tác nhất định cho đến khi thoả mãn điều kiện dừng kiểm tra kết thúc quá trình lặp."
+        },
+        {
+          "concept": "Tính hoàn chỉnh của ba cấu trúc",
+          "type": "fact",
+          "statement": "Ba cấu trúc điều khiển cơ bản (tuần tự, rẽ nhánh và lặp) là đủ để biểu diễn và xây dựng mọi thuật toán giải quyết vấn đề trong khoa học máy tính."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Quên bước kiểm tra hoặc cập nhật điều kiện dừng trong cấu trúc lặp.",
+          "remediation": "Nếu không có điều kiện dừng hoặc điều kiện dừng không bao giờ thoả mãn, thuật toán sẽ rơi vào tình trạng lặp vô hạn và không bao giờ kết thúc."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Mô tả cấu trúc rẽ nhánh dạng đủ",
+          "code": "Thuật toán kiểm tra số nguyên n là chẵn hay lẻ:\n- Nếu n chia hết cho 2 (Điều kiện Đúng):\n    Thông báo: \"n là số chẵn\"\n- Ngược lại (Điều kiện Sai):\n    Thông báo: \"n là số lẻ\"",
+          "explanation": "Cấu trúc rẽ nhánh dạng đủ cung cấp hai nhánh xử lí riêng biệt tương ứng với hai trường hợp của điều kiện kiểm tra."
+        }
+      ],
+      "full_transcript": "## BÀI 16. CÁC CẤU TRÚC ĐIỀU KHIỂN\n\n:::objectives\n**SAU BÀI NÀY EM SẼ:**\n- Biết các cấu trúc: tuần tự, rẽ nhánh và lặp.\n- Mô tả được thuật toán đơn giản có các cấu trúc tuần tự, rẽ nhánh và lặp dưới dạng liệt kê hoặc sơ đồ khối.\n:::\n\n:::activity\n### Trò chơi: Đúng hay Sai?\nChuẩn bị: Giáo viên chuẩn bị một số phiếu thuộc hai chủ đề: Sinh học và Toán. Mỗi phiếu ghi một câu khẳng định, có thể đúng hoặc sai, ví dụ \"Voi thuộc loài ăn thịt\" là một câu sai. Chọn ra 4 bạn chơi.\nCách chơi: Mỗi lượt chơi là hai bạn và được chọn một trong hai chủ đề. Trong thời gian một phút, hai bạn sẽ bốc phiếu thuộc chủ đề mình lựa chọn và trả lời. Với mỗi phiếu, hai bạn thực hiện các công việc sau đây:\n1. Bạn thứ nhất đọc câu ghi trong phiếu.\n2. Bạn thứ hai trả lời bằng cách gật đầu là đồng ý hoặc lắc đầu là không đồng ý.\nCâu trả lời của mỗi lượt được ghi lại.\nKết quả: Kết thúc trò chơi, cả lớp tổ chức đánh giá kết quả của mỗi lượt. Mỗi câu trả lời đúng được một điểm. Hai bạn thắng cuộc là hai bạn có số điểm cao nhất.\n:::\n\n### 1. CẤU TRÚC TUẦN TỰ, CẤU TRÚC RẼ NHÁNH\n\n:::activity\n### Hoạt động 1: Đánh giá kết quả chơi\nLàm việc theo nhóm:\n1. Trong trò chơi ở phần khởi động, điều kiện để cặp chơi được cộng một điểm là gì?\n2. Việc đánh giá điểm gồm những bước nào? Em hãy viết các bước đó ra giấy.\n:::\n\nChúng ta đã biết, thuật toán là một dãy các chỉ dẫn rõ ràng, có trình tự sao cho khi thực hiện những chỉ dẫn này người ta giải quyết được vấn đề hoặc nhiệm vụ đã cho. Các bước của thuật toán gấp hình trò chơi Đông-Tây-Nam-Bắc ở Bài 15 được thực hiện lần lượt từng bước theo chiều đi từ bắt đầu đến kết thúc là cấu trúc tuần tự. Hình 6.6 minh hoạ cho cấu trúc tuần tự.\n\nTrong trò chơi ở phần khởi động, khi đánh giá kết quả của một cặp, với mỗi phiếu, nếu bạn thứ hai của cặp chơi trả lời đúng thì được cộng một điểm. Như vậy ở bước này, tuỳ vào kết quả kiểm tra là đúng hay sai mà bước xử lí tiếp theo sẽ rẽ theo \"nhánh\" tương ứng. Cấu trúc như vậy được gọi là cấu trúc rẽ nhánh (hay cấu trúc lựa chọn).\n\n:::figure\nHình 6.6. Sơ đồ khối mô tả cấu trúc tuần tự\n:::\n\n<!-- page:69 -->\nHình thoi được dùng để mô tả điều kiện trong cấu trúc rẽ nhánh, khi đó sơ đồ khối mô tả việc đánh giá kết quả như Hình 6.7:\n\n:::figure\nHình 6.7. Sơ đồ khối mô tả cấu trúc rẽ nhánh dạng thiếu\n:::\n\nCấu trúc rẽ nhánh mô tả việc đánh giá ở Hình 6.7 chỉ thực hiện một công việc (cộng điểm) sau khi kiểm tra điều kiện. Cấu trúc này gọi là cấu trúc rẽ nhánh dạng thiếu.\n\nChúng ta xem xét tiếp quyết định của bạn thứ hai sau khi nghe được câu khẳng định trong phiếu từ bạn thứ nhất. Nếu thấy câu khẳng định đó là đúng thì bạn thứ hai sẽ gật đầu đồng ý, còn không thì lắc đầu. Như vậy, cả hai trường hợp đúng hay sai của điều kiện đều được bạn thứ hai thực hiện bằng hành động tương ứng. Cấu trúc rẽ nhánh này gọi là cấu trúc rẽ nhánh dạng đủ.\n\n:::figure\nHình 6.8. Sơ đồ khối mô tả cấu trúc rẽ nhánh dạng đủ\n:::\n\n:::note\n- **Cấu trúc tuần tự:** thực hiện lần lượt các lệnh theo trình tự từ bắt đầu đến kết thúc.\n- **Cấu trúc rẽ nhánh dạng thiếu:** Nếu Điều kiện đúng thì thực hiện Lệnh.\n- **Cấu trúc rẽ nhánh dạng đủ:** Nếu Điều kiện đúng thì thực hiện Lệnh 1, nếu sai thì thực hiện Lệnh 2.\n:::\n\n:::question\n1. Em hãy kể hai công việc trong cuộc sống được thực hiện tuần tự theo các bước. Em hãy mô tả một công việc bằng sơ đồ khối.\n2. Câu \"Nếu trời mưa thì em không đi đá bóng\" có chứa cấu trúc nào? Em hãy mô tả câu này bằng sơ đồ khối.\n:::\n\n<!-- page:70 -->\n### 2. CẤU TRÚC LẶP\n\n:::activity\n### Hoạt động 2: Cấu trúc lặp\n1. Trong trò chơi ở phần khởi động, hoạt động nào được lặp lại?\n2. Điều kiện để dừng trò chơi là gì?\n:::\n\nChúng ta cùng xem lại trò chơi ở phần khởi động, mỗi lần bạn thứ nhất đọc câu khẳng định trong phiếu, bạn thứ hai phải sử dụng hiểu biết của mình để trả lời xem câu khẳng định đó đúng hay sai và đưa ra dấu hiệu tương ứng. Hoạt động đọc phiếu và trả lời được lặp lại cho đến khi hết thời gian quy định. Đây là một ví dụ về công việc được lặp lại nhiều lần. Việc lặp này được biểu diễn bởi cấu trúc lặp. Sơ đồ khối mô tả cấu trúc lặp được trình bày trong Hình 6.9.\nTrong cấu trúc lặp, bao giờ cũng có khâu kiểm tra điều kiện kết thúc quá trình lặp. Ở sơ đồ khối trong Hình 6.9, tại mỗi bước lặp, thuật toán thực hiện việc kiểm tra điều kiện \"còn thời gian\" hay không để trò chơi tiếp tục lặp lại hoặc kết thúc.\n\n:::figure\nHình 6.9. Sơ đồ khối mô tả cấu trúc lặp\n:::\n\n:::note\n- Cấu trúc lặp dùng để mô tả các bước của thuật toán được thực hiện lặp lại nhiều lần.\n- Trong cấu trúc lặp, bao giờ cũng có bước kiểm tra điều kiện kết thúc quá trình lặp.\n- Ba cấu trúc tuần tự, rẽ nhánh và lặp là đủ để mô tả mọi thuật toán.\n:::\n\n:::question\n1. Em hãy kể hai công việc trong cuộc sống mà việc thực hiện gồm các bước được lặp lại nhiều lần.\n2. Bạn Khoa đang lập trình bằng Scratch, Khoa muốn chú mèo di chuyển 10 bước một liên tục cho đến khi chạm biên thì dừng lại.\na) Điều kiện để chú mèo dừng lại là gì?\nb) Hình 6.10 là sơ đồ khối mô tả thuật toán thực hiện yêu cầu của bạn Khoa. Em hãy vẽ sơ đồ khối đó vào vở và điền các bước để hoàn thành sơ đồ khối.\n:::\n\n:::figure\nHình 6.10. Sơ đồ khối chưa hoàn thành\n:::\n\n<!-- page:71 -->\n:::activity\n### Luyện tập\n1. Em hãy trình bày các câu sau đây dưới dạng sơ đồ khối cấu trúc rẽ nhánh.\na) Nếu có kẻ trên mạng đe doạ thì em cần nói cho cha mẹ biết.\nb) Nếu nhận được thư điện tử có đính kèm tệp từ địa chỉ không quen biết thì em không nên mở tệp đính kèm.\nc) Nếu có tin nhắn từ người không quen biết yêu cầu gửi thông tin cá nhân thì em không nên gửi.\n2. Trong các câu sau đây, câu nào có thể biểu diễn bằng sơ đồ khối có cấu trúc lặp? Hãy mô tả câu đó bằng sơ đồ khối.\na) Nếu sáng mai trời mưa, em sẽ mang theo áo mưa.\nb) Nếu vẫn chưa làm hết bài tập, em phải làm bài tập đến khi nào hết.\nc) Nếu được nghỉ ba ngày vào dịp Tết Dương lịch thì gia đình em sẽ đi du lịch, còn không sẽ có kế hoạch khác.\n3. Em hãy quan sát hai sơ đồ khối trong Hình 6.11a, Hình 6.11b và cho biết mỗi sơ đồ khối mô tả cấu trúc nào?\n:::\n\n:::figure\nHình 6.11a và Hình 6.11b\n:::\n\n:::activity\n### Vận dụng\n1. Bạn An cho rằng: \"Sơ đồ khối ở Hình 6.12a thể hiện rằng nếu chưa hiểu bài thì việc đọc lại sách chỉ thực hiện một lần rồi làm bài tập. Còn sơ đồ khối ở Hình 6.12b thể hiện rằng nếu chưa hiểu bài thì việc đọc lại sách và làm bài tập sẽ thực hiện nhiều lần\".\nEm có đồng ý với ý kiến bạn An không? Nếu phải sửa nhận xét đó, em sẽ sửa như thế nào?\n2. Trong trò chơi ở phần khởi động, việc tính điểm cho mỗi cặp chơi là một hoạt động lặp. Hãy chỉ rõ công việc được lặp lại và vẽ sơ đồ khối cấu trúc lặp của hoạt động này.\n3. Cô giáo điểm danh bằng cách gọi tên từng bạn trong danh sách lớp. Nếu bạn nào trả lời có thì cô giáo gọi tên bạn tiếp theo, còn không thì cô giáo đánh dấu vắng mặt và gọi tên bạn tiếp theo.\nViệc điểm danh của cô giáo có thể mô tả bằng những cấu trúc nào? Em hãy vẽ sơ đồ khối mô tả các cấu trúc đó.\n:::\n\n:::figure\nHình 6.12a và Hình 6.12b\n:::\n\n<!-- page:72 -->"
+    },
+    {
+      "metadata": {
+        "grade": 6,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson_title": "Chương trình máy tính",
+        "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI17",
+        "curriculum": "GDPT 2018",
+        "book_id": "06-sgk-tin-hoc-6",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Hiểu được chương trình máy tính là bản mô tả thuật toán bằng ngôn ngữ lập trình để máy tính có thể hiểu và thực thi được.",
+        "Làm quen với môi trường lập trình trực quan Scratch và các khối lệnh cơ bản.",
+        "Viết được chương trình Scratch đơn giản thực hiện thuật toán tính toán và rẽ nhánh."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Chương trình máy tính",
+          "type": "definition",
+          "statement": "Chương trình máy tính là tập hợp các chỉ lệnh được viết bằng một ngôn ngữ lập trình nhất định nhằm chỉ dẫn từng bước cho máy tính thực hiện đúng thuật toán đề ra để biến đổi đầu vào thành đầu ra."
+        },
+        {
+          "concept": "Ngôn ngữ lập trình",
+          "type": "definition",
+          "statement": "Ngôn ngữ lập trình là hệ thống kí hiệu và quy tắc ngữ pháp được con người sử dụng để diễn đạt các chỉ dẫn mà máy tính có thể hiểu và thực thi (ví dụ: Scratch, Python, C++, Java)."
+        },
+        {
+          "concept": "Mối quan hệ giữa thuật toán và chương trình",
+          "type": "fact",
+          "statement": "Thuật toán là ý tưởng logic trừu tượng để giải quyết vấn đề, còn chương trình là sự hiện thực hoá cụ thể của thuật toán đó trên một ngôn ngữ lập trình cho máy tính thực hiện."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng máy tính có thể thực hiện trực tiếp thuật toán viết bằng lời văn tiếng Việt tự nhiên.",
+          "remediation": "Máy tính chỉ có thể thực thi các lệnh thuộc tập lệnh của ngôn ngữ lập trình hoặc mã máy; do đó thuật toán phải được phiên dịch thành mã chương trình tương ứng."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Chương trình Scratch tính tổng hai số a và b",
+          "code": "Khối lệnh Scratch:\n1. khi bấm vào [cờ xanh]\n2. hỏi [Nhập số a:] và đợi\n3. đặt [a] thành (trả lời)\n4. hỏi [Nhập số b:] và đợi\n5. đặt [b] thành (trả lời)\n6. đặt [tong] thành ((a) + (b))\n7. nói (kết hợp [Tổng a và b là: ] (tong)) trong (2) giây",
+          "explanation": "Chương trình thu nhận đầu vào là hai số a và b, lưu vào biến, tính toán biểu thức cộng và hiển thị kết quả đầu ra lên màn hình."
+        },
+        {
+          "title": "Chương trình Scratch tính tiền lãi bán thiệp chúc mừng",
+          "code": "Khối lệnh Scratch (rẽ nhánh):\n1. khi bấm vào [cờ xanh]\n2. hỏi [Nhập số tiền bán: ] và đợi; đặt [a] thành (trả lời)\n3. hỏi [Nhập tiền mua vật liệu: ] và đợi; đặt [b] thành (trả lời)\n4. nếu <(a) >= (b)> thì:\n       nói (kết hợp [Số tiền lãi là: ] ((a) - (b))) trong (5) giây\n   ngược lại:\n       nói (kết hợp [Số tiền bị lỗ là: ] ((b) - (a))) trong (5) giây",
+          "explanation": "Khối lệnh if-then-else trong Scratch hiện thực hoá cấu trúc rẽ nhánh dạng đủ của thuật toán so sánh tiền bán và tiền vốn."
+        }
+      ],
+      "full_transcript": "## BÀI 17. CHƯƠNG TRÌNH MÁY TÍNH\n\n:::objectives\n**SAU BÀI NÀY EM SẼ:**\nBiết được chương trình là mô tả một thuật toán để máy tính \"hiểu\" và thực hiện được.\n:::\n\nĐể rèn luyện kĩ năng mô tả thuật toán bằng ngôn ngữ tự nhiên, hai bạn An và Khoa đã chơi trò chơi \"Làm theo chỉ dẫn\". Khoa chuẩn bị một bức tranh đơn giản vẽ đồ vật và không cho An biết nội dung bức tranh. An cũng không được nhìn bức tranh. Khoa lần lượt đưa ra chỉ dẫn để An vẽ lại bức tranh.\nSau khi hoàn thành công việc, hai bạn so sánh bức tranh An vẽ với bức tranh Khoa đã chuẩn bị để xem các chỉ dẫn của Khoa có rõ ràng không và An có thực hiện đúng theo chỉ dẫn không.\n\n### 1. CHƯƠNG TRÌNH MÁY TÍNH\n\n:::activity\n### Hoạt động 1: Thực hiện thuật toán\nTrong trò chơi \"Làm theo chỉ dẫn\", An cần hiểu và thực hiện được chỉ dẫn của Khoa để hoàn thành việc vẽ bức tranh. Các chỉ dẫn của Khoa cũng cần phải rõ ràng, dễ hiểu để An thực hiện được. Đó chính là một ví dụ về việc thực hiện thuật toán theo các bước được liệt kê bằng ngôn ngữ tự nhiên.\nNếu thuật toán được chuyển giao cho máy tính thực hiện thì theo em, làm thế nào để máy tính có thể hiểu và thực hiện được?\n:::\n\nTừ khi máy tính ra đời, nhiều công việc có máy tính trợ giúp nên được thực hiện nhanh, chính xác và hiệu quả hơn.\nMuốn máy tính giúp giải quyết công việc thì ta phải chỉ dẫn cho máy tính cách thực hiện. Máy tính không thể hiểu được những chỉ dẫn bằng ngôn ngữ tự nhiên hay sơ đồ khối. Do đó cần sử dụng một ngôn ngữ mà máy tính hiểu được. **Ngôn ngữ lập trình** chính là ngôn ngữ được dùng để tạo ra chương trình chỉ dẫn cho máy tính hiểu cách thực hiện công việc.\n**Chương trình** là tập hợp các lệnh viết bằng ngôn ngữ lập trình nào đó, chỉ dẫn theo từng bước của thuật toán để máy tính thực hiện. Nói cách khác, chương trình là một cách mô tả khác của thuật toán để máy tính có thể \"hiểu\" và thực hiện được.\n\n<!-- page:73 -->\nChương trình máy tính dựa trên các dữ liệu đầu vào, tiến hành các bước xử lí để trả lại kết quả đầu ra.\nEm cũng có thể chỉ dẫn máy tính thực hiện công việc bằng cách sử dụng ngôn ngữ lập trình. Scratch là ngôn ngữ lập trình trực quan em đã được học ở Tiểu học. Ngoài Scratch, còn có nhiều ngôn ngữ lập trình khác như: Python, C, Java,... Ví dụ dưới đây là chương trình chỉ dẫn máy tính thực hiện công việc tính tổng hai số a và b bằng ngôn ngữ lập trình trực quan Scratch:\n\n:::figure\nHình 6.13. Chương trình Scratch tính tổng hai số a và b\n:::\n\n:::note\n**CHƯƠNG TRÌNH**\n- Máy tính thực hiện công việc theo chương trình.\n- Chương trình là mô tả thuật toán để máy tính \"hiểu\" và thực hiện được.\n- Chương trình dựa trên các dữ liệu đầu vào, tiến hành các bước xử lí để trả lại kết quả đầu ra.\n:::\n\n:::question\nDựa vào chương trình tính tổng hai số bằng ngôn ngữ tự nhiên và chương trình Scratch ở Hình 6.13, em hãy bổ sung nội dung vào các dấu hỏi chấm trong bảng sau:\n\n| Công việc | Mô tả thuật toán bằng ngôn ngữ tự nhiên | Chương trình máy tính viết bằng Scratch (số thứ tự của câu lệnh) |\n|---|---|---|\n| Nhập dữ liệu đầu vào | (?) | (?) |\n| Xử lí | (?) | (?) |\n| Thông báo đầu ra | (?) | (?) |\n:::\n\n### 2. THỰC HÀNH: TẠO CHƯƠNG TRÌNH MÁY TÍNH\n\n**Nhiệm vụ**\nBa bạn An, Minh, Khoa đã làm những tấm thiệp chúc mừng để bán lấy tiền mua sách tặng các bạn học sinh vùng khó khăn. Gọi số tiền bán được là a, số tiền mua vật liệu là b, cần tính toán số tiền lãi thu được hoặc số tiền bị lỗ. Em hãy mô tả thuật toán giải quyết yêu cầu trên bằng sơ đồ khối và chương trình Scratch.\n\n<!-- page:74 -->\n**Hướng dẫn**\n**a) Xác định đầu vào, đầu ra của bài toán**\nYêu cầu bài toán là tính số tiền lãi thu được hoặc số tiền bị lỗ. Để đơn giản bài toán, trong trường hợp tiền mua vật liệu bằng tiền bán được, ta coi như tiền lãi bằng 0. Như vậy, nếu số tiền bán được lớn hơn hoặc bằng tiền mua vật liệu thì **tiền lãi = a - b**, còn không thì **tiền bị lỗ = b - a**.\n- Đầu vào: hai số a, b.\n- Đầu ra: số tiền lãi hoặc số tiền bị lỗ.\n\n**b) Trình bày thuật toán bằng sơ đồ khối**\n\n:::figure\nHình 6.14. Sơ đồ khối mô tả thuật toán tính toán tiền bán thiệp chúc mừng\n:::\n\n**c) Chương trình Scratch tính toán tiền bán thiệp**\n\n:::figure\nBảng so sánh sơ đồ khối và chương trình Scratch tương ứng\n:::\n\n<!-- page:75 -->\n:::activity\n### Luyện tập\n1. Tìm câu sai.\na) Chương trình máy tính là một dãy các lệnh mà máy tính có thể hiểu và thực hiện được.\nb) Chương trình máy tính được viết bằng ngôn ngữ lập trình.\nc) Máy tính có thể thực hiện các lệnh trong chương trình theo trình tự tuỳ ý.\n\n2. Cho chương trình Scratch như ở Hình 6.15.\na) Em hãy cho biết chương trình đó thực hiện thuật toán nào?\nb) Hãy xác định đầu vào, đầu ra của thuật toán đó.\nc) Hãy cho ví dụ cụ thể giá trị dữ liệu đầu vào và cho biết kết quả đầu ra tương ứng.\nd) Hãy trình bày thuật toán bằng sơ đồ khối.\n:::\n\n:::figure\nHình 6.15. Chương trình Scratch\n:::\n\n:::activity\n3. Cho chương trình Scratch như ở Hình 6.16. Em hãy trả lời các câu hỏi sau:\na) Chương trình đó thực hiện công việc gì?\nb) Các cấu trúc điều khiển tuần tự, rẽ nhánh và lặp có được sử dụng trong chương trình không? Hãy nêu các câu lệnh trong chương trình thể hiện cấu trúc đó.\nc) Thực hành tạo chương trình bằng Scratch.\n:::\n\n:::figure\nHình 6.16. Chương trình Scratch\n:::\n\n:::activity\n### Vận dụng\n1. Em hãy vẽ sơ đồ khối mô tả thuật toán tìm số lớn hơn trong hai số a và b. Từ sơ đồ khối, hãy viết chương trình Scratch thực hiện thuật toán.\n2. Em hãy viết chương trình Scratch thực hiện thuật toán tính trung bình cộng của ba số.\n:::"
+    }
+  ],
+  "provenance": {
+    "pipeline": "Google Gemini Multimodal Vision Pipeline",
+    "model": "gemini-3.8-flash",
+    "provider": "google",
+    "mode": "single",
+    "verbatim": true,
+    "currency": "USD",
+    "organization": "Elixverse Labs",
+    "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+  },
+  "title": "Tin học 6"
+}

@@ -1,0 +1,770 @@
+{
+  "book": {
+    "book_id": "04-sgk-tin-hoc-4",
+    "grade": 4,
+    "subject_slug": "tin-hoc",
+    "subject_vi": "Tin học",
+    "track": "kntt",
+    "variant": null,
+    "volume": null,
+    "priority": null,
+    "lesson_count": 17,
+    "lesson_ids": [
+      "VN_GDPT2018_G04_TINHOC_BAI01",
+      "VN_GDPT2018_G04_TINHOC_BAI02",
+      "VN_GDPT2018_G04_TINHOC_BAI03",
+      "VN_GDPT2018_G04_TINHOC_BAI04",
+      "VN_GDPT2018_G04_TINHOC_BAI05",
+      "VN_GDPT2018_G04_TINHOC_BAI06",
+      "VN_GDPT2018_G04_TINHOC_BAI07",
+      "VN_GDPT2018_G04_TINHOC_BAI08",
+      "VN_GDPT2018_G04_TINHOC_BAI09",
+      "VN_GDPT2018_G04_TINHOC_BAI10",
+      "VN_GDPT2018_G04_TINHOC_BAI11",
+      "VN_GDPT2018_G04_TINHOC_BAI12A",
+      "VN_GDPT2018_G04_TINHOC_BAI12B",
+      "VN_GDPT2018_G04_TINHOC_BAI13",
+      "VN_GDPT2018_G04_TINHOC_BAI14",
+      "VN_GDPT2018_G04_TINHOC_BAI15",
+      "VN_GDPT2018_G04_TINHOC_BAI16"
+    ],
+    "transcript_lesson_count": 17,
+    "transcript_note": null,
+    "source_registry_dir": "data/curriculum_registry/tin-hoc/4/04-sgk-tin-hoc-4",
+    "exported_at": "2026-10-10T22:46:30.119403+00:00",
+    "provenance": {
+      "generated_by": [
+        "textbook-scan-structurer 0.2.0",
+        "curriculum-knowledge-lookup 0.4.0"
+      ],
+      "usage_note": "Derived from copyrighted SGK-GDPT source textbooks via a transformative, neutral-language extraction pipeline (see textbook-scan-structurer/SKILL.md 'Copyright posture'). For internal/personal use only -- not cleared for external distribution (see docs/DECISIONS_PENDING.md item 16). Real, verified content: every 'done' book passed independent spot-check against the original scanned page images, not just an automated pass."
+    },
+    "book_json_path": "04/04-sgk-tin-hoc-4/04-sgk-tin-hoc-4_book.json",
+    "full_json_path": "04/04-sgk-tin-hoc-4/04-sgk-tin-hoc-4_full.json",
+    "full_json_flat_path": "full/04-sgk-tin-hoc-4_full.json"
+  },
+  "lessons": [
+    {
+      "metadata": {
+        "grade": 4,
+        "subject": "Tin học",
+        "strand": "Máy tính và em",
+        "topic": "Phần cứng và phần mềm",
+        "lesson_title": "Phần cứng và phần mềm máy tính",
+        "lesson_id": "VN_GDPT2018_G04_TINHOC_BAI01",
+        "curriculum": "GDPT 2018",
+        "book_id": "04-sgk-tin-hoc-4",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Kể được tên một số thiết bị phần cứng và phần mềm máy tính thông dụng.",
+        "Nêu được sơ lược về vai trò của phần cứng, phần mềm và mối quan hệ phụ thuộc lẫn nhau giữa chúng.",
+        "Nêu được ví dụ về một số thao tác không đúng gây lỗi cho phần cứng và phần mềm khi sử dụng máy tính."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Phần cứng máy tính",
+          "type": "definition",
+          "statement": "Phần cứng là các bộ phận vật lí của máy tính có thể nhìn thấy và chạm vào được như chuột, bàn phím, màn hình, thân máy, loa, máy in."
+        },
+        {
+          "concept": "Phần mềm máy tính",
+          "type": "definition",
+          "statement": "Phần mềm là tập hợp các chương trình điều khiển phần cứng hoạt động và thực hiện các nhiệm vụ xử lí dữ liệu cụ thể."
+        },
+        {
+          "concept": "Mối quan hệ phần cứng và phần mềm",
+          "type": "principle",
+          "statement": "Phần mềm được lưu trữ trong phần cứng và điều khiển phần cứng hoạt động; máy tính chỉ hoạt động được khi có cả phần cứng và phần mềm."
+        },
+        {
+          "concept": "An toàn khi sử dụng máy tính",
+          "type": "rule",
+          "statement": "Cần thao tác nhẹ nhàng, tuân thủ an toàn về điện, tắt máy tính đúng quy trình và không cài đặt phần mềm không rõ nguồn gốc."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng phần mềm là các linh kiện vi mạch nằm bên trong thân máy tính (như CPU hay ổ đĩa).",
+          "remediation": "Tất cả các bộ phận vật chất kể cả nằm trong thân máy đều là phần cứng; phần mềm là các chương trình và dữ liệu chạy trong máy tính."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 1. Phần cứng và phần mềm máy tính\n\n:::objectives\nSau bài này em sẽ:\n- Kể được tên một số thiết bị phần cứng và phần mềm đã biết.\n- Nêu được sơ lược về vai trò của phần cứng, phần mềm và mối quan hệ phụ thuộc lẫn nhau giữa chúng.\n- Nêu được ví dụ cụ thể về một số thao tác không đúng sẽ gây ra lỗi cho phần cứng và phần mềm trong quá trình sử dụng máy tính.\n:::\n\n:::activity title=\"Khởi động\"\nMinh mượn điện thoại của mẹ để dịch một bài hát từ tiếng Anh sang tiếng Việt. Nhưng trên điện thoại của mẹ không có từ điển như trên điện thoại của bố. Tại sao hai chiếc điện thoại trông giống nhau mà khi sử dụng lại khác nhau nhỉ? Em hãy cùng tìm hiểu với bạn Minh nhé!\n:::\n\n### 1. Phần cứng và phần mềm\n\n:::activity title=\"Hoạt động 1: Phần cứng hay phần mềm?\"\nEm hãy quan sát những hình ảnh sau và chia chúng thành hai nhóm. Tại sao em chia nhóm như vậy?\n- Nhóm thiết bị: Bàn phím, Chuột, Màn hình, Thân máy.\n- Nhóm ứng dụng hiển thị: Trò chơi, Phần mềm trình chiếu.\n:::\n\n<!-- page:7 -->\n:::note title=\"Khái niệm phần cứng và phần mềm\"\n- Các thiết bị như chuột, bàn phím, màn hình, ổ đĩa, máy in, loa,... là những ví dụ về phần cứng. Đó là những bộ phận của máy tính mà em có thể nhận ra qua hình dạng của chúng.\n- Những ứng dụng như trò chơi hay phần mềm trình chiếu,... là những ví dụ về phần mềm. Em không thể nhìn thấy phần mềm vì chúng không có hình dạng, mà chỉ thấy kết quả hoạt động của chúng thông qua phần cứng.\n- Màn hình, ống kính, loa,... của chiếc điện thoại thông minh là phần cứng, còn từ điển, trò chơi, đồng hồ,... hiển thị trên màn hình dưới dạng biểu tượng là những phần mềm. Có thể bổ sung hoặc xoá bớt phần mềm trên điện thoại thông minh hay máy tính. Trên điện thoại của bố Minh có phần mềm từ điển nhưng trên điện thoại của mẹ Minh không có.\n:::\n\n:::note title=\"Hộp kiến thức: Cấu tạo máy tính\"\nMáy tính gồm phần cứng và phần mềm.\n:::\n\n:::question title=\"Câu hỏi kiểm tra kiến thức 1\"\n1. Phát biểu nào sau đây là sai?\n   - A. Trò chơi trên máy tính là phần mềm.\n   - B. Thân máy của máy tính là phần cứng.\n   - C. Chương trình luyện tập gõ bàn phím là phần cứng.\n   - D. Ứng dụng xem video trên máy tính là phần mềm.\n   - *Đáp án: C (Chương trình luyện tập gõ bàn phím là phần mềm chứ không phải phần cứng).*\n2. Hãy kể tên hai phần mềm mà em đã sử dụng.\n   - *Ví dụ: Phần mềm vẽ Paint, phần mềm luyện gõ bàn phím Solar Striker / RapidTyping, hoặc phần mềm soạn thảo Word.*\n:::\n\n<!-- page:8 -->\n### 2. Mối quan hệ giữa phần cứng và phần mềm\n\n:::activity title=\"Hoạt động 2: Ống kính điện thoại và phần mềm chụp ảnh\"\nEm hãy quan sát Hình 1 (Chụp ảnh bằng điện thoại thông minh) và thực hiện các nhiệm vụ sau:\n1. Ghép mỗi mục ở cột A với một mục ở cột B cho phù hợp:\n   - 1) Ống kính điện thoại -> b) Phần cứng\n   - 2) Ứng dụng chụp ảnh -> a) Phần mềm\n2. Nếu thiếu ống kính hoặc ứng dụng chụp ảnh thì chiếc điện thoại có dùng để chụp ảnh được không? Tại sao?\n   - *Trả lời: Không thể chụp ảnh được. Nếu không có ống kính thì không thu nhận được ánh sáng hình ảnh; nếu không có ứng dụng chụp ảnh thì không có chương trình điều khiển ống kính hoạt động và lưu lại bức ảnh.*\n:::\n\n:::note title=\"Mối quan hệ tương hỗ\"\nỐng kính của điện thoại là phần cứng. Ứng dụng chụp ảnh trên điện thoại là phần mềm. Nếu không có ống kính, điện thoại sẽ không nhận ra hình ảnh. Nếu không có ứng dụng chụp ảnh, ống kính sẽ không được điều khiển để thu nhận hình ảnh đó.\nĐiện thoại hay máy tính không hoạt động được nếu không có phần mềm. Phần mềm được lưu trữ trong phần cứng để điều khiển phần cứng hoạt động.\n:::\n\n:::note title=\"Hộp kiến thức: Quan hệ giữa phần cứng và phần mềm\"\n- Phần mềm được lưu trữ trong phần cứng và điều khiển phần cứng hoạt động.\n- Máy tính cần phải có cả phần cứng và phần mềm để làm việc.\n:::\n\n:::question title=\"Câu hỏi kiểm tra kiến thức 2\"\nPhát biểu nào sau đây là đúng?\n- A. Phần cứng có thể làm việc độc lập, không cần đến phần mềm.\n- B. Phần mềm có thể tự làm mọi việc, không cần đến phần cứng.\n- C. Cả phần cứng và phần mềm đều cần thiết để máy tính hoạt động.\n- *Đáp án: C.*\n:::\n\n<!-- page:9 -->\n### 3. Sử dụng máy tính đúng cách\n\n:::activity title=\"Hoạt động 3: An toàn cho máy tính\"\n1. Chuyện gì sẽ xảy ra với máy tính của Minh và máy tính của An?\n   - a) Minh vừa dùng máy tính vừa uống nước -> Cốc nước có thể bị đổ làm ướt bàn phím, gây chập cháy hỏng phần cứng.\n   - b) An tắt máy tính bằng cách nhấn và giữ nút công tắc trên thân máy -> Tắt máy đột ngột có thể gây lỗi hệ điều hành, mất dữ liệu phần mềm hoặc hỏng ổ đĩa cứng.\n2. Em hãy nhắc lại những điều đã học ở lớp 3 về việc nên và không nên làm khi sử dụng máy tính để đảm bảo an toàn về điện.\n:::\n\n:::note title=\"Quy tắc sử dụng an toàn\"\nCốc nước có thể bị đổ và làm ướt bàn phím máy tính của Minh khiến nó không hoạt động được. An nhấn và giữ công tắc làm máy tính bị tắt đột ngột, có thể gây ra lỗi cho phần cứng hoặc phần mềm. Bảo đảm an toàn về điện khi sử dụng máy tính để giữ an toàn cho bản thân em, đồng thời cũng là bảo vệ phần cứng và phần mềm máy tính.\nSau đây là một số quy tắc khi sử dụng máy tính để đảm bảo an toàn cho phần cứng và phần mềm:\n- Máy tính là thiết bị điện nên cần thao tác cẩn thận, nhẹ tay và thực hiện quy tắc an toàn về điện như em đã học ở lớp 3.\n- Máy tính là thiết bị lưu trữ thông tin. Cần phải tắt máy tính đúng cách để không gây ra hỏng cho cả phần cứng và phần mềm.\n- Không tuỳ tiện sử dụng Internet hoặc phần mềm chưa được phép để tránh nguy cơ bị nhiễm virus máy tính.\n:::\n\n<!-- page:10 -->\n:::note title=\"Hộp kiến thức: Sử dụng máy tính đúng cách\"\nViệc sử dụng máy tính không đúng cách có thể gây ra lỗi, ảnh hưởng đến hoạt động bình thường của nó.\n:::\n\n:::question title=\"Câu hỏi kiểm tra kiến thức 3\"\nChọn hành động sử dụng máy tính đúng cách:\n- A. Sử dụng dao để cạo sạch những vết bẩn trên màn hình máy tính.\n- B. Nháy chuột vào nút Start, chọn nút Power rồi chọn lệnh Shut down để tắt máy tính.\n- C. Sử dụng khăn ướt để vệ sinh máy tính.\n- D. Cài đặt và sử dụng bất kì trò chơi nào mà mình thích lên máy tính.\n- *Đáp án: B.*\n:::\n\n:::activity title=\"Luyện tập\"\n1. Em hãy chỉ ra đâu là phần cứng, đâu là phần mềm trong các phương án sau?\n   - a) Màn hình máy tính xách tay -> Phần cứng.\n   - b) Ổ đĩa cứng nằm trong thân máy -> Phần cứng.\n   - c) Máy in -> Phần cứng.\n   - d) Ứng dụng luyện gõ bàn phím -> Phần mềm.\n2. Việc nào sau đây là sử dụng máy tính đúng cách?\n   - A. Đặt máy tính ở nơi thoáng mát, khô ráo, sạch sẽ. (Đúng)\n   - B. Để cặp sách hoặc các đồ vật khác lên trên bàn phím. (Sai)\n   - C. Sử dụng bút bi để viết lên bề mặt màn hình điện thoại thông minh. (Sai)\n   - D. Tuỳ tiện truy cập vào bất kì trang thông tin nào trên Internet. (Sai)\n   - *Đáp án đúng: A.*\n:::\n\n:::activity title=\"Vận dụng\"\n1. Hãy kể tên một số thiết bị phần cứng hỗ trợ việc học trực tuyến.\n   - *Ví dụ: Tai nghe (headphone), micro, camera (webcam), màn hình máy tính, bàn phím, loa.*\n2. Hãy kể tên một phần mềm giúp em học trực tuyến.\n   - *Ví dụ: Phần mềm Zoom, Google Meet, Microsoft Teams, hoặc K12Online.*\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 4,
+        "subject": "Tin học",
+        "strand": "Máy tính và em",
+        "topic": "Kĩ năng sử dụng bàn phím",
+        "lesson_title": "Gõ bàn phím đúng cách",
+        "lesson_id": "VN_GDPT2018_G04_TINHOC_BAI02",
+        "curriculum": "GDPT 2018",
+        "book_id": "04-sgk-tin-hoc-4",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Giải thích được lợi ích của việc gõ bàn phím đúng cách bằng 10 ngón.",
+        "Xác định được vị trí đặt các ngón tay khi gõ hàng phím số và thực hiện gõ đúng quy tắc.",
+        "Gõ được đúng kĩ thuật một đoạn văn bản ngắn."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Lợi ích gõ mười ngón",
+          "type": "fact",
+          "statement": "Gõ bàn phím đúng cách giúp nâng cao tốc độ, tăng độ chính xác và bảo vệ sức khoẻ mắt, cổ, cột sống."
+        },
+        {
+          "concept": "Vị trí xuất phát",
+          "type": "rule",
+          "statement": "Hai bàn tay luôn đặt ở vị trí xuất phát trên hàng phím cơ sở (ASDF - JKL;) trước và sau khi vươn ngón tới các hàng phím khác."
+        },
+        {
+          "concept": "Quy tắc gõ hàng phím số",
+          "type": "procedure",
+          "statement": "Mỗi ngón tay phụ trách các phím số xác định: tay trái (út: 1, áp út: 2, giữa: 3, trỏ: 4, 5); tay phải (trỏ: 6, 7, giữa: 8, áp út: 9, út: 0, -, =)."
+        }
+      ],
+      "common_misconceptions": [],
+      "worked_examples": [],
+      "full_transcript": "## Bài 2. Gõ bàn phím đúng cách\n\n:::objectives\nSau bài này em sẽ:\n- Giải thích được lợi ích của việc gõ bàn phím đúng cách.\n- Biết vị trí đặt các ngón tay khi gõ hàng phím số và thực hiện được thao tác gõ đúng cách.\n- Gõ được đúng cách một đoạn văn bản ngắn khoảng 50 từ.\n:::\n\n:::activity title=\"Khởi động\"\nEm hãy nhắc lại cách đặt tay khi gõ bàn phím máy tính. Hình nào sau đây thể hiện đúng cách đặt tay trên bàn phím ở vị trí xuất phát?\n- Hình 3a: Các ngón tay đặt đúng vị trí xuất phát trên hàng phím cơ sở (tay trái: A, S, D, F; tay phải: J, K, L, ;).\n- Hình 3b: Các ngón tay đặt lộn xộn trên hàng phím trên.\n- *Đáp án: Hình 3a thể hiện đúng cách đặt tay trên bàn phím ở vị trí xuất phát.*\n:::\n\n### 1. Gõ bàn phím đúng cách\n\n:::activity title=\"Hoạt động 1: Gõ thế nào cho đúng?\"\nKhi luyện tập gõ bàn phím máy tính, Khoa chỉ dùng ngón tay trỏ của hai bàn tay để gõ các kí tự (Hình 4). Theo cách gõ đó bạn Khoa sẽ gặp phải điều gì?\n- *Trả lời: Khoa sẽ gõ chậm, dễ gõ nhầm, nhanh mỏi tay và phải liên tục nhìn xuống bàn phím nên mỏi mắt, mỏi cổ.*\n:::\n\n<!-- page:12 -->\n:::note title=\"Lợi ích của việc gõ bàn phím đúng cách\"\n- **a) Lợi ích của gõ bàn phím đúng cách**:\n  - Gõ bàn phím đúng cách sẽ giúp em gõ nhanh và chính xác hơn, nhờ vậy em tiết kiệm thời gian và công sức (01. Tiết kiệm thời gian và công sức).\n  - Khi luyện tập thường xuyên và gõ được đúng cách, em cũng không phải nhìn vào bàn phím và màn hình nhiều nên không bị mỏi mắt, mỏi cổ. Điều này giúp em bảo vệ sức khoẻ của mình (02. Bảo vệ sức khoẻ).\n- **b) Cách gõ các phím trên hàng phím số**:\n  - Khi gõ phím số, các ngón tay của em từ vị trí xuất phát trên hàng phím cơ sở vươn đến gõ phím số.\n  - Sau khi gõ xong, đưa các ngón tay trở về vị trí xuất phát.\n  - Phân công ngón tay phụ trách hàng phím số (Hình 6):\n    - Tay trái:\n      - Ngón út: phím số 1\n      - Ngón áp út: phím số 2\n      - Ngón giữa: phím số 3\n      - Ngón trỏ: phím số 4 và phím số 5\n    - Tay phải:\n      - Ngón trỏ: phím số 6 và phím số 7\n      - Ngón giữa: phím số 8\n      - Ngón áp út: phím số 9\n      - Ngón út: phím số 0, phím dấu trừ (-) và phím dấu bằng (=)\n:::\n\n:::note title=\"Hộp kiến thức: Gõ bàn phím đúng cách\"\nKhi gõ bàn phím đúng cách, em sẽ tiết kiệm được thời gian và bảo vệ sức khoẻ.\n:::\n\n:::question title=\"Câu hỏi kiểm tra kiến thức 1\"\nLuyện tập thường xuyên và gõ bàn phím đúng cách sẽ giúp em:\n- A. Gõ nhanh, chính xác và không cần nhìn bàn phím.\n- B. Giữ bàn phím sạch sẽ và không cần nhìn bàn phím.\n- C. Gõ nhanh, chính xác và giữ bàn phím sạch sẽ.\n- *Đáp án: A.*\n:::\n\n<!-- page:13 -->\n:::question title=\"Câu hỏi kiểm tra kiến thức 2\"\nEm đặt ngón tay như thế nào sau khi gõ xong một phím trên hàng phím số?\n- A. Di chuyển ngón tay về vị trí xuất phát.\n- B. Giữ nguyên ngón tay trên hàng phím số.\n- C. Di chuyển ngón tay về hàng phím trên.\n- *Đáp án: A.*\n:::\n\n### 2. Thực hành gõ bàn phím đúng cách\n\n:::activity title=\"Nhiệm vụ 1: Tập gõ bài thơ LÀM ANH\"\nTập gõ đúng cách đoạn thơ sau đây (có thể gõ không dấu):\n\n`\text\nLÀM ANH\nMẹ cho quà bánh\nChia em phần hơn\nCó đồ chơi đẹp\nCũng nhường em luôn.\n\nLàm anh thật khó\nNhưng mà thật vui\nAi yêu em bé\nThì làm được thôi.\n`\n*(Trích bài Làm anh – Phan Thị Thanh Nhàn – SGK Tiếng Việt 1 - Tập hai, Bộ sách Kết nối tri thức với cuộc sống)*\n\n**Hướng dẫn:**\n- Bước 1: Nháy đúp chuột vào biểu tượng Notepad trên màn hình nền để khởi động phần mềm Notepad.\n- Bước 2: Đặt các ngón tay ở vị trí xuất phát và gõ đoạn thơ.\n- *Lưu ý: Sử dụng phím Caps Lock hoặc phím Shift để gõ được chữ hoa.*\n:::\n\n:::activity title=\"Nhiệm vụ 2: Tập gõ các số điện thoại khẩn cấp\"\nTập gõ đúng cách các đoạn văn bản sau (có thể gõ không dấu):\na. Các số điện thoại khẩn cấp:\n- 111 - Bảo vệ trẻ em\n- 112 - Tìm kiếm, cứu nạn\n- 113 - Công an\n- 114 - Cứu hoả\n- 115 - Cấp cứu\n:::\n\n<!-- page:14 -->\n:::activity title=\"Nhiệm vụ 2 (tiếp theo): Tập gõ đoạn văn bản về thời gian\"\nb. Tập gõ đoạn văn:\n\"Một năm có 365 ngày. Năm nhuận có 366 ngày. Các tháng 4, 6, 9, 11 có 30 ngày. Các tháng 1, 3, 5, 7, 8, 10, 12 có 31 ngày. Tháng 2 có 28 ngày. Riêng năm nhuận, tháng 2 có 29 ngày.\"\n\n**Hướng dẫn:**\n- Thực hiện các bước 1, 2 tương tự như Nhiệm vụ 1.\n- *Lưu ý: Gõ phím cách sau mỗi từ, trước dấu phẩy, dấu chấm không có dấu cách.*\n:::\n\n:::activity title=\"Luyện tập\"\n1. Hãy ghép mỗi mục ở cột A với một mục ở cột B để mô tả được cách gõ phím đúng:\n   - 1) Ngón trỏ tay trái -> c) gõ phím số 4, 5\n   - 2) Ngón trỏ tay phải -> a) gõ phím số 6, 7\n   - 3) Ngón giữa tay trái -> e) gõ phím số 3\n   - 4) Ngón giữa tay phải -> b) gõ phím số 8\n   - 5) Ngón áp út tay trái -> h) gõ phím số 2\n   - 6) Ngón áp út tay phải -> d) gõ phím số 9\n   - 7) Ngón út tay trái -> f) gõ phím số 1\n   - 8) Ngón út tay phải -> g) gõ phím số 0\n2. Hãy sắp xếp các câu sau theo thứ tự thực hiện việc gõ các phím trên hàng phím số đúng cách:\n   - Thứ tự đúng: **b -> c -> a**\n   - b) Đặt các ngón tay ở vị trí xuất phát trên hàng phím cơ sở.\n   - c) Vươn ngón tay để gõ phím số tương ứng mà ngón tay đó phụ trách.\n   - a) Sau khi gõ xong một phím, phải đưa ngón tay trở về vị trí xuất phát tương ứng trên hàng phím cơ sở.\n:::\n\n:::activity title=\"Vận dụng\"\nEm hãy khởi động phần mềm PowerPoint và thực hành gõ bàn phím đúng cách để gõ lời một bài hát mà em thích.\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 4,
+        "subject": "Tin học",
+        "strand": "Mạng máy tính và Internet",
+        "topic": "Thông tin trên Internet",
+        "lesson_title": "Thông tin trên trang web",
+        "lesson_id": "VN_GDPT2018_G04_TINHOC_BAI03",
+        "curriculum": "GDPT 2018",
+        "book_id": "04-sgk-tin-hoc-4",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết và phân biệt được các loại thông tin chính trên trang web: văn bản, hình ảnh, âm thanh, video và siêu liên kết.",
+        "Giải thích được sơ lược tác hại khi truy cập vào những trang web không phù hợp lứa tuổi."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Các dạng thông tin trên trang web",
+          "type": "fact",
+          "statement": "Trang web tích hợp đa dạng các dạng thông tin gồm văn bản, hình ảnh tĩnh, âm thanh, đoạn phim (video) và siêu liên kết."
+        },
+        {
+          "concept": "Siêu liên kết",
+          "type": "definition",
+          "statement": "Siêu liên kết (hyperlink) là thành phần trên trang web giúp chuyển hướng người dùng đến vị trí khác hoặc trang web khác khi nháy chuột."
+        },
+        {
+          "concept": "An toàn thông tin cho lứa tuổi học sinh",
+          "type": "rule",
+          "statement": "Tránh truy cập các trang web có nội dung không lành mạnh, bạo lực để phòng ngừa lệch lạc nhận thức, nguy cơ bị dụ dỗ, bắt nạt và lãng phí thời gian."
+        }
+      ],
+      "common_misconceptions": [],
+      "worked_examples": [],
+      "full_transcript": "## Bài 3. Thông tin trên trang web\n\n:::objectives\nSau bài này em sẽ:\n- Nhận biết và phân biệt được các loại thông tin chính trên trang web: văn bản, hình ảnh, âm thanh và siêu liên kết.\n- Giải thích được sơ lược tác hại khi trẻ em cố tình truy cập vào những trang web không phù hợp lứa tuổi và không nên xem.\n:::\n\n:::activity title=\"Khởi động\"\nHãy kể lại những gì em đã xem trên Internet. Những nội dung đó thuộc dạng thông tin nào?\n:::\n\n### 1. Xem thông tin trên trang web\n\n:::activity title=\"Hoạt động 1: Thông tin trên trang web\"\nEm hãy quan sát trang web ở Hình 7 và cho biết các vị trí được đánh số thể hiện thông tin thuộc dạng nào:\n- Vị trí 01: Video (Video ca nhạc Tết Trung thu cho thiếu nhi).\n- Vị trí 02: Hình ảnh (Các hình ảnh về Tết Trung thu).\n- Vị trí 03: Văn bản (Đoạn văn bản Giới thiệu về Tết Trung thu).\n:::\n\n<!-- page:16 -->\n:::note title=\"Các dạng thông tin trên trang web và siêu liên kết\"\n- Em đã biết ba dạng thông tin thường gặp là chữ, hình ảnh và âm thanh. Trên trang web, thông tin được thể hiện rất đa dạng, có thể là kết hợp của các dạng thông tin trên như video. Các loại thông tin phổ biến trên trang web gồm: văn bản, hình ảnh, video,...\n- Trên trang web, còn có những vị trí mà khi con trỏ chuột ở vị trí đó sẽ có hình bàn tay chỉ ngón. Đó là những vị trí chứa siêu liên kết. Khi nháy chuột vào đó thì sẽ mở một trang web khác hoặc di chuyển đến một vị trí khác.\n- Văn bản chứa các loại thông tin văn bản, hình ảnh, âm thanh, video và siêu liên kết gọi là siêu văn bản. Trang web là siêu văn bản.\n:::\n\n:::note title=\"Hộp kiến thức: Thông tin trên trang web\"\nTrên trang web thường có các loại thông tin: văn bản, hình ảnh, âm thanh, video và siêu liên kết.\n:::\n\n:::question title=\"Câu hỏi kiểm tra kiến thức 1\"\n1. Trên trang web có các loại thông tin nào?\n   - A. Chỉ có thông tin là văn bản và hình ảnh.\n   - B. Chỉ có thông tin là hình ảnh và âm thanh.\n   - C. Chỉ có thông tin là video.\n   - D. Có các thông tin là văn bản, hình ảnh, âm thanh, video và siêu liên kết.\n   - *Đáp án: D.*\n2. Sau đây là hình ảnh khi đưa con trỏ chuột đến một số vị trí trên trang web. Em hãy cho biết mục nào có chứa siêu liên kết?\n   - Mục A: chữ \"Trăng ơi!\" với con trỏ chuột hình bàn tay trỏ ngón -> Có chứa siêu liên kết.\n   - Mục B: chữ \"Trăng ơi!\" với con trỏ chuột hình mũi tên thông thường -> Không chứa siêu liên kết.\n   - Mục C: chữ \"Trăng ơi!\" với con trỏ chuột hình dấu chèn văn bản (chữ I) -> Không chứa siêu liên kết.\n   - *Đáp án: Mục A.*\n:::\n\n### 2. Tác hại khi truy cập vào trang web không phù hợp\n\n:::activity title=\"Hoạt động 2: An gặp rắc rối gì?\"\nTrong khi truy cập Internet, bạn An vô tình vào một trang web trò chuyện không phù hợp. Em hãy quan sát Hình 8 và cho biết bạn An đã gặp rắc rối gì.\n- *Trả lời: Bạn An bị những kẻ xấu trên mạng gửi tin nhắn bắt nạt, lăng mạ, chê bai (\"ngốc nghếch\", \"xấu xí\", \"đáng ghét\", \"hư hỏng\"), khiến An hoảng sợ, buồn bã và ôm đầu khóc.*\n:::\n\n<!-- page:17 -->\n:::note title=\"Các tác hại khi xem trang web không phù hợp\"\nEm đã biết trên Internet không phải thông tin nào cũng phù hợp với các em, có những thông tin em chưa thể hiểu hết, có những thông tin độc hại như trò chơi bạo lực, phim ảnh có nội dung xấu,... Em không nên xem các thông tin đó, nếu cố tình xem em có thể gặp một số tác hại sau:\n- **Có những suy nghĩ tiêu cực và lệch lạc**: Xem thông tin không phù hợp với lứa tuổi khiến các em không hiểu hết hoặc hiểu một cách lệch lạc ảnh hưởng đến suy nghĩ và nhận thức của các em.\n- **Bị lừa đảo, dụ dỗ, bắt nạt**: Kẻ xấu có thể gửi các tin nhắn mạo danh, nặc danh qua các trang web để đe doạ và làm tổn thương em hoặc dụ dỗ em làm điều xấu (Hình 9: Kẻ xấu dụ dỗ).\n- **Lãng phí thời gian**: Cố tình truy cập vào những trang web không phù hợp lứa tuổi và không nên xem, em bị mất đi thời gian quý báu cho học tập và những hoạt động bổ ích khác.\n:::\n\n:::note title=\"Hộp kiến thức: Tác hại của trang web không phù hợp\"\nEm không nên xem các trang web không phù hợp lứa tuổi vì có nguy cơ suy nghĩ lệch lạc, bị lừa đảo, dụ dỗ, bắt nạt và lãng phí thời gian.\n:::\n\n:::question title=\"Câu hỏi kiểm tra kiến thức 2\"\nNếu cố tình truy cập vào trang web không phù hợp và không nên xem, em có thể gặp những tác hại gì?\n- A. Em có thể bị dụ dỗ, hướng dẫn làm theo những việc không đúng. (Đúng)\n- B. Máy tính của em có thể bị hỏng. (Đúng nếu trang web chứa mã độc/virus)\n- C. Em có thể bị bắt nạt, đe doạ trên mạng. (Đúng)\n- D. Em bị lãng phí thời gian. (Đúng)\n- *Tất cả các phương án A, C, D đều là những tác hại trực tiếp đối với bản thân học sinh.*\n:::\n\n<!-- page:18 -->\n:::activity title=\"Luyện tập\"\n1. Sau đây là hình ảnh con trỏ chuột khi di chuyển đến một số vị trí trên trang web mà bạn An đang xem. Em hãy cho biết những vị trí nào có chứa siêu liên kết?\n   - Vị trí A: Cụm từ \"Tết Trung thu\" có con trỏ hình bàn tay -> Có siêu liên kết.\n   - Vị trí B: Cụm từ \"Tết Thiếu nhi\" có con trỏ hình mũi tên -> Không có siêu liên kết.\n   - Vị trí C: Bức ảnh có biểu tượng kính lúp dấu cộng -> Phóng to ảnh (hoặc mở rộng).\n   - Vị trí D: Bức ảnh có con trỏ chuột hình bàn tay -> Có siêu liên kết.\n   - *Đáp án: Vị trí A và vị trí D có chứa siêu liên kết.*\n2. Em hãy ghép mỗi hình ảnh cắt từ trang web với loại thông tin cho phù hợp:\n   - 1) Khung phát video có thanh thời gian -> c) Video\n   - 2) Khung trình phát âm thanh với nút Play/Pause và Tải bài hát -> d) Âm thanh\n   - 3) Bức ảnh học sinh đeo khăn quàng vui chơi -> b) Hình ảnh\n   - 4) Đoạn văn thơ \"Yêu Tổ quốc, yêu đồng bào...\" -> a) Văn bản\n3. Em hãy kể các tác hại khi cố tình xem thông tin trên trang web không phù hợp với lứa tuổi:\n   - Dẫn đến suy nghĩ tiêu cực, lệch lạc.\n   - Dễ bị kẻ xấu lừa đảo, dụ dỗ, bắt nạt hoặc đe dọa.\n   - Lãng phí thời gian, ảnh hưởng đến kết quả học tập và sức khỏe.\n:::\n\n:::activity title=\"Vận dụng\"\nTại sao em cần sự đồng hành của người lớn khi truy cập Internet?\n- *Trả lời: Vì trên Internet có rất nhiều thông tin phức tạp và tiềm ẩn nguy cơ độc hại. Sự đồng hành của thầy cô, cha mẹ giúp hướng dẫn em tìm kiếm đúng thông tin bổ ích, phòng tránh những trang web độc hại, bảo vệ em khỏi bị kẻ xấu lừa đảo hoặc bắt nạt trên không gian mạng.*\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 4,
+        "subject": "Tin học",
+        "strand": "Mạng máy tính và Internet",
+        "topic": "Tìm kiếm thông tin",
+        "lesson_title": "Tìm kiếm thông tin trên Internet",
+        "lesson_id": "VN_GDPT2018_G04_TINHOC_BAI04",
+        "curriculum": "GDPT 2018",
+        "book_id": "04-sgk-tin-hoc-4",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết được máy tìm kiếm và giải thích được vai trò của máy tìm kiếm trên Internet.",
+        "Xác định được từ khoá phù hợp để tìm kiếm thông tin theo chủ đề cho trước.",
+        "Thực hiện được thao tác tìm kiếm thông tin bằng máy tìm kiếm trên trình duyệt web."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Máy tìm kiếm",
+          "type": "definition",
+          "statement": "Máy tìm kiếm là công cụ phần mềm trên Internet giúp người dùng tra cứu thông tin nhanh chóng dựa trên từ khoá."
+        },
+        {
+          "concept": "Từ khoá tìm kiếm",
+          "type": "definition",
+          "statement": "Từ khoá là từ hoặc cụm từ ngắn gọn mô tả chính xác nội dung, chủ đề cần tìm kiếm."
+        },
+        {
+          "concept": "Quy trình tìm kiếm thông tin",
+          "type": "procedure",
+          "statement": "Khởi động trình duyệt, truy cập trang máy tìm kiếm, nhập từ khoá vào ô tìm kiếm, nhấn Enter hoặc nháy nút tìm kiếm rồi chọn kết quả phù hợp."
+        }
+      ],
+      "common_misconceptions": [],
+      "worked_examples": [],
+      "full_transcript": "## Bài 4. Tìm kiếm thông tin trên Internet\n\n:::objectives\nSau bài này em sẽ:\n- Xác định được chủ đề (từ khoá) của thông tin cần tìm.\n- Biết cách dùng máy tìm kiếm để tìm thông tin theo từ khoá.\n- Thực hiện được việc tìm kiếm thông tin trên Internet theo yêu cầu.\n:::\n\n:::activity title=\"Khởi động\"\n- **Khoa**: Hôm qua bố tớ vừa dạy cho tớ cách tìm kiếm thông tin trên Internet đấy. Chúng ta có thể tìm kiếm thông tin về các đời vua Hùng để hoàn thành bài tập nhóm môn Lịch sử và Địa lí.\n- **Minh**: Hay đấy! Cậu hướng dẫn cho tớ cách tìm kiếm thông tin được không?\n- **Khoa**: Trước tiên, cậu phải xác định được chủ đề mình định tìm kiếm, từ đó tìm các từ hoặc cụm từ liên quan đến thông tin tìm kiếm.\n- **Câu hỏi**: Theo em, bạn Khoa và bạn Minh đang cần tìm thông tin theo chủ đề gì? Với chủ đề đó, em hãy đưa ra các từ hoặc cụm từ gợi ý để các bạn tìm kiếm thông tin.\n  - *Gợi ý: Chủ đề \"Các đời vua Hùng\". Các từ khoá gợi ý: Các đời vua Hùng, 18 đời vua Hùng, Vua Hùng dựng nước.*\n:::\n\n### 1. Tìm kiếm thông tin trên Internet\n\n:::activity title=\"Hoạt động: Tìm kiếm thông tin trên Internet\"\n- **Minh**: Sau khi xác định từ hoặc cụm từ tìm kiếm chúng ta phải làm gì tiếp theo?\n- **Khoa**: Cậu truy cập vào trang web tìm kiếm bằng cách nháy đúp chuột vào biểu tượng Google Chrome trên màn hình nền, gõ google.com vào thanh địa chỉ. Sau đó gõ cụm từ đã xác định ở trên vào ô tìm kiếm trên trang Google rồi nhấn phím Enter. Ví dụ, tớ xác định cụm từ tìm kiếm là \"Các đời vua Hùng\", tớ sẽ thực hiện như sau:\n:::\n\n<!-- page:20 -->\n:::figure caption=\"Hình 10. Tìm kiếm thông tin trên Internet\"\n1. Gõ cụm từ \"Cac doi vua Hung\" vào ô tìm kiếm rồi nhấn phím Enter.\n2. Nháy chuột vào một siêu liên kết để xem thông tin chi tiết trong danh sách kết quả tìm kiếm.\n:::\n\n- **Câu hỏi thảo luận**: Bạn Khoa đã chỉ cho bạn Minh tìm thông tin trên Internet bằng cách truy cập vào trang web nào? Em hãy nhận xét kết quả tìm kiếm.\n  - *Trả lời: Khoa đã chỉ cho Minh truy cập vào trang web google.com. Kết quả tìm kiếm trả về danh sách các liên kết bài viết, video liên quan đến các đời vua Hùng (số lượng kết quả rất lớn, được sắp xếp theo mức độ liên quan).*\n\n:::note title=\"Khái niệm từ khoá và các bước tìm kiếm\"\n- Ở Hoạt động trên, cụm từ \"Các đời vua Hùng\" là **từ khoá**. Từ khoá là từ hoặc cụm từ thể hiện nội dung thông tin chúng ta muốn tìm kiếm.\n- Bạn Khoa đã truy cập vào trang web google.com để tìm kiếm thông tin. Google.com là địa chỉ của một **máy tìm kiếm**. Có rất nhiều máy tìm kiếm, ví dụ: google.com, \bing.com, \u0007sk.com,... là các máy tìm kiếm được sử dụng phổ biến.\n- Các bước cần thiết để tìm kiếm thông tin:\n  1. Xác định từ khoá cần tìm kiếm.\n  2. Mở trình duyệt và gõ địa chỉ của máy tìm kiếm.\n  3. Gõ từ khoá tìm kiếm vào ô tìm kiếm rồi nhấn phím Enter, trên trang web sẽ xuất hiện danh sách các siêu liên kết.\n  4. Nháy chuột vào một siêu liên kết trong danh sách để xem thông tin chi tiết.\n:::\n\n:::note title=\"Hộp kiến thức: Khái niệm từ khoá\"\nTừ khoá là từ hoặc cụm từ thể hiện nội dung muốn tìm kiếm.\n:::\n\n:::question title=\"Câu hỏi kiểm tra kiến thức 1\"\nNếu muốn tìm kiếm thông tin về Bảo tàng Dân tộc học Việt Nam thì từ khoá nào là phù hợp nhất?\n- A. Bảo tàng.\n- B. Bảo tàng Dân tộc học Việt Nam.\n- C. Bảo tàng Việt Nam.\n- D. Các dân tộc ở Việt Nam.\n- *Đáp án: B.*\n:::\n\n<!-- page:21 -->\n:::question title=\"Câu hỏi kiểm tra kiến thức 2\"\nSắp xếp các bước theo đúng thứ tự để tìm kiếm thông tin:\n- a) Truy cập vào máy tìm kiếm.\n- b) Gõ từ khoá vào ô tìm kiếm.\n- c) Xác định từ khoá.\n- d) Nháy chuột vào một siêu liên kết để mở trang web xem thông tin chi tiết.\n- *Thứ tự đúng: **c -> a -> b -> d**.*\n:::\n\n### 2. Thực hành tìm kiếm thông tin trên Internet\n\n:::activity title=\"Nhiệm vụ: Tìm kiếm thông tin về Hồ Gươm\"\nSử dụng máy tìm kiếm để tìm kiếm các thông tin về Hồ Gươm.\n**Hướng dẫn:** (Hướng dẫn sau đây sử dụng máy tìm kiếm Google để minh hoạ):\n- **Bước 1**: Xác định từ khoá là *Hồ Gươm*.\n- **Bước 2**: Mở trình duyệt web và gõ địa chỉ máy tìm kiếm vào thanh địa chỉ: gõ google.com (Hình 11: Truy cập địa chỉ máy tìm kiếm).\n- **Bước 3**: Gõ từ *Ho Guom* vào ô tìm kiếm (có thể chọn một cụm từ gợi ý trong danh sách đổ xuống), rồi nhấn phím Enter (Hình 12: Nhập vào từ khoá để tìm kiếm).\n- **Bước 4**: Kết quả tìm kiếm là danh sách các trang web có chứa từ khoá tìm kiếm. Em hãy quan sát và nhận xét về trang thông tin kết quả (Hình 13: Kết quả tìm kiếm).\n:::\n\n<!-- page:22 -->\n:::activity title=\"Nhiệm vụ (tiếp theo): Xem chi tiết trang web\"\n- **Bước 5**: Nháy chuột vào một siêu liên kết để mở trang web và xem thông tin chi tiết về Hồ Gươm (Hình 14: Thông tin chi tiết về Hồ Gươm trên trang web của Tổng cục du lịch).\n:::\n\n:::activity title=\"Luyện tập\"\n1. Các bạn chọn từ khoá cho chủ đề về vai trò của không khí đối với con người. Mỗi bạn lựa chọn một từ khoá tìm kiếm khác nhau, theo em bạn nào sau đây chọn từ khoá phù hợp nhất?\n   - A. Khoa: Không khí. (Quá rộng)\n   - B. An: Không khí và con người. (Chưa làm rõ vai trò)\n   - C. Minh: Vai trò của không khí đối với con người. (Phù hợp, chính xác chủ đề)\n   - D. Hoa: Con người cần không khí không? (Dạng câu hỏi nghi vấn)\n   - *Đáp án: C (hoặc An/Minh, trong đó C thể hiện đúng và đầy đủ nhất nội dung cần tìm).*\n2. Thực hành tìm kiếm thông tin theo chủ đề tìm hiểu về Văn Miếu - Quốc Tử Giám theo các yêu cầu sau:\n   - 1) Xác định từ khoá: *Văn Miếu - Quốc Tử Giám*.\n   - 2) Truy cập vào máy tìm kiếm và tìm kiếm thông tin.\n   - 3) Nhận xét về kết quả nhận được (lịch sử xây dựng, vị trí địa lý, kiến trúc Khuê Văn Các, bia Tiến sĩ).\n:::\n\n:::activity title=\"Vận dụng\"\n1. Em sẽ chọn từ khoá nào để tìm thông tin về danh lam thắng cảnh ở địa phương nơi em đang sống? Hãy thực hành tìm kiếm với từ khoá đó.\n   - *Ví dụ: \"Danh lam thắng cảnh tại Hà Nội\", \"Địa điểm du lịch Đà Nẵng\",...*\n2. Hãy tìm kiếm một vài thông tin về một địa điểm em mong muốn được tới thăm và chia sẻ thông tin đó với bố mẹ, thầy cô giáo hoặc bạn bè.\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 4,
+        "subject": "Tin học",
+        "strand": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "topic": "Quản lí tệp và thư mục",
+        "lesson_title": "Thao tác với tệp và thư mục",
+        "lesson_id": "VN_GDPT2018_G04_TINHOC_BAI05",
+        "curriculum": "GDPT 2018",
+        "book_id": "04-sgk-tin-hoc-4",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết và phân biệt được tệp và thư mục trong hệ thống máy tính.",
+        "Thực hiện được các thao tác cơ bản: tạo thư mục, đổi tên, sao chép, di chuyển và xoá tệp, thư mục.",
+        "Hình thành thói quen tổ chức và lưu trữ dữ liệu khoa học, ngăn nắp."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Tệp và thư mục",
+          "type": "definition",
+          "statement": "Tệp chứa dữ liệu (văn bản, hình ảnh, video), thư mục dùng để chứa các tệp và các thư mục con giúp sắp xếp thông tin theo cấu trúc cây."
+        },
+        {
+          "concept": "Thao tác quản lí thư mục",
+          "type": "procedure",
+          "statement": "Tạo thư mục mới (New folder), đổi tên (Rename), sao chép (Copy), di chuyển (Cut/Move) và xoá (Delete) thông qua bảng chọn hoặc thanh công cụ File Explorer."
+        },
+        {
+          "concept": "Tổ chức dữ liệu ngăn nắp",
+          "type": "principle",
+          "statement": "Lưu trữ tệp vào các thư mục tương ứng theo môn học hoặc chủ đề giúp tìm kiếm nhanh và tránh thất lạc dữ liệu."
+        }
+      ],
+      "common_misconceptions": [],
+      "worked_examples": [],
+      "full_transcript": "## Bài 5. Thao tác với tệp và thư mục\n\n:::objectives\nSau bài này em sẽ:\n- Thực hiện được các thao tác cơ bản với thư mục và tệp: tạo và xoá thư mục, xoá tệp, di chuyển một thư mục hay một tệp vào trong thư mục khác, sao chép thư mục và tệp, đổi tên tệp.\n- Nêu được tác hại khi thao tác nhầm, từ đó có ý thức cẩn thận khi thực hiện các thao tác nêu trên.\n:::\n\n:::activity title=\"Khởi động\"\nĐầu năm học, cô giáo đã thống nhất với cả lớp và tạo cây thư mục như trong Hình 15a để lưu trữ bài tập và tư liệu của mỗi bạn ở máy tính trong phòng thực hành. Hôm nay, bạn Thu An chuyển từ nhóm 1 sang nhóm 2 nên cần thay đổi cây thư mục như trong Hình 15b, theo em cần phải thực hiện thao tác nào?\n- Hình 15a: Thư mục Thu An nằm trong thư mục Nhom 1.\n- Hình 15b: Thư mục Thu An nằm trong thư mục Nhom 2.\n- *Trả lời: Cần thực hiện thao tác di chuyển thư mục Thu An từ Nhom 1 sang Nhom 2.*\n:::\n\n### 1. Các thao tác với tệp và thư mục\n\n:::activity title=\"Hoạt động 1: Thao tác với thư mục\"\nEm có biết cách nhanh nhất để từ cây thư mục như ở Hình 15a có cây thư mục như ở Hình 15b không?\n- *Trả lời: Thao tác Di chuyển (Move to / Cut & Paste) thư mục Thu An sang thư mục Nhom 2.*\n:::\n\n:::note title=\"Di chuyển và sao chép tệp, thư mục\"\nNgoài các thao tác đã học ở lớp 3 như tạo, đổi tên và xoá thư mục, em có thể di chuyển hoặc sao chép tệp và thư mục đến thư mục khác.\n- **Khi di chuyển một thư mục đến thư mục khác** thì tất cả tệp và thư mục con trong thư mục đó sẽ được di chuyển đến vị trí mới và không còn tồn tại ở vị trí cũ. Ví dụ: Khi em di chuyển thư mục Thu An (Hình 16) từ Nhom 1 sang Nhom 2, thư mục Thu An và tệp Gioi thieu chỉ tồn tại trong thư mục Nhom 2 (Hình 17a).\n:::\n\n<!-- page:24 -->\n:::note title=\"Di chuyển và sao chép tệp, thư mục (tiếp theo)\"\n- **Khi sao chép một thư mục đến vị trí khác** thì tất cả tệp và thư mục con trong thư mục đó sẽ tồn tại ở cả vị trí mới và vị trí cũ. Ví dụ: Khi em sao chép thư mục Thu An (Hình 16) từ Nhom 1 sang Nhom 2, thư mục Thu An và tệp Gioi thieu sẽ tồn tại ở cả hai thư mục Nhom 1 và Nhom 2 (Hình 17b).\n:::\n\n:::note title=\"Hộp kiến thức: Các thao tác với tệp và thư mục\"\nCác thao tác với tệp và thư mục: tạo thư mục, đổi tên, xoá, di chuyển, sao chép.\n:::\n\n:::question title=\"Câu hỏi kiểm tra kiến thức 1\"\nĐể thực hiện nhiệm vụ ở Hoạt động khởi động, cách nào sau đây là tốt nhất?\n- A. Tạo mới thư mục Thu An ở Nhom 2 và xoá thư mục Thu An ở Nhom 1.\n- B. Di chuyển thư mục Thu An từ Nhom 1 sang Nhom 2.\n- C. Sao chép thư mục Thu An từ Nhom 1 sang Nhom 2, rồi xoá thư mục Thu An ở Nhom 1.\n- *Đáp án: B (Di chuyển thư mục Thu An từ Nhom 1 sang Nhom 2).*\n:::\n\n### 2. Tác hại khi thao tác nhầm với tệp và thư mục\n\n:::activity title=\"Hoạt động 2: Thao tác không đúng sẽ dẫn đến tác hại gì?\"\nBạn nào sau đây có thao tác không đúng? Thao tác đó sẽ dẫn đến hậu quả gì?\n- A. Minh sao chép một tệp trong thư mục Video đến thư mục của mình. (Đúng)\n- B. An xoá các thư mục và tệp nháp trong thư mục của mình. (Đúng)\n- C. Huy xoá tệp trong thư mục Windows ở ổ đĩa C:. (Không đúng - xoá nhầm tệp hệ thống có thể gây lỗi hệ điều hành, treo máy tính)\n- D. Khoa đổi tên thư mục con trong thư mục của mình. (Đúng)\n- *Đáp án: Bạn Huy thao tác không đúng.*\n:::\n\n:::note title=\"Lưu ý khi thao tác với tệp và thư mục\"\nTrong máy tính, ngoài tệp và thư mục do em tạo ra còn có rất nhiều tệp và thư mục khác. Em chỉ nên thao tác với tệp và thư mục do mình tự tạo ra, không nên tự ý thao tác với các thư mục hoặc tệp có sẵn trên máy tính.\n:::\n\n<!-- page:25 -->\n:::note title=\"Các tác hại cụ thể khi thao tác nhầm\"\nNếu em thao tác nhầm có thể dẫn đến các tác hại sau:\n- 01. Xoá, đổi tên hoặc di chuyển tệp và thư mục của chương trình máy tính sẽ dẫn đến lỗi chương trình, treo máy tính,...\n- 02. Sao chép, di chuyển tệp và thư mục của người khác sẽ làm đảo lộn trật tự gây khó khăn cho người sử dụng khác.\n- 03. Sao chép tệp đến nhiều thư mục trên máy tính sẽ khiến người sử dụng khó quản lí tệp, đồng thời làm tốn bộ nhớ để lưu trữ.\n- 04. Xoá, đổi tên, di chuyển tệp hoặc thư mục có thể vô tình làm mất thông tin.\n:::\n\n:::note title=\"Hộp kiến thức: Tác hại của thao tác nhầm\"\nThao tác nhầm với tệp và thư mục sẽ dẫn đến nhiều tác hại như làm mất thông tin, gây lỗi chương trình, đảo lộn trật tự tổ chức lưu trữ thông tin, tốn bộ nhớ để lưu trữ,...\n:::\n\n:::question title=\"Câu hỏi kiểm tra kiến thức 2\"\nTheo em khi thao tác nhầm với tệp và thư mục có thể dẫn đến những tác hại nào?\n- A. Làm mất thông tin. (Đúng)\n- B. Lỗi chương trình máy tính. (Đúng)\n- C. Khó quản lí tệp và thư mục. (Đúng)\n- D. Làm hỏng phần cứng máy tính. (Sai, không trực tiếp phá hủy vật lý phần cứng)\n:::\n\n### 3. Thực hành thao tác với tệp và thư mục\n\n:::activity title=\"Nhiệm vụ 1: Tạo thư mục và sao chép tệp\"\nEm hãy tạo cây thư mục theo gợi ý như ở Hình 18 (Du lieu (D:) \\ Lop 4A2 \\ Nhom 1 và Nhom 2). Sau đó sao chép tệp trình chiếu Gioi thieu ở ổ đĩa D: vào thư mục Thu An, rồi xoá tệp Gioi thieu ở ổ đĩa D:.\n*Lưu ý: Tệp Gioi thieu ở ổ đĩa D: sẽ được thầy cô giáo cung cấp sẵn trên máy tính thực hành.*\n\n**Hướng dẫn:**\n- Em hãy thực hiện việc tạo thư mục như đã học ở lớp 3.\n- Sao chép một tệp: hướng dẫn chi tiết sau đây sẽ sao chép tệp Gioi thieu ở ổ đĩa D: vào thư mục Thu An.\n:::\n\n<!-- page:26 -->\n:::figure caption=\"Hình 19. Sao chép một tệp\"\n1. Chọn ổ đĩa D:.\n2. Chọn tệp Gioi thieu.\n3. Chọn lệnh Copy trên thanh công cụ (hoặc nhấn Ctrl + C).\n4. Chọn thư mục Thu An.\n5. Chọn lệnh Paste (hoặc nhấn Ctrl + V) -> Kết quả tệp Gioi thieu xuất hiện trong thư mục Thu An.\n:::\n\n:::note title=\"Lưu ý về sao chép thư mục và xoá tệp\"\n- Sao chép một thư mục được thực hiện tương tự như sao chép một tệp. Khi sao chép thư mục thì tất cả các tệp và thư mục con của thư mục đó cũng được sao chép.\n- Thao tác xoá tệp thực hiện tương tự như xoá thư mục đã học ở lớp 3 (chọn tệp và nhấn Delete hoặc nút Delete trên thanh công cụ).\n:::\n\n:::activity title=\"Nhiệm vụ 2: Di chuyển thư mục và đổi tên tệp\"\nEm hãy thực hiện các yêu cầu sau:\na) Di chuyển thư mục Thu An từ Nhom 1 sang Nhom 2.\nb) Đổi tên tệp Gioi thieu thành Gioi thieu nhom.\n\n**Hướng dẫn a) Di chuyển thư mục:** (Hình 20: Di chuyển thư mục)\n1. Chọn thư mục Nhom 1.\n2. Chọn thư mục Thu An.\n3. Chọn lệnh Move to trên dải lệnh Home.\n4. Chọn thư mục Nhom 2 trong danh sách sổ xuống.\n*Lưu ý: Nếu không thấy thư mục Nhom 2 trong danh sách, chọn Choose location... rồi tìm đến thư mục Nhom 2. Khi di chuyển một thư mục thì các tệp và thư mục con của thư mục đó cũng đi chuyển theo.*\n:::\n\n<!-- page:27 -->\n:::figure caption=\"Hình 21. Đổi tên tệp\"\nb) Đổi tên tệp được thực hiện tương tự như đổi tên thư mục đã học ở lớp 3:\n1. Chọn thư mục Thu An.\n2. Chọn tệp Gioi thieu.\n3. Chọn lệnh Rename trên dải lệnh Home (hoặc nhấp phím F2).\n4. Gõ tên mới Gioi thieu nhom rồi nhấn phím Enter.\n:::\n\n:::activity title=\"Luyện tập\"\n1. Khi em muốn tệp và thư mục tồn tại cả ở thư mục cũ và thư mục mới em sử dụng một thao tác nào?\n   - A. Sao chép.\n   - B. Di chuyển.\n   - C. Xoá.\n   - D. Đổi tên.\n   - *Đáp án: A (Sao chép).*\n2. Em hãy thực hành các nhiệm vụ sau:\n   - a) Tạo thư mục con trong thư mục mang tên em theo gợi ý ở Hình 22.\n   - b) Sao chép một tệp hình ảnh trên máy tính vào thư mục Hinh anh, sao chép một tệp trình chiếu vào thư mục Bai tap và đổi tên tệp thành Hoten_lop_bai 1.\n   - c) Di chuyển thư mục Bai tap sang thư mục Nhom 2 và đổi tên thành Bai tap nhom.\n   - d) Sao chép thư mục Hinh anh vào Nhom 2 và xoá thư mục Hinh anh trong thư mục của em.\n:::\n\n:::activity title=\"Vận dụng\"\nEm có một thư mục chứa các tệp ảnh và video về buổi tham quan của lớp, em muốn chia sẻ cho các bạn. Em sẽ làm cách nào để thư mục đó vừa có trên máy tính của em, vừa có trên máy tính của các bạn?\n- *Trả lời: Sử dụng thao tác Sao chép (Copy) thư mục đó sang thiết bị nhớ ngoài như USB rồi cắm vào máy tính của các bạn để dán (Paste), hoặc tải thư mục đó lên dịch vụ lưu trữ đám mây (Google Drive, OneDrive) rồi chia sẻ đường dẫn liên kết cho các bạn tải về.*\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 4,
+        "subject": "Tin học",
+        "strand": "Đạo đức, pháp luật và văn hoá trong môi trường số",
+        "topic": "Bản quyền phần mềm",
+        "lesson_title": "Sử dụng phần mềm khi được phép",
+        "lesson_id": "VN_GDPT2018_G04_TINHOC_BAI06",
+        "curriculum": "GDPT 2018",
+        "book_id": "04-sgk-tin-hoc-4",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Phân biệt được phần mềm miễn phí và phần mềm thương mại cần trả phí bản quyền.",
+        "Nêu được tầm quan trọng của việc tôn trọng bản quyền phần mềm và quyền sở hữu trí tuệ.",
+        "Chỉ cài đặt và sử dụng phần mềm khi được sự cho phép của người giám hộ hoặc thầy cô giáo."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Phần mềm miễn phí và thương mại",
+          "type": "fact",
+          "statement": "Phần mềm miễn phí cho phép người dùng tải và sử dụng không mất phí; phần mềm thương mại yêu cầu mua bản quyền để sử dụng hợp pháp."
+        },
+        {
+          "concept": "Tôn trọng bản quyền phần mềm",
+          "type": "rule",
+          "statement": "Sử dụng phần mềm không có bản quyền hoặc bẻ khoá là hành vi vi phạm pháp luật và tiềm ẩn nguy cơ nhiễm mã độc, virus."
+        },
+        {
+          "concept": "Nguyên tắc sử dụng an toàn",
+          "type": "rule",
+          "statement": "Học sinh chỉ sử dụng phần mềm khi được phép và có sự đồng ý của thầy cô giáo hoặc phụ huynh."
+        }
+      ],
+      "common_misconceptions": [],
+      "worked_examples": [],
+      "full_transcript": "## Bài 6. Sử dụng phần mềm khi được phép\n\n:::objectives\nSau bài này em sẽ:\n- Nêu được một vài ví dụ cụ thể về phần mềm miễn phí và phần mềm không miễn phí.\n- Biết rằng chỉ được sử dụng phần mềm khi được phép.\n:::\n\n:::activity title=\"Hoạt động 1: Phần mềm miễn phí\"\nỞ lớp 3 em đã được làm quen với nhiều phần mềm như phần mềm trình chiếu, phần mềm luyện tập chuột, phần mềm luyện tập gõ phím, phần mềm tìm hiểu thế giới tự nhiên,... Trong số các phần mềm đó, phần mềm nào miễn phí, phần mềm nào không miễn phí?\n:::\n\n### 1. Phần mềm miễn phí và phần mềm không miễn phí\n\n:::note title=\"Khái niệm phần mềm miễn phí và có phí\"\nCác phần mềm được cá nhân hoặc tổ chức sản xuất ra để đáp ứng các nhu cầu làm việc, học tập hay giải trí của con người. Có phần mềm miễn phí và phần mềm không miễn phí sử dụng.\n\n| Phần mềm | Tác giả | Chức năng | Quyền sử dụng |\n| :--- | :--- | :--- | :--- |\n| PowerPoint | Công ty Microsoft | Tạo bài trình chiếu | Không miễn phí |\n| Kiran's Typing Tutor | Kĩ sư lập trình Kiran người Ấn Độ | Luyện tập gõ bàn phím | Miễn phí |\n\n**Một số ví dụ từ kho ứng dụng (Hình 23):**\n- Phần mềm miễn phí: Bé Tô Màu, Microsoft Edge Browser, Scratch 3, Kiran's Typing Tutor.\n- Phần mềm không miễn phí (có phí bản quyền): Tutor for Adobe Photoshop (219.900 đ), 123 Numbers: Animals - Lear... (27.900 đ), Basic Math for Kids (43.900 đ), mtd - Lac Viet Dictionaries (219.900 đ).\n:::\n\n<!-- page:29 -->\n:::note title=\"Hộp kiến thức: Phân loại phần mềm theo phí sử dụng\"\nCó những phần mềm được miễn phí sử dụng. Có những phần mềm không được miễn phí sử dụng.\n:::\n\n:::question title=\"Câu hỏi kiểm tra kiến thức 1\"\n1. Những phần mềm nào sau đây là miễn phí?\n   - A. Unikey - Bàn phím tiếng Việt (Miễn phí) -> Miễn phí.\n   - B. Fast Math for Kids (43.900 đ) -> Không miễn phí.\n   - C. TUX PAINT (53.900 đ trên kho ứng dụng thương mại) -> Không miễn phí.\n   - D. Kids Games Learning Science (Miễn phí) -> Miễn phí.\n   - *Đáp án: A và D.*\n2. Em hãy lấy ví dụ về phần mềm miễn phí và phần mềm không miễn phí có trong máy tính của em.\n   - *Ví dụ miễn phí: Trình duyệt Google Chrome, phần mềm Unikey, Scratch.*\n   - *Ví dụ không miễn phí: Bộ phần mềm Microsoft Office (Word, PowerPoint, Excel), hệ điều hành Windows bản quyền.*\n:::\n\n### 2. Sử dụng phần mềm có bản quyền\n\n:::activity title=\"Hoạt động 2: Không sử dụng trái phép phần mềm có bản quyền\"\nTheo dõi đoạn hội thoại dưới đây của các bạn An, Minh, Khoa và trả lời câu hỏi:\n- **Khoa**: Mấy hôm nay, phần mềm trình chiếu của tớ luôn thông báo \"Product Activation Failed\" và trở nên khó sử dụng. Tại sao vậy nhỉ?\n- **An**: Đó là phần mềm có bản quyền nhưng phần mềm trên máy của bạn đã hết hạn. Cần phải trả phí cho nhà sản xuất để phần mềm được tiếp tục sử dụng bình thường.\n- **Minh**: Tớ biết có người tìm được cách để vẫn sử dụng được phần mềm đó mà không phải trả tiền đấy!\n- **An**: Đó là việc làm vừa vi phạm pháp luật, vừa ảnh hưởng đến quyền lợi của người làm ra phần mềm.\n- **Khoa**: Tớ không lựa chọn cách làm đó vì nó còn gây ra mất an toàn đối với máy tính của mình nữa!\n- **Câu hỏi**: Em hãy kể những ví dụ cụ thể, làm rõ tại sao không nên sử dụng trái phép phần mềm có bản quyền.\n:::\n\n:::note title=\"Bản quyền phần mềm\"\nMỗi phần mềm là sản phẩm trí tuệ và cũng là tài sản của tác giả. Tác giả của phần mềm có thể là cá nhân hoặc tổ chức. Tác giả có quyền cho phép hoặc không cho phép người khác sử dụng phần mềm. Phần mềm đã được tác giả cho phép sử dụng còn được gọi là **phần mềm có bản quyền**. Em chỉ được sử dụng phần mềm khi đã được tác giả cho phép.\n:::\n\n<!-- page:30 -->\n:::note title=\"Lí do nên sử dụng phần mềm có bản quyền\"\nVí dụ, phần mềm PowerPoint trên máy tính cô giáo đã mua quyền sử dụng là có bản quyền. Phần mềm luyện gõ phím Kiran's Typing Tutor là có bản quyền vì tác giả cho phép sử dụng miễn phí.\nChúng ta chỉ sử dụng phần mềm có bản quyền vì các lí do sau:\n- 01. Giữ được an toàn thông tin trên máy tính.\n- 02. Tránh nguy cơ vi phạm pháp luật.\n- 03. Có thể được hỗ trợ từ nhà sản xuất khi phần mềm gặp sự cố hoặc trục trặc.\n- 04. Bảo vệ quyền lợi của người làm ra sản phẩm có ích cho xã hội.\n:::\n\n:::note title=\"Hộp kiến thức: Sử dụng phần mềm hợp pháp\"\nChỉ được sử dụng phần mềm có bản quyền.\n:::\n\n:::question title=\"Câu hỏi kiểm tra kiến thức 2\"\nDùng phần mềm có bản quyền tránh được những rủi ro nào sau đây?\n- A. Máy tính bị nhiễm virus. (Tránh được - vì phần mềm bẻ khoá, lậu thường bị chèn mã độc).\n- B. Bị đánh cắp thông tin. (Tránh được).\n- C. Vi phạm pháp luật. (Tránh được).\n- D. Bị mất điện. (Không liên quan đến bản quyền phần mềm).\n- *Đáp án: A, B, C.*\n:::\n\n:::activity title=\"Luyện tập\"\n1. Trong máy tính của An có các phần mềm: Word, Unikey, Kiran's Typing Tutor và Kids Games Learning Science. Theo em, trong số phần mềm đó, phần mềm nào là không miễn phí?\n   - *Đáp án: Phần mềm Word (thuộc bộ Microsoft Office có phí bản quyền).*\n2. Chúng ta nên sử dụng phần mềm có bản quyền vì những lí do nào sau đây?\n   - A. Được hỗ trợ nếu phần mềm bị trục trặc. (Đúng)\n   - B. Bảo vệ người sản xuất phần mềm. (Đúng)\n   - C. Giữ an toàn thông tin trong máy tính. (Đúng)\n   - D. Được xem nhiều đoạn video quảng cáo. (Sai)\n   - *Đáp án: A, B, C.*\n:::\n\n:::activity title=\"Vận dụng\"\nNếu biết anh Bình sử dụng phần mềm không có bản quyền thì em sẽ nói gì với anh Bình?\n- *Gợi ý trả lời: Em sẽ khuyên anh Bình không nên dùng phần mềm \"bẻ khoá\" (không bản quyền) vì hành vi đó vi phạm pháp luật và không tôn trọng tác giả. Hơn nữa, phần mềm lậu rất dễ chứa virus, mã độc đánh cắp thông tin cá nhân và tài khoản ngân hàng của anh. Anh nên mua bản quyền hoặc tìm các phần mềm mã nguồn mở miễn phí thay thế hợp pháp.*\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 4,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Phần mềm trình chiếu",
+        "lesson_title": "Tạo bài trình chiếu",
+        "lesson_id": "VN_GDPT2018_G04_TINHOC_BAI07",
+        "curriculum": "GDPT 2018",
+        "book_id": "04-sgk-tin-hoc-4",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Khởi động được phần mềm trình chiếu và nhận biết giao diện làm việc cơ bản.",
+        "Thêm được trang chiếu mới, nhập văn bản có dấu tiếng Việt bằng kiểu gõ Telex hoặc VNI.",
+        "Lưu bài trình chiếu vào thư mục quy định và đóng phần mềm an toàn."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Trang chiếu và bài trình chiếu",
+          "type": "definition",
+          "statement": "Bài trình chiếu gồm nhiều trang chiếu (slide) được dùng để truyền đạt thông tin, hình ảnh một cách sinh động trước người nghe."
+        },
+        {
+          "concept": "Thêm trang chiếu mới",
+          "type": "procedure",
+          "statement": "Sử dụng nút lệnh New Slide trên dải lệnh Home để chèn thêm trang chiếu mới vào bài trình chiếu."
+        },
+        {
+          "concept": "Gõ tiếng Việt trên trang chiếu",
+          "type": "procedure",
+          "statement": "Bật phần mềm hỗ trợ gõ tiếng Việt (Unikey), chọn bảng mã Unicode và kiểu gõ phù hợp để soạn nội dung trong khung văn bản."
+        }
+      ],
+      "common_misconceptions": [],
+      "worked_examples": [],
+      "full_transcript": "## Bài 7. Tạo bài trình chiếu\n\n:::objectives\nSau bài này em sẽ:\n- Thực hiện được thành thạo việc khởi động và thoát khỏi phần mềm trình chiếu.\n- Tạo được tệp trình chiếu đơn giản bằng tiếng Việt có chữ hoa, chữ thường và có ảnh.\n- Lưu được tệp vào đúng thư mục theo yêu cầu.\n:::\n\n:::activity title=\"Khởi động: Gõ chữ tiếng Việt\"\nỞ lớp 3 em đã tạo được bài trình chiếu đơn giản và gõ được một vài dòng văn bản đơn giản. Em hãy quan sát nội dung trên hai trang chiếu sau, theo em nội dung nào rõ nghĩa hơn? Tại sao?\n- Trang chiếu a: \"Canh dep que huong\" (không dấu)\n- Trang chiếu b: \"Cảnh đẹp quê hương\" (có dấu tiếng Việt)\n- *Trả lời: Trang chiếu b rõ nghĩa hơn vì tiếng Việt có dấu giúp người đọc hiểu chính xác nội dung, không bị nhầm lẫn nghĩa.*\n:::\n\n### 1. Gõ chữ tiếng Việt\n\n:::note title=\"Phần mềm gõ tiếng Việt và quy tắc gõ\"\nĐể gõ được tiếng Việt trên máy tính, cần có phần mềm hỗ trợ như Unikey, Vietkey, EVKey,... (Hình 25: Một số phần mềm hỗ trợ gõ tiếng Việt).\nCó hai kiểu gõ tiếng Việt phổ biến là Telex và VNI. Bảng 1 và bảng 2 sau đây hướng dẫn em gõ chữ và dấu tiếng Việt theo kiểu Telex.\n:::\n\n<!-- page:32 -->\n:::note title=\"Quy tắc gõ kiểu Telex và VNI\"\n**Bảng 1. Gõ chữ tiếng Việt kiểu Telex**\n\n| Để có chữ | â | ô | ê | đ | ă | ơ | ư |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **Em gõ** | aa | oo | ee | dd | aw | ow | uw |\n\n*Ví dụ: Để có từ đi chơi, em gõ ddi choi.*\n\n**Bảng 2. Gõ dấu thanh trong tiếng Việt kiểu Telex**\n\n| Để được dấu | Sắc | Huyền | Hỏi | Ngã | Nặng |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **Em gõ** | s | f | r | x | j |\n\n- Khi gõ dấu thanh tiếng Việt, em có thể gõ phím dấu thanh ở cuối từ. Ví dụ: Để có câu *Uống nước nhớ nguồn*, em gõ Uoongs nuwowcs nhows nguuonf.\n- Để gõ chữ hoa, em nhấn giữ phím **Shift** và gõ phím chữ.\n\n*Lưu ý: Em có thể gõ chữ tiếng Việt theo kiểu VNI như sau:*\n\n**Bảng 3. Gõ chữ và dấu thanh trong tiếng Việt kiểu VNI**\n\n| Để có chữ | â | ô | ê | đ | ă | ơ | ư |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **Em gõ** | a6 | o6 | e6 | d9 | a8 | o7 | u7 |\n\n| Để được dấu | Sắc | Huyền | Hỏi | Ngã | Nặng |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **Em gõ** | 1 | 2 | 3 | 4 | 5 |\n:::\n\n:::note title=\"Hộp kiến thức: Gõ tiếng Việt\"\n- Để gõ được văn bản tiếng Việt cần có phần mềm hỗ trợ gõ tiếng Việt.\n- Có hai kiểu gõ tiếng Việt phổ biến là TELEX và VNI.\n:::\n\n:::question title=\"Câu hỏi kiểm tra kiến thức 1\"\n1. Những phát biểu nào sau đây là đúng?\n   - A. Để gõ được tiếng Việt, máy tính cần phải được cài đặt phần mềm hỗ trợ gõ tiếng Việt. (Đúng)\n   - B. Để gõ chữ hoa, em nhấn giữ phím Shift và gõ phím chữ. (Đúng)\n   - C. Có thể gõ phím dấu tiếng Việt theo kiểu Telex ở vị trí bất kì của từ. (Đúng, thông thường gõ ngay sau nguyên âm hoặc ở cuối từ).\n   - *Phát biểu A và B là chuẩn xác nhất.*\n2. Để có từ *quê hương*, em sẽ gõ như thế nào theo kiểu Telex?\n   - A. quee huong\n   - B. quee huwowng\n   - C. que huwowng\n   - *Đáp án: B (quee huwowng).*\n:::\n\n<!-- page:33 -->\n### 2. Thực hành tạo văn bản trên trang chiếu\n\n:::activity title=\"Nhiệm vụ: Tạo bài trình chiếu và lưu tệp\"\na) Tạo bài trình chiếu có chủ đề giới thiệu về cảnh đẹp ở địa phương em với gợi ý sau:\n- Trang 1: Tiêu đề, họ tên, lớp.\n- Trang 2: Liệt kê danh sách một số địa danh.\n- Trang 3: Một hình ảnh về phong cảnh quê hương, có chú thích cho hình ảnh.\n- Trang 4: Lời mời đến thăm.\nb) Lưu tệp trình chiếu vào thư mục của em đã tạo ở Bài 5 và thoát khỏi phần mềm.\n\n**Hướng dẫn:** (Sử dụng phần mềm Microsoft PowerPoint 2010 để minh hoạ):\n- a) Để tạo bài trình chiếu em làm như sau:\n  - **Bước 1**: Khởi động phần mềm trình chiếu.\n  - **Bước 2**: Tạo bốn trang chiếu, gõ nội dung và chèn thêm ảnh (Hình 26: Các trang chiếu minh hoạ:\n    - Trang 1: Cảnh đẹp quê hương / Nguyễn Thu An / Lớp 4A2\n    - Trang 2: Một số cảnh đẹp ở Huế (Sông Hương, Đồi Vọng Cảnh, Núi Ngự Bình, Cầu Trường Tiền, Điện Hòn Chén)\n    - Trang 3: Ảnh Cầu Trường Tiền / Chú thích: Cầu Trường Tiền\n    - Trang 4: Mời bạn đến thăm Huế nhé!).\n- *Lưu ý: Nháy chuột vào biểu tượng của phần mềm Unikey ở góc dưới bên phải màn hình nền để chuyển đổi giữa chế độ gõ tiếng Anh (E) và chế độ gõ tiếng Việt (V).*\n- b) Lưu tệp trình chiếu vào thư mục và thoát khỏi phần mềm:\n  - **Bước 1**: Chọn lệnh **Save** trong bảng chọn **File**. Cửa sổ **Save As** hiện ra (Hình 27).\n:::\n\n<!-- page:34 -->\n:::figure caption=\"Hình 27. Cửa sổ Save As\"\n1. Chọn đến thư mục Lop 4A2 > Nhom 2 > Thu An.\n2. Gõ tên tệp: Canh dep que huong vào ô File name.\n3. Nháy chuột vào nút lệnh **Save** để lưu.\n:::\n\n- **Bước 2**: Nháy chuột vào nút [X] ở góc trên bên phải để thoát khỏi phần mềm.\n\n:::activity title=\"Luyện tập\"\n1. Để có từ *khiêm tốn*, em sẽ gõ như thế nào theo kiểu Telex?\n   - A. khieem toons\n   - B. khiem toonr\n   - C. khieem toonr\n   - D. khieem toonf\n   - *Đáp án: A (khieem toons: kh-i-ee-m t-oo-n-s).*\n2. Em hãy tạo bốn trang chiếu với chủ đề giới thiệu trường em theo gợi ý:\n   - Trang 1: Tên trường, Địa chỉ.\n   - Trang 2: Ảnh trường.\n   - Trang 3: Hoạt động văn nghệ.\n   - Trang 4: Tình cảm của em với trường.\n   - Lưu tệp với tên Truong em vào thư mục của em đã tạo từ Bài 5.\n:::\n\n:::activity title=\"Vận dụng\"\nEm hãy tạo bài trình chiếu gồm 4 trang để giới thiệu về môn thể thao mà em yêu thích theo gợi ý:\n- Trang 1: Tên môn thể thao.\n- Trang 2: Hình ảnh minh hoạ của môn thể thao.\n- Trang 3: Cách chơi.\n- Trang 4: Lợi ích khi chơi môn thể thao.\n- Lưu tệp với tên The thao vào thư mục của em đã tạo từ Bài 5.\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 4,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Định dạng trang chiếu",
+        "lesson_title": "Định dạng văn bản trên trang chiếu",
+        "lesson_id": "VN_GDPT2018_G04_TINHOC_BAI08",
+        "curriculum": "GDPT 2018",
+        "book_id": "04-sgk-tin-hoc-4",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Thực hiện được các thao tác định dạng văn bản: chọn phông chữ, cỡ chữ, kiểu chữ và màu chữ trên trang chiếu.",
+        "Thiết lập được danh sách dạng liệt kê (bullets) cho các ý chính trong trang chiếu.",
+        "Biết lựa chọn định dạng hài hoà, rõ ràng, dễ đọc."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Định dạng kí tự trên trang chiếu",
+          "type": "procedure",
+          "statement": "Sử dụng các nút lệnh Font, Font Size, Bold, Italic, Underline và Font Color trong nhóm Font trên dải Home để làm nổi bật thông tin."
+        },
+        {
+          "concept": "Danh sách liệt kê (Bullets)",
+          "type": "procedure",
+          "statement": "Sử dụng công cụ Bullets trong nhóm Paragraph để trình bày các ý kiến, luận điểm thành từng mục rõ ràng, mạch lạc."
+        },
+        {
+          "concept": "Quy tắc thẩm mĩ trang chiếu",
+          "type": "principle",
+          "statement": "Cần chọn màu chữ tương phản với màu nền, kích thước chữ đủ lớn và không dùng quá nhiều phông chữ trong một bài trình chiếu."
+        }
+      ],
+      "common_misconceptions": [],
+      "worked_examples": [],
+      "full_transcript": "## Bài 8. Định dạng văn bản trên trang chiếu\n\n:::objectives\nSau bài này em sẽ:\n- Định dạng được kiểu chữ, màu chữ, cỡ chữ cho văn bản trên trang chiếu.\n- Tạo được tệp trình chiếu có sử dụng công cụ gạch đầu dòng.\n:::\n\n:::activity title=\"Khởi động: So sánh hai trang chiếu\"\nAn và Khoa tạo trang đầu tiên của bài trình chiếu \"Cảnh đẹp quê hương\". Em hãy quan sát và cho biết hai trang chiếu sau có gì khác nhau. Em thích trang chiếu nào hơn? Tại sao? (Hình 28: Cách trình bày hai trang chiếu)\n- Trang chiếu a: Văn bản phông chữ đơn giản, màu đen mặc định, không nhấn mạnh tiêu đề.\n- Trang chiếu b: Tiêu đề in đậm, nghiêng, màu đỏ nổi bật; thông tin họ tên lớp có màu xanh rõ ràng, đẹp mắt.\n- *Trả lời: Trang chiếu b sinh động, bắt mắt và dễ đọc hơn nhờ được định dạng màu sắc và kiểu chữ.*\n:::\n\n### 1. Định dạng văn bản trên trang chiếu\n\n:::note title=\"Các công cụ định dạng văn bản\"\n- Để trang chiếu dễ đọc, dễ nhớ và đẹp hơn, em có thể thay đổi phông chữ, kiểu chữ, màu chữ và cỡ chữ cho văn bản trên trang chiếu.\n- Để định dạng phông chữ, kiểu chữ, màu chữ, cỡ chữ cho văn bản trên trang chiếu, em sử dụng các nút lệnh trong nhóm lệnh **Font** của dải lệnh **Home**.\n- Để định dạng dấu đầu dòng, em sử dụng nút lệnh **Bullets** trong nhóm lệnh **Paragraph** của dải lệnh **Home**.\n- Trước khi định dạng em cần chọn phần văn bản, sau đó chọn nút lệnh định dạng văn bản.\n:::\n\n<!-- page:36 -->\n:::figure caption=\"Hình 29. Các nút lệnh định dạng văn bản\"\n- Phông chữ (Font): hộp danh sách tên phông (ví dụ: Calibri, Arial, Times New Roman).\n- Cỡ chữ (Font Size): hộp chọn cỡ chữ (ví dụ: 14, 24, 30, 60).\n- Kiểu chữ:\n  - **B** (Bold): Kiểu chữ đậm.\n  - *I* (Italic): Kiểu chữ nghiêng.\n  - <u>U</u> (Underline): Kiểu chữ gạch chân.\n- Màu chữ (Font Color): nút có chữ **A** với thanh màu gạch dưới chân.\n- Công cụ gạch đầu dòng (Bullets): nút biểu tượng ba chấm đầu dòng trong nhóm Paragraph.\n:::\n\n:::example title=\"Ví dụ về định dạng văn bản\"\n- Cụm từ \"Cảnh đẹp quê hương\" chọn nút **B** -> chữ in đậm Cảnh đẹp quê hương.\n- Chọn cỡ chữ 24 -> chữ phóng to cỡ 24.\n- Chọn phông Amazone -> đổi phông nghệ thuật uốn lượn.\n- Chọn nút màu chữ đỏ -> chữ chuyển sang màu đỏ.\n- Danh sách địa danh (\"Sông Hương\", \"Đồi Vọng Cảnh\", \"Núi Ngự Bình\",...) chọn nút **Bullets** -> mỗi mục được thêm dấu chấm tròn đầu dòng.\n:::\n\n:::note title=\"Hộp kiến thức: Định dạng văn bản trang chiếu\"\nEm có thể thay đổi phông chữ, kiểu chữ, cỡ chữ, màu chữ và định dạng dấu đầu dòng cho phần văn bản đã chọn để trình bày bài trình chiếu rõ ràng và đẹp hơn.\n:::\n\n:::question title=\"Câu hỏi kiểm tra kiến thức 1\"\nEm hãy ghép mỗi mục ở cột Nút lệnh với một mục thích hợp ở cột Chức năng định dạng:\n- 1) B -> c) Kiểu chữ đậm\n- 2) I -> a) Kiểu chữ nghiêng\n- 3) U -> d) Kiểu chữ gạch chân\n- 4) Hộp số 14 -> f) Cỡ chữ\n- 5) Nút A màu -> b) Màu chữ\n- 6) Nút Bullets -> e) Gạch đầu dòng\n:::\n\n<!-- page:37 -->\n### 2. Thực hành định dạng văn bản trên trang chiếu\n\n:::activity title=\"Nhiệm vụ: Mở và định dạng tệp Canh dep que huong\"\nEm hãy mở tệp Canh dep que huong đã lưu ở Bài 7 và thực hiện các yêu cầu sau:\na) Định dạng phông chữ, kiểu chữ, cỡ chữ và màu chữ cho văn bản trên trang chiếu theo mẫu sau (Hình 30):\n- **Trang 1**: Tiêu đề \"Cảnh đẹp quê hương\" dùng Phông chữ Times New Roman, cỡ chữ 60, kiểu chữ đậm, nghiêng, màu đỏ.\n- **Trang 2**: Tiêu đề \"Một số cảnh đẹp ở Huế\" dùng Phông chữ Arial, cỡ chữ 30; danh sách địa danh có gạch đầu dòng.\n- **Trang 3**: Chú thích \"Cầu Trường Tiền\" dùng Phông chữ Arial, cỡ chữ 30.\n- **Trang 4**: Lời mời \"Mời bạn đến thăm Huế nhé!\" dùng Phông chữ Arial, cỡ chữ 50, màu đỏ.\nb) Chọn mẫu gạch đầu dòng cho từng địa danh ở trang 2.\nc) Lưu tệp trình chiếu vào thư mục tên của em và thoát khỏi phần mềm.\n\n**Hướng dẫn:**\n- Bước 1: Khởi động phần mềm trình chiếu.\n- Bước 2: Mở tệp trình chiếu: Chọn lệnh **Open** trong bảng chọn **File**. Cửa sổ Open hiện ra (Hình 31: 1. Chọn thư mục Thu An -> 2. Chọn tệp Canh dep que huong -> 3. Nháy nút Open).\n:::\n\n<!-- page:38 -->\n:::activity title=\"Hướng dẫn định dạng văn bản\"\n- **a) Các bước định dạng:**\n  - **Bước 1**: Chọn phần văn bản cần định dạng (Hình 32: Đặt con trỏ ở đầu phần văn bản, kéo thả chuột đến vị trí cuối của phần văn bản).\n  - **Bước 2**: Định dạng văn bản (Hình 33):\n    - Nháy nút **B** để chọn kiểu chữ đậm.\n    - Nháy chọn phông chữ *Times New Roman*.\n    - Nháy chọn cỡ chữ *60*.\n    - Nháy chọn màu chữ đỏ.\n  - Thực hiện tương tự với phần văn bản khác trên các trang chiếu còn lại.\n  - *Lưu ý: Bật/bỏ kiểu chữ đậm, nghiêng, gạch chân bằng cách nháy lại vào nút lệnh tương ứng B, I, U.*\n:::\n\n<!-- page:39 -->\n:::activity title=\"Hướng dẫn tạo dấu đầu dòng và lưu tệp\"\n- **b) Để chọn mẫu dấu đầu dòng** (Hình 34):\n  - 1. Chọn phần văn bản (các dòng tên địa danh ở Trang 2).\n  - 2. Chọn nút lệnh **Bullets** trong nhóm Paragraph.\n  - 3. Chọn mẫu dấu đầu dòng thích hợp trong bảng mẫu thả xuống.\n  - *Lưu ý: Sử dụng lệnh None để bỏ dấu đầu dòng đã chọn.*\n- **c) Lưu tệp trình chiếu và thoát khỏi phần mềm:**\n  - Bước 1: Nháy chuột vào nút lệnh lưu tệp (biểu tượng đĩa mềm Save hoặc Ctrl + S).\n  - Bước 2: Nháy chuột vào nút [X] ở góc phải trên để thoát khỏi phần mềm.\n:::\n\n:::activity title=\"Luyện tập\"\n1. Để cụm từ \"Trường em\" có kiểu chữ đậm và nghiêng, em sử dụng nút lệnh nào?\n   - A. B và U\n   - B. I và U\n   - C. B và I\n   - *Đáp án: C (B và I).*\n2. Em hãy mở tệp Truong em đã tạo ở phần luyện tập của Bài 7 và định dạng văn bản theo yêu cầu:\n   - Tên trường: Phông chữ Times New Roman, cỡ chữ 50, màu xanh.\n   - Địa chỉ: Phông chữ Times New Roman, cỡ chữ 30, màu đỏ.\n   - Chú thích cho ảnh trường: Phông chữ Times New Roman, cỡ chữ 30, màu cam.\n   - Hoạt động văn nghệ: Phông chữ Times New Roman, cỡ chữ 30, màu sắc tuỳ chọn, định dạng gạch đầu dòng.\n   - Tình cảm của em với trường: Phông chữ Times New Roman, cỡ chữ 30, màu xanh.\n:::\n\n:::activity title=\"Vận dụng\"\nMở tệp The thao trong thư mục tên em đã tạo ở phần Vận dụng Bài 7, sau đó định dạng lại phông chữ, kiểu chữ, cỡ chữ, màu chữ và thêm dấu đầu dòng theo ý muốn và lưu lại.\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 4,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Hiệu ứng trang chiếu",
+        "lesson_title": "Hiệu ứng chuyển trang",
+        "lesson_id": "VN_GDPT2018_G04_TINHOC_BAI09",
+        "curriculum": "GDPT 2018",
+        "book_id": "04-sgk-tin-hoc-4",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Giải thích được vai trò của hiệu ứng chuyển trang trong việc tạo sự hấp dẫn cho bài trình chiếu.",
+        "Áp dụng được hiệu ứng chuyển trang thích hợp cho từng trang chiếu hoặc cho toàn bộ bài trình chiếu.",
+        "Trình chiếu được toàn màn hình bài trình chiếu trước người xem."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Hiệu ứng chuyển trang (Slide Transition)",
+          "type": "definition",
+          "statement": "Hiệu ứng chuyển trang là cách thức xuất hiện của trang chiếu khi chuyển từ trang chiếu này sang trang chiếu kế tiếp trong quá trình trình chiếu."
+        },
+        {
+          "concept": "Gán hiệu ứng chuyển trang",
+          "type": "procedure",
+          "statement": "Chọn trang chiếu, mở dải lệnh Transitions và nháy chọn kiểu hiệu ứng mong muốn trong nhóm Transition to This Slide."
+        },
+        {
+          "concept": "Nguyên tắc sử dụng hiệu ứng",
+          "type": "principle",
+          "statement": "Nên áp dụng hiệu ứng chuyển tiếp đồng nhất, nhẹ nhàng, tránh lạm dụng quá nhiều hiệu ứng gây phân tán sự chú ý của người xem."
+        }
+      ],
+      "common_misconceptions": [],
+      "worked_examples": [],
+      "full_transcript": "## Bài 9. Hiệu ứng chuyển trang\n\n:::objectives\nSau bài này em sẽ:\n- Sử dụng được một vài hiệu ứng chuyển trang đơn giản.\n:::\n\n:::activity title=\"Khởi động\"\nKhi thầy cô giáo trình chiếu bài học, đôi khi em thấy các trang chiếu được xuất hiện một cách ấn tượng và hấp dẫn. Làm thế nào để được như vậy nhỉ? Em hãy cùng tìm hiểu qua bài học này nhé!\n:::\n\n### 1. Tạo hiệu ứng chuyển trang\n\n:::activity title=\"Hoạt động: Hiệu ứng chuyển trang\"\nEm hãy quan sát thầy cô trình chiếu và nhận xét về cách chuyển tiếp giữa các trang chiếu (Hình 35: Hiệu ứng chuyển trang giữa trang chiếu a và b).\n:::\n\n:::note title=\"Khái niệm và các bước tạo hiệu ứng chuyển trang\"\n- Để trình chiếu ấn tượng và hấp dẫn hơn chúng ta có thể thêm hiệu ứng chuyển trang.\n- Hiệu ứng chuyển trang là cách thức trang chiếu xuất hiện khi trình chiếu.\n- Các bước để tạo hiệu ứng chuyển trang:\n  - **Bước 1**: Chọn trang chiếu muốn tạo hiệu ứng.\n  - **Bước 2**: Chọn một hiệu ứng chuyển trang trên nhóm lệnh **Transition to This Slide** của dải lệnh **Transitions**.\n:::\n\n<!-- page:41 -->\n:::figure caption=\"Hình 36. Các hiệu ứng chuyển trang\"\n- Dải lệnh: **Transitions**.\n- Nhóm: **Transition to This Slide**.\n- Bỏ hiệu ứng: chọn **None**.\n- Các nhóm hiệu ứng chuyển trang:\n  - Nhóm Subtle (nhẹ nhàng): Cut, Fade, Push, Wipe, Split, Reveal, Random Bars, Shape, Uncover, Cover, Flash.\n  - Nhóm Exciting (sôi động/ấn tượng): Dissolve, Checkerboard, Blinds, Clock, Ripple, Honeycomb, Glitter, Vortex, Shred, Switch, Flip, Gallery, Cube, Doors, Box, Zoom.\n  - Nhóm Dynamic Content (nội dung động): Pan, Ferris Wheel, Conveyor, Rotate, Window, Orbit, Fly Through.\n:::\n\n:::note title=\"Lưu ý về hiệu ứng chuyển trang\"\nHiệu ứng chuyển trang được đặt cho từng trang chiếu và mỗi trang chiếu chỉ sử dụng được một kiểu hiệu ứng duy nhất.\n:::\n\n:::note title=\"Hộp kiến thức: Hiệu ứng chuyển trang\"\nEm có thể thêm hiệu ứng chuyển trang để bài trình chiếu ấn tượng và hấp dẫn hơn.\n:::\n\n:::question title=\"Câu hỏi kiểm tra kiến thức 1\"\nMỗi phát biểu dưới đây đúng hay sai?\n- a) Mỗi trang chiếu có thể có nhiều kiểu hiệu ứng chuyển trang. -> **Sai** (mỗi trang chiếu chỉ sử dụng được một kiểu hiệu ứng duy nhất tại một thời điểm).\n- b) Trong một bài trình chiếu có thể có nhiều hiệu ứng chuyển trang khác nhau. -> **Đúng** (mỗi trang có thể đặt một kiểu hiệu ứng khác nhau).\n- c) Hiệu ứng chuyển trang giúp cho bài thuyết trình sinh động và hấp dẫn hơn. -> **Đúng**.\n:::\n\n### 2. Thực hành tạo hiệu ứng chuyển trang\n\n:::activity title=\"Nhiệm vụ: Thêm hiệu ứng cho tệp Canh dep que huong\"\nHãy mở tệp Canh dep que huong đã lưu ở Bài 8 và thêm các hiệu ứng chuyển trang theo những yêu cầu sau và lưu lại tệp trình chiếu:\n- Trang 1: Dùng hiệu ứng chuyển trang **Push**.\n- Trang 2: Dùng hiệu ứng chuyển trang **Flip**.\n- Trang 3: Dùng hiệu ứng chuyển trang **Shape**.\n- Trang 4: Dùng hiệu ứng chuyển trang **Box**.\n:::\n\n<!-- page:42 -->\n:::activity title=\"Hướng dẫn thực hiện\"\n- **Bước 1**: Khởi động phần mềm trình chiếu.\n- **Bước 2**: Chọn lệnh **Open** trong bảng chọn **File**. Cửa sổ Open hiện ra, chọn tệp Canh dep que huong trong thư mục tên của em.\n- **Bước 3**: Chọn hiệu ứng chuyển trang (Hình 37: Chọn hiệu ứng chuyển trang):\n  - 1. Chọn trang chiếu ở ngăn bên trái.\n  - 2. Chọn dải lệnh **Transitions**.\n  - 3. Chọn một hiệu ứng trong nhóm Transition to This Slide (ví dụ Push cho trang 1).\n  - *Lưu ý: Một số hiệu ứng sẽ không xuất hiện sẵn trên thanh công cụ, hãy nháy chuột vào nút mũi tên mở rộng để xuất hiện toàn bộ danh sách hiệu ứng và chọn hiệu ứng thích hợp.*\n  - Thực hiện tương tự để tạo hiệu ứng chuyển trang với các trang chiếu còn lại (Trang 2: Flip, Trang 3: Shape, Trang 4: Box).\n- **Bước 4**: Nhấn phím **F5** (hoặc nháy chuột vào nút lệnh trình chiếu biểu tượng màn chiếu ở góc dưới bên phải) để trình chiếu và xem các hiệu ứng chuyển trang.\n- **Bước 5**: Nháy chuột vào nút lệnh **Save** (biểu tượng đĩa mềm) để lưu tệp.\n:::\n\n:::activity title=\"Luyện tập\"\n1. Các nút lệnh của hiệu ứng chuyển trang nằm trên dải lệnh nào?\n   - A. Design\n   - B. Animations\n   - C. Home\n   - D. Transitions\n   - *Đáp án: D (Transitions).*\n:::\n\n<!-- page:43 -->\n:::activity title=\"Luyện tập (tiếp theo)\"\n2. Em hãy thực hành các nhiệm vụ sau:\n   - a) Tạo bốn trang chiếu theo gợi ý ở Hình 38 để giới thiệu Hồ Hoàn Kiếm:\n     - Trang 1: Tiêu đề \"Hồ Hoàn Kiếm\", hình ảnh Tháp Rùa.\n     - Trang 2: \"Thông tin\" (> Tên gọi khác: Hồ Gươm; > Toạ lạc ngay trung tâm Thủ đô Hà Nội).\n     - Trang 3: \"Những điểm đến nổi bật\" (Đền Ngọc Sơn, Cầu Thê Húc, Tháp Bút và hình ảnh Tháp Bút).\n     - Trang 4: \"Mời các bạn đến thăm Hồ Hoàn Kiếm!\".\n   - b) Tạo hiệu ứng cho các trang chiếu theo yêu cầu:\n     - Trang 1: Dùng hiệu ứng chuyển trang **Wipe**.\n     - Trang 2: Dùng hiệu ứng chuyển trang **Rotate**.\n     - Trang 3: Dùng hiệu ứng chuyển trang **Zoom**.\n     - Trang 4: Dùng hiệu ứng chuyển trang **Pan**.\n   - c) Lưu tệp với tên Ho Hoan Kiem vào thư mục tên của em đã tạo ở Bài 5.\n:::\n\n:::activity title=\"Vận dụng\"\n1. Mở lại tệp The thao em đã lưu ở phần Vận dụng Bài 8, rồi chọn hiệu ứng chuyển trang theo ý muốn và lưu lại tệp trình chiếu.\n2. Em hãy tìm hiểu thêm về chức năng của nút lệnh **Effect Options** khi tạo hiệu ứng chuyển trang.\n   - *Ghi chú tìm hiểu: Nút Effect Options cho phép tùy chỉnh hướng chuyển động (ví dụ: chuyển từ dưới lên, từ trên xuống, từ trái sang, từ phải sang) hoặc hình dạng chuyển tiếp cụ thể của hiệu ứng đang chọn.*\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 4,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Soạn thảo văn bản cơ bản",
+        "lesson_title": "Phần mềm soạn thảo văn bản",
+        "lesson_id": "VN_GDPT2018_G04_TINHOC_BAI10",
+        "curriculum": "GDPT 2018",
+        "book_id": "04-sgk-tin-hoc-4",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Khởi động và thoát khỏi phần mềm soạn thảo văn bản Microsoft Word.",
+        "Nhận biết được con trỏ soạn thảo và quy tắc gõ văn bản tiếng Việt đúng chuẩn.",
+        "Thực hiện được thao tác xoá kí tự và từ bằng phím Delete và phím Backspace."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Phần mềm soạn thảo văn bản",
+          "type": "definition",
+          "statement": "Phần mềm soạn thảo văn bản giúp tạo, chỉnh sửa, định dạng và in ấn các tài liệu văn bản trên máy tính."
+        },
+        {
+          "concept": "Con trỏ soạn thảo",
+          "type": "definition",
+          "statement": "Con trỏ soạn thảo là vạch đứng nhấp nháy trên trang soạn thảo chỉ ra vị trí kí tự tiếp theo sẽ xuất hiện khi gõ phím."
+        },
+        {
+          "concept": "Quy tắc xoá kí tự",
+          "type": "rule",
+          "statement": "Phím Backspace dùng để xoá kí tự đứng ngay trước con trỏ; phím Delete dùng để xoá kí tự đứng ngay sau con trỏ."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nhầm lẫn giữa phím xoá Backspace và Delete khi chỉnh sửa văn bản.",
+          "remediation": "Phím Backspace xoá kí tự đứng ngay trước con trỏ; phím Delete xoá kí tự đứng ngay sau con trỏ."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 10. Phần mềm soạn thảo văn bản\n\n:::objectives\nSau bài này em sẽ:\n- Nhận biết được biểu tượng và khởi động được phần mềm soạn thảo văn bản.\n- Soạn thảo được văn bản tiếng Việt có chữ hoa, có dấu.\n- Chỉnh sửa được văn bản với các thao tác chọn, xoá.\n- Lưu được văn bản vào thư mục theo yêu cầu.\n:::\n\n:::activity title=\"Khởi động\"\nTrong những bài học trước, em đã soạn thảo văn bản tiếng Việt trong phần mềm trình chiếu. Văn bản của bài trình chiếu cần ngắn gọn, cô đọng,... để người nghe dễ nắm bắt thông tin. Khi em cần trình bày thông tin chi tiết hơn, chẳng hạn như làm một bài văn, viết một lá thư,... thì phần mềm trình chiếu không còn phù hợp. Vậy phần mềm nào là phù hợp? Bài học này sẽ giúp em trả lời câu hỏi đó.\n:::\n\n### 1. Soạn thảo văn bản\n\n:::activity title=\"Hoạt động 1: Sử dụng phần mềm soạn thảo văn bản\"\nEm đã soạn thảo văn bản trên máy tính khi thực hiện công việc gì? Em đã dùng phần mềm nào để tạo ra văn bản?\n:::\n\n:::note title=\"Giao diện màn hình soạn thảo văn bản\"\nCó nhiều phần mềm soạn thảo văn bản khác nhau, chúng đều có điểm chung là có thể gõ, chỉnh sửa, trình bày và lưu văn bản. Màn hình làm việc của phần mềm soạn thảo văn bản được minh hoạ như sau (Hình 39: Màn hình làm việc của một phần mềm soạn thảo văn bản):\n- Dải lệnh (Ribbon): chứa các tab File, Home, Insert, Page Layout, References, Mailings, Review, View.\n- Con trỏ soạn thảo: vạch thẳng đứng nhấp nháy trên trang soạn thảo.\n- Vùng soạn thảo: vùng giấy trắng lớn để gõ nội dung văn bản.\n:::\n\n<!-- page:45 -->\n:::note title=\"Con trỏ soạn thảo\"\nTrong vùng soạn thảo, có con trỏ soạn thảo nhấp nháy. Khi em gõ phím, kí tự tương ứng sẽ xuất hiện tại vị trí con trỏ soạn thảo, con trỏ soạn thảo dịch về bên phải của kí tự.\n:::\n\n:::note title=\"Hộp kiến thức: Phần mềm soạn thảo văn bản\"\nPhần mềm soạn thảo văn bản giúp em gõ, chỉnh sửa, trình bày và lưu văn bản. Khi gõ phím, kí tự sẽ xuất hiện tại vị trí con trỏ soạn thảo.\n:::\n\n:::question title=\"Câu hỏi kiểm tra kiến thức 1\"\nChọn những câu ghép đúng. Trong phần mềm soạn thảo văn bản, em có thể:\n- A. Gõ và chỉnh sửa văn bản. (Đúng)\n- B. Trình bày văn bản. (Đúng)\n- C. Lưu văn bản. (Đúng)\n- D. Khám phá thế giới tự nhiên. (Sai)\n- *Đáp án: A, B, C.*\n:::\n\n### 2. Xoá văn bản\n\n:::activity title=\"Hoạt động 2: Chỉnh sửa văn bản sau khi gõ\"\nSau khi gõ xong đoạn văn bản, em phát hiện ra một vài chỗ gõ sai, em sẽ làm gì để được văn bản đúng?\n:::\n\n:::note title=\"Quy tắc xoá kí tự và phần văn bản\"\n- Khi soạn thảo văn bản, nếu em gõ chưa đúng, em có thể sửa lại.\n  - Nhấn phím **Delete** để xoá kí tự ở *bên phải* con trỏ soạn thảo.\n  - Nhấn phím **Backspace** để xoá kí tự ở *bên trái* con trỏ soạn thảo.\n- *Hình 40: Xoá kí tự phía bên trái và bên phải con trỏ soạn thảo: Giả sử từ gõ sai là Cảnh ddepj quê em:*\n  - Nếu con trỏ nằm giữa dd và \u001bpj, nhấn Backspace sẽ xoá chữ d bên trái -> Cảnh depj quê em.\n  - Nếu con trỏ nằm giữa dd và \u001bpj, nhấn Delete sẽ xoá chữ \u001b bên phải -> Cảnh dd|pj quê em.\n- Để xoá một phần văn bản, trước tiên em cần chọn phần văn bản đó, sau đó nhấn phím **Delete** hoặc **Backspace** (Hình 41: Xoá phần văn bản được chọn: chọn ddepj rồi nhấn Delete/Backspace -> kết quả còn Cảnh quê em).\n:::\n\n<!-- page:46 -->\n:::note title=\"Hộp kiến thức: Xoá văn bản\"\nEm có thể xoá từng kí tự hoặc một phần văn bản bằng cách sử dụng phím Delete hoặc phím Backspace.\n:::\n\n:::question title=\"Câu hỏi kiểm tra kiến thức 2\"\nPhát biểu nào sau đây không đúng về thao tác xoá văn bản?\n- A. Chọn phần văn bản rồi nhấn phím mũi tên xuống sẽ xoá phần văn bản được chọn. (Không đúng - mũi tên xuống chỉ di chuyển con trỏ).\n- B. Nhấn phím Delete sẽ xoá kí tự bên phải con trỏ soạn thảo. (Đúng)\n- C. Nhấn phím Backspace sẽ xoá kí tự bên trái con trỏ soạn thảo. (Đúng)\n- D. Chọn phần văn bản rồi nhấn phím Delete hoặc Backspace để xoá phần văn bản được chọn. (Đúng)\n- *Đáp án chọn câu không đúng: A.*\n:::\n\n### 3. Thực hành một số thao tác cơ bản\n\n:::activity title=\"Nhiệm vụ 1: Khởi động phần mềm và soạn thảo đoạn văn bản tiếng Việt sau\"\n**Đoạn văn:**\n\"Từ xa nhìn lại, cây gạo sừng sững như một tháp đèn khổng lồ. Hàng ngàn bông hoa là hàng ngàn ngọn lửa hồng tươi. Hàng ngàn búp nõn là hàng ngàn ánh nến trong xanh.\nTrích bài Cây gạo - Vũ Tú Nam - SGK Tiếng Việt 3 - Tập hai\n(Bộ sách Kết nối tri thức với cuộc sống)\"\n(Hình 42: Soạn thảo văn bản tiếng Việt).\n\nSau khi gõ xong hãy đọc lại đoạn văn bản và chỉnh sửa lại các chữ gõ sai.\n\n**Hướng dẫn:** (Sử dụng phần mềm Microsoft Word 2010 để minh hoạ):\n- Bước 1: Quan sát trên màn hình nền để nhận biết biểu tượng Word (chữ W màu xanh).\n- Bước 2: Nháy đúp chuột vào biểu tượng trên để khởi động phần mềm. Quan sát màn hình để nhận biết các thành phần của màn hình làm việc như minh hoạ trong Hình 39.\n- Bước 3: Nháy chuột vào vùng soạn thảo để chắc chắn con trỏ soạn thảo đang nhấp nháy. Gõ đoạn văn bản vào vùng soạn thảo như minh hoạ trong Hình 42.\n:::\n\n<!-- page:47 -->\n:::note title=\"Lưu ý khi soạn thảo văn bản\"\n- Nhấn phím **Enter** khi muốn xuống dòng và chuyển sang đoạn văn bản mới.\n- Nhấn giữ phím **Shift** và gõ phím chữ khi muốn gõ chữ hoa.\n- Với các phím có hai kí tự, muốn có kí tự trên của phím như (, ), ?,... em nhấn giữ phím **Shift** khi gõ.\n:::\n\n- **Bước 4**: Xem lại đoạn văn bản đã gõ, nếu thấy có chữ gõ sai, em hãy di chuyển con trỏ soạn thảo đến vị trí đó để xoá kí tự và gõ lại cho đúng.\n\n:::activity title=\"Nhiệm vụ 2: Lưu tệp văn bản vào thư mục của em với tên phù hợp\"\n**Hướng dẫn:**\n- **Bước 1**: Chọn lệnh **Save** trong bảng chọn **File**, cửa sổ **Save As** hiện ra. Em thực hiện các thao tác lưu tệp tương tự như trong phần mềm trình chiếu.\n  - *Lưu ý: Máy tính mặc định lấy các chữ đầu tiên trong văn bản làm tên tệp. Em có thể gõ tên CayGao để lưu tệp.*\n- **Bước 2**: Nháy vào nút [X] ở góc trên bên phải màn hình làm việc của phần mềm Word để đóng và thoát khỏi phần mềm.\n:::\n\n:::activity title=\"Luyện tập\"\n1. Biểu tượng nào là biểu tượng của phần mềm soạn thảo văn bản?\n   - A. Biểu tượng P màu cam (PowerPoint)\n   - B. Biểu tượng W màu xanh (Word)\n   - C. Biểu tượng Google Chrome\n   - D. Biểu tượng gõ phím Kiran's Typing Tutor\n   - *Đáp án: B.*\n2. Em hãy khởi động phần mềm soạn thảo văn bản và soạn thảo khổ thơ sau đây. Hãy lưu tệp với tên là Bai1 vào thư mục tên của em.\n   \"Trăng ơi... từ đâu đến?\n   (Theo Trần Đăng Khoa)\n   Trăng ơi... từ đâu đến?\n   Hay từ cánh rừng xa\n   Trăng hồng như quả chín\n   Lửng lơ lên trước nhà.\"\n:::\n\n:::activity title=\"Vận dụng\"\nEm hãy sử dụng phần mềm soạn thảo văn bản để soạn thảo đoạn văn miêu tả một người, một loài cây hoặc con vật mà em yêu thích. Lưu văn bản vào thư mục của em với tên phù hợp.\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 4,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chỉnh sửa văn bản",
+        "lesson_title": "Chỉnh sửa văn bản",
+        "lesson_id": "VN_GDPT2018_G04_TINHOC_BAI11",
+        "curriculum": "GDPT 2018",
+        "book_id": "04-sgk-tin-hoc-4",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Chọn (bôi đen) được phần văn bản cần thao tác.",
+        "Thực hiện thành thạo các thao tác sao chép (Copy), di chuyển (Cut) và dán (Paste) đoạn văn bản.",
+        "Chèn được hình ảnh vào văn bản và thay đổi kích thước hình ảnh phù hợp."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Chọn khối văn bản",
+          "type": "procedure",
+          "statement": "Kéo thả chuột từ đầu đến cuối phần văn bản muốn chọn; khối văn bản được chọn sẽ đổi màu nền để nhận diện."
+        },
+        {
+          "concept": "Sao chép và di chuyển văn bản",
+          "type": "procedure",
+          "statement": "Sử dụng lệnh Copy hoặc Cut kết hợp với lệnh Paste để tái sử dụng hoặc đổi vị trí văn bản trong tài liệu."
+        },
+        {
+          "concept": "Chèn và chỉnh sửa hình ảnh",
+          "type": "procedure",
+          "statement": "Vào dải lệnh Insert -> Pictures để chèn ảnh từ tệp, sau đó dùng các nốt tròn ở góc ảnh để co giãn tỉ lệ kích thước ảnh."
+        }
+      ],
+      "common_misconceptions": [],
+      "worked_examples": [],
+      "full_transcript": "## Bài 11. Chỉnh sửa văn bản\n\n:::objectives\nSau bài này em sẽ:\n- Mở được tệp có sẵn, lưu được tệp với tên khác.\n- Chỉnh sửa được văn bản với các thao tác sao chép, di chuyển một phần văn bản.\n- Đưa được hình ảnh vào văn bản.\n:::\n\n:::activity title=\"Khởi động: So sánh khổ thơ\"\nKhi sưu tầm thơ hay về cảnh đẹp quê hương, An rất thích bài thơ \"Trăng ơi... từ đâu đến?\" của nhà thơ Trần Đăng Khoa.\nEm hãy đọc và quan sát hai khổ thơ trong Hình 43. Câu thơ nào được lặp lại nhiều lần? Theo em, trong phần mềm soạn thảo văn bản, có cách nào để soạn thảo các phần văn bản giống nhau mà không phải gõ nhiều lần?\n:::\n\n### 1. Sao chép, di chuyển một phần văn bản\n\n:::note title=\"Sao chép phần văn bản\"\n- Khi soạn thảo văn bản trên máy tính có những phần văn bản lặp lại, em chỉ cần gõ một lần rồi sao chép để có những phần giống nhau mà không cần gõ lại.\n- Ví dụ: Câu *Trăng ơi... từ đâu đến?* ở bài thơ trên được lặp lại nhiều lần, em có thể sử dụng thao tác sao chép để soạn thảo nhanh hơn (Hình 44: Sao chép phần văn bản).\n:::\n\n<!-- page:49 -->\n:::note title=\"Di chuyển phần văn bản và chèn hình ảnh\"\n- Có những trường hợp phần văn bản để ở vị trí chưa hợp lí, em có thể di chuyển phần văn bản đó đến vị trí hợp lí mà không cần phải gõ lại.\n- Ví dụ: di chuyển phần văn bản (Theo Trần Đăng Khoa) từ đầu bài thơ đến vị trí cuối đoạn thơ (Hình 45: Di chuyển phần văn bản đến vị trí mới).\n- Trong Hình 43, hình ảnh ánh trăng đã được chèn vào văn bản để minh hoạ cho bài thơ \"Trăng ơi... từ đâu đến?\". Tương tự như tạo bài trình chiếu, em có thể chèn hình ảnh phù hợp để văn bản thêm sinh động và hấp dẫn. Các thao tác chèn hình ảnh trong phần mềm soạn thảo văn bản sẽ được hướng dẫn trong phần thực hành.\n:::\n\n:::note title=\"Hộp kiến thức: Sao chép, di chuyển và chèn ảnh\"\nEm có thể sử dụng các thao tác sao chép, di chuyển một phần văn bản để soạn thảo nhanh và hợp lí. Em cũng có thể chèn thêm hình ảnh để văn bản sinh động và hấp dẫn hơn.\n:::\n\n:::question title=\"Câu hỏi kiểm tra kiến thức 1\"\nHãy ghép mỗi thao tác ở cột A với một mô tả ở cột B cho phù hợp:\n- 1) Sao chép -> b) Tạo thêm phần văn bản ở vị trí khác giống hệt phần đã chọn.\n- 2) Di chuyển -> c) Đưa phần văn bản từ vị trí cũ đến vị trí mới.\n- 3) Chèn hình ảnh -> a) Minh hoạ cho nội dung văn bản thêm sinh động và hấp dẫn.\n:::\n\n### 2. Thực hành\n\n:::activity title=\"Nhiệm vụ: Chỉnh sửa bài thơ Trăng ơi... từ đâu đến?\"\nEm thực hiện các yêu cầu sau:\na) Mở tệp Bai1 trong thư mục tên của em đã tạo ở phần Luyện tập của Bài 10.\nb) Sao chép văn bản, gõ thêm câu thơ, di chuyển văn bản để được kết quả như minh hoạ trong Hình 43.\nc) Chèn hình ảnh phù hợp vào văn bản. Lưu tệp với tên mới là Bai2.\n:::\n\n<!-- page:50 -->\n:::activity title=\"Hướng dẫn thực hiện nhiệm vụ\"\n- **a) Mở tệp Bai1:**\n  - Bước 1: Khởi động phần mềm soạn thảo văn bản Word.\n  - Bước 2: Chọn lệnh **Open** trong bảng chọn **File**. Cửa sổ Open mở ra (Hình 46: 1. Chọn thư mục chứa tệp văn bản -> 2. Chọn tệp Bai1 -> 3. Nháy chuột vào nút lệnh Open).\n- **b) Sao chép văn bản, gõ thêm câu thơ, di chuyển văn bản:**\n  - Bước 1: Để sao chép câu *Trăng ơi ...từ đâu đến?* cho khổ thơ thứ hai (Hình 47):\n    - 1. Chọn đoạn văn bản cần sao chép (Trăng ơi... từ đâu đến?).\n    - 2. Nháy chuột vào nút lệnh **Copy** (biểu tượng hai trang giấy).\n    - 3. Đưa con trỏ soạn thảo đến vị trí cần sao chép.\n    - 4. Nháy chuột vào nút lệnh **Paste** (biểu tượng bảng kẹp giấy).\n  - Bước 2: Gõ tiếp ba dòng cuối của khổ thơ thứ hai:\n    \"Hay biển xanh diệu kì\n    Trăng tròn như mắt cá\n    Chẳng bao giờ chớp mi.\"\n  - Bước 3: Di chuyển cụm từ (Theo Trần Đăng Khoa) xuống cuối khổ thơ thứ hai: Thực hiện tương tự như bước 1, nhưng thay nút lệnh Copy bằng nút lệnh **Cut** (biểu tượng cây kéo ✂) ở thao tác 2.\n:::\n\n<!-- page:51 -->\n:::activity title=\"Hướng dẫn chèn ảnh và lưu tệp với tên mới\"\n- **c) Chèn hình ảnh phù hợp vào văn bản và lưu tệp với tên mới là Bai2:**\n  - Bước 1: Đặt con trỏ soạn thảo vào vị trí cuối dòng (Theo Trần Đăng Khoa) và nhấn phím **Enter**.\n  - Bước 2: Chọn nút lệnh **Pictures** trong dải lệnh **Insert**. Cửa sổ Insert Picture mở ra (Hình 48: 1. Chọn thư mục chứa ảnh -> 2. Chọn tệp ảnh mat_trang -> 3. Nháy nút lệnh Insert).\n  - *Kết quả chèn hình ảnh như Hình 49.*\n  - *Lưu ý: Để thay đổi kích thước hình ảnh em thực hiện tương tự như trong phần mềm trình chiếu (kéo thả các nút tròn ở góc hình).*\n  - Bước 3: Lưu với tên mới: Chọn lệnh **Save As** trong bảng chọn **File**. Cửa sổ Save As xuất hiện (Hình 50: 1. Nhập tên mới là Bai2 -> 2. Nháy chuột vào nút lệnh Save).\n:::\n\n<!-- page:52 -->\n:::activity title=\"Luyện tập\"\n1. Em hãy ghép mỗi biểu tượng ở cột A với ý nghĩa của chúng ở cột B cho phù hợp:\n   - 1) Biểu tượng Paste (bảng kẹp giấy) -> c) Lệnh dán phần văn bản đã cắt hoặc sao chép.\n   - 2) Biểu tượng Copy (hai tờ giấy) -> b) Lệnh sao chép phần văn bản được chọn.\n   - 3) Biểu tượng Cut (cây kéo) -> d) Lệnh cắt phần văn bản được chọn.\n   - 4) Biểu tượng con trỏ chữ I -> a) Hình ảnh của con trỏ chuột khi bắt đầu thao tác chọn văn bản.\n2. Em hãy quan sát ba khổ thơ sau:\n   \"Ai trồng cây\n   Người đó có bóng mát\n   Trong vòm cây\n   Quên nắng xa đường dài.\n\n   Ai trồng cây\n   Người đó có hạnh phúc\n   Mong chờ cây\n   Mau lớn lên từng ngày.\n\n   Ai trồng cây...\n   Em trồng cây...\n   Em trồng cây...\n   (Theo Bế Kiến Quốc)\"\n   - a) Những từ nào lặp lại nhiều lần? Em dùng cách nào để không phải gõ lại những từ này?\n     - *Trả lời: Cụm từ \"Ai trồng cây\", \"Em trồng cây...\", \"Người đó có...\". Em dùng thao tác Sao chép (Copy) và Dán (Paste) để không phải gõ lại.*\n   - b) Hãy gõ những khổ thơ trên vào phần mềm soạn thảo văn bản.\n   - c) Hãy chèn hình ảnh minh hoạ cho bài thơ.\n   - d) Hãy lưu tệp văn bản với tên Bai3 vào thư mục tên của em.\n3. Em hãy nêu sự khác nhau của hai thao tác sao chép và di chuyển đối với phần văn bản được chọn.\n   - *Trả lời: Sao chép (Copy & Paste) giữ nguyên phần văn bản ở vị trí gốc và tạo thêm bản sao ở vị trí mới; Di chuyển (Cut & Paste) sẽ xoá phần văn bản ở vị trí gốc và đưa nó sang vị trí mới.*\n:::\n\n:::activity title=\"Vận dụng\"\nEm hãy mở lại tệp đã lưu ở phần Vận dụng Bài 10 và chèn thêm hình ảnh phù hợp vào văn bản. Lưu lại tệp văn bản với tên mới.\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 4,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Công cụ đa phương tiện",
+        "lesson_title": "Thực hành sử dụng công cụ đa phương tiện",
+        "lesson_id": "VN_GDPT2018_G04_TINHOC_BAI12A",
+        "curriculum": "GDPT 2018",
+        "book_id": "04-sgk-tin-hoc-4",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nêu được ví dụ minh hoạ việc sử dụng phần mềm máy tính hoặc video giúp tìm hiểu các thông tin sinh động về văn hoá, lịch sử.",
+        "Sử dụng được phần mềm nghe nhìn (Windows Media Player) để phát, tạm dừng và điều khiển video.",
+        "Kể lại được những điều quan sát và học hỏi được qua sản phẩm đa phương tiện."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Sản phẩm đa phương tiện",
+          "type": "definition",
+          "statement": "Sản phẩm đa phương tiện là sản phẩm tích hợp đồng thời nhiều dạng thông tin như văn bản, hình ảnh, âm thanh và video (như video tư liệu, bài trình chiếu)."
+        },
+        {
+          "concept": "Điều khiển phát video",
+          "type": "procedure",
+          "statement": "Sử dụng các nút chức năng Play, Pause, Previous, Next, Mute và thanh trượt Volume trên trình phát media để xem tư liệu."
+        },
+        {
+          "concept": "Giá trị học tập của đa phương tiện",
+          "type": "fact",
+          "statement": "Đa phương tiện cung cấp thông tin trực quan, sinh động giúp học sinh dễ dàng tiếp thu kiến thức văn hoá, lịch sử và địa lí."
+        }
+      ],
+      "common_misconceptions": [],
+      "worked_examples": [],
+      "full_transcript": "## Bài 12A. Thực hành sử dụng công cụ đa phương tiện\n\n:::objectives\nSau bài này em sẽ:\n- Nêu được ví dụ minh hoạ việc sử dụng phần mềm máy tính hoặc video giúp biết thêm những thông tin sinh động về lịch sử, văn hoá.\n- Kể lại được điều quan sát và biết thêm qua sử dụng công cụ đa phương tiện.\n:::\n\n:::activity title=\"Khởi động\"\n- **An**: Minh ơi! Bạn cho tớ mượn cuốn Truyện cổ tích Việt Nam.\n- **Minh**: Tớ có thể giới thiệu với bạn cả một kho khổng lồ những video truyện cổ tích.\n- **An**: Thế thì tốt biết bao vì video không chỉ có chữ mà còn có tiếng và hình ảnh chuyển động nữa.\n- **Minh**: Video hay những đoạn phim quảng cáo, bài trình chiếu,... trên máy tính sử dụng nhiều dạng thông tin được gọi là sản phẩm đa phương tiện.\n- **An**: Xem truyện dạng đa phương tiện thật là sinh động nhưng xem như thế nào nhỉ?\n- **Minh**: Tớ sẽ chỉ cho bạn cách xem video bằng cách sử dụng những ứng dụng trên máy tính. Xem xong, bạn nhớ kể lại cho tớ những điều mà bạn thấy thú vị nhé.\n:::\n\n:::activity title=\"Nhiệm vụ 1: Xem video về Tết Nguyên đán\"\nEm nhận được một video do thầy cô giáo cung cấp về ngày tết Nguyên đán. Em hãy xem video để biết ý nghĩa của ngày Tết, đặc trưng của phong tục đón Tết của ba miền Bắc - Trung - Nam và kể lại những điều mà em mới biết qua video đó.\n\n**Hướng dẫn:** (Sử dụng phần mềm Windows Media Player để minh hoạ):\n- **Bước 1**: Trước khi xem video:\n  - Kiểm tra để đảm bảo trên máy tính đã có video cần xem về chủ đề Tết ba miền.\n  - Suy nghĩ về những niềm vui trong ngày tết Nguyên đán và sẵn sàng tìm thấy những điểm mới lạ với em về phong tục đón Tết như món ăn ngày Tết, mâm ngũ quả, loại hoa ngày Tết, hoạt động và trò chơi trong ngày Tết, lời nói và hành vi trong ngày Tết,...\n:::\n\n<!-- page:54 -->\n:::activity title=\"Nhiệm vụ 1 (tiếp theo): Thao tác xem video bằng Windows Media Player\"\n- **Bước 2**: Mở video Tết ba miền:\n  - Nháy nút phải chuột vào biểu tượng video Tết ba miền trên màn hình nền.\n  - Chọn **Open with** -> **Windows Media Player** (Hình 51: Cách mở video bằng Windows Media Player).\n- **Bước 3**: Xem video trên Windows Media Player:\n  - Sử dụng một số nút điều khiển trên phần mềm Windows Media Player để xem video (Hình 52: Một số nút điều khiển trên Windows Media Player):\n    - Tự động chạy lặp lại (Repeat)\n    - Phát video (Play) / Tạm dừng video (Pause)\n    - Xem đoạn video đã qua (Previous / Rewind) / Xem đoạn video sắp đến (Next / Fast Forward)\n    - Bật - tắt âm thanh (Mute) / Điều chỉnh âm thanh (Volume slider)\n  - Xem video. Lưu ý những chi tiết, những phong tục mới lạ, gây ấn tượng để kể lại cho mọi người nghe.\n- **Bước 4**: Kể lại chi tiết ấn tượng về phong tục đón Tết:\n  - Kể lại những điểm khác nhau về phong tục đón Tết giữa nơi em đang sống và ở những nơi mà em xem được trong video.\n  - Nhấn mạnh hơn đến những chi tiết mà em thấy mới mẻ và thú vị qua đoạn video được xem, như món ăn, loại hoa quả, trò chơi, bài hát, thói quen,...\n:::\n\n<!-- page:55 -->\n:::activity title=\"Nhiệm vụ 2: Xem video truyền thuyết các đời Vua Hùng\"\nEm nhận được một video do thầy cô giáo cung cấp về truyền thuyết các đời Vua Hùng. Em hãy xem video để cảm nhận và kể lại những điều mà em thấy mới mẻ, thú vị trong video đó.\n\n**Hướng dẫn:**\n- **Bước 1**: Trước khi xem video: Kiểm tra để đảm bảo trên máy tính đã có video cần xem về một truyền thuyết của thời kì các Vua Hùng. Chẳng hạn, video Sự tích quả dưa hấu (Hình 53: Biểu tượng video Sự tích quả dưa hấu).\n- **Bước 2**: Mở video Sự tích quả dưa hấu: Tương tự như video Tết ba miền, nháy nút phải chuột vào biểu tượng video Sự tích quả dưa hấu, chọn **Open with** -> **Windows Media Player**.\n- **Bước 3**: Xem video Sự tích quả dưa hấu: Xem video. Lưu ý nội dung và ý nghĩa của câu chuyện hoặc những chi tiết mới mẻ, gây ấn tượng để kể lại cho mọi người nghe. Em có thể sử dụng các nút điều khiển để xem lại từng đoạn video.\n- **Bước 4**: Kể lại Sự tích quả dưa hấu: Kể lại nội dung câu chuyện Sự tích quả dưa hấu hoặc những điều thú vị, mới mẻ mà em thấy trong video như hình ảnh, việc làm của các nhân vật, kết quả của sự chăm chỉ lao động,...\n:::\n\n:::activity title=\"Luyện tập\"\n1. Em hãy nêu tên một video cho em biết về truyền thống chống giặc ngoại xâm của dân tộc ta. Hãy kể lại nội dung hoặc những điều mới mẻ em biết được qua video đó.\n   - *Ví dụ: Video hoạt hình lịch sử \"Chiến thắng Bạch Đằng năm 938\" của Ngô Quyền hoặc \"Trận chiến trên sông Như Nguyệt\" của Lý Thường Kiệt.*\n2. Em đã sử dụng ứng dụng nào trên máy tính hoặc trên điện thoại thông minh để xem các video?\n   - *Ví dụ: Windows Media Player, VLC Media Player, YouTube, TikTok, ứng dụng Xem ảnh/video mặc định Photos/Movies & TV trên Windows/Android/iOS.*\n:::\n\n:::activity title=\"Vận dụng\"\nEm hãy kể tên một sản phẩm đa phương tiện giới thiệu về sự kiện lịch sử hoặc đặc điểm văn hoá của quê hương em.\n- *Ví dụ: Video phóng sự giới thiệu Lễ hội Đền Hùng, bài trình chiếu có âm thanh hình ảnh về Nhã nhạc cung đình Huế, phim tư liệu về Cố đô Hoa Lư.*\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 4,
+        "subject": "Tin học",
+        "strand": "Máy tính và em",
+        "topic": "Luyện gõ bàn phím với phần mềm",
+        "lesson_title": "Phần mềm luyện gõ bàn phím",
+        "lesson_id": "VN_GDPT2018_G04_TINHOC_BAI12B",
+        "curriculum": "GDPT 2018",
+        "book_id": "04-sgk-tin-hoc-4",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Làm quen với giao diện của phần mềm luyện gõ Kiran's Typing Tutor và hoàn thành các bài tập gõ cơ bản.",
+        "Thực hành gõ chữ hoa, số và các kí tự trên của phím bằng cách kết hợp phím Shift.",
+        "Nhận biết các phản hồi từ phần mềm để điều chỉnh thao tác gõ đúng chuẩn."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Kí tự trên của phím hai kí tự",
+          "type": "rule",
+          "statement": "Để gõ kí tự phía trên của một phím có hai kí tự (như !, @, #, $, %), người dùng phải nhấn giữ phím Shift đồng thời gõ phím đó."
+        },
+        {
+          "concept": "Phối hợp hai tay khi dùng phím Shift",
+          "type": "procedure",
+          "statement": "Nếu gõ kí tự do tay phải phụ trách thì ngón út tay trái nhấn giữ Shift; nếu gõ kí tự do tay trái phụ trách thì ngón út tay phải nhấn giữ Shift."
+        },
+        {
+          "concept": "Đánh giá kĩ năng gõ",
+          "type": "fact",
+          "statement": "Phần mềm theo dõi tốc độ gõ (từ trên phút) và tỉ lệ gõ chính xác nhằm giúp người học rèn luyện phản xạ 10 ngón."
+        }
+      ],
+      "common_misconceptions": [],
+      "worked_examples": [],
+      "full_transcript": "## Bài 12B. Phần mềm luyện gõ bàn phím\n\n:::objectives\nSau bài này em sẽ:\n- Làm quen với giao diện của phần mềm luyện gõ và tập gõ được theo yêu cầu thấp nhất. Gõ được chữ hoa, các dấu và các số.\n- Nhận thấy được phần mềm có thể giúp tập gõ đúng cách, có thể chọn được bài tập phù hợp bằng hệ thống bảng chọn và các thông báo.\n:::\n\n:::activity title=\"Khởi động\"\n- **Khoa**: Minh ơi, tớ thấy trên bàn phím có nhiều phím có hai kí tự nhưng tớ chỉ gõ được một kí tự ở dưới thôi. Làm thế nào để gõ được kí tự còn lại nhỉ?\n- **Minh**: Ồ, tớ sẽ hướng dẫn cho cậu. Năm nay, tớ thường xuyên luyện tập với phần mềm gõ bàn phím nên tớ biết sử dụng đấy. Chúng mình cùng luyện tập nhé!\n:::\n\n:::note title=\"Các phím có hai kí tự\"\nQuan sát phím số 7 (có kí tự trên là &, kí tự dưới là 7). Trên bàn phím có nhiều phím có hai kí tự ở hàng phím số và các phím dấu (Hình 54: Các phím có hai kí tự).\n:::\n\n:::activity title=\"Nhiệm vụ 1: Luyện gõ chữ hoa với bài học Capitals\"\n**Hướng dẫn:** (Sử dụng phần mềm Kiran's Typing Tutor để minh hoạ):\n- **Bước 1**: Mở phần mềm **Kiran's Typing Tutor**. Chọn nút lệnh **Kids Typing** trên màn hình chính.\n:::\n\n<!-- page:57 -->\n:::activity title=\"Nhiệm vụ 1 & 2 (tiếp theo)\"\n- **Bước 2**: Trong mục **Course**, chọn bài học **Capitals** (chữ hoa) (Hình 55: Chọn bài học Capitals, Numbers, Small Letters, Colours, Words).\n- **Bước 3**: Nhấn giữ phím **Shift** và gõ phím chữ, chữ hoa tương ứng xuất hiện trên màn hình.\n  - *Ví dụ: Muốn gõ chữ K, em cần dùng ngón út của tay trái nhấn giữ phím Shift và ngón giữa của tay phải gõ phím K.*\n- **Bước 4**: Nháy vào nút lệnh **Close** để về màn hình chính.\n:::\n\n:::activity title=\"Nhiệm vụ 2: Luyện gõ từ với bài học Words\"\n**Hướng dẫn:**\n- **Bước 1**: Chọn nút lệnh **Kids Typing** trên màn hình chính.\n- **Bước 2**: Trong mục **Course**, chọn bài học **Words** (Hình 56: Luyện gõ từ).\n- **Bước 3**: Luyện gõ các từ trong bài học Words. Nếu em gõ sai nhiều sẽ có thông báo cảnh báo độ chính xác (Hình 57: Thông báo gõ sai \"Your Accuracy is less than your minimum accuracy setting\").\n  - Khi đó em hãy nháy vào nút lệnh **OK** hoặc nhấn phím **Enter** để gõ tiếp.\n- **Bước 4**: Nháy vào nút lệnh **Close** để về màn hình chính.\n:::\n\n<!-- page:58 -->\n:::activity title=\"Nhiệm vụ 3: Luyện gõ 10 ngón các kí tự trên của hàng phím số trong mục Typing Practice\"\nĐóng bài luyện tập và thoát khỏi phần mềm.\n\n**Hướng dẫn:**\n- **Bước 1**: Chọn nút lệnh **Typing Practice** trên màn hình chính.\n- **Bước 2**: Trong mục **Course**, chọn bài học **NumericKeys-Qwerty** (Hình 58: Chọn bài học).\n- **Bước 3**: Chọn các bài luyện tập nhỏ từ số 31 để luyện gõ các kí tự trên của hàng phím số. Khi đó, em có thể quan sát màn hình và thực hiện theo chỉ dẫn của phần mềm để gõ phím nhanh, chính xác (Hình 59: Các chỉ dẫn khi gõ phím: Kí tự gõ sai màu đỏ; Phím cần gõ có màu xanh; Ngón tay gõ có chấm đỏ).\n\n*Lưu ý:*\n- Với các phím có hai kí tự, muốn có kí tự trên của phím như !, @, #,... em nhấn giữ phím **Shift** khi gõ.\n- Nếu cần gõ các kí tự trên do tay phải phụ trách thì ngón út tay trái sẽ nhấn giữ phím **Shift** và ngược lại.\n:::\n\n<!-- page:59 -->\n:::activity title=\"Nhiệm vụ 3 (tiếp theo): Thoát phần mềm\"\n- **Bước 4**: Nháy chuột vào nút lệnh **Close** để về màn hình chính. Nháy chuột tiếp vào nút lệnh **Exit** để thoát khỏi phần mềm.\n:::\n\n:::activity title=\"Luyện tập\"\n1. Muốn gõ chữ hoa, em sử dụng phím nào sau đây?\n   - A. Tab\n   - B. Shift\n   - C. Ctrl\n   - D. Alt\n   - *Đáp án: B (Shift).*\n2. Trên bàn phím có hai phím Shift, các phím có hai kí tự nằm ở hai khu vực như Hình 60:\n   - Khu vực 1: nửa bên trái bàn phím (các phím ~ 1 2 3 4 5).\n   - Khu vực 2: nửa bên phải bàn phím (các phím 6 7 8 9 0 - = [ ] ; ' , . /).\n   - Muốn gõ các kí tự trên ở khu vực 2, em sử dụng phím Shift nào?\n     - A. Phím Shift bên trái.\n     - B. Phím Shift bên phải.\n     - *Đáp án: A (Phím Shift bên trái).*\n3. Mở chương trình Kiran's Typing Tutor, chọn nút lệnh Kids Typing và chọn bài học **Colours** để luyện gõ các từ chỉ màu sắc.\n:::\n\n:::activity title=\"Vận dụng\"\nHãy mở phần mềm Kiran's Typing Tutor và chọn bài luyện tập gõ hàng phím số.\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 4,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Làm quen với lập trình trực quan",
+        "lesson_title": "Chơi với máy tính",
+        "lesson_id": "VN_GDPT2018_G04_TINHOC_BAI13",
+        "curriculum": "GDPT 2018",
+        "book_id": "04-sgk-tin-hoc-4",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận ra chương trình máy tính qua hoạt động mô phỏng và các trò chơi đơn giản.",
+        "Nhận biết được các khu vực chức năng chính trên màn hình môi trường lập trình trực quan Scratch.",
+        "Thực hiện được các thao tác khởi động, chạy chương trình, dừng chương trình và thoát phần mềm."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Chương trình máy tính",
+          "type": "definition",
+          "statement": "Chương trình máy tính là tập hợp các câu lệnh được sắp xếp theo thứ tự tuần tự xác định để chỉ dẫn máy tính thực hiện một nhiệm vụ."
+        },
+        {
+          "concept": "Ngôn ngữ lập trình",
+          "type": "definition",
+          "statement": "Ngôn ngữ lập trình là hệ thống kí hiệu hoặc khối lệnh quy ước dùng để viết chương trình điều khiển máy tính hoặc nhân vật ảo."
+        },
+        {
+          "concept": "Giao diện phần mềm Scratch",
+          "type": "fact",
+          "statement": "Cửa sổ Scratch gồm các khu vực: bảng chọn nhóm lệnh, danh sách câu lệnh, vùng tạo chương trình, sân khấu (Stage) và vùng quản lí nhân vật (Sprite)."
+        }
+      ],
+      "common_misconceptions": [],
+      "worked_examples": [],
+      "full_transcript": "## Bài 13. Chơi với máy tính\n\n:::objectives\nSau bài này em sẽ:\n- Nhận ra được chương trình máy tính qua các trò chơi.\n- Nhận biết được các vùng cơ bản trong cửa sổ lập trình trực quan.\n- Thực hiện được một số thao tác cơ bản: khởi động phần mềm, chạy chương trình và thoát khỏi phần mềm.\n:::\n\n:::activity title=\"Khởi động: Trò chơi Điều khiển rô-bốt\"\n- **Chuẩn bị**: Trò chơi tiến hành theo cặp. Với mỗi cặp, một bạn đóng vai rô-bốt, một bạn đưa ra chỉ dẫn để rô-bốt thực hiện. Biết rằng rô-bốt có khả năng: đi về phía trước từng bước, quay trái hoặc phải một góc 90 độ.\n- **Cách chơi**: Mỗi cặp thực hiện trong thời gian 2 phút. Trong lúc chơi, một học sinh ghi lại các lệnh của mỗi cặp lên bảng.\n  - Học sinh 1: Lần lượt đưa ra chỉ dẫn để rô-bốt thực hiện (ví dụ: \"Di chuyển 10 bước\", \"Quay trái 90 độ. Dừng lại 1 giây. Di chuyển 10 bước\").\n  - Học sinh 2: Đóng vai rô-bốt, thực hiện theo chỉ dẫn của học sinh 1 (Hình 61: Trò chơi \"Điều khiển rô-bốt\").\n- **Kết quả**: Cặp đôi thắng cuộc là cặp đôi thực hiện được nhiều chỉ dẫn chính xác hơn trong thời gian quy định.\n:::\n\n<!-- page:61 -->\n### 1. Chương trình máy tính\n\n:::activity title=\"Hoạt động: Điều khiển nhân vật trong máy tính\"\nNếu rô-bốt là một nhân vật trong máy tính thì em điều khiển nhân vật này bằng cách nào?\n:::\n\n:::note title=\"Khái niệm chương trình máy tính và ngôn ngữ lập trình\"\nTrong hoạt động khởi động, bạn học sinh đóng vai rô-bốt thực hiện hành động là do hiểu được những chỉ dẫn bằng lời nói của bạn cùng chơi. Nếu rô-bốt là một nhân vật trong máy tính, em cần phải sử dụng một ngôn ngữ riêng, phù hợp để chỉ dẫn cho nhân vật đó. Đó là **ngôn ngữ lập trình**. Mỗi chỉ dẫn trong ngôn ngữ lập trình được gọi là một **câu lệnh**.\n\nHình 62 cho em thấy sự tương ứng giữa chỉ dẫn hoạt động (Hình 62a) và câu lệnh trong ngôn ngữ lập trình Scratch (Hình 62b):\n- **Chỉ dẫn:**\n  - 1. Di chuyển 100 bước. 2. Quay trái 90 độ. 3. Dừng lại 1 giây.\n  - 4. Di chuyển 100 bước. 5. Quay trái 90 độ. 6. Dừng lại 1 giây.\n  - 7. Di chuyển 100 bước. 8. Quay trái 90 độ. 9. Dừng lại 1 giây.\n  - 10. Di chuyển 100 bước. 11. Quay trái 90 độ. 12. Dừng lại 1 giây.\n  - 13. Nói \"Xin chào các bạn!\"\n- **Chương trình Scratch tương ứng:** Khối lệnh ghép nối từ các lệnh di chuyển 100 bước, xoay trái 90 độ, đợi 1 giây lặp lại 4 lần, sau đó nói \"Xin chào các bạn!\".\n- **Nhân vật:** Chú mèo Scratch thực hiện vẽ một hình vuông và nói \"Xin chào các bạn!\".\n:::\n\n:::note title=\"Hộp kiến thức: Trò chơi và chương trình máy tính\"\nCác trò chơi trên máy tính được tạo ra bằng cách viết chương trình trong một ngôn ngữ lập trình. Chương trình gồm các câu lệnh được sắp xếp theo thứ tự xác định.\n:::\n\n<!-- page:62 -->\n:::question title=\"Câu hỏi kiểm tra kiến thức 1\"\nNếu thực hiện theo các chỉ dẫn ở Hình 62a, bạn học sinh sẽ đi như thế nào?\n- A. Đi thẳng.\n- B. Đi theo một hình tam giác.\n- C. Đi theo một hình vuông.\n- D. Đi theo một hình tròn.\n- *Đáp án: C (Đi theo một hình vuông vì di chuyển và rẽ trái 90 độ 4 lần).*\n:::\n\n### 2. Thực hành chơi cùng máy tính\n\n:::activity title=\"Nhiệm vụ 1: Khởi động phần mềm Scratch, chọn tiếng Việt, mở tệp Robot và nhận biết màn hình Scratch\"\n**Hướng dẫn:**\n- **Bước 1**: Nháy đúp chuột vào biểu tượng **Scratch 3** trên màn hình nền để khởi động phần mềm Scratch.\n- **Bước 2**: Nháy chuột vào biểu tượng quả địa cầu ở góc trên bên trái màn hình và chọn ngôn ngữ **Tiếng Việt**.\n- **Bước 3**: Nháy chuột chọn **Tập tin** và chọn lệnh **Mở từ máy tính**. Mở tệp chương trình trò chơi \"Điều khiển rô-bốt\" có tên là Robot. Khi đó màn hình của phần mềm Scratch xuất hiện (Hình 63: Màn hình của phần mềm Scratch):\n  - **Các nhóm lệnh cơ bản**: Chuyển động, Hiển thị, Âm thanh, Sự kiện, Điều khiển, Cảm biến, Các phép toán, Các biến số, Khối của tôi, Bút vẽ.\n  - **Các lệnh thuộc nhóm \"Chuyển động\"**: danh sách khối lệnh chi tiết.\n  - **Vùng tạo chương trình**: khu vực ghép nối các khối lệnh (Script Area).\n  - **Nút lệnh cờ xanh**: chạy chương trình.\n  - **Nút lệnh hình tròn màu đỏ**: dừng chương trình.\n  - **Sân khấu (Stage)**: khu vực hiển thị kết quả hoạt động của nhân vật.\n  - **Nhân vật trên sân khấu**: chú mèo hoặc nhân vật được lập trình.\n  - **Vùng tạo nhân vật (Sprite Area)**: danh sách và thông số các nhân vật.\n  - **Vùng tạo phông nền sân khấu (Backdrop Area)**.\n:::\n\n<!-- page:63 -->\n:::activity title=\"Nhiệm vụ 2: Chạy chương trình, thoát khỏi phần mềm Scratch\"\n**Hướng dẫn:**\n- **Bước 1**: Nháy chuột vào khối lệnh hoặc nút lệnh cờ xanh để chạy chương trình.\n- **Bước 2**: Nháy chuột vào nút lệnh hình tròn đỏ để dừng chương trình.\n- **Bước 3**: Em có thể nháy chuột vào nút lệnh cờ xanh để tiếp tục lượt chơi khác.\n- **Bước 4**: Nháy chuột vào nút [X] ở góc trên bên phải của màn hình Scratch và chọn **Leave** để thoát khỏi phần mềm.\n:::\n\n:::activity title=\"Luyện tập\"\n1. Chọn các phương án đúng:\n   - A. Em có thể dùng ngôn ngữ lập trình Scratch để diễn tả từng bước thực hiện một trò chơi trên máy tính. (Đúng)\n   - B. Các câu lệnh của Scratch được sắp xếp theo một thứ tự nhất định tạo thành một chương trình máy tính. (Đúng)\n   - C. Máy tính không thể thực hiện trò chơi. (Sai)\n   - D. Trong Scratch các lệnh của chương trình máy tính có thể được hiển thị bằng tiếng Việt. (Đúng)\n   - *Đáp án: A, B, D.*\n2. Em hãy ghép mỗi biểu tượng ở cột A với ý nghĩa của chúng ở cột B cho thích hợp:\n   - 1) Nút hình tròn đỏ -> b) Dừng chương trình.\n   - 2) Biểu tượng quả địa cầu -> c) Chọn ngôn ngữ hiển thị.\n   - 3) Biểu tượng Scratch 3 -> a) Biểu tượng phần mềm Scratch.\n3. Em hãy thực hành trò chơi \"Điều khiển rô-bốt\" nhiều lần để luyện tập thành thạo các thao tác chạy chương trình trong Scratch.\n:::\n\n:::activity title=\"Vận dụng\"\nEm hãy vận dụng các bước hướng dẫn của bài học để mở tệp Trochoi trên máy tính, chạy chương trình và chơi trò chơi.\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 4,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Lắp ghép khối lệnh Scratch",
+        "lesson_title": "Khám phá môi trường lập trình trực quan",
+        "lesson_id": "VN_GDPT2018_G04_TINHOC_BAI14",
+        "curriculum": "GDPT 2018",
+        "book_id": "04-sgk-tin-hoc-4",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Phân biệt được các nhóm lệnh trong Scratch qua tên gọi và màu sắc đặc trưng.",
+        "Thực hiện thành thạo thao tác kéo thả lệnh, xoá lệnh và ghép nối lệnh thành khối lệnh hoàn chỉnh.",
+        "Thêm được nhóm lệnh mở rộng Bút vẽ (Pen) để tạo chương trình vẽ hình đơn giản."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Nhóm lệnh trong Scratch",
+          "type": "fact",
+          "statement": "Mỗi nhóm lệnh trong Scratch có màu sắc đặc trưng gợi ý chức năng như Sự kiện (vàng), Chuyển động (xanh lam), Điều khiển (cam), Bút vẽ (xanh lục)."
+        },
+        {
+          "concept": "Khối lệnh (Scripts)",
+          "type": "definition",
+          "statement": "Khối lệnh được tạo bằng cách ghép nối các câu lệnh lại với nhau; khi chạy, các lệnh được máy tính thực hiện tuần tự từ trên xuống dưới."
+        },
+        {
+          "concept": "Mở rộng Bút vẽ (Pen)",
+          "type": "procedure",
+          "statement": "Nháy vào biểu tượng thêm tiện ích mở rộng ở góc trái dưới cửa sổ Scratch để kích hoạt nhóm lệnh Bút vẽ phục vụ vẽ hình học."
+        }
+      ],
+      "common_misconceptions": [],
+      "worked_examples": [],
+      "full_transcript": "## Bài 14. Khám phá môi trường lập trình trực quan\n\n:::objectives\nSau bài này em sẽ:\n- Nhận biết được nhóm lệnh và các lệnh thuộc nhóm lệnh.\n- Thực hiện được các thao tác cơ bản: kéo thả lệnh, xoá lệnh, ghép các lệnh thành khối lệnh.\n- Tự thiết lập và tạo được chương trình đơn giản.\n:::\n\n:::activity title=\"Khởi động\"\nSau khi chơi trò chơi \"Điều khiển rô-bốt\" trên máy tính ở Bài 13, bạn An rất muốn biết cách tạo ra chương trình. Chắc em cũng có mong muốn tạo ra chương trình đó phải không? Bài học này sẽ giúp em thực hiện điều đó.\n:::\n\n### 1. Lệnh và nhóm lệnh\n\n:::activity title=\"Hoạt động: Nhận biết các lệnh trong các nhóm lệnh\"\nQuan sát màn hình Scratch, em có thể nhìn thấy những nhóm lệnh nào? Hãy đưa ra nhận xét về màu sắc của nhóm lệnh \"Chuyển động\" và các lệnh trong nhóm đó.\n:::\n\n:::note title=\"Màu sắc và ý nghĩa của nhóm lệnh\"\n- Trong phần mềm Scratch, mỗi nhóm lệnh cơ bản và các lệnh thuộc nhóm đó có cùng màu sắc. Ví dụ: nhóm lệnh *Chuyển động* (hình tròn xanh lam) và lệnh *di chuyển 10 bước* của nhóm này cùng có màu xanh lam.\n- Tên của mỗi nhóm lệnh gợi ý công dụng của chúng. Ví dụ:\n  - Nhóm lệnh *Chuyển động*: gồm các lệnh điều khiển nhân vật di chuyển.\n  - Nhóm lệnh *Hiển thị*: gồm các lệnh thay đổi hình ảnh nhân vật, sân khấu và các thông báo sẽ xuất hiện trên màn hình,...\n:::\n\n<!-- page:65 -->\n:::note title=\"Bảng 4. Một số lệnh sử dụng trong chương trình Điều khiển rô-bốt\"\n| Nhóm lệnh | Lệnh | Ý nghĩa |\n| :--- | :--- | :--- |\n| **Sự kiện** (vàng) | *Khi bấm vào [cờ xanh]* | Khi nháy chuột vào nút lệnh cờ xanh thì chạy chương trình. |\n| **Chuyển động** (xanh lam) | *di chuyển 10 bước* | Nhân vật di chuyển 10 bước theo đường thẳng. |\n| **Điều khiển** (cam) | *đợi 1 giây* | Nhân vật sẽ đợi 1 giây, sau đó thực hiện lệnh tiếp theo. |\n| **Bút vẽ** (xanh lục) | *Xóa tất cả* | Xoá tất cả các hình vẽ đang có trên sân khấu. |\n| **Bút vẽ** | *đặt bút* | Đặt bút để nhân vật bắt đầu vẽ. |\n| **Bút vẽ** | *chọn bút màu* | Chọn màu cho bút vẽ. |\n| **Bút vẽ** | *nhấc bút* | Nhấc bút để nhân vật dừng việc vẽ hình. |\n:::\n\n:::note title=\"Cách đưa lệnh vào vùng chương trình\"\nMuốn đưa lệnh vào chương trình để điều khiển một nhân vật, em thực hiện các thao tác (Hình 64):\n1. Chọn nhân vật ở vùng tạo nhân vật.\n2. Chọn nhóm lệnh ở cột trái.\n3. Chọn lệnh trong nhóm lệnh.\n4. Kéo thả lệnh vào vùng tạo chương trình.\n:::\n\n<!-- page:66 -->\n:::note title=\"Ghép lệnh thành khối lệnh\"\nCác lệnh được ghép với nhau tạo thành khối lệnh. Ví dụ, Hình 65 là khối lệnh gồm 3 lệnh: *di chuyển 100 bước*, *xoay trái 90 độ*, *đợi 1 giây*. Khi chạy chương trình, các lệnh trong khối lệnh được thực hiện lần lượt theo thứ tự từ trên xuống dưới.\n:::\n\n:::note title=\"Hộp kiến thức: Lệnh và nhóm lệnh trong Scratch\"\nTrong Scratch, mỗi nhóm lệnh có nhiều lệnh và chúng cùng màu. Mỗi lệnh sẽ điều khiển nhân vật thực hiện một hành động.\n:::\n\n:::question title=\"Câu hỏi kiểm tra kiến thức 1\"\nEm hãy ghép mỗi lệnh sau với nhóm lệnh thích hợp:\n- a) Hiển thị -> 3) nói [Xin chào!]\n- b) Chuyển động -> 1) đi tới [vị trí ngẫu nhiên]\n- c) Âm thanh -> 2) phát âm thanh [Meow] đến hết\n:::\n\n### 2. Thực hành một số thao tác cơ bản\n\n:::activity title=\"Nhiệm vụ 1: Tạo chương trình Điều khiển rô-bốt như Hình 66\"\n**Hướng dẫn:**\n- **Bước 1**: Mở phần mềm Scratch.\n- **Bước 2**: Nháy chuột vào nhóm lệnh **Sự kiện**, kéo thả lệnh *Khi bấm vào [cờ xanh]* vào vùng tạo chương trình.\n- **Bước 3**: Nháy chuột vào biểu tượng mở rộng khối lệnh (ở góc dưới cùng bên trái màn hình) để xuất hiện danh sách nhóm lệnh mở rộng (Hình 67: Âm nhạc, Bút vẽ, Cảm biến Video,...). Chọn nhóm lệnh **Bút vẽ**.\n:::\n\n<!-- page:67 -->\n:::activity title=\"Nhiệm vụ 1 (tiếp theo): Lắp ghép khối lệnh Bút vẽ và Chuyển động\"\n- Khi đó, nhóm lệnh **Bút vẽ** sẽ được thêm vào khu vực nhóm lệnh.\n- **Bước 4**: Nháy chuột vào nhóm lệnh **Bút vẽ**, kéo thả lệnh *Xóa tất cả* đặt nối tiếp sau lệnh ở bước 2. Tiếp tục kéo thả lần lượt các lệnh *đặt bút*, *chọn bút màu* đặt nối tiếp vào khối lệnh.\n- **Bước 5**: Nháy chuột vào nhóm lệnh **Chuyển động**, kéo thả lệnh *di chuyển 10 bước* đặt nối tiếp sau lệnh ở bước 4. Thay đổi số bước di chuyển thành 100 bằng cách: nháy chuột vào ô số 10 và gõ 100 (Hình 68).\n- **Bước 6**: Tương tự bước 5, kéo thả lệnh *xoay trái 15 độ* vào chương trình và thay đổi góc quay thành 90 độ.\n- **Bước 7**: Nháy chuột vào nhóm lệnh **Điều khiển**, kéo thả lệnh *đợi 1 giây* đặt nối tiếp sau lệnh ở bước 6.\n- **Bước 8**: Lặp lại các bước 5, 6, 7 thêm 3 lần để tiếp tục đưa các lệnh vào vùng tạo chương trình tạo thành 4 cạnh hình vuông.\n- **Bước 9**: Nháy chuột vào nhóm lệnh **Bút vẽ**, kéo thả lệnh *nhấc bút* đặt nối tiếp sau lệnh cuối cùng ở bước 8. Thêm lệnh *nói [Xin chào các bạn!]* từ nhóm Hiển thị.\n- *Lưu ý: Nếu em muốn loại bỏ lệnh nào đó, em có thể kéo lệnh từ vùng tạo chương trình trả lại khu vực nhóm lệnh.*\n:::\n\n:::activity title=\"Nhiệm vụ 2: Chạy chương trình Điều khiển rô-bốt, lưu tệp và thoát khỏi phần mềm\"\n**Hướng dẫn:**\n- **Bước 1**: Nháy chuột vào nút lệnh phóng to toàn màn hình ở góc trên bên phải sân khấu. Nháy chuột vào nút lệnh cờ xanh để chạy chương trình.\n- **Bước 2**: Nhấn phím **ESC** để quay lại màn hình Scratch.\n:::\n\n<!-- page:68 -->\n:::activity title=\"Nhiệm vụ 2 (tiếp theo): Lưu tệp và thoát Scratch\"\n- **Bước 3**: Chọn lệnh **Lưu về máy tính** trong bảng chọn **Tập tin**. Cửa sổ Save As hiện ra, hãy chọn thư mục lưu trữ và đặt tên tệp là Robot 2.\n- **Bước 4**: Để thoát khỏi phần mềm Scratch, em nháy chuột vào nút [X] ở góc trên bên phải của màn hình Scratch.\n:::\n\n:::activity title=\"Luyện tập\"\n1. Chương trình nào dưới đây điều khiển nhân vật thực hiện lần lượt hành động sau?\n   - 1. Di chuyển 60 bước.\n   - 2. Quay phải 15 độ.\n   - A. Khi bấm vào cờ xanh -> di chuyển 10 bước -> xoay phải 15 độ.\n   - B. Khi bấm vào cờ xanh -> di chuyển 60 bước -> xoay phải 15 độ.\n   - C. Khi bấm vào cờ xanh -> di chuyển 60 bước -> xoay trái 15 độ.\n   - D. Khi bấm vào cờ xanh -> xoay trái 15 độ -> di chuyển 60 bước.\n   - *Đáp án: B.*\n2. Em hãy tạo chương trình trong Scratch để kiểm tra kết quả Câu 1.\n:::\n\n:::activity title=\"Vận dụng\"\n1. Trong khi di chuyển hoặc quay, có thể nhân vật mèo sẽ lộn ngược. Lệnh đặt kiểu xoay [trái - phải] giúp em khắc phục điều này. Em hãy mở chương trình \"Điều khiển rô-bốt\", bổ sung lệnh này vào sau lệnh *Khi bấm vào cờ xanh* và chạy thử.\n2. Em hãy tạo một chương trình điều khiển nhân vật mèo vừa đi vừa vẽ hình tam giác, biết góc quay để vẽ hình tam giác là 120 độ (Hình 69: Mô phỏng đường đi của mèo theo hình tam giác đều cạnh thẳng, quay ngoài 120 độ).\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 4,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Xây dựng kịch bản chương trình",
+        "lesson_title": "Tạo chương trình máy tính để diễn tả ý tưởng",
+        "lesson_id": "VN_GDPT2018_G04_TINHOC_BAI15",
+        "curriculum": "GDPT 2018",
+        "book_id": "04-sgk-tin-hoc-4",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nêu được ví dụ cụ thể về việc sử dụng chương trình máy tính để kể chuyện hoặc diễn tả ý tưởng kịch bản theo từng bước.",
+        "Thực hiện được thao tác thêm, xoá nhân vật và thay đổi phông nền sân khấu.",
+        "Lập trình điều khiển nhân vật chuyển động ngẫu nhiên, chạm cạnh sân khấu bật lại và phát âm thanh."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Ý tưởng câu chuyện và kịch bản",
+          "type": "principle",
+          "statement": "Để tạo chương trình máy tính hấp dẫn, người lập trình cần xây dựng kịch bản gồm nhân vật, bối cảnh sân khấu và chuỗi hành động cụ thể."
+        },
+        {
+          "concept": "Quản lí nhân vật và phông nền",
+          "type": "procedure",
+          "statement": "Thêm nhân vật mới từ thư viện Sprite, xoá nhân vật không dùng và chọn hình nền phù hợp từ thư viện Backdrop của Scratch."
+        },
+        {
+          "concept": "Điều khiển va chạm và âm thanh",
+          "type": "procedure",
+          "statement": "Sử dụng lệnh \"bật lại nếu chạm cạnh\" để nhân vật không thoát khỏi sân khấu và lệnh \"phát âm thanh\" để tạo hiệu ứng tiếng động."
+        }
+      ],
+      "common_misconceptions": [],
+      "worked_examples": [],
+      "full_transcript": "## Bài 15. Tạo chương trình máy tính để diễn tả ý tưởng\n\n:::objectives\nSau bài này em sẽ:\n- Nêu được ví dụ cụ thể về sử dụng chương trình máy tính để diễn tả ý tưởng, câu chuyện theo từng bước.\n- Thực hiện được các thao tác thêm nhân vật, thay đổi phông nền sân khấu.\n:::\n\n:::activity title=\"Khởi động\"\nNhìn thấy chú mèo di chuyển sống động trên màn hình khi làm chương trình \"Điều khiển rô-bốt\", bạn An nghĩ ngay đến chú chó Lu đáng yêu ở nhà. Bạn An muốn tạo một chương trình \"Chú chó đáng yêu\" để mô tả hoạt động của chú chó Lu trong khu vườn. Vừa chạy chú chó Lu vừa phát ra tiếng sủa như đã tìm thấy gì đó. Chúng ta cùng bạn An tìm hiểu cách tạo chương trình đó nhé!\n:::\n\n### 1. Ý tưởng câu chuyện và xây dựng chương trình\n\n:::activity title=\"Hoạt động: Xác định công việc cần thực hiện\"\nĐể tạo được chương trình \"Chú chó đáng yêu\" trong Scratch như bạn An mong muốn, em hãy xác định các công việc phải thực hiện.\n:::\n\n:::note title=\"Xây dựng kịch bản chương trình\"\nTrong phần mềm Scratch, em là đạo diễn của câu chuyện hay trò chơi,... Muốn tạo ra một chương trình hay, hấp dẫn thì ý tưởng câu chuyện rất quan trọng. Để có thể tạo được chương trình \"Chú chó đáng yêu\" theo ý tưởng của bạn An, chúng ta thực hiện các công việc như sau:\n1. Thay đổi nhân vật và sân khấu:\n   - Nhân vật: Một chú chó.\n   - Sân khấu: Một khu vườn.\n2. Tạo chương trình:\n   - Sử dụng các lệnh điều khiển chú chó di chuyển đến vị trí ngẫu nhiên trong khu vườn.\n:::\n\n<!-- page:70 -->\n:::note title=\"Xây dựng kịch bản (tiếp theo)\"\n- Sử dụng lệnh điều khiển chú chó không chạy ra khỏi khu vườn.\n- Sử dụng lệnh điều khiển chú chó phát âm thanh tiếng chó sủa.\n\n**a) Nhân vật và sân khấu:**\n- Nhân vật thực hiện hành động trên sân khấu theo các câu lệnh mà em lập trình cho nó.\n- Khi em khởi động phần mềm Scratch, nhân vật mặc định là chú mèo và phông nền sân khấu là màu trắng. Em có thể thêm, bớt nhân vật, thay đổi phông nền sân khấu cho phù hợp với ý tưởng câu chuyện.\n\n**b) Một số lệnh để tạo chương trình:**\nBảng 5 là các lệnh sẽ được sử dụng cho nhân vật chú chó để từng bước tạo chương trình theo ý tưởng của bạn An:\n\n| Thực hiện ý tưởng | Lệnh | Nhóm lệnh | Ý nghĩa |\n| :--- | :--- | :--- | :--- |\n| Chú chó chạy trong khu vườn. | *đi tới [vị trí ngẫu nhiên]* | Chuyển động (xanh lam) | Nhân vật di chuyển đến vị trí ngẫu nhiên trên sân khấu. |\n| Chú chó không chạy ra khỏi khu vườn. | *bật lại nếu chạm cạnh* | Chuyển động (xanh lam) | Nếu nhân vật chạm vào cạnh của sân khấu thì bật lại. Lệnh này giúp nhân vật không di chuyển ra ngoài sân khấu. |\n| Phát âm thanh tiếng chó sủa. | *phát âm thanh [dog1] đến hết* | Âm thanh (hồng tím) | Phát âm thanh \"dog1\". Mỗi nhân vật sẽ có âm thanh riêng của chúng. |\n:::\n\n:::question title=\"Câu hỏi kiểm tra kiến thức 1\"\nChương trình nào dưới đây thực hiện ý tưởng của bạn An?\n- A. Khi bấm vào cờ xanh -> bật lại nếu chạm cạnh -> phát âm thanh [dog1] đến hết.\n- B. Khi bấm vào cờ xanh -> di chuyển 100 bước -> bật lại nếu chạm cạnh -> phát âm thanh [dog1] đến hết.\n- C. Khi bấm vào cờ xanh -> đi tới [vị trí ngẫu nhiên] -> bật lại nếu chạm cạnh -> phát âm thanh [dog1] đến hết.\n- D. Khi bấm vào cờ xanh -> di chuyển 100 bước -> phát âm thanh [dog1] đến hết.\n- *Đáp án: C.*\n:::\n\n### 2. Thực hành tạo chương trình diễn tả ý tưởng câu chuyện\n\n:::activity title=\"Nhiệm vụ 1: Thay đổi nhân vật, sân khấu\"\n:::\n\n<!-- page:71 -->\n:::activity title=\"Nhiệm vụ 1 (tiếp theo): Hướng dẫn thay đổi nhân vật và phông nền\"\n**a) Thay đổi nhân vật:**\nĐể thay đổi nhân vật, trong **Vùng tạo nhân vật**, em thực hiện như sau:\n- **Bước 1**: Nháy chuột vào biểu tượng thùng rác trên góc hình chú mèo (Sprite1) để xoá nhân vật mèo.\n- **Bước 2**: Nháy chuột vào nút lệnh nhân vật (biểu tượng mặt mèo có dấu cộng) để mở thư viện nhân vật.\n- **Bước 3**: Chọn nhân vật trong thư viện (Hình 70: Thư viện Động vật, chọn chú chó Dog1).\n\n**b) Thay đổi phông nền sân khấu:**\n- **Bước 1**: Nháy chuột vào nút lệnh **Chọn một Phông nền** trong **Vùng tạo sân khấu** để mở thư viện phông nền sân khấu.\n- **Bước 2**: Chọn phông nền sân khấu (Hình 71: Thư viện Ngoài trời, chọn phông nền Garden-rock - khu vườn đá).\n:::\n\n<!-- page:72 -->\n:::activity title=\"Nhiệm vụ 2: Tạo chương trình Chú chó đáng yêu thực hiện ý tưởng của bạn An\"\n**Hướng dẫn:**\n- **Bước 1**: Quan sát Hình 72 và kéo thả các lệnh để tạo chương trình cho chú chó:\n  - *Khi bấm vào [cờ xanh]*\n  - *đi tới [vị trí ngẫu nhiên]*\n  - *bật lại nếu chạm cạnh*\n  - *phát âm thanh [dog1] đến hết*\n- **Bước 2**: Nháy chuột vào nút lệnh cờ xanh để chạy chương trình. Tiếp tục nháy chuột nhiều lần vào nút lệnh cờ xanh để chú chó di chuyển liên tục trong khu vườn.\n- **Bước 3**: Chọn lệnh **Lưu về máy tính** trong bảng chọn **Tập tin**. Cửa sổ Save as hiện ra, hãy chọn thư mục lưu trữ và đặt tên tệp là ChuCho.\n:::\n\n:::activity title=\"Luyện tập\"\n1. Em hãy trình bày cách xoá nhân vật, cách thêm nhân vật.\n   - *Trả lời: Để xoá nhân vật, nháy chuột vào biểu tượng thùng rác trên nhân vật ở Vùng tạo nhân vật. Để thêm nhân vật, nháy vào biểu tượng Chọn một Nhân vật ở góc dưới Vùng tạo nhân vật, tìm và nháy chọn nhân vật trong thư viện.*\n2. Ý tưởng của bạn Minh là tạo chương trình \"Bể cá cảnh\", trong đó có một chú cá bơi tung tăng, nếu chạm phải cạnh bể thì chú cá phải quay trở lại (Hình 73: Bể cá cảnh). Chương trình nào sau đây diễn tả ý tưởng của bạn Minh?\n   - A. Khi bấm vào cờ xanh -> di chuyển 10 bước -> bật lại nếu chạm cạnh -> phát âm thanh [Water drop] đến hết.\n   - B. Khi bấm vào cờ xanh -> đi tới [vị trí ngẫu nhiên] -> bật lại nếu chạm cạnh -> phát âm thanh [Water drop] đến hết.\n   - C. Khi bấm vào cờ xanh -> đi tới [vị trí ngẫu nhiên] -> nói [Xin chào!] -> phát âm thanh [Water drop] đến hết.\n   - *Đáp án: B (hoặc A nếu cá bơi từng bước; theo ý tưởng bơi ngẫu nhiên tung tăng và chạm cạnh bật lại có âm thanh thì B).*\n3. Em hãy tạo chương trình Scratch để thực hiện ý tưởng của bạn Minh ở Câu 2.\n:::\n\n:::activity title=\"Vận dụng\"\nEm hãy nâng cấp chương trình \"Chú chó đáng yêu\" và \"Bể cá cảnh\" để nhân vật khi va vào cạnh sân khấu và bật ngược lại không bị lộn ngược đầu (gợi ý: sử dụng lệnh đặt kiểu xoay [trái - phải]).\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 4,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Dự án lập trình hoàn chỉnh",
+        "lesson_title": "Chương trình của em",
+        "lesson_id": "VN_GDPT2018_G04_TINHOC_BAI16",
+        "curriculum": "GDPT 2018",
+        "book_id": "04-sgk-tin-hoc-4",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nâng cấp và phát triển chương trình máy tính bằng cách bổ sung nhân vật tương tác mới.",
+        "Lập trình tương tác giữa nhiều nhân vật (nhân vật rượt đuổi hướng về phía nhân vật mục tiêu).",
+        "Lưu tệp dự án hoàn thiện lên máy tính để tiếp tục phát triển."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Lập trình đa nhân vật",
+          "type": "principle",
+          "statement": "Trong một dự án Scratch, nhiều nhân vật có thể hoạt động đồng thời với các kịch bản lệnh riêng biệt do người lập trình thiết lập."
+        },
+        {
+          "concept": "Tương tác giữa các nhân vật",
+          "type": "procedure",
+          "statement": "Sử dụng câu lệnh \"đi tới [Nhân vật]\" hoặc \"hướng về phía [Nhân vật]\" để tạo hành vi đuổi bắt hoặc di chuyển hướng đích."
+        },
+        {
+          "concept": "Quy trình hoàn thiện dự án",
+          "type": "procedure",
+          "statement": "Chạy thử nghiệm chương trình nhiều lần để phát hiện lỗi, điều chỉnh thông số và lưu tệp kết quả (.sb3) vào máy tính."
+        }
+      ],
+      "common_misconceptions": [],
+      "worked_examples": [],
+      "full_transcript": "## Bài 16. Chương trình của em\n\n:::objectives\nSau bài này em sẽ:\n- Tạo được chương trình đơn giản.\n:::\n\n:::activity title=\"Khởi động\"\nBạn Minh muốn nâng cấp chương trình \"Chú chó đáng yêu\" của bạn An như sau: Thêm một chú bướm trên sân khấu, chú chó sẽ đuổi theo chú bướm, mỗi lần đuổi kịp chú bướm thì chú chó kêu lên một tiếng.\nLúc này, công việc của Minh là thêm nhân vật chú bướm và lập trình cho chú bướm chuyển động ngẫu nhiên trên màn hình. Điều chỉnh lại lệnh của nhân vật chú chó sao cho chú chó đuổi theo chú bướm. Chúng ta sẽ tạo chương trình cùng Minh nhé.\n:::\n\n:::activity title=\"Nhiệm vụ: Nâng cấp chương trình Đuổi bắt (DuoiBat)\"\nMở tệp ChuCho đã lưu ở bài thực hành trước. Thêm nhân vật chú bướm vào chương trình và lập trình cho chú bướm. Điều chỉnh lệnh của các nhân vật. Lưu lại tệp với tên DuoiBat.\n\n**Hướng dẫn:**\n- **Bước 1**: Chọn lệnh **Mở từ máy tính** trong bảng chọn **Tập tin**. Mở tệp chương trình \"Chú chó đáng yêu\" có tên là ChuCho đã lưu trên máy tính ở Bài 15.\n- **Bước 2**: Nháy chuột vào nút lệnh **Chọn một Nhân vật** để thêm nhân vật chú bướm (Butterfly 2) từ thư viện Động vật (Hình 74: Thêm nhân vật).\n:::\n\n<!-- page:74 -->\n:::activity title=\"Nhiệm vụ (tiếp theo): Lập trình cho chú bướm và chú chó\"\n- **Bước 3**: Tạo chương trình cho chú bướm như minh hoạ trong Hình 75:\n  - Chọn nhân vật bướm (Butterfly 2) trong Vùng tạo nhân vật.\n  - Kéo thả các lệnh vào vùng tạo chương trình:\n    - *Khi bấm vào [cờ xanh]*\n    - *lướt trong [1] giây tới [vị trí ngẫu nhiên]*\n    - *bật lại nếu chạm cạnh*\n    - *đặt kiểu xoay [trái - phải]*\n  - *Lưu ý: Lệnh lướt trong [1] giây tới [vị trí ngẫu nhiên] sẽ giúp chú bướm bay trong 1 giây rồi dừng lại tại vị trí ngẫu nhiên.*\n- **Bước 4**: Chọn nhân vật chú chó (Dog1) và chỉnh sửa chương trình cho chú chó như minh hoạ trong Hình 76:\n  - *Khi bấm vào [cờ xanh]*\n  - *đi tới [Butterfly 2]*\n  - *bật lại nếu chạm cạnh*\n  - *phát âm thanh [dog1] đến hết*\n  - *đặt kiểu xoay [trái - phải]*\n  - *Lưu ý: Lệnh đi tới [Butterfly 2] sẽ làm chú chó đuổi theo chú bướm.*\n- **Bước 5**: Nháy chuột vào nút lệnh cờ xanh để chạy chương trình nhiều lần và xem kết quả.\n- **Bước 6**: Chọn lệnh **Lưu về máy tính** trong bảng chọn **Tập tin**. Cửa sổ Save as hiện ra, em hãy chọn thư mục lưu trữ và đặt tên tệp là DuoiBat.\n:::\n\n<!-- page:75 -->\n:::activity title=\"Luyện tập\"\n1. Em hãy mở chương trình \"Bể cá cảnh\" đã làm ở phần luyện tập Bài 15, rồi thực hiện các nhiệm vụ sau:\n   - a) Thêm nhiều nhân vật cá khác nhau và tạo chương trình giống nhân vật cá ban đầu.\n   - b) Chạy chương trình và quan sát kết quả.\n2. Em hãy mở chương trình \"Điều khiển rô-bốt\" đã lưu ở Bài 14, rồi thực hiện các nhiệm vụ sau:\n   - a) Thêm nhân vật bọ dừa và tạo chương trình cho bọ dừa vẽ hình chữ nhật.\n   - b) Xoá nhân vật mèo.\n   - c) Chạy chương trình và quan sát kết quả.\n:::\n\n:::activity title=\"Vận dụng\"\nTạo chương trình mới cho nhân vật bọ cánh cứng vừa di chuyển vừa vẽ đường như Hình 77 (đường bậc thang zíc zắc đi xuống).\n- *Lưu ý: Mỗi đoạn thẳng tương ứng với 60 bước.*\n:::"
+    }
+  ],
+  "provenance": {
+    "pipeline": "Google Gemini Multimodal Vision Pipeline",
+    "model": "gemini-3.8-flash",
+    "provider": "google",
+    "mode": "single",
+    "verbatim": true,
+    "currency": "USD",
+    "organization": "Elixverse Labs",
+    "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+  },
+  "title": "Tin học 4"
+}

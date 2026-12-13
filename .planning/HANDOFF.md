@@ -1,9 +1,16 @@
-# HANDOFF CHECKPOINT — EDUCARE AI (Cập nhật: 2026-12-01 bởi Claude; redesign 22/11 bởi gemini-4-argon)
+# HANDOFF CHECKPOINT — EDUCARE AI (Cập nhật: 2026-12-14 00:22 +07:00 bởi Antigravity; A1/A2 bởi Claude)
 
-## 0. Đang làm / tiếp theo (01/12/2026)
-- A1 rà soát: **complete** — `docs/AUDIT_A1_2026-12-01.md`. Kiểm tra: prisma validate PASS, tsc PASS, pnpm test 95/95 PASS.
-- A2: **complete (chưa commit, chưa deploy)** — bỏ nhánh `GOOGLE_ID_TOKEN` ở `/api/auth/session`; GET `/api/google/workspace` chỉ cho TEACHER/SCHOOL_ADMIN/SUPER_ADMIN, chỉ trả trường cần hiển thị, bỏ `fallbackConnection`; `getSessionSecret` ném lỗi ở production khi thiếu `NEXTAUTH_SECRET`. Test mới `tests/a2-security-regressions.test.ts` (13 ca; 7 ca fail trên mã cũ). tsc PASS, pnpm test 108/108 PASS, pnpm build PASS.
-- **Tiếp theo:** xác nhận `NEXTAUTH_SECRET` có trên Vercel → commit + deploy; thu hồi AuthSession cũ nếu nghi bị khai thác; P2 trong báo cáo A1.
+## 0. Đang làm / tiếp theo (14/12/2026)
+- **Đóng gói, commit & push `origin/main` (`complete`)**: Đã commit toàn bộ thay đổi đã kiểm chứng của Gói 2 + Bước 3 + Gói 4 và push lên `origin/main` để kích hoạt deploy Vercel.
+- **Bước 3 — 12 cuốn SGK Tin học KNTT (Lớp 3–12, 281 bài học) (`complete`)**:
+  - Di chuyển 12 tệp JSON SGK từ `docs/` vào `SGK/Tin_hoc_KNTT/` và cấu hình `outputFileTracingIncludes` trong `next.config.ts` để Vercel serverless routes luôn đính kèm `./SGK/Tin_hoc_KNTT/*.json`.
+  - Tạo `src/lib/sgk-tin-hoc-library.ts` đọc & cache RAM phía server, xử lý cả 2 schema (lớp 3–10/11-UD/12 và lớp 11 KHMT `sections` + `exercises` object), dùng slug tổng hợp `sgk--${bookId}--${lessonId}` cho toàn bộ 281 bài học không trùng, tách sạch 8 loại block `:::...` không để sót markup thô.
+  - Nâng cấp `/hoc-sinh/mon-hoc` (tab `Tiểu học` / `THCS` / `THPT` / `Tất cả 12 cuốn`), `/hoc-sinh/mon-hoc/[id]` (xem chi tiết bài SGK + 3 CTA Game / Gia sư AI / Kiểm tra), `/api/ai/chat` + `/hoc-sinh/ai-tutor` (hỗ trợ lớp 3–12, chọn bài SGK và RAG chuẩn hóa theo khối/bài), `/giao-vien/bai-giang` (nạp mẫu kiến thức chuẩn từ 12 SGK vào modal soạn bài), và thêm `tests/sgk-tin-hoc-library.test.ts` (**117/117** tests PASS, `pnpm build` PASS với First Load JS shared = `103 kB`).
+- **Gói 1 + 2 + 4 (`complete`)**:
+  - Đã kéo `d7fb8be` từ `origin/main`, cập nhật `.env` cục bộ khóa Gemini mới + `GEMINI_MODEL="gemini-3.8-flash"` và thêm `callGeminiGenerateContentWithFallback` (`gemini-3.8-flash` → `gemini-3.5-flash` → `gemini-flash-lite-latest`) cho `/api/ai/chat` và `/api/grading`.
+  - Đã sửa 2 lỗi `P2` tại `TeacherGradingWorkspace.tsx` + `/api/grading`: (1) đồng bộ/reset 4 tiêu chí Rubric khi chuyển bài nộp (`extractRubricScores`), (2) thay câu nhận xét mẫu gán cứng bằng `POST /api/grading` (`action: "SUGGEST_FEEDBACK"`) đọc bài nộp thật đã ẩn PII và trả `503` khi thiếu khóa. Thêm test `tests/p2-grading-and-gemini.test.ts`.
+  - Đã lập sổ `BAN_GIAO.md` và nối vào sổ tổng `D:\AI\BAN_GIAO.md`.
+- **Tiếp theo:** Kiểm tra & xác nhận 4 biến môi trường trên Vercel Dashboard (`NEXTAUTH_SECRET`, `APP_ENCRYPTION_KEY`, `GEMINI_API_KEY`, `GEMINI_MODEL=gemini-3.8-flash`) và kiểm thử giao diện live sau khi deploy xong.
 
 ## 1. Trạng thái tổng thể
 - **HOÀN TẤT 100% (`complete`) toàn bộ lộ trình Tái cấu trúc Tổng thể IA & Visual/Motion Overhaul (Phase 0 → Phase V → Phase 1 → Phase 2 → Phase 3 → Phase 4 → Phase 5)** theo `docs/EDUCAREAI_MASTER_REDESIGN_PROMPT.md`, `docs/EDUCAREAI_VISUAL_MOTION_OVERHAUL_PROMPT.md`, `docs/EDUCAREAI_REDESIGN_PLAN.md` và `docs/IA_ROUTE_MAP.md`.

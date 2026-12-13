@@ -4,11 +4,16 @@ import { prisma } from "@/lib/prisma";
 import {
   getEffectiveGeminiServerConfig,
   redactStudentPiiForExternalAi,
+  callGeminiGenerateContentWithFallback,
 } from "@/lib/google-workspace";
 import {
   resolveTutorCatalogForClass,
   buildVerifiedSocraticSystemPrompt,
 } from "@/lib/ai-tutor-config";
+import {
+  getSgkLessonsForGrade,
+  resolveSgkRagContext,
+} from "@/lib/sgk-tin-hoc-library";
 
 export async function GET(req: NextRequest) {
   const session = await getServerSession();
@@ -46,10 +51,11 @@ export async function GET(req: NextRequest) {
     );
   }
 
+  const requestedGradeNum = Number(requestedGrade);
   const resolvedGrade =
     profile?.gradeLevel ||
-    (requestedGrade && [6, 7, 8].includes(Number(requestedGrade))
-      ? Number(requestedGrade)
+    (requestedGrade && Number.isFinite(requestedGradeNum) && requestedGradeNum >= 3 && requestedGradeNum <= 12
+      ? requestedGradeNum
       : 6);
   const resolvedClassName =
     profile?.schoolClass?.name ||
@@ -65,6 +71,7 @@ export async function GET(req: NextRequest) {
   });
 
   const catalog = resolveTutorCatalogForClass(resolvedGrade, resolvedClassName);
+  const sgkLessons = getSgkLessonsForGrade(resolvedGrade);
   const geminiConfig = await getEffectiveGeminiServerConfig();
 
   return NextResponse.json({
@@ -78,6 +85,7 @@ export async function GET(req: NextRequest) {
     activeExamTitle: activeExamAttempt?.assessment?.title || null,
     geminiConfigured: geminiConfig.isConfigured,
     catalog,
+    sgkLessons,
   });
 }
 
@@ -100,6 +108,7 @@ export async function POST(req: Request) {
       gradeLevel: requestedGradeLevel,
       lessonTitle: customLessonTitle,
       objective: customObjective,
+      sgkSlug,
       history = [],
       roleContext,
       featureModule,
@@ -134,11 +143,13 @@ export async function POST(req: Request) {
       );
     }
 
+    const parsedRequestedGrade = Number(requestedGradeLevel);
     const resolvedGrade =
       profile?.gradeLevel ||
-      (typeof requestedGradeLevel === "number" &&
-      [6, 7, 8].includes(requestedGradeLevel)
-        ? requestedGradeLevel
+      (Number.isFinite(parsedRequestedGrade) &&
+      parsedRequestedGrade >= 3 &&
+      parsedRequestedGrade <= 12
+        ? parsedRequestedGrade
         : 6);
     const resolvedClassName =
       profile?.schoolClass?.name ||
@@ -150,21 +161,46 @@ export async function POST(req: Request) {
       resolvedGrade,
       resolvedClassName
     );
+    const reqSubjectUpper = String(subjectCode || "").toUpperCase();
     const matchedSubject =
-      catalog.find(
-        (c) =>
-          c.subjectCode.toUpperCase() ===
-          String(subjectCode || "").toUpperCase()
-      ) || catalog[0];
+      catalog.find((c) => c.subjectCode.toUpperCase() === reqSubjectUpper) ||
+      (reqSubjectUpper.startsWith("TIN")
+        ? catalog.find((c) => c.subjectCode.toUpperCase().startsWith("TIN"))
+        : undefined) ||
+      catalog[0];
 
-    const resolvedSubjectCode = matchedSubject.subjectCode;
-    const resolvedSubjectName = matchedSubject.subjectName;
+    const sgkRag = resolveSgkRagContext({
+      sgkSlug: typeof sgkSlug === "string" ? sgkSlug : undefined,
+      gradeLevel: resolvedGrade,
+      subjectCode: reqSubjectUpper || matchedSubject.subjectCode,
+      lessonTitle: typeof customLessonTitle === "string" ? customLessonTitle : undefined,
+      queryText: message,
+    });
+
+    const effectiveGradeForLabel = sgkRag?.matchedLesson.grade ?? resolvedGrade;
+    const isTinSubject =
+      Boolean(sgkRag) || reqSubjectUpper.startsWith("TIN") || matchedSubject.subjectCode.startsWith("TIN");
+
+    const resolvedSubjectCode =
+      isTinSubject && sgkRag
+        ? `TIN${sgkRag.matchedLesson.grade}`
+        : matchedSubject.subjectCode;
+    const resolvedSubjectName =
+      isTinSubject && sgkRag
+        ? `Tin học ${sgkRag.matchedLesson.grade}`
+        : matchedSubject.subjectName;
     const resolvedLessonTitle =
       (typeof customLessonTitle === "string" && customLessonTitle.trim()) ||
+      sgkRag?.matchedLesson.lessonTitle ||
       matchedSubject.defaultLessonTitle;
     const resolvedObjective =
       (typeof customObjective === "string" && customObjective.trim()) ||
+      sgkRag?.matchedLesson.firstObjective ||
       matchedSubject.defaultObjective;
+
+    const resolvedKnowledgeContext = sgkRag
+      ? `${sgkRag.ragContextText}\n\n[Mạch kiến thức hệ thống]: ${matchedSubject.knowledgeExcerpt}`
+      : matchedSubject.knowledgeExcerpt;
 
     // Check if an EXAM attempt is currently in progress on the server
     const activeExamAttempt = await prisma.attempt.findFirst({
@@ -180,16 +216,16 @@ export async function POST(req: Request) {
       : "HỌC TẬP & TỰ LUYỆN THÔNG THƯỜNG";
 
     // Build anonymous class label so student/class PII is not leaked to external model
-    const anonymousClassLabel = `Khối ${resolvedGrade} (Nhóm lớp chuẩn THCS)`;
+    const anonymousClassLabel = `Khối ${effectiveGradeForLabel} (Nhóm lớp chuẩn GDPT 2018)`;
 
     const systemPrompt = buildVerifiedSocraticSystemPrompt({
       subjectName: resolvedSubjectName,
-      gradeLevel: resolvedGrade,
+      gradeLevel: effectiveGradeForLabel,
       anonymousClassLabel,
       lessonTitle: resolvedLessonTitle,
       objective: resolvedObjective,
       serverModeLabel,
-      knowledgeContext: matchedSubject.knowledgeExcerpt,
+      knowledgeContext: resolvedKnowledgeContext,
     });
 
     const sanitizedUserMessage = redactStudentPiiForExternalAi(message);
@@ -224,34 +260,18 @@ export async function POST(req: Request) {
     let isLiveGeminiApi = false;
 
     if (geminiConfig.isConfigured && apiKey) {
-      try {
-        const geminiRes = await fetch(
-          `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
-            geminiConfig.modelName
-          )}:generateContent?key=${apiKey}`,
-          {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({
-              systemInstruction: { parts: [{ text: systemPrompt }] },
-              contents: [
-                ...sanitizedHistory,
-                { role: "user", parts: [{ text: sanitizedUserMessage }] },
-              ],
-            }),
-          }
-        );
-
-        if (geminiRes.ok) {
-          const geminiData = await geminiRes.json();
-          reply =
-            geminiData?.candidates?.[0]?.content?.parts?.[0]?.text || "";
-          if (reply) {
-            isLiveGeminiApi = true;
-          }
-        }
-      } catch {
-        // Fall back to deterministic Socratic engine below if network fails
+      const geminiResult = await callGeminiGenerateContentWithFallback({
+        apiKey,
+        preferredModel: geminiConfig.modelName,
+        systemInstruction: systemPrompt,
+        contents: [
+          ...sanitizedHistory,
+          { role: "user", parts: [{ text: sanitizedUserMessage }] },
+        ],
+      });
+      if (geminiResult.ok && geminiResult.text) {
+        reply = geminiResult.text;
+        isLiveGeminiApi = true;
       }
     }
 
@@ -302,7 +322,7 @@ export async function POST(req: Request) {
       missingEnvVar: geminiConfig.isConfigured ? null : "GEMINI_API_KEY",
       piiRedacted: sanitizedUserMessage !== String(message || ""),
       contextUsed: {
-        gradeLevel: resolvedGrade,
+        gradeLevel: effectiveGradeForLabel,
         className: resolvedClassName,
         subjectCode: resolvedSubjectCode,
         subjectName: resolvedSubjectName,
@@ -310,6 +330,8 @@ export async function POST(req: Request) {
         objective: resolvedObjective,
         serverModeLabel,
         externalGemUrl: matchedSubject.externalGemUrl,
+        sgkSlugMatched: sgkRag?.matchedLesson.slug || null,
+        sgkBookTitle: sgkRag?.matchedLesson.bookTitle || null,
       },
       systemPromptPreview: systemPrompt,
       usage: { promptTokens, completionTokens, totalTokens, estimatedCostUsd },

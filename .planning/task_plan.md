@@ -161,4 +161,6 @@
 
 ## AUDIT-2026-11-22 — Rà soát toàn website và đề xuất
 - [x] **A1** (complete 2026-12-01): Rà soát mã hiện tại, kiểm chứng local với dữ liệu cô lập, tổng hợp phát hiện và lộ trình ưu tiên; không sửa mã ứng dụng trong lượt audit. Báo cáo: `docs/AUDIT_A1_2026-12-01.md`.
-- [x] **A2** (complete 2026-12-01, chưa commit/deploy): Sửa P0-1 (claims Google không ký ở `/api/auth/session`) và P0-2 (`GET /api/google/workspace` thiếu RBAC, lộ token/hash) kèm test hồi quy; sau đó P1-1 (fallback `NEXTAUTH_SECRET`).
+- [x] **A2** (complete 2026-12-01, đã hợp nhất từ `origin/main` `d7fb8be`): Sửa P0-1 (claims Google không ký ở `/api/auth/session`) và P0-2 (`GET /api/google/workspace` thiếu RBAC, lộ token/hash) kèm test hồi quy; sau đó P1-1 (fallback `NEXTAUTH_SECRET`).
+- [x] **P2 & Gemini 3.8 Fallback** (complete 2026-12-13): Đồng bộ khóa Gemini API mới (`gemini-3.8-flash` + chuỗi fallback 404/429/503 `callGeminiGenerateContentWithFallback`); đồng bộ/reset 4 tiêu chí Rubric khi chuyển bài nộp (`extractRubricScores`), thay nhận xét AI gán cứng bằng `SUGGEST_FEEDBACK` đọc bài nộp thật + kiểm tra class scope + ẩn PII + `503` khi thiếu khóa (`tests/p2-grading-and-gemini.test.ts`); lập `BAN_GIAO.md`.
+- [ ] **Bước 3 — Tích hợp 12 tệp JSON SGK Tin học KNTT (Lớp 3–12)** (`pending`): Chuyển 12 file từ `docs/` sang thư mục dữ liệu chuyên biệt, nạp danh mục bài học & ngữ cảnh SGK thật cho Gia sư AI.

@@ -1,0 +1,1054 @@
+{
+  "book": {
+    "book_id": "09-sgk-tin-hoc-9",
+    "grade": 9,
+    "subject_slug": "tin-hoc",
+    "subject_vi": "Tin học",
+    "track": "kntt",
+    "variant": null,
+    "volume": null,
+    "priority": null,
+    "lesson_count": 22,
+    "lesson_ids": [
+      "VN_GDPT2018_G09_TINHOC_BAI01",
+      "VN_GDPT2018_G09_TINHOC_BAI02",
+      "VN_GDPT2018_G09_TINHOC_BAI03",
+      "VN_GDPT2018_G09_TINHOC_BAI04",
+      "VN_GDPT2018_G09_TINHOC_BAI05",
+      "VN_GDPT2018_G09_TINHOC_BAI06",
+      "VN_GDPT2018_G09_TINHOC_BAI07",
+      "VN_GDPT2018_G09_TINHOC_BAI08",
+      "VN_GDPT2018_G09_TINHOC_BAI09A",
+      "VN_GDPT2018_G09_TINHOC_BAI09B",
+      "VN_GDPT2018_G09_TINHOC_BAI10A",
+      "VN_GDPT2018_G09_TINHOC_BAI10B",
+      "VN_GDPT2018_G09_TINHOC_BAI11A",
+      "VN_GDPT2018_G09_TINHOC_BAI11B",
+      "VN_GDPT2018_G09_TINHOC_BAI12A",
+      "VN_GDPT2018_G09_TINHOC_BAI12B",
+      "VN_GDPT2018_G09_TINHOC_BAI13A",
+      "VN_GDPT2018_G09_TINHOC_BAI13B",
+      "VN_GDPT2018_G09_TINHOC_BAI14",
+      "VN_GDPT2018_G09_TINHOC_BAI15",
+      "VN_GDPT2018_G09_TINHOC_BAI16",
+      "VN_GDPT2018_G09_TINHOC_BAI17"
+    ],
+    "transcript_lesson_count": 22,
+    "transcript_note": null,
+    "source_registry_dir": "data/curriculum_registry/tin-hoc/9/09-sgk-tin-hoc-9",
+    "exported_at": "2026-10-10T22:46:30.119403+00:00",
+    "provenance": {
+      "generated_by": [
+        "textbook-scan-structurer 0.2.0",
+        "curriculum-knowledge-lookup 0.4.0"
+      ],
+      "usage_note": "Derived from copyrighted SGK-GDPT source textbooks via a transformative, neutral-language extraction pipeline (see textbook-scan-structurer/SKILL.md 'Copyright posture'). For internal/personal use only -- not cleared for external distribution (see docs/DECISIONS_PENDING.md item 16). Real, verified content: every 'done' book passed independent spot-check against the original scanned page images, not just an automated pass."
+    },
+    "book_json_path": "09/09-sgk-tin-hoc-9/09-sgk-tin-hoc-9_book.json",
+    "full_json_path": "09/09-sgk-tin-hoc-9/09-sgk-tin-hoc-9_full.json",
+    "full_json_flat_path": "full/09-sgk-tin-hoc-9_full.json"
+  },
+  "lessons": [
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Máy tính và cộng đồng",
+        "topic": "Chủ đề 1: Máy tính và cộng đồng",
+        "lesson_title": "Thế giới kĩ thuật số",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI01",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết được sự hiện diện của các thiết bị có gắn bộ xử lí thông tin trong đời sống và nêu được ví dụ minh hoạ.",
+        "Trình bày được các khả năng ưu việt của máy tính và một số ứng dụng thực tế trong khoa học kĩ thuật, đời sống.",
+        "Giải thích được tác động tích cực và mặt trái của công nghệ thông tin đối với giáo dục và xã hội."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Thiết bị có gắn bộ xử lí thông tin",
+          "type": "definition",
+          "statement": "Bộ xử lí là thành phần trung tâm làm việc với dữ liệu nhị phân (dãy bit), được tích hợp không chỉ trong máy tính mà còn trong các thiết bị gia dụng thông minh, giao thông, y tế và công nghiệp để tự động hoá việc xử lí thông tin."
+        },
+        {
+          "concept": "Khả năng của máy tính hiện đại",
+          "type": "property",
+          "statement": "Máy tính có khả năng tính toán với tốc độ hàng tỉ phép tính mỗi giây, hoạt động bền bỉ, độ chính xác cao, lưu trữ dung lượng dữ liệu khổng lồ và kết nối toàn cầu với tốc độ cao."
+        },
+        {
+          "concept": "Tác động đa chiều của công nghệ thông tin",
+          "type": "rule",
+          "statement": "Công nghệ thông tin thúc đẩy học tập suốt đời, chia sẻ tri thức và tối ưu hoá giao tiếp, nhưng việc lạm dụng hoặc sử dụng thiếu trách nhiệm có thể gây tổn hại thể chất, tinh thần và nguy cơ mất an toàn thông tin."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng chỉ có máy tính để bàn hoặc máy tính xách tay mới có bộ xử lí.",
+          "remediation": "Cần nhận biết bộ xử lí (vi điều khiển, chip nhúng) hiện diện trong ti vi thông minh, máy giặt, điều hoà, ô tô tự lái và các robot công nghiệp."
+        }
+      ],
+      "full_transcript": "## Bài 1. Thế giới kĩ thuật số\n\nSau bài học này em sẽ:\n- Nhận biết được sự có mặt của các thiết bị có gắn bộ xử lí thông tin ở khắp nơi và nêu được ví dụ minh hoạ.\n- Nêu được khả năng của máy tính và chỉ ra được một số ứng dụng thực tế của nó trong khoa học kĩ thuật và đời sống.\n- Giải thích được tác động của công nghệ thông tin lên giáo dục và xã hội thông qua các ví dụ cụ thể.\n\nAn: Bộ xử lí là thành phần quan trọng của máy tính, thường được gọi là \"bộ não\" của máy tính. Nhưng liệu có phải chỉ máy tính mới có bộ xử lí không?\nKhoa: Bộ xử lí không chỉ xuất hiện trong máy tính để bàn hoặc máy tính xách tay mà nhiều thiết bị điện tử khác cũng cần bộ xử lí để hoạt động như ti vi kĩ thuật số hay robot lau nhà,...\nAn: Thế thì còn nhiều thiết bị nữa có gắn bộ xử lí ở xung quanh chúng ta.\n\n### 1. THẾ GIỚI KĨ THUẬT SỐ\n\n#### Hoạt động 1. Tìm hiểu ti vi kĩ thuật số\n\nHầu hết ti vi được sử dụng hiện nay là ti vi kĩ thuật số (Hình 1.1). Em hãy tìm hiểu và trả lời các câu hỏi sau:\n1. Thông tin đầu vào nào được ti vi tiếp nhận từ bộ điều khiển?\n2. Ti vi thể hiện sự thay đổi ở đầu ra như thế nào?\n3. Ti vi có thực hiện thao tác xử lí thông tin không?\n\nKhi em nhấn nút chuyển kênh ti vi trên bộ điều khiển từ xa, ti vi sẽ nhận được thông tin. Xử lí thông tin này, ti vi sẽ chuyển sang kênh mà em yêu cầu. Để làm việc đó, ti vi phải được gắn một bộ xử lí thông tin.\n\nBộ xử lí thông tin (hay thường gọi là bộ xử lí) là thành phần quan trọng của máy tính. Bộ xử lí làm việc với dữ liệu được biểu diễn dưới dạng dãy bit. Tuy nhiên, bộ xử lí không chỉ xuất hiện trong máy tính hay điện thoại thông minh mà còn được gắn vào các thiết bị khác để hỗ trợ xử lí bất kì loại thông tin nào có thể số hoá được.\n\n- Trong nhà, nhiều thiết bị điện như ti vi, tủ lạnh, máy giặt,... được gắn bộ xử lí để có thêm nhiều tính năng và vận hành một cách linh hoạt. Hiện nay, nhiều thiết bị điện thông dụng như bếp điện, nồi cơm điện, thậm chí đèn, quạt,... cũng có thể được gắn bộ xử lí để có thêm nhiều tính năng tiện lợi hơn.\n\n<!-- page:7 -->\n\n- Hệ thống nhận dạng khuôn mặt trong các cơ quan, tổ chức; máy chiếu trong lớp học; bảng điện tử hiển thị thông tin chuyến bay; máy rút tiền tự động (ATM) của ngân hàng; hệ thống thu phí tự động trên đường cao tốc;... là những ví dụ cho thấy thiết bị có gắn bộ xử lí thông tin xuất hiện trong mọi lĩnh vực của đời sống.\n- Hệ thống thanh toán trong siêu thị, hệ thống băng chuyền tự động trong công nghiệp chế biến, những cỗ máy lắp ráp tự động hay hệ thống phun tưới vận hành tự động,... là những ví dụ về thiết bị có gắn bộ xử lí trong thương mại, trong sản xuất công nghiệp và nông nghiệp hiện đại.\n\nNhững thiết bị có gắn bộ xử lí hiện diện xung quanh ta và ngày càng trở nên quen thuộc. Chúng có thể là những vật dụng cá nhân, đồ dùng trong gia đình hay những thiết bị chuyên dụng trong hầu hết các lĩnh vực như công nghiệp, nông nghiệp, thương mại, giáo dục, y tế, giao thông,... Sự đa dạng của các thiết bị đó tạo nên thế giới kĩ thuật số.\n\n> - Thiết bị được gắn bộ xử lí hiện diện xung quanh ta. Chúng giúp con người tự động hoá một phần hoạt động xử lí thông tin và xuất hiện trong hầu hết các lĩnh vực kinh tế, xã hội và đời sống,...\n\n? 1. Em hãy ghép mỗi cụm từ: ô tô lái tự động, máy chụp cắt lớp, bảng điện tử, robot lắp ráp với một thiết bị có gắn bộ xử lí trong Hình 1.2:\na) Bảng điện tử hiển thị thông tin chuyến bay.\nb) Máy chụp cắt lớp trong y tế.\nc) Robot lắp ráp trong dây chuyền sản xuất công nghiệp.\nd) Ô tô lái tự động.\n2. Những thiết bị trong Hình 1.2 thường xuất hiện ở nơi nào trong thực tế?\n\n### 2. ỨNG DỤNG THỰC TẾ CỦA MÁY TÍNH TRONG KHOA HỌC KĨ THUẬT VÀ ĐỜI SỐNG\n\n#### Hoạt động 2. Máy tính thật là cần thiết\n\nEm hãy nêu một số khả năng của máy tính mà nhờ đó máy tính có thể hỗ trợ con người một cách đắc lực trong cuộc sống.\n\n#### a) Khả năng của máy tính\nMáy tính là thiết bị điện tử có thể hỗ trợ tích cực nhiều hoạt động của con người do nó có khả năng tính toán nhanh, chính xác; lưu trữ dung lượng lớn; kết nối toàn cầu với tốc độ cao.\n- Máy tính có thể thực hiện hàng tỉ phép tính trong một giây một cách bền bỉ với độ chính xác cao, giúp con người giải quyết được những bài toán phức tạp.\n- Máy tính có thể lưu trữ và xử lí nhiều loại dữ liệu như văn bản, hình ảnh, âm thanh, video,... với dung lượng lớn và có thể truy xuất nhanh chóng khi cần thiết.\n\n<!-- page:8 -->\n\n- Máy tính có thể kết nối với nhau, tạo thành mạng máy tính toàn cầu Internet và truy cập các nguồn thông tin, dịch vụ và giải trí phong phú trên môi trường đó.\n\n#### b) Ứng dụng của máy tính trong khoa học kĩ thuật và đời sống\nSự phát triển nhanh của công nghệ máy tính làm cho nó trở thành công cụ đắc lực, hỗ trợ hoạt động của con người trong hầu hết các lĩnh vực. Ví dụ:\n- Máy tính hiệu năng cao được sử dụng để tính toán trong khoa học và kĩ thuật như mô phỏng dòng chảy của chất lỏng, chất khí,... mà việc nghiên cứu trong thực tế là rất khó.\n- Siêu máy tính có thể được sử dụng để thực hiện những tính toán phức tạp trong hoá học, vật lí, công nghệ kết cấu hay dự báo thời tiết,...\n- Công nghệ thông tin được ứng dụng trên các vệ tinh nhân tạo để nghiên cứu vũ trụ. Kính viễn vọng không gian Hubble (Hình 1.3) là một trong những cỗ máy xử lí thông tin đắt tiền nhất được tạo ra.\n- Trong y tế, bác sĩ sử dụng máy tính để hiểu cơ thể con người và chẩn đoán những rối loạn về thể chất và tinh thần. Bệnh viện sử dụng máy tính để quản lí dữ liệu người bệnh và bác sĩ.\n- Trong nghiên cứu, các nhà khoa học có thể tìm thấy tài liệu tham khảo từ kho dữ liệu được số hoá và được lưu trữ trên thiết bị lưu trữ hoặc Internet.\n- Trong lĩnh vực giao thông, máy tính được sử dụng để điều khiển xe tự động lái (Hình 1.4), điều khiển hệ thống đèn tín hiệu,...\n- Trong cuộc sống hằng ngày, hầu như mọi dịch vụ thiết yếu như gửi hàng, di chuyển, mua thực phẩm, đọc báo,... đều có thể tìm được bằng vài lần nháy chuột đơn giản. Nhiều người có thể làm việc tại nhà một cách hiệu quả với sự trợ giúp của máy tính.\n- Máy tính cung cấp nhiều lựa chọn giải trí nên được nhiều người sử dụng. Thông qua máy tính, em có thể nghe nhạc, xem phim cũng như trò chuyện với bạn của mình và chơi những trò chơi hấp dẫn.\n\n> - Máy tính có khả năng tính toán nhanh, bền bỉ, chính xác; lưu trữ dữ liệu với dung lượng lớn; kết nối toàn cầu với tốc độ cao.\n> - Máy tính được ứng dụng hiệu quả trong nhiều lĩnh vực của khoa học kĩ thuật và đời sống.\n\n### 3. TÁC ĐỘNG CỦA CÔNG NGHỆ THÔNG TIN LÊN GIÁO DỤC VÀ XÃ HỘI\n\n#### Hoạt động 3. Tác động của công nghệ thông tin\n\nEm hãy kể một số ví dụ cho thấy tác động của công nghệ thông tin lên giáo dục và xã hội.\n\n<!-- page:9 -->\n\nCông nghệ thông tin được con người sử dụng để khám phá tri thức mới, kết nối cá nhân với thế giới, hỗ trợ họ trong học tập và lao động. Về khía cạnh xã hội, công nghệ thông tin mang lại phương tiện mới, giúp con người dễ dàng giao tiếp với nhau. Nếu chúng ta biết sử dụng công nghệ thông tin một cách tích cực, nguồn lực đó sẽ phát triển, làm cho cuộc sống của chúng ta trở nên dễ dàng hơn.\n\n- Công nghệ thông tin đem đến những phương tiện giao tiếp hiệu quả như: thư điện tử, tin nhắn, mạng xã hội,... giúp con người giảm bớt sự phụ thuộc vào không gian và thời gian. Ngày nay, mỗi người đều có thể trò chuyện và nhìn thấy người thân của mình một cách dễ dàng ngay cả khi họ ở rất xa nhau, thậm chí cả khi họ đang di chuyển.\n- Công nghệ thông tin còn giúp con người dễ dàng chuyển giao và tiếp cận thông tin.\n- Trong giáo dục, công nghệ thông tin giúp con người chia sẻ kiến thức, kĩ năng và cổ vũ thái độ sống tích cực. Ngày nay, mọi người có thể bổ sung sự hiểu biết của mình về bất kì lĩnh vực nào, ở mọi nơi, vào mọi lúc bằng cách sử dụng Internet. Nhiều dữ liệu hiện có trên Internet là miễn phí.\n\nTuy nhiên, việc sử dụng công nghệ không đúng cách và thiếu trách nhiệm có thể đem lại những tác động tiêu cực như ảnh hưởng xấu đến sức khoẻ thể chất và tinh thần của con người.\nNói chung, công nghệ thông tin có tác động tích cực đến con người và xã hội nhiều hơn so với tác động tiêu cực. Tuy nhiên, cách chúng ta sử dụng công nghệ thông tin sẽ quyết định tác động của nó có lợi hay có hại cho xã hội.\n\n> - Công nghệ thông tin có tác động mạnh mẽ, đem lại những thay đổi tích cực trong xã hội, trong đó có giáo dục.\n> - Cần sử dụng công nghệ thông tin đúng cách để tránh những tác động tiêu cực đến cuộc sống.\n\n? Em hãy:\na) Kể về một ứng dụng của công nghệ thông tin mà em thường xuyên sử dụng.\nb) Nêu những tác động tích cực của ứng dụng đó và cách em sử dụng nó hằng ngày.\n\n### LUYỆN TẬP\n1. Hãy tưởng tượng, các hoạt động xung quanh em sẽ thay đổi như thế nào khi một ngày các bộ xử lí biến mất, các thiết bị được gắn bộ xử lí không hoạt động nữa.\n2. Em hãy kể một ví dụ về kiến thức, kĩ năng hoặc nội dung thú vị, có nhiều ý nghĩa mà em học được từ nguồn thông tin trên Internet.\n\n### VẬN DỤNG\nEm hãy tìm hiểu và trả lời các câu hỏi sau:\na) Đồng hồ thông minh có những chức năng nào khác với đồng hồ thông thường?\nb) Tại sao đồng hồ thông minh cần có bộ xử lí?"
+    },
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "topic": "Chủ đề 2: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson_title": "Thông tin trong giải quyết vấn đề",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI02",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Giải thích được sự cần thiết phải quan tâm đến chất lượng thông tin khi tìm kiếm, tiếp nhận và trao đổi thông tin.",
+        "Hiểu và phân tích được bốn tiêu chí đánh giá chất lượng thông tin: tính mới, tính chính xác, tính đầy đủ và tính sử dụng được.",
+        "Vận dụng các tiêu chí để đánh giá thông tin phục vụ việc ra quyết định trong thực tiễn."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Vai trò của chất lượng thông tin",
+          "type": "property",
+          "statement": "Thông tin là cơ sở để đưa ra quyết định; chất lượng của thông tin quyết định tính đúng đắn và hiệu quả của giải pháp giải quyết vấn đề."
+        },
+        {
+          "concept": "Bốn tiêu chí đánh giá chất lượng thông tin",
+          "type": "definition",
+          "statement": "Chất lượng thông tin được xác định qua: Tính mới (thời gian cập nhật, chưa lỗi thời); Tính chính xác (đúng sự thật, kiểm chứng được); Tính đầy đủ (bao quát toàn diện các khía cạnh cần thiết); Tính sử dụng được (phù hợp và liên quan trực tiếp đến mục tiêu giải quyết vấn đề)."
+        },
+        {
+          "concept": "Đánh giá nguồn tin",
+          "type": "rule",
+          "statement": "Khi thu nhận thông tin trên mạng Internet, cần thẩm định tính chính danh của tổ chức cung cấp thông tin, đối chiếu kiểm tra chéo giữa các nguồn tin chính thống trước khi sử dụng."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Cho rằng lượng thông tin càng nhiều thì giải quyết vấn đề càng dễ dàng.",
+          "remediation": "Nhận thức rằng số lượng thông tin lớn nhưng chất lượng thấp hoặc chứa tin giả sẽ làm nhiễu loạn và dẫn đến quyết định sai lầm."
+        }
+      ],
+      "full_transcript": "## Bài 2. Thông tin trong giải quyết vấn đề\n\nSau bài học này em sẽ:\n- Giải thích được sự cần thiết phải quan tâm đến chất lượng thông tin khi tìm kiếm, tiếp nhận và trao đổi thông tin. Nêu được ví dụ minh hoạ.\n- Giải thích được tính mới, tính chính xác, tính đầy đủ, tính sử dụng được của thông tin. Nêu được ví dụ minh hoạ.\n\nMinh: Chào An, bạn đã quyết định chọn trường nào sau khi tốt nghiệp THCS chưa?\nAn: Chưa, tớ đang phân vân giữa hai lựa chọn: trường công lập hay trường dân lập.\nMinh: Trường công lập thì học phí thấp, trang thiết bị được Nhà nước đầu tư chắc là phải hơn chứ, bạn còn băn khoăn gì nữa?\nAn: Nhưng trường dân lập cũng có ưu điểm: kế hoạch giáo dục linh hoạt, lại có nhiều cơ hội hoạt động, tiếp xúc với các tổ chức, doanh nghiệp nữa.\nMinh: Ừ nhỉ, thế thì bạn cần tìm thêm thông tin. Thông tin trên Internet rất nhiều và dễ tìm kiếm nhưng thông tin hữu ích, có chất lượng cao giúp bạn chọn đúng trường mới thật có ý nghĩa.\nAn: Vậy tớ sẽ tìm thông tin có chất lượng để chọn trường phù hợp với sở thích và khả năng của mình.\nChúng ta hãy cùng hai bạn tìm hiểu về vai trò của thông tin và chất lượng thông tin trong việc giải quyết những vấn đề được đặt ra trong cuộc sống nhé!\n\n### 1. VAI TRÒ CỦA CHẤT LƯỢNG THÔNG TIN TRONG GIẢI QUYẾT VẤN ĐỀ\n\n#### Hoạt động 1. Chọn trường\n\nMinh đã tìm kiếm thông tin về các trường THPT trên Internet và gửi cho An địa chỉ trang web giới thiệu về một trường THPT. An xem trang web và thấy có nhiều chi tiết ấn tượng, phù hợp với mình (Hình 2.1). Không tìm hiểu thêm nữa, An quyết định chọn trường đó làm nguyện vọng duy nhất của mình.\nEm hãy cho biết việc Minh chia sẻ thông tin với An và An đã tin tưởng, sử dụng thông tin để chọn trường mà chưa tìm hiểu kĩ sẽ có thể xảy ra vấn đề gì.\n\n<!-- page:11 -->\n\nTìm được trang web có nhiều thông tin về một trường THPT, Minh đã gửi cho An. Thấy có những lời giới thiệu ấn tượng, An đã vội vàng ra quyết định mà không kiểm tra để biết thông tin có chính xác, đầy đủ và phù hợp với tiêu chí chọn trường của mình hay không. Do dựa trên thông tin chưa được kiểm chứng, quyết định của An có thể không đúng. Hơn nữa, việc An chỉ đăng kí một nguyện vọng sẽ làm giảm cơ hội lựa chọn. Để đưa ra quyết định đúng, An cần sử dụng thông tin có chất lượng từ những nguồn đáng tin cậy như trang web của Sở Giáo dục và Đào tạo, ý kiến của giáo viên chủ nhiệm hay của người thân có kinh nghiệm.\n\nInternet là một kho thông tin khổng lồ. Em có thể tìm thấy nhiều thông tin trên đó nhưng không phải thông tin nào cũng có thể sử dụng để giải quyết vấn đề một cách hiệu quả. Không phải số lượng bản tin mà là chất lượng của thông tin mới thực sự làm cho thông tin trở thành hữu ích. Vì vậy, em cần quan tâm đến chất lượng thông tin khi tìm kiếm, tiếp nhận và trao đổi thông tin.\n\n> - Thông tin là cơ sở để đưa ra các quyết định. Cần phải quan tâm đến chất lượng thông tin khi tìm kiếm, tiếp nhận, trao đổi và sử dụng thông tin để có thể đưa ra các quyết định đúng đắn.\n\n? KOL là thuật ngữ viết tắt của Key Opinion Leader có nghĩa là người dẫn dắt dư luận chủ chốt hay người có ảnh hưởng. Khi em thấy một KOL quảng cáo sản phẩm trên mạng, em sẽ ứng xử thế nào?\nA. Chia sẻ thông tin với người thân vì KOL là một nguồn tin đáng tin cậy.\nB. Sử dụng sản phẩm vì KOL là một đảm bảo cho sản phẩm đã qua kiểm định.\nC. Cân nhắc, đánh giá chất lượng thông tin trước khi sử dụng sản phẩm.\nD. Không sử dụng và cảnh báo người thân về nguồn tin kém chất lượng.\n\n### 2. CHẤT LƯỢNG THÔNG TIN\n\n#### Hoạt động 2. Thông tin hữu ích\n\n1. Hãy tìm kiếm và lựa chọn thông tin mà theo em là hữu ích giúp em chọn trường THPT.\n2. Tại sao thông tin đó là hữu ích đối với việc giải quyết vấn đề chọn trường của em?\n\nMặc dù thông tin đóng vai trò quan trọng trong việc ra quyết định nhưng không phải thông tin nào cũng hữu ích đối với việc giải quyết vấn đề. Chất lượng thông tin thể hiện ở mức độ đáp ứng của thông tin đối với các yêu cầu cụ thể nhằm giải quyết vấn đề, làm thông tin trở nên hữu ích.\n\nĐể đánh giá chất lượng thông tin, em cần xem xét các tiêu chí như tính mới, tính chính xác, tính đầy đủ, tính sử dụng được của thông tin (Hình 2.2):\n- **Tính mới (tính cập nhật):** Tính mới cho biết thông tin đã bị lỗi thời chưa. Em cần thông tin cập nhật gần nhất vào thời gian nào? Nếu thông tin đã lỗi thời, cũ hoặc chậm trễ, em có thể chọn nhầm trường hoặc bỏ lỡ cơ hội vì không biết những thay đổi của các trường.\n- **Tính chính xác, đúng đắn của thông tin:** Nội dung có cụ thể không? Có cách để xác minh hay không? Nếu thông tin không chính xác (ví dụ: sai điểm tuyển sinh,\n\n<!-- page:12 -->\n\nsai tên hoặc sai địa chỉ), em có thể sẽ nhầm lẫn và bỏ qua các trường tiềm năng.\n- **Tính đầy đủ:** Tính đầy đủ thể hiện sự bao quát nhiều khía cạnh, cho em có được cái nhìn tổng thể về vấn đề được đặt ra. Nếu thông tin không đầy đủ (ví dụ: thiếu chi tiết về học phí, môi trường học tập hoặc độ uy tín), em sẽ không có được cái nhìn toàn diện về các trường.\n- **Tính sử dụng được (tính liên quan, phù hợp):** của thông tin với vấn đề hay câu hỏi được đặt ra: Nếu thông tin không liên quan (ví dụ: thông tin về du học nước ngoài hay về trung tâm giáo dục thường xuyên không phù hợp với mục tiêu lựa chọn một trường THPT công lập), em sẽ không sử dụng được và thông tin trở nên vô ích.\n\n> - Chất lượng thông tin là yếu tố quan trọng, quyết định hiệu quả của việc giải quyết vấn đề.\n> - Chất lượng thông tin được đánh giá thông qua tính mới, tính chính xác, tính đầy đủ, tính sử dụng được.\n\n? Trong khi tìm thông tin về các trường THPT, bạn An đã không để ý đến thời gian đăng kí nguyện vọng dự thi và xét tuyển vào lớp 10 các trường THPT công lập. Theo em:\na) Sơ suất này vi phạm tiêu chí nào về chất lượng thông tin?\nb) Điều đó có thể dẫn đến khó khăn gì cho bạn An?\n\n### LUYỆN TẬP\nĐể chuẩn bị cho chuyến tham quan một nông trại, An gọi đến số điện thoại liên lạc được cung cấp trên trang web của nông trại nhưng không được. Minh cho rằng có thể đầu số điện thoại đã thay đổi nhưng nông trại chưa kịp cập nhật lên trang web nên đã tìm kiếm thông tin trên website của các nhà cung cấp dịch vụ viễn thông. Nhờ đó, Minh đã liên hệ thành công với nông trại. Em hãy nhận xét về chất lượng của thông tin (theo bốn tiêu chí ở Hình 2.2) mà mỗi bạn thu nhận được.\n\n### VẬN DỤNG\nEm hãy tìm trên Internet thông tin về chiếc máy tính điện tử kĩ thuật số đầu tiên trên thế giới. Đánh giá chất lượng thông tin tìm được.\n\n<!-- page:13 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "topic": "Chủ đề 2: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson_title": "Thực hành: Đánh giá chất lượng thông tin",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI03",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Thực hiện được quy trình tìm kiếm thông tin theo mục đích và tiêu chí xác định.",
+        "Sử dụng công cụ máy tìm kiếm và trợ lí hội thoại AI để thu thập và khoanh vùng thông tin cần thiết.",
+        "Đánh giá và chọn lọc thông tin chất lượng cao để xây dựng danh sách lựa chọn có thứ tự ưu tiên."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Xác định từ khoá tìm kiếm",
+          "type": "procedure",
+          "statement": "Xây dựng từ khoá tìm kiếm bám sát mục tiêu cụ thể, kết hợp từ khoá ngữ cảnh và sử dụng các toán tử lọc để thu hẹp phạm vi kết quả chính xác."
+        },
+        {
+          "concept": "Khai thác công cụ đối thoại thông minh",
+          "type": "procedure",
+          "statement": "Ứng dụng các mô hình ngôn ngữ lớn và công cụ hội thoại AI để hỗ trợ tóm tắt, phân loại và so sánh thông tin ban đầu, sau đó đối chiếu lại với các cổng thông tin chính thức."
+        },
+        {
+          "concept": "Quy trình ra quyết định dựa trên thông tin",
+          "type": "rule",
+          "statement": "Tổng hợp dữ liệu, lọc bỏ thông tin lỗi thời và thiếu kiểm chứng, cân nhắc tính khả thi để sắp xếp thứ tự ưu tiên cho các phương án giải quyết."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Tin tưởng tuyệt đối vào kết quả trả về của công cụ tìm kiếm hoặc trợ lí AI mà không kiểm chứng.",
+          "remediation": "Luôn kiểm tra tên miền (như .edu.vn, .gov.vn), ngày đăng tải và đối chiếu văn bản gốc ban hành từ cơ quan chức năng có thẩm quyền."
+        }
+      ],
+      "full_transcript": "## Bài 3. Thực hành: Đánh giá chất lượng thông tin\n\nSau bài học này em sẽ:\n- Tìm kiếm được thông tin để giải quyết vấn đề.\n- Đánh giá được chất lượng thông tin trong giải quyết vấn đề.\n\nĐể chuẩn bị cho việc tiếp tục học tập sau khi kết thúc cấp THCS, em cần tìm hiểu thông tin để giải quyết vấn đề lựa chọn môi trường học tập và xu hướng nghề nghiệp trong tương lai, phù hợp với năng lực và nguyện vọng của em.\nTheo em, làm thế nào để tìm kiếm được thông tin giúp giải quyết vấn đề chọn trường và đánh giá được chất lượng thông tin mà em đã tìm được?\n\n### NHIỆM VỤ 1. TÌM KIẾM THEO MỤC ĐÍCH, YÊU CẦU\n\n#### Yêu cầu\n- Xác định mục đích tìm kiếm và những yêu cầu tìm kiếm cụ thể.\n- Thực hiện tìm kiếm thông tin dựa trên mục đích và yêu cầu đã xác định.\n\n#### Hướng dẫn\n##### a) Xác định mục đích, yêu cầu tìm kiếm thông tin\n- Mục đích: Tìm thông tin về các trường THPT tại địa phương để quyết định lựa chọn nguyện vọng đăng kí.\n- Những yêu cầu tìm kiếm có thể là:\n  + Điểm chuẩn và chỉ tiêu tuyển sinh của trường trong ba năm gần nhất.\n  + Tỉ lệ học sinh của trường tốt nghiệp THPT và trúng tuyển vào các trường đại học có uy tín.\n  + Những nhóm môn học mà trường có thế mạnh.\n  + Các hoạt động ngoại khoá của trường.\n  + Khoảng cách từ nhà đến trường.\n\n##### b) Thực hiện tìm kiếm\n- Sử dụng máy tìm kiếm và các từ khoá tìm kiếm (xác định từ khoá tìm kiếm dựa vào yêu cầu tìm kiếm) để tìm thông tin trên Internet. Ví dụ: dùng từ khoá `Olympic Tin học 2023 tỉnh Phú Thọ` để tìm thông tin về thế mạnh của các trường (Hình 3.1).\n- Lưu trữ tóm tắt (nội dung tóm tắt, địa chỉ trang web) của thông tin tìm được vào một tệp để có thể sử dụng trong việc đánh giá ở bước tiếp theo.\n\n<!-- page:14 -->\n\n- Có thể sử dụng công cụ hội thoại thông minh (công cụ tương tác giữa người với máy tính có ứng dụng trí tuệ nhân tạo) để khoanh vùng phạm vi tìm kiếm với những yêu cầu cụ thể. Ví dụ: `Hãy cho biết tên các trường THPT gần Vĩnh Tường, Phú Thọ` để biết các trường có địa điểm ở gần nhà (Hình 3.2).\n- Em có thể tìm kiếm thông tin từ nhiều nguồn nhưng lưu ý rằng độ tin cậy của thông tin trên Internet rất khác nhau. Vì vậy, với mỗi yêu cầu cụ thể, nguồn thông tin cần được xem xét về thẩm quyền để đảm bảo tính tin cậy. Ví dụ:\n  + Thông tin về tuyển sinh vào lớp 10 cần tìm trên website của Sở Giáo dục và Đào tạo. Lưu ý: trang web các Sở Giáo dục và Đào tạo thường có dạng `edu.vn` (ví dụ `phutho.edu.vn`) (Hình 3.3).\n  + Thông tin về các hoạt động giáo dục và ngoại khoá nên tìm trên website của nhà trường.\n  + Không phải mọi thông tin đều có thể tìm được trên website của Sở Giáo dục và Đào tạo hoặc của các trường. Thông tin cần được đối chiếu, kiểm chứng trước khi sử dụng.\n\n<!-- page:15 -->\n\n### NHIỆM VỤ 2. QUYẾT ĐỊNH DỰA TRÊN CHẤT LƯỢNG THÔNG TIN\n\n#### Yêu cầu\nĐánh giá chất lượng thông tin tìm được trong Nhiệm vụ 1. Từ đó, đưa ra danh sách lựa chọn nguyện vọng gồm ba trường theo thứ tự ưu tiên mà em thấy phù hợp với năng lực và sở thích của mình.\n\n#### Hướng dẫn\n##### a) Đánh giá thông tin\n- **Tính mới:** Em cần thông tin được cập nhật gần nhất. Em có thể kiểm tra xem thông tin về trường có bị lỗi thời không bằng cách kiểm tra ngày đăng bài hoặc ngày cuối cùng được đề cập đến trong bài viết.\n- **Tính chính xác:** Em có thể kiểm tra xem thông tin có chính xác không bằng cách đối chiếu thông tin từ những nguồn khác nhau. Chẳng hạn, những đánh giá tiêu cực về một trường THPT qua một sự việc cụ thể cần được kiểm chứng qua nhiều nguồn thông tin khác nhau.\n- **Tính đầy đủ:** Em cần hình dung về một trường THPT trong một bức tranh tổng thể, gồm nhiều khía cạnh trong yêu cầu tìm kiếm thông tin. Chẳng hạn, thiếu bất kì thông tin nào như điểm chuẩn, học phí, khoảng cách,... thì lựa chọn của em cũng có thể không thực hiện được.\n- **Tính sử dụng được:** Em có thể kiểm tra thông tin tìm được có phù hợp với yêu cầu chọn trường của em không nhờ tiêu đề và nội dung của bài viết, tránh tập trung vào những thông tin chỉ nhằm thu hút sự chú ý của người xem mà không liên quan đến mục đích tìm kiếm.\n\n##### b) Lựa chọn và sắp xếp thứ tự\n- Dựa trên thông tin tìm được, em có thể lựa chọn các trường phù hợp với năng lực và sở thích của mình. Em cần lưu ý tính khả thi của phương án được chọn.\n- Sắp xếp các trường được chọn theo một danh sách ưu tiên. Thứ tự ưu tiên giữa các tiêu chí lựa chọn sẽ giúp em xác định danh sách các trường được chọn một cách thuận lợi hơn.\n\n### LUYỆN TẬP\nEm hãy thực hành tìm kiếm thông tin trên Internet để biết về các môn học được dạy ở cấp THPT. Dựa vào các thông tin tìm được, em hãy đưa ra dự kiến chọn các môn học mà em thích ở cấp THPT.\n\n### VẬN DỤNG\nEm hãy tạo một bài trình chiếu về chủ đề Chọn môi trường học tập sau khi kết thúc cấp THCS, với các nguồn thông tin mà em thu thập được."
+    },
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Đạo đức, pháp luật và văn hoá trong môi trường số",
+        "topic": "Chủ đề 3: Đạo đức, pháp luật và văn hoá trong môi trường số",
+        "lesson_title": "Một số vấn đề pháp lí về sử dụng dịch vụ Internet",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI04",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Trình bày được các tác động tiêu cực của công nghệ kĩ thuật số đối với cá nhân và xã hội.",
+        "Nêu được các nội dung cơ bản của Luật Công nghệ thông tin, Nghị định về sử dụng Internet và Luật An ninh mạng.",
+        "Nhận biết và chủ động phòng tránh các hành vi vi phạm pháp luật, trái đạo đức, thiếu văn hoá trong môi trường mạng."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Mặt trái của môi trường số",
+          "type": "property",
+          "statement": "Sự phụ thuộc quá mức vào thiết bị số gây hại sức khoẻ thể chất và tinh thần; các nguy cơ đánh cắp dữ liệu cá nhân, lừa đảo tài chính và rác thải điện tử đe doạ an ninh con người và môi trường."
+        },
+        {
+          "concept": "Khung pháp lí về môi trường số tại Việt Nam",
+          "type": "definition",
+          "statement": "Hệ thống pháp luật gồm Luật Công nghệ thông tin, Nghị định số 72/2013/NĐ-CP và Luật An ninh mạng quy định quyền lợi, trách nhiệm và danh mục các hành vi bị nghiêm cấm trên không gian mạng."
+        },
+        {
+          "concept": "Hành vi vi phạm cần tránh",
+          "type": "rule",
+          "statement": "Nghiêm cấm phát tán tin giả, xâm phạm danh dự cá nhân, sử dụng phần mềm bẻ khoá, vi phạm bản quyền tác giả, phát tán mã độc và tham gia các hoạt động cờ bạc, lừa đảo trực tuyến."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng không gian mạng là ảo và ẩn danh nên các hành vi phát ngôn, chia sẻ trái luật sẽ không bị phát hiện hay xử lí.",
+          "remediation": "Mọi hoạt động trên Internet đều để lại dấu vết kĩ thuật số (địa chỉ IP, nhật kí truy cập) và đều chịu sự điều chỉnh của pháp luật hiện hành."
+        }
+      ],
+      "full_transcript": "## Bài 4. Một số vấn đề pháp lí về sử dụng dịch vụ Internet\n\nSau bài học này em sẽ:\n- Trình bày được một số tác động tiêu cực của công nghệ kĩ thuật số đối với đời sống con người và xã hội, nêu được ví dụ minh hoạ.\n- Nêu được một số nội dung liên quan đến Luật Công nghệ thông tin, nghị định về sử dụng dịch vụ Internet, các khía cạnh pháp lí của việc sở hữu, sử dụng và trao đổi thông tin.\n- Nêu được một số hành vi vi phạm pháp luật, trái đạo đức, thiếu văn hoá khi hoạt động trong môi trường số thông qua một vài ví dụ.\n\nTrong thời đại kĩ thuật số phát triển, hầu hết thông tin đều ở dạng số. Điều này khiến cho đời sống xã hội thay đổi toàn diện. Công nghệ kĩ thuật số giúp cho mọi việc của con người trong lao động, sản xuất, học tập hay giải trí,... thuận tiện, dễ dàng và nhanh chóng hơn. Bên cạnh những tác động tích cực đó, công nghệ kĩ thuật số cũng có những tác động tiêu cực đến con người. Em hãy thảo luận với bạn và kể ra một vài tác động tiêu cực đó.\n\n### 1. MỘT SỐ TÁC ĐỘNG TIÊU CỰC CỦA CÔNG NGHỆ KĨ THUẬT SỐ\n\n#### Hoạt động 1. Mặt trái của công nghệ kĩ thuật số\n\n1. Chọn những phương án nói về tác động tiêu cực của công nghệ kĩ thuật số tới đời sống con người và xã hội:\nA. Quyền riêng tư dễ bị ảnh hưởng.\nB. Dữ liệu tài khoản ngân hàng bị đánh cắp.\nC. Giao dịch trong thương mại tăng nhanh nhờ ứng dụng ngân hàng số.\nD. Ô nhiễm do rác thải từ những thiết bị công nghệ số lỗi thời.\n2. Em hãy kể thêm một vài tác động tiêu cực của công nghệ kĩ thuật số đối với xã hội.\n\nMặc dù công nghệ kĩ thuật số thúc đẩy sự phát triển của mọi lĩnh vực trong đời sống, xã hội và đem tới cho chúng ta một cuộc sống ngày càng hiện đại hơn, thông minh hơn, tiện lợi hơn,... nhưng không thể phủ nhận những tác động tiêu cực của công nghệ kĩ thuật số đến con người và xã hội.\n\nĐối với con người, công nghệ kĩ thuật số tác động tiêu cực đến sức khoẻ thể chất và tinh thần như: gây nghiện Internet, ít giao tiếp, mất ngủ,...; tác động tiêu cực\n\n<!-- page:17 -->\n\nđến quyền riêng tư như: thông tin cá nhân có thể bị rò rỉ và sử dụng bất hợp pháp vì dữ liệu số bị đánh cắp dễ dàng hơn, quy mô lớn hơn.\n\nBên cạnh các ứng dụng nhằm nâng cao chất lượng đời sống, phát triển xã hội thì vẫn có những ứng dụng hỗ trợ và phổ biến tệ nạn trên mạng như lừa đảo, tổ chức đánh bạc trực tuyến,... Công nghệ phát triển, tự động hoá ứng dụng nhiều dẫn đến nguy cơ thất nghiệp tăng và khiến cho một bộ phận người dân yếu thế như người già, người khuyết tật hoặc người dân ở các vùng khó khăn càng ngày càng tụt hậu. Đó chính là những tác động tiêu cực đối với xã hội của công nghệ kĩ thuật số. Ngoài ra, công nghệ phát triển nhanh khiến những thiết bị số nhanh chóng trở nên lỗi thời. Những thiết bị số bị thải ra nhiều, sẽ tạo ra rác thải điện tử nguy hại cho môi trường.\n\nMột số ví dụ cụ thể về tác động tiêu cực của công nghệ kĩ thuật số là:\n- Chơi trò chơi điện tử quá nhiều, liên tục có thể gây nghiện. Không được chơi sẽ cảm thấy bứt rứt, khó chịu, không kiểm soát được cảm xúc.\n- Quá lệ thuộc vào công nghệ kĩ thuật số để giải quyết những vấn đề nhỏ trong cuộc sống (học sinh nhờ trí tuệ nhân tạo làm bài tập về nhà, làm văn,...).\n- Trò chuyện trực tuyến với đối tượng ẩn danh hay mạo danh dẫn đến nguy cơ mất an toàn do có thể lộ thông tin cá nhân.\n- Thông tin số có thể bị đánh cắp, gây thiệt hại cho người sử dụng. Ví dụ: Việc lộ thông tin tài khoản ngân hàng có thể bị mất tiền trong tài khoản (Hình 4.1).\n- Thông tin về cha mẹ, số điện thoại, địa chỉ nhà của học sinh có thể bị đánh cắp và bị các đối tượng xấu lợi dụng, giả danh liên hệ để lừa cha mẹ học sinh.\n\n> - Ngoài các tác động tích cực, công nghệ kĩ thuật số còn có một số tác động tiêu cực lên đời sống con người và xã hội.\n\n? 1. Phương án nào sau đây không phải là tác động tiêu cực của công nghệ kĩ thuật số đến đời sống con người?\nA. Nhờ trí tuệ nhân tạo làm bài tập về nhà.\nB. Truy cập mạng xã hội trong nhiều giờ.\nC. Thường xuyên sử dụng phần mềm soạn thảo văn bản để làm báo cáo.\nD. Vừa ăn vừa xem video trên trang YouTube.\n2. Những phương án nào sau đây là tác động tiêu cực của công nghệ kĩ thuật số đến xã hội?\nA. Thông tin cá nhân của con người được số hoá.\nB. Sử dụng thiết bị số liên tục trong thời gian dài ảnh hưởng đến sức khoẻ thể chất và tinh thần của lớp trẻ.\nC. Gia tăng ô nhiễm môi trường.\nD. Làm gia tăng tỉ lệ thất nghiệp.\n\n### 2. SỬ DỤNG DỊCH VỤ INTERNET ĐÚNG LUẬT\n\n#### Hoạt động 2. Sử dụng dịch vụ Internet đúng luật\n\n1. Những hành vi nào sau đây vi phạm pháp luật, trái đạo đức, thiếu văn hoá?\nA. Tải về một hình ảnh trên Internet khi chưa có sự cho phép của chủ sở hữu và sử dụng như là của mình.\nB. Sử dụng ngôn ngữ phản cảm khi giao tiếp trên mạng xã hội.\nC. Chúc mừng sinh nhật bạn trên mạng xã hội.\nD. Đăng hình ảnh, video bôi nhọ, xúc phạm tập thể hoặc cá nhân lên mạng.\n2. Em hãy kể thêm một số hành vi vi phạm pháp luật, trái đạo đức, thiếu văn hoá của người sử dụng dịch vụ Internet.\n\n<!-- page:18 -->\n\n#### a) Những hành vi vi phạm pháp luật, trái đạo đức, thiếu văn hoá khi hoạt động trong môi trường số\nỞ lớp 7 em đã biết ứng xử khi giao tiếp qua mạng cần theo đúng quy tắc và bằng ngôn ngữ lịch sự, có văn hoá; đã biết cách ứng xử hợp lí khi gặp những thông tin trên mạng có nội dung xấu, không phù hợp lứa tuổi. Ở lớp 8, em cũng đã được học để nhận biết một số biểu hiện vi phạm đạo đức và pháp luật, biểu hiện thiếu văn hoá khi sử dụng công nghệ kĩ thuật số. Em có thể nhận biết một số hành vi vi phạm pháp luật, trái đạo đức, thiếu văn hoá trong môi trường mạng (Hình 4.2), ví dụ như:\n- Viết bài, đăng tin tức hoặc chia sẻ bài đăng sai sự thật hoặc không phù hợp lên mạng. Tuỳ theo nội dung thông tin và hậu quả mà những hành vi đó có thể là vi phạm pháp luật hay vi phạm đạo đức.\n- Làm lộ thông tin của cá nhân hay tổ chức mà không được phép, gây ảnh hưởng đến uy tín và danh dự của cá nhân hay tổ chức là hành vi vi phạm pháp luật.\n- Gửi thư rác hay tin nhắn rác với mục đích quảng cáo mà người được gửi không muốn nhận. Quảng cáo bằng tin nhắn không phải là hành vi xấu và không vi phạm pháp luật, nhưng nếu gửi nhiều mà người nhận đã có phản ứng không muốn nhận thì trở thành hành vi quấy nhiễu.\n- Sử dụng dữ liệu của người khác không xin phép hay sử dụng phần mềm không có bản quyền là hành vi vi phạm pháp luật. Những sản phẩm được số hoá và đưa lên mạng rất dễ bị sao chép, phát tán, sửa đổi gây thiệt hại cho chủ sở hữu.\n- Dùng lời nói xúc phạm, đăng bình luận đả kích, khiếm nhã, quấy rối hoặc kêu gọi tẩy chay; thậm chí dùng hình ảnh, video nhằm chỉ trích, hạ nhục người khác.\n- Bằng các hình thức như giả mạo ngân hàng, cơ quan nhà nước, người thân,... tạo liên kết hoặc gọi điện lừa đảo dưới dạng trúng thưởng, từ thiện, gây tò mò,... nhằm lừa đảo chiếm tài khoản, lấy cắp thông tin, chiếm đoạt tài sản, tống tiền.\n- Ứng xử thiếu văn hoá: Trên các diễn đàn, mạng xã hội, có những người tranh luận thiếu văn hoá, không tôn trọng người đối thoại, thậm chí dùng từ ngữ phản cảm.\n\n<!-- page:19 -->\n\n*Hình 4.2. Một số hành vi vi phạm pháp luật, trái đạo đức, thiếu văn hoá trong môi trường số:*\n- Viết, đăng, chia sẻ nội dung sai sự thật, không phù hợp\n- Làm lộ thông tin cá nhân, tổ chức gây ảnh hưởng xấu\n- Gửi thư rác, tin nhắn rác\n- Sử dụng dữ liệu của người khác không xin phép\n- Sử dụng phần mềm không có bản quyền\n- Bắt nạt qua mạng\n- Lừa đảo qua mạng\n- Ứng xử thiếu văn hoá\n\n#### b) Sử dụng dịch vụ Internet đúng luật\nỞ lớp 7 em đã biết chỉ ra ví dụ truy cập không hợp lệ vào các nguồn thông tin, ở lớp 8 em đã biết cách bảo đảm được các sản phẩm số do em tạo ra thể hiện được đạo đức, tính văn hoá và không vi phạm pháp luật.\n\n- Năm 2006, Quốc hội ban hành Luật Công nghệ thông tin số 67/2006/QH11 quy định chi tiết về quyền và trách nhiệm của tổ chức, cá nhân tham gia ứng dụng và phát triển công nghệ thông tin cũng như các hành vi bị nghiêm cấm.\n- Năm 2013, Chính phủ ban hành Nghị định số 72/2013/NĐ-CP quy định chi tiết việc quản lí, cung cấp, sử dụng dịch vụ Internet, thông tin trên mạng, trò chơi điện tử trên mạng; bảo đảm an toàn thông tin và an ninh thông tin; quyền và nghĩa vụ của tổ chức, cá nhân tham gia việc quản lí, cung cấp, sử dụng dịch vụ Internet, thông tin trên mạng, trò chơi điện tử trên mạng;... Trong nghị định này cũng ghi rõ các hành vi bị cấm.\n- Năm 2018, Quốc hội ban hành Luật An ninh mạng quy định về hoạt động bảo vệ an ninh quốc gia và bảo đảm trật tự, an toàn xã hội trên không gian mạng; trách nhiệm của cơ quan, tổ chức, cá nhân có liên quan. Trong đó có ghi rõ các hành vi bị nghiêm cấm về an ninh mạng.\n\nTóm lại, người sử dụng Internet, mạng xã hội phải trang bị cho mình những kiến thức cần thiết để bảo đảm sử dụng không gian mạng có trách nhiệm, không vi phạm pháp luật. Có thể nêu ra một số hành vi cần tránh như sau:\n- Hành vi vi phạm pháp luật về an ninh quốc gia, trật tự, an toàn xã hội. Chẳng hạn, không xem xét kĩ mà đã chia sẻ, phát tán thông tin chưa kiểm chứng, bình luận sai trái, chi tiết bịa đặt,... vì như vậy là đã vô tình tiếp tay cho kẻ xấu phát tán thông tin vi phạm pháp luật.\n- Hành vi vi phạm quyền nhân thân, uy tín của cá nhân và tổ chức. Chẳng hạn, đăng hình ảnh, địa chỉ nhà, biển số xe,... của người khác hoặc các thông tin cá nhân, thông tin của tổ chức, doanh nghiệp,... mà không có sự đồng ý của họ cũng là vi phạm pháp luật.\n- Hành vi vi phạm pháp luật liên quan đến sở hữu trí tuệ, sở hữu tài sản, đánh bạc,... Chẳng hạn, tuỳ tiện chia sẻ đoạn văn, bài thơ, bức ảnh, đoạn mã chương trình hay sản phẩm số của người khác khi không được phép hoặc truy cập trang web tổ chức đánh bạc trực tuyến trái pháp luật,...\n\n<!-- page:20 -->\n\n- Hành vi vi phạm đến việc bảo đảm an toàn thông tin trên không gian mạng. Chẳng hạn, làm phát tán virus máy tính thông qua truy cập các liên kết lừa đảo nhận thưởng hoặc gây tò mò.\n- Hành vi tuyên truyền, quảng cáo, giới thiệu sản phẩm, dịch vụ không phù hợp quy định của pháp luật, trái với thuần phong, mĩ tục, lối sống văn minh,... Chẳng hạn, quảng cáo vũ khí, buôn bán động vật quý hiếm,...\n- Hành vi xuyên tạc lịch sử, phủ nhận thành tựu cách mạng, phá hoại khối đại đoàn kết toàn dân tộc, xúc phạm hoặc phân biệt đối xử về tôn giáo, về giới, về chủng tộc, về vùng miền,...\n\n> - Khi hoạt động trong môi trường số, sử dụng các dịch vụ Internet, người sử dụng cần có trách nhiệm, ứng xử lành mạnh, có văn hoá và không vi phạm pháp luật.\n> - Khi hoạt động trong môi trường số, em cần cẩn trọng, tránh vi phạm bản quyền khi sử dụng dữ liệu, phần mềm và cảnh giác với các giao tiếp trên mạng. Đồng thời khi giao tiếp cũng luôn thể hiện là người có văn hoá, tôn trọng mọi người.\n\n? 1. Hành vi nào sau đây khi hoạt động trong môi trường số không vi phạm pháp luật, trái đạo đức, thiếu văn hoá?\nA. Đăng bài hoặc bình luận gây mâu thuẫn vùng miền.\nB. Quảng cáo bán hàng hoá, dịch vụ bị cấm.\nC. Sử dụng trái phép tài khoản mạng của tổ chức, cá nhân khác.\nD. Chia sẻ thông tin về lớp học ngôn ngữ lập trình trực tuyến.\n2. Minh nhận được một liên kết lạ từ một bạn mới quen trên mạng yêu cầu chia sẻ liên kết này cho 5 bạn và truy cập liên kết để nhận được một phần quà là chiếc ba lô rất đẹp. Theo em, Minh có nên làm theo yêu cầu đó không? Tại sao?\n\n### LUYỆN TẬP\n1. Em hãy cho biết những cách nào sau đây giúp em tránh được các tác động tiêu cực khi sử dụng công nghệ kĩ thuật số:\nA. Không sử dụng thiết bị số trong thời gian dài và liên tục.\nB. Không xem các video phản cảm.\nC. Giảm thời gian dùng điện thoại để nói chuyện với gia đình.\nD. Tham gia luyện tập thể dục thể thao.\n2. Em hãy lấy ví dụ về một hành vi vi phạm pháp luật, một hành vi trái đạo đức khi hoạt động trong môi trường số.\n\n### VẬN DỤNG\nEm hãy tìm hiểu các hành vi bị cấm trong Luật Công nghệ thông tin số 67/2006/QH11 và Nghị định số 72/2013/NĐ-CP. Các hành vi bị cấm trong hai văn bản này giống và khác nhau như thế nào?"
+    },
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 4: Ứng dụng tin học - Phần chung",
+        "lesson_title": "Tìm hiểu phần mềm mô phỏng",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI05",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nêu được định nghĩa và các ví dụ tiêu biểu về phần mềm mô phỏng trong học tập và đời sống.",
+        "Nhận ra và phân tích được các lợi ích to lớn của việc sử dụng phần mềm mô phỏng so với thực nghiệm truyền thống.",
+        "Xác định được các tình huống phù hợp để ứng dụng mô phỏng máy tính."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Phần mềm mô phỏng",
+          "type": "definition",
+          "statement": "Phần mềm mô phỏng là phần mềm tái hiện hành vi, cấu trúc hoặc quy luật vận hành của một hệ thống, sự vật, hiện tượng trong thế giới thực hoặc giả định dựa trên mô hình toán học và đồ hoạ máy tính."
+        },
+        {
+          "concept": "Lợi ích của mô phỏng máy tính",
+          "type": "property",
+          "statement": "Mô phỏng mang lại tính an toàn tuyệt đối trước rủi ro nguy hiểm, tiết kiệm chi phí thiết bị và hoá chất, cho phép quan sát các hiện tượng vi mô, vĩ mô hoặc diễn ra quá nhanh/quá chậm."
+        },
+        {
+          "concept": "Tương tác và kiểm chứng giả thuyết",
+          "type": "rule",
+          "statement": "Người dùng có thể chủ động thay đổi các thông số đầu vào để quan sát trực quan sự biến đổi kết quả, từ đó tự khám phá và củng cố kiến thức khoa học."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Coi phần mềm mô phỏng chỉ là hình ảnh hoạt hình minh hoạ đơn thuần.",
+          "remediation": "Cần hiểu rằng mô phỏng tính toán dựa trên các phương trình và định luật khoa học chính xác, phản ánh mối quan hệ nhân quả thực tế của hiện tượng."
+        }
+      ],
+      "full_transcript": "## Bài 5. Tìm hiểu phần mềm mô phỏng\n\nSau bài học này em sẽ:\n- Nêu được ví dụ phần mềm mô phỏng.\n- Nhận ra được ích lợi của phần mềm mô phỏng.\n\nAn: Ở lớp dưới, chúng ta đã được học phần mềm SolarSystem 3D mô phỏng Hệ Mặt Trời và phần mềm Anatomy mô phỏng cơ thể người. Theo em, các phần mềm này đem lại lợi ích gì cho việc học tập?\nKhoa: Các phần mềm đó mô phỏng các hiện tượng, sự vật trong không gian ba chiều rất trực quan, giúp chúng ta dễ quan sát và hiểu bài hơn.\nAn: Đúng vậy, phần mềm mô phỏng là công cụ hỗ trợ đắc lực cho học tập và nghiên cứu. Chúng ta cùng tìm hiểu thêm về phần mềm mô phỏng nhé!\n\n### 1. PHẦN MỀM MÔ PHỎNG VÀ VÍ DỤ\n\n#### Hoạt động 1. Tìm hiểu phần mềm mô phỏng\n\nEm hãy kể tên một số phần mềm mô phỏng mà em đã từng học hoặc từng biết. Em thấy các phần mềm đó giúp ích gì cho người sử dụng?\n\nPhần mềm mô phỏng là phần mềm tái tạo lại hoạt động của một hệ thống, sự vật, hiện tượng trong thế giới thực hoặc giả định trên máy tính. Người dùng có thể tương tác với phần mềm mô phỏng bằng cách thay đổi các tham số đầu vào và quan sát sự thay đổi của kết quả đầu ra.\n\nMột số ví dụ về phần mềm mô phỏng:\n- Phần mềm PhET: mô phỏng các thí nghiệm trong Vật lí, Hoá học, Sinh học và Toán học (ví dụ: mô phỏng sự tán sắc ánh sáng, hiện tượng khúc xạ, phản ứng hoá học, mạch điện xoay chiều,...).\n- Phần mềm Geometer's Sketchpad (GSP): mô phỏng các hình hình học động, cho phép vẽ và tương tác với các điểm, đường thẳng, góc và đo đạc kích thước linh hoạt.\n- Phần mềm mô phỏng chuyến bay (Flight Simulator): huấn luyện phi công điều khiển máy bay trong nhiều điều kiện thời tiết phức tạp mà không gây nguy hiểm.\n- Phần mềm Flowgorithm: cho phép chạy mô phỏng thuật toán dưới dạng sơ đồ khối trước khi viết chương trình.\n\n<!-- page:22 -->\n\nPhần mềm mô phỏng là phương tiện giúp em quan sát và hình dung ra những hiện tượng, quá trình khó quan sát trong thực tế (quá nhỏ như phân tử, nguyên tử; quá lớn như các hành tinh; quá nhanh hoặc quá chậm).\n\nVí dụ:\n- Trong Vật lí: quan sát sự tán sắc ánh sáng khi đi qua lăng kính, mạch điện một chiều và dòng điện chạy qua các linh kiện.\n- Trong Hoá học: mô phỏng sự tạo liên kết giữa các nguyên tử để tạo thành phân tử.\n- Trong Sinh học: mô phỏng quá trình phân bào, trao đổi chất trong tế bào sống.\n- Trong Địa lí và Thiên văn học: mô phỏng sự chuyển động của Trái Đất quanh Mặt Trời, hiện tượng nhật thực, nguyệt thực.\n\n<!-- page:23 -->\n\n### 2. LỢI ÍCH CỦA PHẦN MỀM MÔ PHỎNG\n\n#### Hoạt động 2. Lợi ích của phần mềm mô phỏng\n\nTại sao trong đào tạo phi công, người ta lại sử dụng buồng lái mô phỏng trên máy tính thay vì tập bay trực tiếp trên máy bay thật ngay từ đầu?\n\nPhần mềm mô phỏng mang lại nhiều lợi ích to lớn:\n- **An toàn:** Tránh được các tai nạn nguy hiểm và rủi ro trong quá trình thử nghiệm hay thực hành (như thí nghiệm hoá chất độc hại, tập lái máy bay, vận hành nhà máy điện hạt nhân).\n- **Tiết kiệm chi phí và thời gian:** Không tốn kém hoá chất, thiết bị đắt tiền, có thể tăng tốc thời gian để quan sát các quá trình kéo dài hàng năm hoặc làm chậm các hiện tượng diễn ra trong tích tắc.\n- **Dễ dàng lặp lại và thay đổi tham số:** Người học có thể thử nghiệm nhiều kịch bản khác nhau, thay đổi các thông số đầu vào để quan sát quy luật và rút ra kết luận khoa học một cách chủ động.\n- **Trực quan, sinh động:** Giúp người học hứng thú hơn và hiểu sâu sắc bản chất của các hiện tượng trừu tượng.\n\n> - Phần mềm mô phỏng mô hình hoá các đối tượng, hiện tượng hoặc quá trình thực tế trên máy tính.\n> - Sử dụng phần mềm mô phỏng giúp học tập trực quan, an toàn, tiết kiệm thời gian và chi phí.\n\n? 1. Em hãy chọn phương án đúng: Phần mềm nào sau đây là phần mềm mô phỏng?\nA. Microsoft Word.\nB. Geometer's Sketchpad.\nC. Microsoft Excel.\nD. Windows Media Player.\n2. Nêu hai lợi ích của phần mềm mô phỏng trong học tập các môn khoa học tự nhiên.\n\n### LUYỆN TẬP\nEm hãy nêu một ví dụ về một hiện tượng tự nhiên mà nếu không có phần mềm mô phỏng thì con người rất khó hoặc không thể quan sát được trong phòng thí nghiệm thông thường.\n\n### VẬN DỤNG\nEm hãy truy cập trang web `phet.colorado.edu` và tìm kiếm một thí nghiệm mô phỏng thuộc môn Khoa học tự nhiên mà em yêu thích. Ghi lại tên thí nghiệm và điều em quan sát được.\n\n<!-- page:24 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 4: Ứng dụng tin học - Phần chung",
+        "lesson_title": "Thực hành: Khai thác phần mềm mô phỏng",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI06",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Sử dụng được phần mềm mô phỏng thí nghiệm ảo (như PhET) để khám phá định luật khoa học.",
+        "Vận dụng phần mềm hình học động (Geometer's Sketchpad) để vẽ hình, đo đạc và kiểm chứng các tính chất hình học.",
+        "Rút ra được kiến thức khoa học thông qua việc phân tích dữ liệu quan sát được từ phần mềm."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Thực nghiệm ảo trên phần mềm PhET",
+          "type": "procedure",
+          "statement": "Khởi động mô phỏng, thiết lập các điều kiện ban đầu, tương tác thay đổi tham số biến thiên và theo dõi đồ thị/biểu đồ để kiểm chứng quy luật cơ học và nhiệt học."
+        },
+        {
+          "concept": "Hình học động trong Geometer's Sketchpad",
+          "type": "procedure",
+          "statement": "Dựng hình chuẩn xác bằng các công cụ quan hệ hình học (trung điểm, đường vuông góc, song song), sử dụng chức năng kéo rê đối tượng để kiểm chứng tính chất bất biến của hình học."
+        },
+        {
+          "concept": "Đo đạc và tính toán hình học tự động",
+          "type": "rule",
+          "statement": "Sử dụng lệnh Measure để đo chiều dài, góc, diện tích và tính toán tỉ số động tự động cập nhật giá trị khi hình dạng thay đổi."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng vẽ một hình cụ thể đúng thì định lí tự động đúng với mọi trường hợp.",
+          "remediation": "Nhờ công cụ hình học động, học sinh kéo rê các đỉnh để biến đổi hình dạng tam giác liên tục nhằm chứng minh tính chất nghiệm đúng tổng quát."
+        }
+      ],
+      "full_transcript": "## Bài 6. Thực hành: Khai thác phần mềm mô phỏng\n\nSau bài học này em sẽ:\n- Nêu được những kiến thức đã thu nhận từ việc khai thác một vài phần mềm mô phỏng.\n- Sử dụng được phần mềm mô phỏng để khám phá kiến thức và thực hành thí nghiệm ảo.\n\n### NHIỆM VỤ 1. KHAI THÁC PHẦN MỀM MÔ PHỎNG PHET\n\n#### Yêu cầu\nKhám phá sự chuyển hoá năng lượng và định luật bảo toàn năng lượng bằng phần mềm mô phỏng PhET \"Energy Skate Park\" (Công viên trượt ván năng lượng) hoặc mô phỏng mạch điện \"Circuit Construction Kit\".\n\n#### Hướng dẫn\n##### a) Khởi động phần mềm mô phỏng\n- Mở trình duyệt web và truy cập địa chỉ mô phỏng PhET.\n- Chọn mô phỏng \"Công viên trượt ván năng lượng\" (Energy Skate Park: Basics).\n\n<!-- page:25 -->\n\n##### b) Tương tác với phần mềm\n- Kéo thả người trượt ván lên đỉnh đường trượt và thả tay để người trượt chuyển động.\n- Bật hiển thị biểu đồ cột (Bar Graph) và biểu đồ hình quạt (Pie Chart) thể hiện sự thay đổi của Động năng (Kinetic), Thế năng (Potential), Nhiệt năng (Thermal) và Cơ năng tổng cộng (Total).\n- Quan sát:\n  + Khi người trượt ở vị trí cao nhất: Thế năng đạt cực đại, Động năng bằng 0.\n  + Khi người trượt xuống đáy dốc: Động năng đạt cực đại, Thế năng nhỏ nhất.\n  + Cơ năng tổng cộng luôn được bảo toàn (nếu bỏ qua ma sát).\n- Thay đổi khối lượng của người trượt và quan sát sự thay đổi của các đại lượng năng lượng.\n\n<!-- page:26 -->\n\n### NHIỆM VỤ 2. KHAI THÁC PHẦN MỀM HÌNH HỌC ĐỘNG GEOMETER'S SKETCHPAD (GSP)\n\n#### Yêu cầu\nVẽ một tam giác, dựng ba đường trung tuyến của tam giác và kiểm chứng tính chất ba đường trung tuyến cùng đi qua một điểm (trọng tâm của tam giác).\n\n<!-- page:27 -->\n\n#### Hướng dẫn\n- Bước 1. Dùng công cụ vẽ đoạn thẳng để vẽ tam giác ABC bất kì.\n- Bước 2. Chọn lần lượt từng cạnh của tam giác, vào menu Construct -> Midpoints để xác định trung điểm M, N, P của ba cạnh BC, CA, AB.\n- Bước 3. Dùng công cụ đoạn thẳng nối A với M, B với N, C với P để được ba đường trung tuyến.\n- Bước 4. Dùng công cụ chọn đối tượng, kéo rê các đỉnh A, B hoặc C để thay đổi hình dạng tam giác. Quan sát thấy ba đường trung tuyến luôn luôn cắt nhau tại một điểm duy nhất (trọng tâm G).\n- Bước 5. Đo tỉ số khoảng cách từ trọng tâm đến đỉnh và độ dài đường trung tuyến tương ứng (AG / AM = 2/3) bằng công cụ Measure -> Length và Measure -> Calculate.\n\n### LUYỆN TẬP\nEm hãy sử dụng phần mềm Geometer's Sketchpad để kiểm chứng định lí: \"Trong một tam giác vuông, bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông\".\n\n### VẬN DỤNG\nEm hãy tìm một phần mềm mô phỏng khác (hoặc một mô phỏng khác trên trang PhET) và viết bài giới thiệu ngắn gọn về cách sử dụng phần mềm đó cho các bạn trong lớp.\n\n<!-- page:28 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 4: Ứng dụng tin học - Phần chung",
+        "lesson_title": "Trình bày thông tin trong trao đổi và hợp tác",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI07",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Sử dụng được bài trình chiếu và sơ đồ tư duy để trình bày thông tin mạch lạc, trực quan.",
+        "Lựa chọn công cụ phù hợp với từng giai đoạn làm việc nhóm: lập kế hoạch và báo cáo kết quả.",
+        "Nâng cao kĩ năng hợp tác và trao đổi thông tin trực tuyến qua các sản phẩm số dùng chung."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Vai trò của sơ đồ tư duy trong lập kế hoạch",
+          "type": "definition",
+          "statement": "Sơ đồ tư duy là công cụ đồ hoạ phân nhánh ý tưởng quanh chủ đề trung tâm, tối ưu hoá cho hoạt động động não (brainstorming), phân công nhiệm vụ và cấu trúc hoá thông tin nhóm."
+        },
+        {
+          "concept": "Vai trò của bài trình chiếu trong báo cáo",
+          "type": "property",
+          "statement": "Bài trình chiếu kết hợp cô đọng chữ viết, hình ảnh, biểu đồ và liên kết đa phương tiện, giúp truyền tải thông điệp một cách thuyết phục trước người nghe."
+        },
+        {
+          "concept": "Lựa chọn phương tiện trực quan phù hợp",
+          "type": "rule",
+          "statement": "Sử dụng sơ đồ tư duy khi cần cái nhìn tổng quan đa chiều và tư duy kết nối; sử dụng bài trình chiếu theo mạch tuần tự khi báo cáo và thuyết phục đối tượng."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Cho rằng bài trình chiếu càng nhiều chữ và hiệu ứng chuyển động thì càng chất lượng.",
+          "remediation": "Bài trình chiếu hiệu quả phải cô đọng từ khoá, dùng hình ảnh và sơ đồ minh hoạ rõ ràng, tránh gây phân tán sự chú ý của người nghe."
+        }
+      ],
+      "full_transcript": "## Bài 7. Trình bày thông tin trong trao đổi và hợp tác\n\nSau bài học này em sẽ:\n- Sử dụng được bài trình chiếu và sơ đồ tư duy trong trao đổi thông tin và hợp tác.\n- Lựa chọn được công cụ trực quan phù hợp để diễn đạt thông tin rõ ràng, hiệu quả.\n\nAn: Khi làm việc nhóm, chúng ta thường phải trao đổi ý kiến và báo cáo kết quả dự án. Có những công cụ nào giúp chúng ta trình bày thông tin một cách mạch lạc, trực quan không?\nMinh: Chúng ta có thể sử dụng sơ đồ tư duy để phác thảo ý tưởng và bài trình chiếu để báo cáo kết quả.\nKhoa: Cả hai công cụ đó đều rất trực quan, giúp nhóm làm việc ăn ý và hiệu quả hơn rất nhiều.\n\n### 1. SỬ DỤNG SƠ ĐỒ TƯ DUY TRONG LÀM VIỆC NHÓM\n\n#### Hoạt động 1. Lập kế hoạch bằng sơ đồ tư duy\n\nKhi nhóm em nhận một dự án học tập, các thành viên cần thảo luận những nội dung gì? Sử dụng sơ đồ tư duy giúp ích gì cho việc này?\n\n<!-- page:29 -->\n\nSơ đồ tư duy (Mind Map) là công cụ đồ hoạ trực quan giúp tổ chức thông tin, kết nối các ý tưởng xoay quanh một chủ đề trung tâm. Trong làm việc nhóm:\n- Sơ đồ tư duy giúp ghi nhận nhanh chóng mọi ý kiến đóng góp của các thành viên trong quá trình \"động não\" (brainstorming).\n- Phân chia công việc rõ ràng theo từng nhánh: mục tiêu dự án, người thực hiện, thời hạn hoàn thành, tư liệu cần thu thập.\n- Các thành viên có thể cùng chia sẻ tệp sơ đồ tư duy qua mạng để chỉnh sửa, cập nhật tiến độ công việc theo thời gian thực.\n\n### 2. SỬ DỤNG BÀI TRÌNH CHIẾU TRONG BÁO CÁO KẾT QUẢ\n\n#### Hoạt động 2. Báo cáo dự án\n\nĐể báo cáo kết quả dự án của nhóm trước cả lớp, em sẽ chuẩn bị bài trình chiếu như thế nào để gây ấn tượng và truyền tải thông tin tốt nhất?\n\n<!-- page:30 -->\n\nBài trình chiếu (Presentation) là phương tiện hiệu quả để truyền đạt kết quả công việc nhóm:\n- Trình bày thông tin đa phương tiện: kết hợp văn bản cô đọng, hình ảnh minh hoạ, bảng số liệu, biểu đồ và video clip ngắn.\n- Giúp người nghe dễ dàng theo dõi mạch logic của báo cáo thông qua bố cục từng trang chiếu.\n- Sử dụng liên kết (hyperlink) để chuyển nhanh đến các tài liệu minh chứng hoặc sản phẩm số do nhóm tạo ra.\n\n> - Sơ đồ tư duy và bài trình chiếu là những công cụ trực quan đắc lực giúp nâng cao hiệu quả trao đổi thông tin và hợp tác trong làm việc nhóm.\n> - Cần lựa chọn công cụ phù hợp với từng giai đoạn công việc: sơ đồ tư duy cho giai đoạn lập kế hoạch, bài trình chiếu cho giai đoạn báo cáo kết quả.\n\n? Khi chuẩn bị một dự án học tập, công cụ nào sau đây phù hợp nhất cho việc phân chia nhiệm vụ và theo dõi tiến độ các công việc trong nhóm?\nA. Phần mềm soạn thảo văn bản.\nB. Phần mềm sơ đồ tư duy.\nC. Phần mềm nghe nhạc.\nD. Trình duyệt web.\n\n### LUYỆN TẬP\n1. Nêu các ưu điểm của việc sử dụng sơ đồ tư duy so với ghi chép bằng lời văn thông thường khi thảo luận nhóm.\n2. Những yếu tố nào giúp bài trình chiếu báo cáo dự án trở nên thuyết phục và lôi cuốn người nghe?\n\n### VẬN DỤNG\nNhóm em hãy lập sơ đồ tư duy phác thảo kế hoạch tổ chức một buổi sinh hoạt lớp về chủ đề \"Kỉ niệm ngày Nhà giáo Việt Nam 20-11\".\n\n<!-- page:31 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 4: Ứng dụng tin học - Phần chung",
+        "lesson_title": "Thực hành: Sử dụng công cụ trực quan trình bày thông tin trong trao đổi và hợp tác",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI08",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Xây dựng được sơ đồ tư duy hoàn chỉnh cho một dự án học tập bằng phần mềm chuyên dụng.",
+        "Chèn được hình ảnh minh hoạ, chú thích và liên kết ngoài (hyperlink) vào sơ đồ tư duy.",
+        "Trình bày, thuyết minh và tiếp thu phản hồi của nhóm để hoàn thiện sản phẩm số."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Thiết lập cấu trúc sơ đồ tư duy dự án",
+          "type": "procedure",
+          "statement": "Tạo chủ đề trung tâm, phân bổ các nhánh chính cấp 1 theo các giai đoạn hoặc nội dung trọng tâm, sau đó chi tiết hoá bằng các nhánh con cấp 2 và cấp 3."
+        },
+        {
+          "concept": "Tích hợp đa phương tiện vào sơ đồ",
+          "type": "procedure",
+          "statement": "Chèn tệp hình ảnh minh hoạ, định dạng màu sắc theo nhóm chủ đề và gắn siêu liên kết trỏ tới video hoặc tài liệu số tham khảo."
+        },
+        {
+          "concept": "Thuyết minh và xuất bản sản phẩm số",
+          "type": "rule",
+          "statement": "Thuyết trình mạch lạc dựa trên phân cấp sơ đồ và xuất tệp ra các định dạng chuẩn (.png, .pdf) để chia sẻ và lưu trữ chung."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng sơ đồ tư duy chỉ lưu được dạng văn bản tĩnh.",
+          "remediation": "Các phần mềm hiện đại cho phép nhúng siêu liên kết, tệp đính kèm và ghi chú chi tiết trong từng nút nhánh."
+        }
+      ],
+      "full_transcript": "## Bài 8. Thực hành: Sử dụng công cụ trực quan trình bày thông tin trong trao đổi và hợp tác\n\nSau bài học này em sẽ:\n- Sử dụng được hình ảnh, biểu đồ, video clip và sơ đồ tư duy để trình bày thông tin một cách trực quan, sinh động trong làm việc nhóm.\n- Tạo được sản phẩm số hoàn chỉnh phục vụ báo cáo dự án học tập.\n\n### NHIỆM VỤ 1. XÂY DỰNG SƠ ĐỒ TƯ DUY CHO DỰ ÁN HỌC TẬP\n\n#### Yêu cầu\nSử dụng phần mềm sơ đồ tư duy (như MindMaple Lite hoặc GitMind) để xây dựng sơ đồ tư duy cho dự án học tập: \"Tìm hiểu lược sử công cụ tính toán\".\n\n<!-- page:32 -->\n\n#### Hướng dẫn\n- Bước 1. Khởi động phần mềm MindMaple Lite, tạo chủ đề trung tâm: \"Lược sử công cụ tính toán\".\n- Bước 2. Tạo các nhánh chính (chủ đề cấp 1):\n  + Nhánh 1: \"Thời kì tiền cơ học\" (bàn tính gảy, thước tính).\n  + Nhánh 2: \"Thời kì cơ học\" (máy tính Pascaline của Pascal, máy tính của Leibniz).\n  + Nhánh 3: \"Thời kì tiền hiện đại\" (cỗ máy phân tích của Charles Babbage).\n  + Nhánh 4: \"Thời kì máy tính điện tử\" (các thế hệ máy tính 1, 2, 3, 4, 5).\n- Bước 3. Bổ sung các chi tiết (chủ đề cấp 2), chèn hình ảnh minh hoạ cho từng cỗ máy tính.\n- Bước 4. Chèn liên kết (Hyperlink) đến các bài viết hoặc video giới thiệu trên mạng.\n- Bước 5. Lưu tệp sơ đồ tư duy và xuất sang định dạng ảnh (.png).\n\n<!-- page:33 -->\n\n### NHIỆM VỤ 2. TRÌNH BÀY SƠ ĐỒ TƯ DUY TRƯỚC NHÓM\n\n#### Yêu cầu\nTrình bày sơ đồ tư duy trước nhóm để các thành viên trao đổi, bổ sung nội dung cho sơ đồ tư duy hoàn thiện.\n\n#### Hướng dẫn\n- Lựa chọn hình thức chia sẻ: chiếu sơ đồ lên màn hình hoặc gửi tệp qua mạng cho các thành viên.\n- Phân công thành viên thuyết minh từng nhánh của sơ đồ.\n- Tiếp thu ý kiến đóng góp của các bạn để chỉnh sửa, bổ sung thông tin còn thiếu.\n\n<!-- page:34 -->\n\n### LUYỆN TẬP\nEm hãy hoàn thiện sơ đồ tư duy về lược sử công cụ tính toán bằng cách bổ sung trục thời gian và hình ảnh của các thế hệ máy tính điện tử.\n\n### VẬN DỤNG\nEm hãy sử dụng phần mềm sơ đồ tư duy để tóm tắt các nội dung chính của môn Khoa học tự nhiên hoặc Lịch sử và Địa lí mà em vừa được học trên lớp."
+    },
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 4: Ứng dụng tin học - Nhánh a",
+        "lesson_title": "Sử dụng công cụ xác thực dữ liệu",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI09A",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Hiểu được mục đích của việc kiểm soát và xác thực dữ liệu khi nhập vào bảng tính.",
+        "Sử dụng được công cụ Data Validation để giới hạn kiểu dữ liệu, khoảng giá trị và danh sách lựa chọn.",
+        "Thiết lập được thông báo hướng dẫn nhập (Input Message) và thông báo lỗi (Error Alert) phù hợp."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Công cụ xác thực dữ liệu (Data Validation)",
+          "type": "definition",
+          "statement": "Data Validation là tính năng của bảng tính giúp kiểm soát, giới hạn và xác thực tính hợp lệ của dữ liệu được nhập vào ô tính theo các tiêu chí xác định trước."
+        },
+        {
+          "concept": "Các kiểu ràng buộc dữ liệu cơ bản",
+          "type": "property",
+          "statement": "Bao gồm giới hạn số nguyên (Whole number), số thập phân (Decimal), danh sách cố định (List), ngày tháng (Date), thời gian (Time) và độ dài văn bản (Text length)."
+        },
+        {
+          "concept": "Các mức độ cảnh báo lỗi",
+          "type": "rule",
+          "statement": "Gồm 3 kiểu: Stop (chặn hoàn toàn dữ liệu sai và yêu cầu nhập lại); Warning (cảnh báo nhưng cho phép tiếp tục); Information (chỉ hiển thị thông báo ghi nhận)."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng Data Validation có thể tự động sửa dữ liệu đã nhập sai từ trước.",
+          "remediation": "Data Validation kiểm soát dữ liệu tại thời điểm nhập mới; đối với dữ liệu cũ cần dùng công cụ Circle Invalid Data để khoanh vùng kiểm tra."
+        }
+      ],
+      "full_transcript": "## Bài 9a. Sử dụng công cụ xác thực dữ liệu\n\nSau bài học này em sẽ:\n- Nhận biết được mục đích của việc xác thực dữ liệu khi nhập vào bảng tính.\n- Sử dụng được công cụ xác thực dữ liệu (Data Validation) để thiết lập các điều kiện hạn chế nhập dữ liệu (kiểu dữ liệu, danh sách lựa chọn, khoảng giá trị).\n- Thiết lập được thông báo hướng dẫn nhập liệu và thông báo lỗi khi nhập sai quy định.\n\nAn: Bố tớ vừa lập một bảng tính Excel để theo dõi các khoản thu chi trong gia đình. Nhưng đôi khi người nhập lại gõ nhầm số âm hoặc gõ chữ vào ô nhập số tiền, làm công thức tính tổng bị báo lỗi.\nKhoa: Phần mềm bảng tính có công cụ Data Validation rất hay, cho phép chặn ngay các thao tác nhập sai và chỉ cho phép người dùng chọn từ danh sách hoặc nhập các con số hợp lệ thôi đấy!\nAn: Hay quá, chúng mình cùng tìm hiểu công cụ này nhé!\n\n### 1. CÔNG CỤ XÁC THỰC DỮ LIỆU (DATA VALIDATION)\n\n#### Hoạt động 1. Khám phá lỗi nhập dữ liệu\n\nEm hãy quan sát Hình 9a.1 và cho biết:\n1. Những ô nào trong cột Số tiền bị nhập dữ liệu không hợp lệ?\n2. Hậu quả của việc nhập dữ liệu sai đó đối với việc tính toán là gì?\n\n<!-- page:36 -->\n\nTrong quá trình nhập dữ liệu vào bảng tính, người dùng có thể vô tình nhập sai định dạng (gõ chữ vào cột số, nhập số âm cho số lượng, nhập ngày tháng sai quy tắc) dẫn đến việc tính toán bị sai lệch hoặc công thức báo lỗi `#VALUE!`.\n\nCông cụ Xác thực dữ liệu (Data Validation) trong phần mềm bảng tính Excel là công cụ giúp:\n- Kiểm soát và giới hạn dữ liệu được phép nhập vào một ô hoặc một vùng ô tính.\n- Ngăn chặn người dùng nhập dữ liệu không hợp lệ.\n- Hiển thị thông báo hướng dẫn (Input Message) khi người dùng chọn vào ô tính.\n- Hiển thị cảnh báo lỗi (Error Alert) khi người dùng nhập dữ liệu vi phạm điều kiện quy định.\n\n<!-- page:37 -->\n\n### 2. THIẾT LẬP CÁC QUY TẮC XÁC THỰC DỮ LIỆU\n\nĐể mở hộp thoại Data Validation:\n1. Chọn ô hoặc vùng ô cần thiết lập quy tắc kiểm tra.\n2. Chọn thẻ **Data**, trong nhóm **Data Tools**, nháy chuột chọn nút **Data Validation**.\n\nTrong hộp thoại Data Validation gồm ba thẻ chính:\n- **Thẻ Settings (Thiết lập điều kiện):**\n  + Tại mục *Allow*, chọn kiểu giới hạn dữ liệu:\n    * `Any value`: Mặc định, cho phép nhập mọi giá trị.\n    * `Whole number`: Chỉ cho phép nhập số nguyên.\n    * `Decimal`: Cho phép nhập số thực (số thập phân).\n    * `List`: Chỉ cho phép chọn từ một danh sách giá trị cố định.\n    * `Date`: Chỉ cho phép nhập ngày tháng.\n    * `Time`: Chỉ cho phép nhập thời gian.\n    * `Text length`: Giới hạn độ dài của chuỗi kí tự.\n  + Tại mục *Data*: chọn điều kiện so sánh như `between` (ở giữa khoảng), `not between`, `equal to` (bằng), `greater than` (lớn hơn), `less than` (nhỏ hơn),...\n\n<!-- page:38 -->\n\n- **Thẻ Input Message (Thông báo hướng dẫn):**\n  + Tích chọn *Show input message when cell is selected*.\n  + Nhập tiêu đề (*Title*) và nội dung hướng dẫn (*Input message*) để nhắc nhở người dùng nhập đúng quy định ngay khi nháy chuột vào ô.\n\n- **Thẻ Error Alert (Cảnh báo lỗi):**\n  + Tích chọn *Show error alert after invalid data is entered*.\n  + Chọn kiểu cảnh báo tại mục *Style*: `Stop` (chặn không cho nhập), `Warning` (cảnh báo nhưng vẫn cho phép bỏ qua), `Information` (chỉ thông báo).\n  + Nhập tiêu đề (*Title*) và thông báo lỗi (*Error message*) giải thích vì sao dữ liệu không hợp lệ và yêu cầu nhập lại.\n\n<!-- page:39 -->\n\n### 3. THỰC HÀNH: THIẾT LẬP XÁC THỰC DỮ LIỆU CHO BẢNG TÍNH TÀI CHÍNH GIA ĐÌNH\n\n#### Nhiệm vụ\nMở tệp bảng tính `TaiChinhGiaDinh.xlsx` và thực hiện:\n1. Thiết lập xác thực dữ liệu cho cột Số tiền: chỉ cho phép nhập số dương (lớn hơn 0).\n2. Thiết lập xác thực dữ liệu cho cột Phân loại chi tiêu: chỉ cho phép chọn từ danh sách (\"Cố định\", \"Thiết yếu\", \"Phát sinh\").\n\n<!-- page:40 -->\n\n#### Hướng dẫn\n- Bước 1. Chọn vùng dữ liệu cột Số tiền (ví dụ `D3:D20`).\n- Bước 2. Mở hộp thoại Data Validation, tại thẻ Settings chọn:\n  + Allow: `Decimal`\n  + Data: `greater than`\n  + Minimum: `0`\n- Bước 3. Sang thẻ Input Message: nhập Title \"Quy định số tiền\", Input message: \"Vui lòng nhập số tiền lớn hơn 0\".\n- Bước 4. Sang thẻ Error Alert: chọn Style `Stop`, Error message: \"Số tiền phải là số dương lớn hơn 0. Vui lòng nhập lại!\". Nhấn OK.\n- Bước 5. Chọn vùng dữ liệu cột Phân loại (ví dụ `E3:E20`).\n- Bước 6. Mở Data Validation, tại thẻ Settings chọn:\n  + Allow: `List`\n  + Source: nhập `Cố định, Thiết yếu, Phát sinh` (hoặc quét chọn vùng chứa danh mục có sẵn). Nhấn OK.\n- Bước 7. Thử nhập một số âm vào cột Số tiền để kiểm tra cảnh báo lỗi, sau đó bấm vào mũi tên thả xuống ở cột Phân loại để chọn giá trị hợp lệ.\n\n<!-- page:41 -->\n\n### LUYỆN TẬP\n1. Mở tệp bảng tính `TaiChinhGiaDinh.xlsx` và thiết lập điều kiện xác thực cho cột Ngày tháng: chỉ cho phép nhập các ngày trong năm hiện tại.\n2. Phân biệt ba kiểu cảnh báo lỗi `Stop`, `Warning` và `Information` trong thẻ Error Alert. Khi nào thì bắt buộc phải dùng kiểu `Stop`?\n\n### VẬN DỤNG\nEm hãy áp dụng công cụ Data Validation để tạo bảng theo dõi điểm kiểm tra học kì của lớp em, với điều kiện điểm số chỉ được phép nhập trong khoảng từ 0 đến 10.\n\n<!-- page:42 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 4: Ứng dụng tin học - Nhánh b",
+        "lesson_title": "Các chức năng chính của phần mềm làm video",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI09B",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết được vai trò và các chức năng chính của phần mềm làm video (Video Editor).",
+        "Phân biệt và mô tả được chức năng của các vùng làm việc chính: Project Library, Preview và Storyboard.",
+        "Nêu được quy trình các bước cơ bản để sản xuất một video ngắn hoàn chỉnh."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Phần mềm làm video",
+          "type": "definition",
+          "statement": "Phần mềm làm video là ứng dụng biên tập đa phương tiện cho phép kết hợp hình ảnh tĩnh, video clip, âm thanh, hiệu ứng thị giác và phụ đề thành tệp video thống nhất."
+        },
+        {
+          "concept": "Các vùng làm việc cốt lõi trên giao diện",
+          "type": "property",
+          "statement": "Giao diện gồm ba khu vực: Project Library (quản lí tư liệu nguồn), Preview (cửa sổ xem trước video) và Storyboard/Timeline (dòng thời gian sắp xếp kịch bản)."
+        },
+        {
+          "concept": "Quy trình 5 bước sản xuất video",
+          "type": "procedure",
+          "statement": "Quy trình chuẩn gồm: Lên ý tưởng & kịch bản -> Chuẩn bị tư liệu -> Dựng khung hình thô trên dòng thời gian -> Biên tập chi tiết & hiệu ứng -> Xuất video."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng đưa video vào phần mềm là tệp gốc trên ổ đĩa sẽ bị thay đổi trực tiếp.",
+          "remediation": "Phần mềm chỉnh sửa video hoạt động theo cơ chế liên kết dự án không phá huỷ (non-destructive editing), tệp gốc vẫn giữ nguyên cho đến khi xuất tệp mới."
+        }
+      ],
+      "full_transcript": "## Bài 9b. Các chức năng chính của phần mềm làm video\n\nSau bài học này em sẽ:\n- Nhận biết được các chức năng chính của phần mềm làm video (Video Editor).\n- Phân biệt được các thành phần trên giao diện của phần mềm làm video: khung dự án (Project Library), khung xem trước (Preview), dòng thời gian (Storyboard/Timeline).\n- Nêu được các bước cơ bản để sản xuất một đoạn video đơn giản.\n\nAn: Chúng mình vừa chụp được rất nhiều ảnh và quay nhiều clip ngắn về buổi tham quan viện bảo tàng. Làm thế nào để ghép chúng lại thành một video có nhạc nền và lời giới thiệu thật hay nhỉ?\nKhoa: Chúng ta có thể dùng phần mềm làm video như Video Editor (có sẵn trong Windows) hoặc CapCut, OpenShot. Các phần mềm này giúp ghép nối hình ảnh, thêm hiệu ứng chuyển cảnh, chèn chữ và âm thanh cực kì dễ dàng!\n\n### 1. CÁC CHỨC NĂNG CHÍNH CỦA PHẦN MỀM LÀM VIDEO\n\n#### Hoạt động 1. Tìm hiểu phần mềm làm video\n\n1. Em đã từng xem hoặc tự tay làm một video clip nào chưa?\n2. Em hãy kể tên các thao tác cơ bản mà em nghĩ cần phải làm khi tạo ra một video clip từ các hình ảnh hoặc đoạn phim có sẵn.\n\n<!-- page:57 -->\n\nPhần mềm làm video (Video Editor) là công cụ chuyên dụng cho phép người dùng biên tập, xử lí và sáng tạo các sản phẩm đa phương tiện dạng video.\n\nCác chức năng chính của phần mềm làm video bao gồm:\n- **Tạo mới và quản lí dự án video:** Khởi tạo dự án, đặt tên và lưu trữ các tệp tư liệu.\n- **Thu nhận và nhập dữ liệu (Import):** Nhập hình ảnh tĩnh, đoạn video clip ngắn và tệp âm thanh (nhạc nền, lời thuyết minh) vào thư viện dự án (Project Library).\n- **Chỉnh sửa và sắp xếp:** Cắt tỉa (Trim), tách đoạn (Split), ghép nối các đoạn video và hình ảnh theo kịch bản trên dòng thời gian (Storyboard/Timeline).\n- **Thêm hiệu ứng:** Chèn hiệu ứng chuyển cảnh (Transitions), hiệu ứng hình ảnh (Filters, 3D Effects), chỉnh tốc độ phát (Speed) và chuyển động máy quay (Motion).\n- **Chèn phụ đề và tiêu đề:** Thêm thẻ tiêu đề (Title Card), phụ đề giải thích hoặc chữ nghệ thuật (Text) vào các phân cảnh.\n- **Xử lí âm thanh:** Thêm nhạc nền (Background music), thu âm giọng nói thuyết minh (Custom audio/Voiceover) và cân bằng âm lượng.\n- **Xuất video (Export):** Xuất bản dự án thành tệp video hoàn chỉnh (định dạng MP4) với các độ phân giải khác nhau (1080p Full HD, 720p HD).\n\n<!-- page:58 -->\n\n### 2. GIAO DIỆN CỦA PHẦN MỀM LÀM VIDEO (VIDEO EDITOR)\n\nGiao diện chính của ứng dụng Video Editor trong Windows gồm ba khu vực làm việc cơ bản:\n1. **Khung quản lí tệp tư liệu (Project library):** Chứa tất cả hình ảnh, video clip được nạp vào để sử dụng trong dự án.\n2. **Khung xem trước (Player/Preview window):** Hiển thị màn hình phát thử video tại vị trí con trỏ thời gian để người dùng kiểm tra hình ảnh và hiệu ứng.\n3. **Khung dòng thời gian / Bảng phân cảnh (Storyboard / Timeline):** Nơi sắp xếp tuần tự các bức ảnh, đoạn video theo đúng kịch bản thời gian từ đầu đến cuối; đồng thời cung cấp các công cụ chỉnh sửa nhanh (Add title card, Trim, Split, Text, Motion, 3D effects, Filters, Speed, Remove).\n\n<!-- page:59 -->\n\n### 3. CÁC BƯỚC CƠ BẢN TẠO MỘT VIDEO ĐƠN GIẢN\n\nQuy trình sản xuất một video clip ngắn gồm 5 bước cơ bản:\n- **Bước 1. Lên ý tưởng và kịch bản:** Xác định chủ đề, thông điệp truyền tải và thứ tự các phân cảnh.\n- **Bước 2. Chuẩn bị tư liệu:** Chụp ảnh, quay video, tìm nhạc nền không vi phạm bản quyền và viết lời bình.\n- **Bước 3. Dựng khung hình và sắp xếp:** Đưa tư liệu vào Project Library, kéo thả xuống Storyboard và sắp xếp theo kịch bản.\n- **Bước 4. Biên tập chi tiết:** Cắt gọt thời lượng, chèn thẻ tiêu đề, thêm phụ đề, chọn hiệu ứng chuyển cảnh và chèn nhạc nền.\n- **Bước 5. Xuất và chia sẻ:** Xuất video ra định dạng MP4 và chia sẻ cho bạn bè, thầy cô.\n\n> - Phần mềm làm video hỗ trợ thu nhận tư liệu, biên tập hình ảnh, âm thanh, thêm hiệu ứng và xuất video hoàn chỉnh.\n> - Giao diện gồm 3 vùng chính: Khung dự án (Project Library), Khung xem trước (Preview) và Dòng thời gian (Storyboard).\n\n<!-- page:60 -->\n\n### LUYỆN TẬP\n1. Nêu ba chức năng quan trọng nhất của phần mềm làm video.\n2. Nêu vai trò của khung Storyboard (Dòng thời gian) trong quá trình biên tập video.\n\n### VẬN DỤNG\nEm hãy tìm hiểu một phần mềm làm video trên điện thoại thông minh (như CapCut, Kinemaster) và so sánh giao diện của nó với phần mềm Video Editor trên máy tính.\n\n<!-- page:61 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 4: Ứng dụng tin học - Nhánh a",
+        "lesson_title": "Sử dụng hàm COUNTIF",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI10A",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Hiểu được cú pháp, chức năng và ý nghĩa các tham số của hàm COUNTIF.",
+        "Sử dụng thành thạo hàm COUNTIF để đếm số ô thoả mãn điều kiện số học, văn bản hoặc biểu thức so sánh.",
+        "Vận dụng hàm COUNTIF vào bài toán thống kê thực tế trong bảng tính."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Hàm COUNTIF",
+          "type": "definition",
+          "statement": "COUNTIF là hàm đếm số lượng các ô trong một phạm vi (range) thoả mãn một tiêu chí điều kiện (criteria) cho trước."
+        },
+        {
+          "concept": "Cú pháp hàm COUNTIF",
+          "type": "procedure",
+          "statement": "Cú pháp: =COUNTIF(range, criteria); trong đó range là vùng ô cần kiểm tra và criteria là điều kiện dạng số, văn bản, biểu thức so sánh hoặc toạ độ ô."
+        },
+        {
+          "concept": "Quy tắc viết điều kiện và khoá toạ độ",
+          "type": "rule",
+          "statement": "Khi điều kiện chứa toán tử so sánh (>, <, >=, <=) phải đặt trong dấu ngoặc kép (ví dụ \">=1000\"); vùng tham chiếu range nên để địa chỉ tuyệt đối khi sao chép công thức."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Quên dấu ngoặc kép khi nhập điều kiện so sánh như =COUNTIF(A1:A10, >5) dẫn đến báo lỗi công thức.",
+          "remediation": "Biểu thức so sánh trong criteria bắt buộc phải được đóng gói trong cặp ngoặc kép thành văn bản, ví dụ \">5\"."
+        }
+      ],
+      "full_transcript": "## Bài 10a. Sử dụng hàm COUNTIF\n\nSau bài học này em sẽ:\n- Hiểu được cú pháp và ý nghĩa của hàm đếm có điều kiện COUNTIF trong bảng tính.\n- Sử dụng được hàm COUNTIF để đếm số lượng ô thoả mãn một điều kiện xác định.\n- Vận dụng hàm COUNTIF để thống kê số lần thu, chi trong bài toán quản lí tài chính.\n\nKhoa: Trong bảng thu chi gia đình, mẹ tớ muốn biết trong tháng qua có bao nhiêu khoản chi tiêu thuộc nhóm \"Thiết yếu\" và bao nhiêu khoản chi tiêu thuộc nhóm \"Phát sinh\".\nAn: Nếu đếm thủ công từng dòng thì rất dễ nhầm lẫn. Bảng tính có hàm COUNTIF chuyên dùng để đếm theo điều kiện cực kì chính xác đấy!\n\n### 1. HÀM ĐẾM CÓ ĐIỀU KIỆN COUNTIF\n\n#### Hoạt động 1. Đếm số lần xuất hiện theo tiêu chí\n\nQuan sát bảng thu chi Hình 10a.1, em hãy cho biết:\n1. Có bao nhiêu khoản chi tiêu thuộc loại \"Thiết yếu\"?\n2. Làm thế nào để phần mềm tự động đếm số lượng này thay vì đếm bằng mắt?\n\n<!-- page:43 -->\n\nHàm `COUNTIF` là hàm đếm số lượng các ô trong một vùng dữ liệu thoả mãn một tiêu chí (điều kiện) cho trước.\n\n#### Cú pháp:\n`=COUNTIF(range, criteria)`\n\nTrong đó:\n- `range`: Vùng dữ liệu chứa các ô cần kiểm tra và đếm (ví dụ: `E3:E20` hoặc `$E$3:$E$20`).\n- `criteria`: Điều kiện (tiêu chí) để đếm. Điều kiện có thể là:\n  + Một con số cụ thể: ví dụ `100`.\n  + Một chuỗi văn bản: ví dụ `\"Thiết yếu\"`, `\"Cố định\"`.\n  + Biểu thức so sánh: ví dụ `\">500\"`, `\"<0\"`, `\">=1000\"`.\n  + Địa chỉ ô chứa giá trị điều kiện: ví dụ `F3`.\n\n<!-- page:44 -->\n\nVí dụ:\n- `=COUNTIF(E3:E20, \"Thiết yếu\")`: Đếm số ô trong vùng `E3:E20` có nội dung là \"Thiết yếu\".\n- `=COUNTIF(D3:D20, \">=1000000\")`: Đếm số khoản chi tiêu có số tiền từ 1 triệu đồng trở lên.\n- `=COUNTIF(E3:E20, F3)`: Đếm số ô trong vùng `E3:E20` có giá trị trùng với giá trị tại ô `F3`.\n\n> - Hàm COUNTIF dùng để đếm số ô thoả mãn một điều kiện cho trước trong một vùng dữ liệu.\n> - Cú pháp: `=COUNTIF(range, criteria)`.\n\n<!-- page:45 -->\n\n### 2. THỰC HÀNH: SỬ DỤNG HÀM COUNTIF THỐNG KÊ KHOẢN CHI TIÊU\n\n#### Nhiệm vụ\nTrong tệp `TaiChinhGiaDinh.xlsx`, lập bảng thống kê số lần chi tiêu theo từng nhóm phân loại: \"Cố định\", \"Thiết yếu\", \"Phát sinh\".\n\n#### Hướng dẫn\n- Bước 1. Mở trang tính Chi tiêu.\n- Bước 2. Lập bảng phụ tóm tắt với các cột: Nhóm phân loại, Số lần chi.\n- Bước 3. Tại ô đầu tiên của cột Số lần chi (ví dụ ô `H3`), nhập công thức:\n  `=COUNTIF($E$3:$E$20, G3)`\n  (trong đó `$E$3:$E$20` là địa chỉ tuyệt đối của cột Phân loại, `G3` chứa chữ \"Cố định\").\n- Bước 4. Sao chép công thức từ ô `H3` xuống các ô `H4` và `H5` để tính số lần chi của nhóm \"Thiết yếu\" và \"Phát sinh\".\n\n### LUYỆN TẬP\n1. Nêu ý nghĩa của các tham số trong công thức `=COUNTIF(C2:C30, \">50\")`.\n2. Tại sao vùng dữ liệu trong hàm COUNTIF nên đặt ở dạng địa chỉ tuyệt đối khi sao chép công thức?\n\n### VẬN DỤNG\nEm hãy dùng hàm COUNTIF để đếm số học sinh đạt điểm Giỏi (từ 8.0 trở lên) trong danh sách điểm tổng kết của lớp em.\n\n<!-- page:46 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 4: Ứng dụng tin học - Nhánh b",
+        "lesson_title": "Chuẩn bị dữ liệu và dựng video",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI10B",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Lập được kịch bản phân cảnh chi tiết cho một đoạn video ngắn theo cấu trúc chuẩn.",
+        "Thu thập, chọn lọc và sắp xếp tệp tư liệu vào thư mục dự án một cách khoa học.",
+        "Thực hiện được thao tác khởi tạo dự án, nạp tư liệu vào Project Library và sắp xếp lên Storyboard."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Kịch bản phân cảnh",
+          "type": "definition",
+          "statement": "Kịch bản phân cảnh là bản kế hoạch chi tiết thể hiện tuần tự các phân cảnh gồm số thứ tự, nội dung hình ảnh, thời lượng hiển thị, âm thanh và phụ đề chữ."
+        },
+        {
+          "concept": "Tổ chức dữ liệu dự án",
+          "type": "procedure",
+          "statement": "Tập trung toàn bộ tệp ảnh, video clip, nhạc nền vào một thư mục dự án duy nhất để tránh bị lỗi mất liên kết dữ liệu khi di chuyển tệp."
+        },
+        {
+          "concept": "Nạp và sắp xếp tư liệu lên Storyboard",
+          "type": "procedure",
+          "statement": "Sử dụng lệnh Add from PC để đưa tệp vào Project Library, sau đó kéo thả tuần tự xuống Storyboard theo đúng mạch kịch bản."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Bắt tay ngay vào mở phần mềm ghép video mà không lập kịch bản phân cảnh trước.",
+          "remediation": "Thiếu kịch bản sẽ khiến video lan man, thiếu mạch lạc, mất nhiều thời gian sửa chữa và khó phối hợp nhóm."
+        }
+      ],
+      "full_transcript": "## Bài 10b. Chuẩn bị dữ liệu và dựng video\n\nSau bài học này em sẽ:\n- Lập được kịch bản phân cảnh chi tiết cho một đoạn video ngắn.\n- Chuẩn bị đầy đủ và phân loại tư liệu (hình ảnh, video, âm thanh) theo kịch bản.\n- Thực hiện được các thao tác: khởi tạo dự án, nạp tư liệu vào Project Library và đưa tư liệu xuống Storyboard.\n\nKhoa: Dự án nhóm chúng mình là làm một video clip khoảng 1 đến 2 phút giới thiệu về câu lạc bộ STEM của trường. Để video hay và mạch lạc thì chúng ta cần chuẩn bị những gì trước khi mở phần mềm?\nAn: Chúng ta nhất định phải viết một kịch bản phân cảnh rõ ràng và sắp xếp các tệp ảnh, video thật ngăn nắp vào một thư mục!\n\n### 1. XÂY DỰNG KỊCH BẢN VIDEO\n\n#### Hoạt động 1. Xây dựng kịch bản phân cảnh\n\nQuan sát Bảng 10b.1 mô tả kịch bản video giới thiệu, em hãy cho biết:\n1. Một kịch bản phân cảnh cần có những thông tin cơ bản nào?\n2. Vì sao cần xác định thời lượng dự kiến cho từng cảnh quay?\n\n<!-- page:62 -->\n\nKịch bản phân cảnh là bản thiết kế chi tiết miêu tả tuần tự từng cảnh quay của video. Một kịch bản phân cảnh hoàn chỉnh thường gồm các cột:\n- **Số thứ tự cảnh (Cảnh 1, Cảnh 2,...):** Thứ tự xuất hiện trong video.\n- **Nội dung hình ảnh:** Mô tả bức ảnh hoặc đoạn clip quay cái gì, ai xuất hiện, góc quay ra sao.\n- **Thời lượng:** Thời gian hiển thị dự kiến (tính bằng giây).\n- **Âm thanh / Lời bình:** Lời thuyết minh, câu thoại hoặc nhạc nền tương ứng.\n- **Chữ hiển thị (Text):** Tiêu đề, chú thích, tên nhân vật hiển thị trên màn hình.\n\n<!-- page:63 -->\n\n### 2. THỰC HÀNH: CHUẨN BỊ TƯ LIỆU VÀ KHỞI TẠO DỰ ÁN\n\n#### Nhiệm vụ\nKhởi tạo dự án video \"GioiThieuSTEM\" trong Video Editor và đưa các tư liệu ảnh, clip ngắn vào dòng thời gian theo kịch bản đã lập.\n\n<!-- page:64 -->\n\n#### Hướng dẫn\n- Bước 1. Tạo thư mục trên máy tính, lưu trữ toàn bộ các tệp ảnh, video clip và âm thanh cần dùng.\n- Bước 2. Mở ứng dụng Video Editor trong Windows. Nháy chuột chọn **New video project**, đặt tên dự án là `GioiThieuSTEM`.\n- Bước 3. Tại khung Project library, nháy nút **+ Add** -> chọn **From this PC**, chọn tất cả các tệp tư liệu trong thư mục đã chuẩn bị để nạp vào dự án.\n- Bước 4. Lần lượt kéo thả các bức ảnh và đoạn video từ Project library xuống các ô trong Storyboard theo đúng thứ tự kịch bản.\n\n<!-- page:65 -->\n\n### LUYỆN TẬP\nEm hãy xây dựng bảng kịch bản phân cảnh gồm 4 cảnh cho một video ngắn giới thiệu về góc học tập của em ở nhà.\n\n### VẬN DỤNG\nThu thập 5 bức ảnh đẹp về trường em và nạp vào một dự án mới trong Video Editor.\n\n<!-- page:66 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 4: Ứng dụng tin học - Nhánh a",
+        "lesson_title": "Sử dụng hàm SUMIF",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI11A",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Hiểu được cú pháp và chức năng tính tổng theo điều kiện của hàm SUMIF.",
+        "Phân biệt được phạm vi kiểm tra điều kiện (range) và phạm vi tính tổng thực tế (sum_range).",
+        "Vận dụng hàm SUMIF để tính toán tổng tiền thu chi theo từng hạng mục trong bài toán tài chính."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Hàm tính tổng theo điều kiện SUMIF",
+          "type": "definition",
+          "statement": "SUMIF là hàm tính tổng các giá trị trong một vùng dữ liệu đối với những dòng thoả mãn điều kiện quy định."
+        },
+        {
+          "concept": "Cú pháp hàm SUMIF",
+          "type": "procedure",
+          "statement": "Cú pháp: =SUMIF(range, criteria, [sum_range]); trong đó range là vùng kiểm tra điều kiện, criteria là điều kiện, sum_range là vùng chứa các ô số cần cộng dồn."
+        },
+        {
+          "concept": "Mối quan hệ giữa range và sum_range",
+          "type": "rule",
+          "statement": "Nếu bỏ qua sum_range thì vùng tính tổng chính là range; nếu sum_range được khai báo thì kích thước và vị trí các hàng tương ứng phải đồng bộ với range."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nhầm lẫn thứ tự giữa vùng kiểm tra điều kiện (range) và vùng tính tổng (sum_range).",
+          "remediation": "Ghi nhớ quy tắc: Range (kiểm tra điều kiện trước) rồi mới đến Criteria và cuối cùng là sum_range (vùng chứa số tiền cần tính tổng)."
+        }
+      ],
+      "full_transcript": "## Bài 11a. Sử dụng hàm SUMIF\n\nSau bài học này em sẽ:\n- Hiểu được cú pháp và chức năng của hàm tính tổng có điều kiện SUMIF trong bảng tính.\n- Sử dụng được hàm SUMIF để tính tổng các giá trị thoả mãn điều kiện xác định.\n- Vận dụng hàm SUMIF để tính tổng số tiền thu, chi theo từng hạng mục tài chính.\n\nAn: Ở Bài 10a, chúng ta đã đếm được số lần chi tiêu cho từng nhóm. Bây giờ mẹ tớ muốn biết tổng số tiền đã chi cho nhóm \"Thiết yếu\" là bao nhiêu thì dùng hàm nào?\nKhoa: Để tính tổng số tiền theo điều kiện, chúng ta dùng hàm SUMIF!\n\n### 1. HÀM TÍNH TỔNG CÓ ĐIỀU KIỆN SUMIF\n\n#### Hoạt động 1. Tính tổng theo nhóm tiêu chí\n\nQuan sát bảng chi tiêu gia đình, làm thế nào để tính tổng tiền của tất cả các khoản chi có phân loại là \"Thiết yếu\"?\n\nHàm `SUMIF` dùng để tính tổng các giá trị trong một vùng dữ liệu thoả mãn điều kiện được chỉ định.\n\n#### Cú pháp:\n`=SUMIF(range, criteria, [sum_range])`\n\nTrong đó:\n- `range`: Vùng dữ liệu chứa các giá trị cần kiểm tra điều kiện (vùng điều kiện).\n- `criteria`: Điều kiện để chọn các ô cần tính tổng (số, biểu thức hoặc văn bản).\n- `sum_range`: Vùng dữ liệu chứa các ô thực tế cần tính tổng. Nếu bỏ qua tham số này, Excel sẽ tính tổng trực tiếp trên chính các ô thuộc `range`.\n\n<!-- page:47 -->\n\nVí dụ:\n- `=SUMIF($E$3:$E$20, \"Thiết yếu\", $D$3:$D$20)`: Tính tổng các số tiền tại cột D đối với các dòng có cột E bằng \"Thiết yếu\".\n- `=SUMIF(D3:D20, \">500000\")`: Tính tổng các khoản chi có giá trị lớn hơn 500.000 đồng (ở đây `sum_range` trùng với `range`).\n- `=SUMIF($E$3:$E$20, G3, $D$3:$D$20)`: Tính tổng tiền theo tiêu chí lưu tại ô `G3`.\n\n> - Hàm SUMIF dùng để tính tổng các ô trong một vùng thoả mãn một điều kiện xác định.\n> - Cú pháp: `=SUMIF(range, criteria, [sum_range])`.\n\n<!-- page:48 -->\n\n### 2. THỰC HÀNH: TÍNH TỔNG TIỀN THEO TỪNG NHÓM CHI TIÊU\n\n#### Nhiệm vụ\nTính tổng số tiền đã chi cho từng nhóm phân loại: \"Cố định\", \"Thiết yếu\", \"Phát sinh\" trong tệp `TaiChinhGiaDinh.xlsx`.\n\n#### Hướng dẫn\n- Bước 1. Mở bảng phụ tóm tắt chi tiêu đã tạo ở Bài 10a.\n- Bước 2. Thêm cột Tổng tiền chi (cột I).\n- Bước 3. Tại ô `I3`, nhập công thức:\n  `=SUMIF($E$3:$E$20, G3, $D$3:$D$20)`\n- Bước 4. Nhấn Enter và sao chép công thức xuống các ô `I4` và `I5`.\n- Bước 5. Tính tổng cộng toàn bộ chi tiêu bằng hàm `=SUM(I3:I5)` và so sánh với tổng cột D để kiểm tra tính chính xác.\n\n### LUYỆN TẬP\n1. So sánh sự khác nhau giữa hai hàm COUNTIF và SUMIF về số lượng tham số và mục đích sử dụng.\n2. Viết công thức tính tổng số tiền của các khoản thu lớn hơn 2.000.000 đồng trong trang tính Thu nhập.\n\n### VẬN DỤNG\nEm hãy ứng dụng hàm SUMIF để tính tổng số tiền quyên góp của từng tổ trong phong trào ủng hộ đồng bào bị bão lụt của trường em.\n\n<!-- page:49 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 4: Ứng dụng tin học - Nhánh b",
+        "lesson_title": "Thực hành: Dựng video theo kịch bản",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI11B",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Thiết lập thời lượng hiển thị phù hợp cho từng hình ảnh tĩnh trên Storyboard.",
+        "Thực hiện thành thạo thao tác cắt tỉa (Trim) để lược bỏ phần thừa ở đầu và cuối clip.",
+        "Sử dụng công cụ tách đoạn (Split) để chia clip thành các phân đoạn độc lập và thay đổi thứ tự phân cảnh."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Thiết lập thời lượng (Duration)",
+          "type": "procedure",
+          "statement": "Chọn bức ảnh trên Storyboard, mở công cụ Duration và chỉ định chính xác số giây hiển thị phù hợp với nhịp độ thuyết minh."
+        },
+        {
+          "concept": "Cắt tỉa video (Trim)",
+          "type": "procedure",
+          "statement": "Công cụ Trim cho phép kéo mốc bắt đầu (Start pin) và kết thúc (End pin) để giữ lại đoạn đắt giá nhất của clip, loại bỏ rung lắc hoặc cảnh thừa."
+        },
+        {
+          "concept": "Tách đoạn video (Split)",
+          "type": "procedure",
+          "statement": "Công cụ Split chia một clip thành hai đoạn riêng biệt tại vị trí con trỏ thời gian, cho phép chèn phân cảnh khác vào giữa hoặc xử lí hiệu ứng riêng."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nhầm lẫn giữa công cụ Trim (cắt tỉa đầu/đuôi) và Split (chia đôi đoạn clip thành hai phần).",
+          "remediation": "Trim dùng để rút ngắn clip; Split dùng để cắt clip làm đôi phục vụ việc chèn cảnh hoặc áp dụng hiệu ứng khác nhau."
+        }
+      ],
+      "full_transcript": "## Bài 11b. Thực hành: Dựng video theo kịch bản\n\nSau bài học này em sẽ:\n- Thiết lập được thời lượng hiển thị cho từng hình ảnh trên Storyboard.\n- Thực hiện được các thao tác cắt tỉa (Trim) và tách đoạn (Split) video clip để lấy đúng phân đoạn mong muốn.\n- Thay đổi được thứ tự hiển thị của các phân cảnh trên dòng thời gian.\n\n### NHIỆM VỤ 1. ĐIỀU CHỈNH THỜI LƯỢNG VÀ THỨ TỰ CÁC PHÂN CẢNH\n\n#### Yêu cầu\nĐiều chỉnh thời lượng hiển thị của từng hình ảnh trên Storyboard phù hợp với kịch bản (mỗi ảnh từ 3 đến 5 giây) và sắp xếp lại thứ tự nếu cần.\n\n<!-- page:67 -->\n\n#### Hướng dẫn\n- Bước 1. Chọn hình ảnh cần chỉnh trên Storyboard.\n- Bước 2. Nháy nút **Duration** trên thanh công cụ của Storyboard.\n- Bước 3. Nhập số giây hiển thị (ví dụ 4.0 giây) hoặc chọn từ danh sách có sẵn (1, 2, 3, 5, 7 giây).\n- Bước 4. Để thay đổi thứ tự: nháy giữ chuột vào phân cảnh và kéo rê sang vị trí mới trên Storyboard.\n\n<!-- page:68 -->\n\n### NHIỆM VỤ 2. CẮT VÀ TÁCH VIDEO CLIP (TRIM VÀ SPLIT)\n\n#### Yêu cầu\nSử dụng công cụ Trim để cắt bỏ phần đầu và phần đuôi thừa của một đoạn clip; sử dụng công cụ Split để tách một clip dài thành hai đoạn riêng biệt.\n\n#### Hướng dẫn\n- **Cắt tỉa đoạn clip (Trim):**\n  + Chọn clip trên Storyboard, nháy nút **Trim**.\n  + Kéo hai mốc đánh dấu đầu (Start pin) và cuối (End pin) để chọn đoạn video muốn giữ lại. Phần video nằm ngoài hai mốc này sẽ bị cắt bỏ. Nhấn Done.\n- **Tách đoạn clip (Split):**\n  + Chọn clip trên Storyboard, nháy nút **Split**.\n  + Kéo thanh trượt đến đúng thời điểm muốn cắt đôi đoạn clip thành hai phần.\n  + Nhấn Done để phân chia đoạn clip thành hai cảnh riêng biệt trên Storyboard.\n\n<!-- page:69 -->\n\n### LUYỆN TẬP\nThực hành chọn một đoạn video dài 30 giây và cắt tỉa (Trim) lấy đúng 10 giây đẹp nhất ở giữa.\n\n### VẬN DỤNG\nEm hãy ghép 3 bức ảnh và 1 đoạn clip ngắn để tạo đoạn video mở đầu cho kênh nhật kí học tập của em.\n\n<!-- page:70 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 4: Ứng dụng tin học - Nhánh a",
+        "lesson_title": "Sử dụng hàm IF",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI12A",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Hiểu được bản chất logic rẽ nhánh và cú pháp của hàm IF trong bảng tính.",
+        "Sử dụng được hàm IF đơn giản để kiểm tra điều kiện và trả về kết quả Đúng/Sai tương ứng.",
+        "Áp dụng được hàm IF lồng nhau để phân loại dữ liệu theo nhiều mức độ."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Hàm điều kiện IF",
+          "type": "definition",
+          "statement": "IF là hàm kiểm tra một biểu thức logic, trả về giá trị value_if_true nếu điều kiện đúng (TRUE) và trả về value_if_false nếu điều kiện sai (FALSE)."
+        },
+        {
+          "concept": "Cú pháp hàm IF",
+          "type": "procedure",
+          "statement": "Cú pháp chuẩn: =IF(logical_test, value_if_true, value_if_false)."
+        },
+        {
+          "concept": "Cấu trúc IF lồng nhau (Nested IF)",
+          "type": "rule",
+          "statement": "Khi có nhiều hơn hai trường hợp lựa chọn (n trường hợp), ta sử dụng cấu trúc lồng ghép (n-1) hàm IF vào vị trí giá trị trả về của trường hợp sai."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Viết thiếu dấu đóng ngoặc hoặc sai số lượng ngoặc khi sử dụng các hàm IF lồng nhau.",
+          "remediation": "Đếm số hàm IF mở ngoặc để đóng đủ bấy nhiêu ngoặc ở cuối công thức và kiểm tra màu sắc tương ứng của các cặp ngoặc."
+        }
+      ],
+      "full_transcript": "## Bài 12a. Sử dụng hàm IF\n\nSau bài học này em sẽ:\n- Hiểu được ý nghĩa logic và cú pháp của hàm điều kiện IF trong bảng tính.\n- Sử dụng được hàm IF đơn giản và hàm IF lồng nhau để giải quyết bài toán phân loại dữ liệu theo điều kiện.\n- Đánh giá được tình trạng ngân sách tài chính (thặng dư, cân đối hoặc thâm hụt) bằng hàm IF.\n\nKhoa: Sau khi tính tổng thu và tổng chi trong tháng, làm thế nào để bảng tính tự động đưa ra nhận xét: nếu thu lớn hơn chi thì báo \"Thặng dư\", nếu thu nhỏ hơn chi thì cảnh báo \"Bội chi\"?\nAn: Chúng ta có thể dùng hàm điều kiện IF!\n\n### 1. HÀM ĐIỀU KIỆN IF\n\n#### Hoạt động 1. Đưa ra kết luận dựa trên điều kiện\n\n1. Nếu điểm trung bình môn từ 8.0 trở lên thì xếp loại gì?\n2. Trong Excel, câu lệnh nào cho phép kiểm tra một điều kiện để trả về một trong hai kết quả tuỳ theo điều kiện đó Đúng hay Sai?\n\n<!-- page:50 -->\n\nHàm `IF` kiểm tra một điều kiện lôgic (biểu thức quan hệ hoặc phép so sánh). Nếu điều kiện ĐÚNG (TRUE), hàm trả về giá trị thứ nhất; nếu điều kiện SAI (FALSE), hàm trả về giá trị thứ hai.\n\n#### Cú pháp:\n`=IF(logical_test, value_if_true, value_if_false)`\n\nTrong đó:\n- `logical_test`: Biểu thức điều kiện cần kiểm tra (ví dụ: `A1 > B1`, `C2 >= 8`, `D3 = \"Nam\"`).\n- `value_if_true`: Giá trị trả về nếu điều kiện ĐÚNG.\n- `value_if_false`: Giá trị trả về nếu điều kiện SAI.\n\nVí dụ:\n- `=IF(B5 > C5, \"Thặng dư\", \"Thâm hụt\")`: Nếu Tổng thu (B5) lớn hơn Tổng chi (C5) thì thông báo \"Thặng dư\", ngược lại báo \"Thâm hụt\".\n- `=IF(D2 >= 5, \"Đạt\", \"Chưa đạt\")`: Đánh giá kết quả học tập của học sinh.\n\n<!-- page:51 -->\n\n#### Hàm IF lồng nhau (Nested IF):\nKhi bài toán có nhiều hơn hai trường hợp lựa chọn, ta có thể đặt một hàm IF khác vào vị trí của tham số `value_if_false` (hoặc `value_if_true`).\n\nVí dụ: Đánh giá chi tiêu gia đình theo ba mức:\n`=IF(B5 > C5, \"Thặng dư\", IF(B5 = C5, \"Cân bằng\", \"Bội chi\"))`\n\n> - Hàm IF dùng để kiểm tra điều kiện và trả về các giá trị khác nhau tuỳ thuộc vào điều kiện đó đúng hay sai.\n> - Cú pháp: `=IF(logical_test, value_if_true, value_if_false)`.\n\n<!-- page:52 -->\n\n### 2. THỰC HÀNH: SỬ DỤNG HÀM IF ĐÁNH GIÁ TÌNH HÌNH TÀI CHÍNH\n\n#### Nhiệm vụ\nTại ô Đánh giá ngân sách trong trang tính Báo cáo tài chính, sử dụng hàm IF để tự động đưa ra nhận xét:\n- Nếu số tiền còn lại (Thu - Chi) > 0: \"Tiết kiệm đạt chỉ tiêu\".\n- Nếu số tiền còn lại = 0: \"Chi tiêu vừa đủ\".\n- Nếu số tiền còn lại < 0: \"Cảnh báo vượt ngân sách!\".\n\n#### Hướng dẫn\n- Bước 1. Mở tệp `TaiChinhGiaDinh.xlsx`, chuyển đến ô nhận xét ngân sách.\n- Bước 2. Nhập công thức:\n  `=IF(E10 > 0, \"Tiết kiệm đạt chỉ tiêu\", IF(E10 = 0, \"Chi tiêu vừa đủ\", \"Cảnh báo vượt ngân sách!\"))`\n  (với `E10` là ô chứa kết quả `Tổng thu - Tổng chi`).\n- Bước 3. Nhấn Enter và quan sát kết quả hiển thị tự động thay đổi khi cập nhật số liệu thu chi.\n\n### LUYỆN TẬP\n1. Hàm IF có tối đa bao nhiêu tham số? Nêu ý nghĩa của từng tham số.\n2. Viết công thức hàm IF để tính tiền thưởng cho nhân viên: nếu Doanh số >= 50 triệu thì thưởng 10% doanh số, ngược lại thưởng 5% doanh số.\n\n### VẬN DỤNG\nEm hãy lập công thức hàm IF lồng nhau để xếp loại học tập học kì cho học sinh dựa trên Điểm trung bình (ĐTB): Giỏi nếu ĐTB >= 8.0; Khá nếu 6.5 <= ĐTB < 8.0; Trung bình nếu 5.0 <= ĐTB < 6.5; Yếu nếu ĐTB < 5.0.\n\n<!-- page:53 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 4: Ứng dụng tin học - Nhánh b",
+        "lesson_title": "Hoàn thành việc dựng video",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI12B",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Tạo được thẻ tiêu đề (Title card) và chèn chữ phụ đề nghệ thuật (Text) vào các phân cảnh.",
+        "Thiết lập hiệu ứng chuyển động máy quay (Motion) và áp dụng bộ lọc hình ảnh (Filters, 3D Effects).",
+        "Điều chỉnh tốc độ phát (Speed) và xoay đúng chiều khung hình video bị nghiêng (Rotate)."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Thẻ tiêu đề và chữ hiển thị",
+          "type": "procedure",
+          "statement": "Sử dụng Add title card để tạo cảnh mở đầu/kết thúc; dùng công cụ Text để chèn phụ đề, tuỳ biến phong cách phông chữ và vị trí bố cục."
+        },
+        {
+          "concept": "Hiệu ứng chuyển động và bộ lọc",
+          "type": "property",
+          "statement": "Công cụ Motion tạo cảm giác máy quay đang chuyển động trên ảnh tĩnh; Filters và 3D Effects tạo hiệu ứng màu sắc và chi tiết hoạt hoạ sinh động."
+        },
+        {
+          "concept": "Hiệu chỉnh hướng và tốc độ",
+          "type": "rule",
+          "statement": "Xoay video 90 độ bằng Rotate để khắc phục góc quay điện thoại; điều chỉnh thanh trượt Speed để tăng tốc hoặc làm chậm khung hình nghệ thuật."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Lạm dụng quá nhiều hiệu ứng 3D và đổi màu liên tục giữa các cảnh.",
+          "remediation": "Sử dụng hiệu ứng có chọn lọc, đảm bảo tính nhất quán về phong cách thẩm mĩ và hỗ trợ tôn vinh nội dung chính của video."
+        }
+      ],
+      "full_transcript": "## Bài 12b. Hoàn thành việc dựng video\n\nSau bài học này em sẽ:\n- Thêm được thẻ tiêu đề (Title card) và chèn văn bản (Text/Phụ đề) vào video.\n- Thiết lập được hiệu ứng chuyển động máy quay (Motion) và hiệu ứng hình ảnh (Filters, 3D effects).\n- Xoay hướng video bị nghiêng (Rotate) và điều chỉnh tốc độ phát (Speed).\n\n### 1. THÊM THẺ TIÊU ĐỀ VÀ PHỤ ĐỀ\n\nThẻ tiêu đề (Title card) là một khung hình chỉ chứa chữ và nền màu, thường đặt ở đầu video để giới thiệu tên tác phẩm hoặc đặt ở cuối để ghi lời cảm ơn (Credits).\n- Nháy nút **Add title card** trên Storyboard.\n- Nháy nút **Text** để nhập chữ, chọn phong cách chữ (Simple, Joy, Classic, Bold, Electric,...) và vị trí hiển thị (trên, dưới, giữa).\n- Nháy nút **Background** để chọn màu nền phù hợp.\n\n<!-- page:71 -->\n\n### 2. THIẾT LẬP HIỆU ỨNG CHUYỂN ĐỘNG VÀ BỘ LỌC HÌNH ẢNH\n\n- **Hiệu ứng chuyển động máy quay (Motion):** Giúp các bức ảnh tĩnh trở nên sinh động như đang quay phim thật (phóng to Zoom in, thu nhỏ Zoom out, xoay Pan left/right).\n- **Bộ lọc màu (Filters):** Thay đổi sắc thái màu sắc của cảnh quay (Classic, Warm, Cool, Inky, Noir, Vintage).\n- **Hiệu ứng 3D (3D effects):** Chèn các đối tượng hoạt hình 3D sinh động (như pháo hoa, lá rơi, bóng bay, tia chớp) kèm âm thanh hiệu ứng tương ứng.\n\n<!-- page:72 -->\n\n### 3. ĐIỀU CHỈNH TỐC ĐỘ VÀ XOAY HƯỚNG VIDEO\n\n- **Xoay hướng video (Rotate):** Khi quay bằng điện thoại bị ngược hoặc nằm ngang sai hướng, nhấn nút **Rotate** (hoặc tổ hợp phím Ctrl + R) để xoay 90 độ theo chiều kim đồng hồ cho đến khi đúng chiều thẳng đứng hoặc nằm ngang mong muốn.\n- **Tốc độ (Speed):** Tăng tốc video (Fast forward) hoặc làm chậm video (Slow motion) để tạo hiệu ứng thị giác ấn tượng.\n\n<!-- page:73 -->\n\n### LUYỆN TẬP\n1. Nêu tác dụng của việc áp dụng hiệu ứng Motion cho các bức ảnh tĩnh trong video.\n2. Thao tác xoay video (Rotate) giúp khắc phục lỗi gì khi quay phim bằng điện thoại thông minh?\n\n### VẬN DỤNG\nEm hãy tạo một thẻ tiêu đề mở đầu có nền màu xanh lam với dòng chữ nghệ thuật \"Chào mừng các bạn đến với CLB Tin học!\".\n\n<!-- page:74 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 4: Ứng dụng tin học - Nhánh a",
+        "lesson_title": "Hoàn thiện bảng tính quản lí tài chính gia đình",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI13A",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Phối hợp các công cụ Data Validation, hàm SUM, COUNTIF, SUMIF, IF trong một dự án bảng tính hoàn chỉnh.",
+        "Vẽ và định dạng biểu đồ hình tròn (Pie Chart) thể hiện cơ cấu tài chính trực quan.",
+        "Rút ra nhận xét, đánh giá và đề xuất giải pháp chi tiêu hợp lí cho gia đình."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Cấu trúc sổ tính tài chính nhiều trang",
+          "type": "definition",
+          "statement": "Tổ chức tệp bảng tính gồm các trang tính thành phần chuyên biệt (Thu nhập, Chi tiêu, Báo cáo tổng hợp) có liên kết công thức dữ liệu chéo giữa các trang."
+        },
+        {
+          "concept": "Trực quan hoá dữ liệu cơ cấu bằng biểu đồ tròn",
+          "type": "procedure",
+          "statement": "Tạo biểu đồ hình quạt tròn (Pie Chart), gán nhãn dữ liệu tỉ lệ phần trăm và màu sắc tương phản để phân tích tỉ trọng các nhóm chi tiêu."
+        },
+        {
+          "concept": "Quy tắc quản lí tài chính cá nhân và gia đình",
+          "type": "rule",
+          "statement": "Dựa trên số liệu thống kê thu chi để kiểm soát mức độ thặng dư/thâm hụt, ưu tiên các khoản thiết yếu và xây dựng quỹ dự phòng tài chính."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Chọn biểu đồ cột thay vì biểu đồ hình tròn để phân tích tỉ trọng cơ cấu các phần của một tổng thể.",
+          "remediation": "Biểu đồ hình quạt tròn là công cụ tối ưu nhất để thể hiện tỉ lệ phần trăm giữa các thành phần cấu thành nên 100% của một tổng thể."
+        }
+      ],
+      "full_transcript": "## Bài 13a. Hoàn thiện bảng tính quản lí tài chính gia đình\n\nSau bài học này em sẽ:\n- Phối hợp các hàm SUM, AVERAGE, COUNTIF, SUMIF, IF và công cụ xác thực dữ liệu để hoàn thiện một dự án bảng tính quản lí tài chính gia đình hoàn chỉnh.\n- Định dạng bảng tính trực quan, rõ ràng, thẩm mĩ và vẽ biểu đồ phân tích cơ cấu tài chính.\n- Rút ra những nhận xét thực tế về quản lí chi tiêu cá nhân và gia đình một cách hợp lí.\n\n### 1. TỔNG HỢP VÀ PHÂN TÍCH BÁO CÁO TÀI CHÍNH\n\n#### Hoạt động 1. Cấu trúc sổ thu chi gia đình hoàn chỉnh\n\nMột bảng tính quản lí tài chính gia đình chuẩn mực cần có những trang tính (worksheet) nào và các mối liên kết dữ liệu ra sao?\n\n<!-- page:54 -->\n\nMột dự án bảng tính tài chính gia đình thường gồm ba trang tính chính:\n1. **Trang tính \"Thu nhập\":** Ghi chép chi tiết các khoản thu nhập (lương, thưởng, kinh doanh) theo ngày tháng, số tiền và nguồn thu; có xác thực dữ liệu số tiền > 0.\n2. **Trang tính \"Chi tiêu\":** Ghi chép chi tiết từng khoản chi hàng ngày, kèm phân loại nhóm (\"Cố định\", \"Thiết yếu\", \"Phát sinh\") và áp dụng công cụ Data Validation.\n3. **Trang tính \"Tổng hợp\":** Tổng kết tổng thu, tổng chi, số tiền tiết kiệm trong tháng, tỉ lệ phần trăm các khoản chi và biểu đồ hình quạt tròn thể hiện cơ cấu chi tiêu.\n\n<!-- page:55 -->\n\n### 2. THỰC HÀNH: HOÀN THIỆN SỔ THU CHI GIA ĐÌNH\n\n#### Nhiệm vụ\nHoàn thiện dự án bảng tính `TaiChinhGiaDinh.xlsx` theo các bước:\n1. Kiểm tra tính hợp lệ của toàn bộ dữ liệu bằng Data Validation.\n2. Sử dụng các hàm `SUM`, `COUNTIF`, `SUMIF`, `IF` để tự động hoá toàn bộ các chỉ tiêu thống kê.\n3. Vẽ biểu đồ hình quạt tròn (Pie Chart) thể hiện cơ cấu tỉ lệ phần trăm giữa ba nhóm chi tiêu: Cố định, Thiết yếu, Phát sinh.\n4. Định dạng màu sắc, đường viền, căn lề và định dạng số tiền (có dấu phân cách hàng nghìn `1.000.000 đ`).\n\n#### Hướng dẫn\n- Bước 1. Hoàn thiện công thức tại các ô tổng cộng và ô thống kê.\n- Bước 2. Quét chọn vùng dữ liệu nhóm chi tiêu và số tiền tương ứng, vào thẻ Insert chọn Pie Chart.\n- Bước 3. Thêm tiêu đề biểu đồ \"CƠ CẤU CHI TIÊU GIA ĐÌNH TRONG THÁNG\", bật Data Labels hiển thị tỉ lệ phần trăm trên các mảnh quạt.\n- Bước 4. Lưu tệp và trình bày kết quả trước lớp.\n\n### LUYỆN TẬP\nTrình bày cách sử dụng biểu đồ cơ cấu chi tiêu để đưa ra lời khuyên giúp gia đình cắt giảm những khoản chi không cần thiết và gia tăng tỉ lệ tiết kiệm hàng tháng.\n\n### VẬN DỤNG\nEm hãy lập bảng theo dõi kế hoạch chi tiêu tiền tiêu vặt cá nhân của em trong một tháng bằng phần mềm bảng tính."
+    },
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 4: Ứng dụng tin học - Nhánh b",
+        "lesson_title": "Biên tập và xuất video",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI13B",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Chèn và cân bằng âm lượng nhạc nền (Background music) và âm thanh thuyết minh tuỳ chỉnh (Custom audio).",
+        "Xem trước toàn bộ dự án để kiểm tra tính đồng bộ âm thanh - hình ảnh.",
+        "Xuất bản dự án thành tệp video định dạng MP4 với các mức độ phân giải tiêu chuẩn."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Xử lí âm thanh đa tầng",
+          "type": "procedure",
+          "statement": "Lồng ghép nhạc nền dịu nhẹ làm nền và chèn tệp âm thanh thuyết minh (Custom audio) rõ ràng, điều chỉnh giảm âm lượng nhạc nền khi có lời nói."
+        },
+        {
+          "concept": "Xem trước và rà soát tổng thể",
+          "type": "rule",
+          "statement": "Phát thử toàn bộ video từ đầu đến cuối trên khung Preview để phát hiện các đoạn lệch khớp nhịp, lỗi chính tả phụ đề hoặc âm lượng bất thường."
+        },
+        {
+          "concept": "Xuất bản tệp video (Finish video)",
+          "type": "procedure",
+          "statement": "Nháy nút Finish video, chọn độ phân giải 1080p (Full HD) hoặc 720p (HD), đặt tên tệp và thực hiện kết xuất ra tệp video chuẩn MP4."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng bấm lưu dự án (Save) là đã có tệp video hoàn chỉnh để xem trên các thiết bị khác.",
+          "remediation": "Lưu dự án chỉ lưu tệp cấu trúc chỉnh sửa của phần mềm; bắt buộc phải thực hiện lệnh Finish video/Export để kết xuất thành tệp MP4."
+        }
+      ],
+      "full_transcript": "## Bài 13b. Biên tập và xuất video\n\nSau bài học này em sẽ:\n- Chèn và hiệu chỉnh được nhạc nền (Background music) và tệp âm thanh thu âm lời bình (Custom audio).\n- Xem trước toàn bộ dự án để kiểm tra tính đồng bộ giữa hình ảnh và âm thanh.\n- Xuất được dự án thành tệp video định dạng MP4 với chất lượng tiêu chuẩn.\n\n### 1. XỬ LÍ ÂM THANH CHO VIDEO\n\nÂm thanh là linh hồn của video, bao gồm hai nguồn chính:\n- **Nhạc nền (Background music):** Nháy chọn nút **Background music** ở góc trên bên phải cửa sổ. Phần mềm cung cấp danh sách các bản nhạc miễn phí bản quyền. Ta có thể bật tính năng tự động khớp nhịp nhạc với video (*Sync your video to the music's beat*) và chỉnh âm lượng phù hợp.\n- **Âm thanh tuỳ chỉnh (Custom audio):** Dùng để chèn lời thuyết minh đã thu âm sẵn hoặc đoạn nhạc ngoài máy tính. Nháy chọn **Custom audio** -> **Add audio file** và kéo chỉnh điểm bắt đầu/kết thúc khớp với phân cảnh mong muốn.\n\n<!-- page:75 -->\n\n### 2. XUẤT BẢN VIDEO (FINISH VIDEO)\n\nSau khi hoàn thiện toàn bộ phân cảnh và kiểm tra lại qua khung xem trước:\n- Bước 1. Nháy chuột chọn nút **Finish video** ở góc trên bên phải màn hình.\n- Bước 2. Chọn chất lượng video tại mục *Video quality*:\n  + `High 1080p (recommended)`: Chất lượng cao nhất, hình ảnh sắc nét, kích thước tệp lớn.\n  + `Medium 720p`: Chất lượng tốt, kích thước tệp vừa phải, phù hợp chia sẻ qua mạng.\n  + `Low 540p`: Chất lượng thấp, tệp nhẹ nhất.\n- Bước 3. Nhấn nút **Export**.\n- Bước 4. Chọn thư mục lưu tệp, đặt tên cho tệp video và nhấn **Export** để phần mềm tiến hành kết xuất tệp video định dạng `.mp4`.\n\n<!-- page:76 -->\n\n### LUYỆN TẬP\n1. Khi lồng nhạc nền vào video có lời thuyết minh, ta cần điều chỉnh âm lượng của nhạc nền như thế nào để người nghe nghe rõ lời thuyết minh?\n2. So sánh ưu và nhược điểm của việc xuất video ở độ phân giải 1080p so với 720p.\n\n### VẬN DỤNG\nEm hãy xuất video dự án của nhóm thành tệp MP4, sao chép vào USB hoặc đưa lên Google Drive của lớp để chia sẻ cho các bạn cùng xem."
+    },
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Chủ đề 5: Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson_title": "Giải quyết vấn đề",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI14",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết được các bước cơ bản trong tiến trình giải quyết vấn đề bằng máy tính.",
+        "Áp dụng được phương pháp phân rã để chia bài toán lớn thành các bài toán con đơn giản hơn.",
+        "Mô tả được quy trình giải quyết vấn đề bằng ngôn ngữ tự nhiên hoặc sơ đồ khối."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Quy trình 4 bước giải quyết vấn đề",
+          "type": "procedure",
+          "statement": "Bao gồm: Xác định vấn đề (Input, Output) -> Phân tích và tìm giải pháp (chia nhỏ vấn đề) -> Thiết kế thuật toán -> Thử nghiệm, đánh giá và hoàn thiện."
+        },
+        {
+          "concept": "Phương pháp phân rã bài toán (Decomposition)",
+          "type": "definition",
+          "statement": "Phân rã là kĩ thuật tư duy phân tách bài toán phức tạp thành các bài toán con độc lập, đơn giản hơn để lần lượt giải quyết và tái kết hợp thành giải pháp tổng thể."
+        },
+        {
+          "concept": "Thiết kế giải thuật giải quyết vấn đề",
+          "type": "rule",
+          "statement": "Giải pháp phải được mô hình hoá thành các quy tắc và chỉ dẫn tường minh, tuần tự để máy tính hoặc con người có thể thực thi chính xác."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Cố gắng viết mã chương trình ngay lập tức trước khi phân tích kĩ đầu vào, đầu ra và phân rã bài toán.",
+          "remediation": "Lập trình mà không thiết kế giải thuật trước thường dẫn đến bế tắc, logic rối rắm và khó gỡ lỗi."
+        }
+      ],
+      "full_transcript": "## Bài 14. Giải quyết vấn đề\n\nSau bài học này em sẽ:\n- Nhận biết được các bước cơ bản trong quá trình giải quyết vấn đề.\n- Chia nhỏ được một bài toán lớn thành các bài toán con đơn giản hơn (phương pháp phân rã).\n- Sử dụng được sơ đồ khối hoặc ngôn ngữ tự nhiên để mô tả các bước giải quyết vấn đề.\n\nKhoa: Trong cuộc sống cũng như trong học tập, chúng ta thường xuyên đối mặt với nhiều vấn đề phức tạp cần giải quyết, chẳng hạn như lập kế hoạch cho một chuyến dã ngoại hay lập trình điều khiển một robot thoát khỏi mê cung.\nAn: Đúng vậy, nếu biết cách chia nhỏ vấn đề thành các nhiệm vụ đơn giản hơn và giải quyết từng bước một thì mọi việc sẽ trở nên dễ dàng hơn nhiều!\n\n### 1. QUÁ TRÌNH GIẢI QUYẾT VẤN ĐỀ\n\n#### Hoạt động 1. Robot tìm đường trong mê cung\n\nQuan sát Hình 14.1 mô tả robot ở lối vào của một mê cung, em hãy cho biết:\n1. Mục tiêu mà robot cần đạt được là gì?\n2. Robot có những cảm biến và thao tác di chuyển cơ bản nào?\n3. Để tìm đường ra khỏi mê cung, robot cần thực hiện quy tắc gì lặp đi lặp lại?\n\n<!-- page:78 -->\n\nQuá trình giải quyết vấn đề bằng máy tính thường gồm 4 bước chính:\n- **Bước 1. Xác định vấn đề:** Tìm hiểu kĩ tình huống, xác định rõ thông tin đầu vào (Input), kết quả mong muốn đạt được (Output) và các ràng buộc, điều kiện thực tế.\n- **Bước 2. Phân tích và tìm giải pháp (Chia nhỏ vấn đề):** Áp dụng phương pháp phân rã để chia bài toán ban đầu thành các bài toán con đơn giản hơn, độc lập hơn, có thể giải quyết tuần tự hoặc song song.\n- **Bước 3. Thiết kế thuật toán:** Xây dựng quy trình từng bước rõ ràng, chính xác để giải bài toán (sử dụng ngôn ngữ tự nhiên hoặc sơ đồ khối).\n- **Bước 4. Đánh giá và hoàn thiện:** Kiểm thử thuật toán với nhiều bộ dữ liệu thử nghiệm khác nhau, sửa lỗi nếu có và tối ưu hoá cách giải.\n\nQuy tắc bàn tay phải (Right-hand rule) trong bài toán tìm đường mê cung:\n- Luôn giữ tay phải chạm vào tường bên phải:\n  + Nếu bên phải có lối đi (không có tường): Rẽ phải và bước tới một bước.\n  + Nếu bên phải có tường nhưng phía trước thông thoáng: Bước thẳng tới một bước.\n  + Nếu cả bên phải và phía trước đều có tường: Quay sang trái.\n  + Nếu cả ba phía đều là ngõ cụt: Quay ngược lại 180 độ.\n\n<!-- page:79 -->\n\n### 2. PHÂN RÃ BÀI TOÁN THÀNH CÁC BÀI TOÁN CON\n\nTrong khoa học máy tính, phương pháp \"chia để trị\" hay phân rã bài toán (Decomposition) là tư duy nền tảng:\n- Giúp người giải không bị quá tải trước sự phức tạp của bài toán lớn.\n- Cho phép tập trung trí lực giải quyết triệt để từng bài toán con độc lập.\n- Các mô-đun hoặc chương trình con sau khi hoàn thiện có thể tái sử dụng nhiều lần trong các bài toán khác.\n\n> - Giải quyết vấn đề gồm các bước: xác định vấn đề, phân tích tìm giải pháp, thiết kế thuật toán, thử nghiệm và đánh giá.\n> - Phân rã bài toán thành các bài toán con là phương pháp quan trọng giúp giải quyết các bài toán phức tạp.\n\n? Em hãy ghép mỗi bước ở cột A với nội dung tương ứng ở cột B:\n1. Xác định vấn đề - a) Chia bài toán thành các phần nhỏ hơn.\n2. Phân rã bài toán - b) Viết các bước thực hiện bằng sơ đồ khối.\n3. Thiết kế thuật toán - c) Xác định rõ đầu vào và đầu ra của bài toán.\n\n### LUYỆN TẬP\nTrình bày các bước giải quyết bài toán: \"Lập kế hoạch tổ chức tiệc sinh nhật cho một người bạn trong lớp\". Chỉ rõ việc phân rã bài toán này thành ít nhất ba bài toán con.\n\n### VẬN DỤNG\nEm hãy vận dụng quy tắc bàn tay phải để vẽ đường đi của một chú chuột robot tìm miếng phô mai trong sơ đồ mê cung ở sách bài tập.\n\n<!-- page:80 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Chủ đề 5: Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson_title": "Bài toán tin học",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI15",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Xác định được hai thành phần cốt lõi của một bài toán tin học: Đầu vào (Input) và Đầu ra (Output).",
+        "Mô tả được thuật toán bằng ngôn ngữ tự nhiên và sơ đồ khối (Flowchart).",
+        "Phân biệt và kết hợp được ba cấu trúc điều khiển cơ bản: tuần tự, rẽ nhánh và lặp."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Bài toán tin học",
+          "type": "definition",
+          "statement": "Bài toán tin học là nhiệm vụ xử lí dữ liệu được xác định rõ ràng bởi hai thành phần: Dữ liệu đầu vào (Input) cung cấp cho máy tính và Kết quả đầu ra (Output) cần nhận được."
+        },
+        {
+          "concept": "Thuật toán và biểu diễn thuật toán",
+          "type": "property",
+          "statement": "Thuật toán là dãy hữu hạn các thao tác chỉ đạo máy tính biến đổi Input thành Output; biểu diễn bằng ngôn ngữ tự nhiên hoặc các hình khối chuẩn mực của sơ đồ khối."
+        },
+        {
+          "concept": "Ba cấu trúc điều khiển cơ bản",
+          "type": "rule",
+          "statement": "Mọi thuật toán đều xây dựng từ ba cấu trúc: Cấu trúc tuần tự (thực hiện theo thứ tự), Cấu trúc rẽ nhánh (kiểm tra điều kiện để chọn nhánh), Cấu trúc lặp (lặp lại thao tác thoả điều kiện)."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nhầm lẫn giữa bài toán trong toán học thuần tuý với bài toán tin học.",
+          "remediation": "Bài toán tin học luôn đòi hỏi xác định rõ dạng dữ liệu biểu diễn của Input, Output và quy trình tính toán cụ thể để tự động hoá trên máy tính."
+        }
+      ],
+      "full_transcript": "## Bài 15. Bài toán tin học\n\nSau bài học này em sẽ:\n- Nhận biết được khái niệm bài toán tin học và hai thành phần cơ bản: Dữ liệu đầu vào (Input) và Dữ liệu đầu ra (Output).\n- Mô tả được thuật toán giải bài toán bằng ngôn ngữ tự nhiên và sơ đồ khối.\n- Phân biệt được các cấu trúc điều khiển cơ bản trong thuật toán: tuần tự, rẽ nhánh và lặp.\n\nAn: Trong môn Toán, ta thường giải các bài toán tìm x, tính diện tích. Vậy trong Tin học, một bài toán được định nghĩa như thế nào và máy tính giải quyết bài toán đó ra sao?\nKhoa: Bài toán trong Tin học là việc cần làm mà ta chỉ rõ được thông tin đầu vào (Input) cần cung cấp cho máy tính và thông tin đầu ra (Output) cần nhận được. Sau đó, ta chỉ dẫn cho máy tính bằng một thuật toán!\n\n### 1. KHÁI NIỆM BÀI TOÁN TRONG TIN HỌC\n\n#### Hoạt động 1. Xác định đầu vào và đầu ra\n\nCho bài toán: \"Tính tiền điện phải trả trong tháng dựa trên số kWh điện tiêu thụ và biểu giá điện bậc thang\".\n1. Dữ liệu cần nhập vào máy tính là gì?\n2. Kết quả máy tính cần in ra màn hình là gì?\n\n<!-- page:81 -->\n\nTrong Tin học, một bài toán được xác định rõ ràng bởi hai yếu tố:\n- **Input (Đầu vào):** Các thông tin, dữ liệu đã biết hoặc cần cung cấp cho máy tính để xử lí.\n- **Output (Đầu ra):** Các thông tin, kết quả cần tìm hoặc cần in ra từ các thông tin đầu vào.\n\nVí dụ 1: Bài toán tính diện tích hình chữ nhật\n- Input: Chiều dài $a$, chiều rộng $b$ ($a, b > 0$).\n- Output: Diện tích $S = a \times b$.\n\nVí dụ 2: Bài toán tìm ước chung lớn nhất của hai số nguyên dương $a$ và $b$\n- Input: Hai số nguyên dương $a$ và $b$.\n- Output: Số nguyên dương $d$ lớn nhất sao cho $a$ chia hết cho $d$ và $b$ chia hết cho $d$.\n\n<!-- page:82 -->\n\n### 2. MÔ TẢ THUẬT TOÁN CHO BÀI TOÁN TIN HỌC\n\nThuật toán (Algorithm) là một dãy hữu hạn các chỉ dẫn rõ ràng, xác định, được thực hiện tuần tự để từ Input của bài toán tìm ra Output tương ứng.\n\nMột thuật toán có thể được mô tả bằng hai cách chính:\n1. **Mô tả bằng ngôn ngữ tự nhiên:** Liệt kê từng bước hành động bằng các câu chữ rõ ràng, mạch lạc.\n2. **Mô tả bằng sơ đồ khối (Flowchart):** Sử dụng các hình khối chuẩn mực quy ước:\n   - Hình ô van (Oval): Bắt đầu (Start) hoặc Kết thúc (End).\n   - Hình bình hành (Parallelogram): Nhập dữ liệu (Input) hoặc Xuất dữ liệu (Output).\n   - Hình chữ nhật (Rectangle): Các phép tính toán, gán giá trị hoặc xử lí dữ liệu.\n   - Hình thoi (Diamond): Kiểm tra điều kiện rẽ nhánh (Đúng / Sai).\n   - Mũi tên (Arrows): Chỉ hướng di chuyển của luồng thực thi.\n\n<!-- page:83 -->\n\nBa cấu trúc điều khiển cơ bản của thuật toán:\n- **Cấu trúc tuần tự (Sequence):** Các bước được thực hiện lần lượt từ trên xuống dưới.\n- **Cấu trúc rẽ nhánh (Selection):** Kiểm tra điều kiện, nếu đúng thực hiện nhánh này, nếu sai thực hiện nhánh kia (dạng thiếu: `Nếu ... thì ...`; dạng đủ: `Nếu ... thì ... ngược lại ...`).\n- **Cấu trúc lặp (Iteration/Loop):** Một hoặc một nhóm thao tác được lặp đi lặp lại nhiều lần chừng nào điều kiện kiểm tra còn thoả mãn (hoặc lặp với số lần biết trước).\n\n> - Bài toán trong tin học được xác định bởi hai thành phần: Input (đầu vào) và Output (đầu ra).\n> - Thuật toán là dãy các thao tác chỉ dẫn cho máy tính thực hiện để giải bài toán. Có thể mô tả thuật toán bằng ngôn ngữ tự nhiên hoặc sơ đồ khối.\n\n### LUYỆN TẬP\nXác định Input và Output của bài toán: \"Xếp loại học lực của học sinh dựa trên điểm trung bình môn cả năm\".\n\n### VẬN DỤNG\nEm hãy vẽ sơ đồ khối của thuật toán tìm số lớn nhất trong hai số $a$ và $b$.\n\n<!-- page:84 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Chủ đề 5: Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson_title": "Thực hành: Lập chương trình máy tính",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI16",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Chuyển đổi được mô tả thuật toán thành mã nguồn chương trình trong môi trường lập trình bậc cao (như Python).",
+        "Sử dụng được các câu lệnh nhập/xuất, tính toán số học, cấu trúc rẽ nhánh if-else và vòng lặp.",
+        "Xây dựng bộ dữ liệu kiểm thử (Test cases) đa dạng để chạy thử, phát hiện và gỡ lỗi chương trình."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Cài đặt thuật toán bằng ngôn ngữ lập trình",
+          "type": "procedure",
+          "statement": "Chuyển các bước mô tả thuật toán thành cú pháp lệnh cụ thể của ngôn ngữ lập trình (nhập dữ liệu `input()`, ép kiểu số, gán biến, biểu thức logic `if-else`, in kết quả `print()`)."
+        },
+        {
+          "concept": "Thiết kế bộ dữ liệu kiểm thử (Test cases)",
+          "type": "procedure",
+          "statement": "Tạo bảng kiểm thử bao gồm các giá trị thông thường, giá trị biên, giá trị đặc biệt và giá trị không hợp lệ để kiểm tra tính đúng đắn toàn diện của chương trình."
+        },
+        {
+          "concept": "Phương pháp phát hiện và gỡ lỗi (Debugging)",
+          "type": "rule",
+          "statement": "Phân biệt lỗi cú pháp (Syntax Error) do gõ sai quy tắc ngôn ngữ và lỗi logic/ngữ nghĩa (Logic Error) khiến kết quả tính toán sai lệch để chỉnh sửa thuật toán."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Cho rằng chương trình chạy không báo lỗi cú pháp là đã hoàn toàn chính xác.",
+          "remediation": "Chương trình không có lỗi cú pháp vẫn có thể sai về logic thuật toán; do đó bắt buộc phải kiểm thử với nhiều bộ test đặc biệt và giá trị biên."
+        }
+      ],
+      "full_transcript": "## Bài 16. Thực hành: Lập chương trình máy tính\n\nSau bài học này em sẽ:\n- Chuyển đổi được mô tả thuật toán thành chương trình máy tính trong một môi trường lập trình cụ thể (như Python hoặc Scratch).\n- Sử dụng được các câu lệnh nhập dữ liệu, tính toán, rẽ nhánh và lặp để giải quyết bài toán thực tế.\n- Biết cách chạy thử chương trình, phát hiện lỗi cú pháp và lỗi lôgic, sử dụng bộ dữ liệu kiểm thử (Test cases) để hiệu chỉnh chương trình.\n\n### NHIỆM VỤ 1. VIẾT CHƯƠNG TRÌNH TÍNH TIỀN CÔNG LAO ĐỘNG\n\n#### Yêu cầu\nViết chương trình Python tính tiền công làm việc trong tuần cho một người thợ theo quy định:\n- Nếu số giờ làm việc $t \\le 40$ giờ: tiền công = $t \times 25.000$ đ/giờ.\n- Nếu làm ngoài giờ ($t > 40$ giờ): 40 giờ đầu tính $25.000$ đ/giờ; những giờ vượt quá 40 được tính gấp 1.5 lần (tức $37.500$ đ/giờ).\n\n<!-- page:85 -->\n\n#### Hướng dẫn\n- **Bước 1. Xác định Input và Output:**\n  + Input: Số giờ làm việc `t` (số thực dương).\n  + Output: Số tiền công `tien_cong` (đồng).\n- **Bước 2. Xây dựng thuật toán:**\n  + Nhập `t` từ bàn phím.\n  + Nếu `t <= 40`: `tien_cong = t * 25000`.\n  + Ngược lại (`t > 40`): `tien_cong = 40 * 25000 + (t - 40) * 37500`.\n  + In ra màn hình giá trị `tien_cong`.\n- **Bước 3. Viết mã nguồn Python:**\n```python\nt = float(input(\"Nhập số giờ làm việc: \"))\nif t <= 40:\n    tien_cong = t * 25000\nelse:\n    tien_cong = 40 * 25000 + (t - 40) * 37500\nprint(f\"Tiền công nhận được: {tien_cong:,.0f} đồng\")\n```\n\n<!-- page:86 -->\n\n### NHIỆM VỤ 2. KIỂM THỬ VÀ GỠ LỖI CHƯƠNG TRÌNH\n\n#### Yêu cầu\nXây dựng bộ dữ liệu kiểm thử (Test cases) gồm các trường hợp: $t < 40$, $t = 40$, $t > 40$ và dữ liệu không hợp lệ ($t < 0$) để kiểm tra độ chính xác và tin cậy của chương trình.\n\n#### Bảng dữ liệu kiểm thử (Test cases):\n| Bộ thử | Đầu vào `t` | Kết quả mong đợi | Kết quả chạy thực tế | Nhận xét |\n| :--- | :--- | :--- | :--- | :--- |\n| Test 1 | 30 | 750.000 đ | 750.000 đ | Đạt |\n| Test 2 | 40 | 1.000.000 đ | 1.000.000 đ | Đạt |\n| Test 3 | 45 | 1.187.500 đ | 1.187.500 đ | Đạt |\n| Test 4 | -5 | Báo lỗi / Yêu cầu nhập lại | Báo lỗi nếu có kiểm tra | Cần hoàn thiện |\n\n<!-- page:87 -->\n\n#### Hướng dẫn gỡ lỗi:\n- Để xử lí trường hợp người dùng nhập số giờ âm, ta có thể bổ sung vòng lặp `while` yêu cầu nhập lại cho đến khi `t >= 0`:\n```python\nt = float(input(\"Nhập số giờ làm việc: \"))\nwhile t < 0:\n    t = float(input(\"Số giờ không hợp lệ! Vui lòng nhập lại (t >= 0): \"))\nif t <= 40:\n    tien_cong = t * 25000\nelse:\n    tien_cong = 40 * 25000 + (t - 40) * 37500\nprint(f\"Tiền công nhận được: {tien_cong:,.0f} đồng\")\n```\n\n### LUYỆN TẬP\nViết chương trình Python nhập vào ba cạnh $a, b, c$ của một tam giác, kiểm tra xem ba số đó có tạo thành một tam giác hợp lệ hay không.\n\n### VẬN DỤNG\nEm hãy nâng cấp chương trình tính tiền công để tính thêm thuế thu nhập cá nhân 10% nếu tổng tiền công vượt quá 2.000.000 đồng."
+    },
+    {
+      "metadata": {
+        "grade": 9,
+        "subject": "Tin học",
+        "strand": "Hướng nghiệp với tin học",
+        "topic": "Chủ đề 6: Hướng nghiệp với tin học",
+        "lesson_title": "Tin học và thế giới nghề nghiệp",
+        "lesson_id": "VN_GDPT2018_G09_TINHOC_BAI17",
+        "curriculum": "GDPT 2018",
+        "book_id": "09-sgk-tin-hoc-9",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Trình bày được vai trò sâu rộng của Tin học trong các ngành nghề của xã hội hiện đại.",
+        "Nhận biết và phân biệt được các nhóm nghề nghiệp chính trong lĩnh vực CNTT (Khoa học máy tính và Ứng dụng tin học).",
+        "Nhận thức đúng đắn và ủng hộ quyền bình đẳng giới trong học tập và phát triển nghề nghiệp công nghệ."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Tin học trong mọi lĩnh vực nghề nghiệp",
+          "type": "property",
+          "statement": "Tin học làm thay đổi phương thức làm việc trong y tế, nông nghiệp công nghệ cao, giao thông, ngân hàng và giáo dục, giúp nâng cao năng suất và chất lượng dịch vụ."
+        },
+        {
+          "concept": "Hai hướng nghề nghiệp công nghệ thông tin",
+          "type": "definition",
+          "statement": "Hướng Khoa học máy tính tập trung nghiên cứu giải thuật, trí tuệ nhân tạo, khoa học dữ liệu; Hướng Ứng dụng tin học tập trung phát triển phần mềm, quản trị mạng, an ninh mạng và thiết kế đa phương tiện."
+        },
+        {
+          "concept": "Bình đẳng giới trong lĩnh vực công nghệ",
+          "type": "rule",
+          "statement": "Cả nam và nữ đều có tiềm năng, năng lực tư duy và cơ hội bình đẳng như nhau để phát triển sự nghiệp trong ngành công nghệ; định kiến giới trong nghề nghiệp là sai lầm."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng ngành Tin học và công nghệ chỉ dành riêng cho nam giới.",
+          "remediation": "Nêu gương các nhà khoa học nữ vĩ đại như Ada Lovelace, Grace Hopper, Margaret Hamilton để khẳng định năng lực vượt trội của nữ giới trong công nghệ."
+        }
+      ],
+      "full_transcript": "## Bài 17. Tin học và thế giới nghề nghiệp\n\nSau bài học này em sẽ:\n- Trình bày được vai trò của Tin học trong các ngành nghề khác nhau của xã hội hiện đại.\n- Nhận biết được một số nghề nghiệp tiêu biểu trong lĩnh vực Công nghệ thông tin và truyền thông (ICT).\n- Nhận thức được bình đẳng giới trong việc lựa chọn nghề nghiệp liên quan đến Tin học.\n\nAn: Sau này lớn lên, tớ muốn trở thành một lập trình viên phần mềm hoặc chuyên gia an ninh mạng.\nKhoa: Còn tớ thích thiết kế đồ hoạ và làm phim hoạt hình 3D. Tin học mở ra nhiều cơ hội nghề nghiệp đa dạng và hấp dẫn quá!\nMinh: Các bạn nữ có phù hợp với các ngành nghề Tin học không nhỉ? Chúng ta cùng tìm hiểu nhé!\n\n### 1. TIN HỌC VỚI CÁC NGÀNH NGHỀ TRONG XÃ HỘI\n\n#### Hoạt động 1. Tin học có ở đâu?\n\nEm hãy quan sát xung quanh và nêu ví dụ về việc ứng dụng Tin học trong các ngành nghề: y tế, giáo dục, nông nghiệp, ngân hàng, giao thông vận tải.\n\n<!-- page:89 -->\n\nTrong xã hội hiện đại, Tin học đã thâm nhập sâu rộng vào mọi ngành nghề, thay đổi căn bản phương thức làm việc truyền thống:\n- **Trong Y tế:** Bác sĩ sử dụng phần mềm quản lí bệnh án điện tử, máy chụp cộng hưởng từ (MRI), phẫu thuật nội soi có robot hỗ trợ, hội chẩn từ xa (Telemedicine).\n- **Trong Nông nghiệp:** Hệ thống cảm biến IoT tự động đo độ ẩm đất, điều khiển tưới tiêu tự động, máy bay không người lái (Drone) phun thuốc bảo vệ thực vật và giám sát mùa màng.\n- **Trong Giao thông vận tải:** Hệ thống bán vé trực tuyến, định vị GPS, điều phối đèn tín hiệu giao thông thông minh, thu phí không dừng ETC.\n- **Trong Tài chính - Ngân hàng:** Giao dịch ngân hàng số, ví điện tử, thanh toán quét mã QR, máy rút tiền tự động ATM/CRM.\n- **Trong Giáo dục:** Dạy học trực tuyến, sách giáo khoa điện tử, hệ thống thi và chấm điểm tự động.\n\n<!-- page:90 -->\n\n### 2. MỘT SỐ NGHỀ NGHIỆP TIÊU BIỂU TRONG LĨNH VỰC TIN HỌC\n\nLĩnh vực Công nghệ thông tin (CNTT) gồm hai hướng phát triển chính:\n1. **Hướng Khoa học máy tính (Computer Science):**\n   - Tập trung vào nghiên cứu lí thuyết tính toán, giải thuật, trí tuệ nhân tạo (AI), học máy (Machine Learning), xử lí ngôn ngữ tự nhiên.\n   - Các nghề tiêu biểu: Nhà khoa học dữ liệu (Data Scientist), Kĩ sư trí tuệ nhân tạo (AI Engineer), Chuyên gia thuật toán.\n2. **Hướng Ứng dụng tin học / Hệ thống thông tin (Information Technology & Systems):**\n   - Tập trung vào việc phát triển ứng dụng, triển khai, vận hành và quản trị hệ thống công nghệ thông tin phục vụ đời sống và sản xuất.\n   - Các nghề tiêu biểu:\n     + Lập trình viên phần mềm (Software Developer): Viết mã, xây dựng các ứng dụng web, ứng dụng di động, trò chơi máy tính.\n     + Quản trị viên cơ sở dữ liệu (Database Administrator): Thiết kế, sao lưu và bảo đảm an toàn dữ liệu cho doanh nghiệp.\n     + Kĩ sư mạng và bảo mật (Network & Security Engineer): Thiết kế mạng, phòng chống tấn công mạng và bảo vệ thông tin.\n     + Chuyên viên thiết kế đồ hoạ và truyền thông đa phương tiện: Thiết kế giao diện người dùng (UI/UX), dựng video, làm kĩ xảo hình ảnh.\n     + Chuyên viên hỗ trợ kĩ thuật (IT Support): Cài đặt, bảo trì phần cứng và phần mềm máy tính.\n\n<!-- page:91 -->\n\n### 3. BÌNH ĐẲNG GIỚI TRONG LĨNH VỰC TIN HỌC\n\n#### Hoạt động 2. Ai có thể làm việc trong ngành Tin học?\n\nCó ý kiến cho rằng: \"Các ngành kĩ thuật và Tin học chỉ phù hợp với nam giới, còn nữ giới không nên theo đuổi lĩnh vực này\". Em có đồng ý với quan điểm đó không? Vì sao?\n\nĐây là một định kiến giới hoàn toàn sai lầm. Trong lịch sử phát triển của Tin học, rất nhiều phụ nữ đã có những đóng góp vĩ đại:\n- **Ada Lovelace:** Được coi là lập trình viên đầu tiên trong lịch sử nhân loại, người đã viết thuật toán đầu tiên cho cỗ máy tính cơ học của Charles Babbage.\n- **Grace Hopper:** Nhà khoa học máy tính người Mỹ, người tiên phong phát triển các trình biên dịch ngôn ngữ lập trình đầu tiên và ngôn ngữ COBOL.\n- **Margaret Hamilton:** Nữ giám đốc phát triển phần mềm cho tàu vũ trụ Apollo của NASA, đưa con người đặt chân lên Mặt Trăng.\n\nCả nam và nữ đều có những thế mạnh bổ trợ cho nhau khi làm việc trong ngành Tin học:\n- Nữ giới thường có sự kiên nhẫn, tỉ mỉ, cẩn trọng, khả năng giao tiếp khéo léo và tư duy thẩm mĩ tinh tế — những yếu tố cực kì quan trọng trong kiểm thử phần mềm (Tester), thiết kế giao diện (UI/UX Design), quản lí dự án công nghệ và phân tích dữ liệu.\n- Ngày nay, các trường đại học và các tập đoàn công nghệ lớn trên thế giới đều khuyến khích và tạo mọi điều kiện thuận lợi để phụ nữ theo học và làm việc trong lĩnh vực Tin học.\n\n> - Tin học mở ra nhiều cơ hội việc làm phong phú, đa dạng trong cả lĩnh vực CNTT và các ngành nghề khác của xã hội.\n> - Cả nam và nữ đều có cơ hội bình đẳng và khả năng phát triển thành công trong mọi ngành nghề Tin học.\n\n### LUYỆN TẬP\n1. Hãy chọn một ngành nghề truyền thống (như nghề mộc, thợ may, làm vườn) và phân tích xem công nghệ thông tin có thể hỗ trợ nâng cao năng suất của nghề đó như thế nào.\n2. Kể tên ba nghề nghiệp trong lĩnh vực Tin học mà em biết và nêu nhiệm vụ chính của từng nghề.\n\n### VẬN DỤNG\nEm hãy viết một đoạn văn ngắn (khoảng 100 từ) chia sẻ về ước mơ nghề nghiệp tương lai của em và giải thích xem Tin học sẽ giúp ích gì cho em trong công việc đó."
+    }
+  ],
+  "provenance": {
+    "pipeline": "Google Gemini Multimodal Vision Pipeline",
+    "model": "gemini-3.8-flash",
+    "provider": "google",
+    "mode": "single",
+    "verbatim": true,
+    "currency": "USD",
+    "organization": "Elixverse Labs",
+    "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+  },
+  "title": "Tin học 9"
+}

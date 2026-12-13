@@ -2,6 +2,9 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  outputFileTracingIncludes: {
+    "/*": ["./SGK/Tin_hoc_KNTT/*.json"],
+  },
   images: {
     remotePatterns: [
       {

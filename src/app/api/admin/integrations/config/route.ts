@@ -177,7 +177,7 @@ export async function POST(req: Request) {
       const modelName =
         typeof body.modelName === "string" && body.modelName.trim()
           ? body.modelName.trim()
-          : "gemini-2.5-flash";
+          : "gemini-3.8-flash";
       const apiKey = typeof body.apiKey === "string" ? body.apiKey.trim() : "";
 
       if (apiKey && !hasServerEncryptionKey()) {

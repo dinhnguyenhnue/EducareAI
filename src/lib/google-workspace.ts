@@ -738,7 +738,7 @@ export function getGeminiServerConfig(): {
     rawKey.startsWith("YOUR_") ||
     rawKey.length < 16;
   const modelName =
-    sanitizeEnvCredential(process.env.GEMINI_MODEL) || "gemini-2.0-flash";
+    sanitizeEnvCredential(process.env.GEMINI_MODEL) || "gemini-3.8-flash";
   return {
     isConfigured: !isPlaceholder,
     modelName,
@@ -754,6 +754,111 @@ export function redactStudentPiiForExternalAi(rawText: string): string {
     .replace(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/g, "[EMAIL_DA_AN]")
     .replace(/\bHS\d{4}[-_]?\w+\b/gi, "[MA_HS_DA_AN]")
     .replace(/\b(0|\+84)\d{8,10}\b/g, "[SDT_DA_AN]");
+}
+
+const GEMINI_FALLBACK_MODELS = [
+  "gemini-3.8-flash",
+  "gemini-3.5-flash",
+  "gemini-flash-lite-latest",
+];
+
+/**
+ * Gọi Gemini generateContent với danh sách model dự phòng khi gặp 404/429/503 hoặc timeout.
+ */
+export async function callGeminiGenerateContentWithFallback({
+  apiKey,
+  preferredModel,
+  systemInstruction,
+  contents,
+  timeoutMs = 15000,
+}: {
+  apiKey: string;
+  preferredModel?: string | null;
+  systemInstruction?: string;
+  contents: Array<{ role: string; parts: Array<{ text: string }> }>;
+  timeoutMs?: number;
+}): Promise<{
+  ok: boolean;
+  status: number;
+  text: string;
+  modelUsed: string;
+  errorMessage: string | null;
+}> {
+  const candidates = Array.from(
+    new Set(
+      [preferredModel?.trim(), ...GEMINI_FALLBACK_MODELS].filter(
+        (m): m is string => Boolean(m)
+      )
+    )
+  );
+
+  let lastStatus = 502;
+  let lastError: string | null = null;
+  const payloadBody = JSON.stringify({
+    ...(systemInstruction
+      ? { systemInstruction: { parts: [{ text: systemInstruction }] } }
+      : {}),
+    contents,
+  });
+
+  for (const model of candidates) {
+    try {
+      const res = await fetch(
+        `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
+          model
+        )}:generateContent?key=${encodeURIComponent(apiKey)}`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          signal: AbortSignal.timeout(timeoutMs),
+          body: payloadBody,
+        }
+      );
+      lastStatus = res.status;
+
+      if (res.ok) {
+        const data = await res.json();
+        const text =
+          data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim() || "";
+        if (text) {
+          return {
+            ok: true,
+            status: res.status,
+            text,
+            modelUsed: model,
+            errorMessage: null,
+          };
+        }
+        lastError = `Model ${model} không trả về nội dung.`;
+        continue;
+      }
+
+      if (res.status === 404 || res.status === 429 || res.status === 503) {
+        lastError = `Model ${model} phản hồi HTTP ${res.status}.`;
+        continue;
+      }
+
+      return {
+        ok: false,
+        status: res.status,
+        text: "",
+        modelUsed: model,
+        errorMessage: `Gemini API trả về HTTP ${res.status}.`,
+      };
+    } catch (err: any) {
+      lastStatus = 504;
+      lastError = err?.message || `Lỗi mạng hoặc quá thời gian trên model ${model}.`;
+    }
+  }
+
+  return {
+    ok: false,
+    status: lastStatus,
+    text: "",
+    modelUsed: candidates[candidates.length - 1] || "gemini-3.8-flash",
+    errorMessage:
+      lastError || "Dịch vụ Gemini API tạm thời quá tải hoặc không phản hồi.",
+  };
 }
 
 const STATUS_LABELS: Record<
@@ -985,16 +1090,33 @@ export async function testWorkspaceOrGeminiConnection(
     const gemini = await getEffectiveGeminiServerConfig();
     if (gemini.isConfigured && gemini.apiKey) {
       try {
-        const res = await fetch(
+        let testedModel = gemini.modelName;
+        let res = await fetch(
           `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
-            gemini.modelName
+            testedModel
           )}?key=${encodeURIComponent(gemini.apiKey)}`,
           { method: "GET" }
         );
+        if (res.status === 404 && testedModel !== "gemini-3.8-flash") {
+          const fallbackModel = "gemini-3.8-flash";
+          const fallbackRes = await fetch(
+            `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
+              fallbackModel
+            )}?key=${encodeURIComponent(gemini.apiKey)}`,
+            { method: "GET" }
+          );
+          if (fallbackRes.ok) {
+            res = fallbackRes;
+            testedModel = fallbackModel;
+          }
+        }
         if (res.ok) {
           liveStatus = "CONNECTED";
           liveErrorMessage = null;
-          verifiedDetail = `Google Gemini API phản hồi HTTP ${res.status} cho model ${gemini.modelName}.`;
+          verifiedDetail =
+            testedModel !== gemini.modelName
+              ? `Google Gemini API phản hồi HTTP ${res.status} qua model dự phòng ${testedModel} (model cũ ${gemini.modelName} trả về 404).`
+              : `Google Gemini API phản hồi HTTP ${res.status} cho model ${testedModel}.`;
         } else {
           liveStatus = "ERROR";
           liveErrorMessage = `Gemini API trả về HTTP ${res.status}. Kiểm tra lại GEMINI_API_KEY hoặc tên model ${gemini.modelName}.`;

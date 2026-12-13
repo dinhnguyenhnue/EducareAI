@@ -1,6 +1,7 @@
 import React from "react";
 import { AppShell } from "@/components/layout/AppShell";
 import { prisma } from "@/lib/prisma";
+import { getSgkTeacherTemplates } from "@/lib/sgk-tin-hoc-library";
 import { TeacherLessonsClient } from "./TeacherLessonsClient";
 
 export const dynamic = "force-dynamic";
@@ -26,9 +27,15 @@ export default async function TeacherLessonsPage() {
     console.warn("Could not load lessons/topics:", err);
   }
 
+  const sgkTemplates = getSgkTeacherTemplates();
+
   return (
     <AppShell>
-      <TeacherLessonsClient initialLessons={lessons} topics={topics} />
+      <TeacherLessonsClient
+        initialLessons={lessons}
+        topics={topics}
+        sgkTemplates={sgkTemplates}
+      />
     </AppShell>
   );
 }

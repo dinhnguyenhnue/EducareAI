@@ -40,30 +40,45 @@ interface ChatMessageItem {
   isError?: boolean;
 }
 
+interface SgkLessonOption {
+  slug: string;
+  bookId: string;
+  bookTitle: string;
+  grade: number;
+  topicTitle: string;
+  lessonTitle: string;
+  firstObjective: string;
+}
+
 function StudentAITutorContent() {
   const searchParams = useSearchParams();
   const queryGrade = Number(searchParams.get("grade") || "");
+  const hasValidQueryGrade =
+    Number.isFinite(queryGrade) && queryGrade >= 3 && queryGrade <= 12;
   const queryClassName = searchParams.get("className") || "";
   const querySubject =
     searchParams.get("subject") || searchParams.get("mon") || "";
   const queryLessonTitle =
     searchParams.get("lessonTitle") || searchParams.get("bai") || "";
+  const querySgkSlug = searchParams.get("sgkSlug") || "";
 
   const [studentId, setStudentId] = useState<string>("student");
   const [gradeLevel, setGradeLevel] = useState<number>(
-    [6, 7, 8].includes(queryGrade) ? queryGrade : 6
+    hasValidQueryGrade ? queryGrade : 6
   );
   const [className, setClassName] = useState<string>(
-    queryClassName || `${[6, 7, 8].includes(queryGrade) ? queryGrade : 6}A1`
+    queryClassName || `${hasValidQueryGrade ? queryGrade : 6}A1`
   );
   const [isTeacherPreview, setIsTeacherPreview] = useState(false);
   const [activeExamInProgress, setActiveExamInProgress] = useState(false);
   const [catalog, setCatalog] = useState<TutorSubjectOption[]>(() =>
     resolveTutorCatalogForClass(
-      [6, 7, 8].includes(queryGrade) ? queryGrade : 6,
+      hasValidQueryGrade ? queryGrade : 6,
       queryClassName || "6A1"
     )
   );
+  const [sgkLessons, setSgkLessons] = useState<SgkLessonOption[]>([]);
+  const [selectedSgkSlug, setSelectedSgkSlug] = useState<string>(querySgkSlug);
   const [selectedSubjectCode, setSelectedSubjectCode] = useState<string>("");
   const [customLessonTitle, setCustomLessonTitle] = useState<string>(
     queryLessonTitle
@@ -96,25 +111,31 @@ function StudentAITutorContent() {
         setClassName(data.className || "6A1");
         setIsTeacherPreview(Boolean(data.isTeacherOrAdminPreview));
         setActiveExamInProgress(Boolean(data.activeExamInProgress));
+        if (Array.isArray(data.sgkLessons)) {
+          setSgkLessons(data.sgkLessons);
+        }
 
         if (Array.isArray(data.catalog) && data.catalog.length > 0) {
           setCatalog(data.catalog);
           setSelectedSubjectCode((prev) => {
-            if (
-              querySubject &&
-              !prev &&
-              data.catalog.some((c: TutorSubjectOption) =>
-                c.subjectName
-                  .toLowerCase()
-                  .includes(querySubject.toLowerCase())
-              )
-            ) {
-              const found = data.catalog.find((c: TutorSubjectOption) =>
-                c.subjectName
-                  .toLowerCase()
-                  .includes(querySubject.toLowerCase())
+            if ((querySubject || querySgkSlug) && !prev) {
+              if (
+                querySgkSlug ||
+                querySubject.toUpperCase().startsWith("TIN")
+              ) {
+                const tinFound = data.catalog.find((c: TutorSubjectOption) =>
+                  c.subjectCode.toUpperCase().startsWith("TIN")
+                );
+                if (tinFound) return tinFound.subjectCode;
+              }
+              const exactOrName = data.catalog.find(
+                (c: TutorSubjectOption) =>
+                  c.subjectCode.toUpperCase() === querySubject.toUpperCase() ||
+                  c.subjectName
+                    .toLowerCase()
+                    .includes(querySubject.toLowerCase())
               );
-              if (found) return found.subjectCode;
+              if (exactOrName) return exactOrName.subjectCode;
             }
             if (
               prev &&
@@ -131,12 +152,15 @@ function StudentAITutorContent() {
         // Fallback to local catalog if offline
       }
     },
-    [querySubject]
+    [querySubject, querySgkSlug]
   );
 
   useEffect(() => {
-    fetchTutorContext(queryClassName || undefined, queryGrade || undefined);
-  }, [fetchTutorContext, queryClassName, queryGrade]);
+    fetchTutorContext(
+      queryClassName || undefined,
+      hasValidQueryGrade ? queryGrade : undefined
+    );
+  }, [fetchTutorContext, queryClassName, queryGrade, hasValidQueryGrade]);
 
   const currentSubject: TutorSubjectOption = useMemo(() => {
     return (
@@ -236,11 +260,17 @@ function StudentAITutorContent() {
         signal: controller.signal,
         body: JSON.stringify({
           message: query,
-          subjectCode: currentSubject.subjectCode,
+          subjectCode: currentSubject.subjectCode.startsWith("TIN") && gradeLevel
+            ? `TIN${gradeLevel}`
+            : currentSubject.subjectCode,
           className,
           gradeLevel,
           lessonTitle: effectiveLessonTitle,
           objective: currentSubject.defaultObjective,
+          sgkSlug:
+            currentSubject.subjectCode.startsWith("TIN") && selectedSgkSlug
+              ? selectedSgkSlug
+              : undefined,
           history: previousHistory.map((m) => ({
             role: m.role,
             text: m.text,
@@ -399,6 +429,42 @@ function StudentAITutorContent() {
                 })}
               </div>
             </div>
+
+            {currentSubject.subjectCode.startsWith("TIN") && sgkLessons.length > 0 && (
+              <div className="p-3.5 rounded-xl bg-sky-50/70 border border-sky-200 space-y-2">
+                <label
+                  htmlFor="ai-tutor-sgk-select"
+                  className="text-xs font-bold text-sky-900 block"
+                >
+                  Bài học SGK Tin học (Kết nối tri thức)
+                </label>
+                <select
+                  id="ai-tutor-sgk-select"
+                  value={selectedSgkSlug}
+                  onChange={(e) => {
+                    const slug = e.target.value;
+                    setSelectedSgkSlug(slug);
+                    const found = sgkLessons.find((l) => l.slug === slug);
+                    if (found) {
+                      setCustomLessonTitle(found.lessonTitle);
+                    }
+                  }}
+                  className="w-full px-3 py-2 rounded-lg bg-surface border border-sky-200 text-xs text-ink outline-none focus:ring-2 focus:ring-sky-300"
+                >
+                  <option value="">Tự động ghép bài SGK theo câu hỏi (Khối {gradeLevel})</option>
+                  {sgkLessons.map((lesson) => (
+                    <option key={lesson.slug} value={lesson.slug}>
+                      {lesson.lessonTitle} ({lesson.topicTitle})
+                    </option>
+                  ))}
+                </select>
+                {selectedSgkSlug && (
+                  <p className="text-[11px] text-sky-800">
+                    Gia sư AI đang bám sát đúng mục tiêu &amp; kiến thức SGK bài này.
+                  </p>
+                )}
+              </div>
+            )}
 
             {/* 2. Liên kết Gemini Gem ngoài của Lớp + Môn */}
             <div className="p-4 rounded-xl bg-canvas border border-slate-200 space-y-2.5">

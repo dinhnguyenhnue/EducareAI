@@ -1,0 +1,870 @@
+{
+  "book": {
+    "book_id": "08-sgk-tin-hoc-8",
+    "grade": 8,
+    "subject_slug": "tin-hoc",
+    "subject_vi": "Tin học",
+    "track": "kntt",
+    "variant": null,
+    "volume": null,
+    "priority": null,
+    "lesson_count": 20,
+    "lesson_ids": [
+      "VN_GDPT2018_G08_TINHOC_BAI01",
+      "VN_GDPT2018_G08_TINHOC_BAI02",
+      "VN_GDPT2018_G08_TINHOC_BAI03",
+      "VN_GDPT2018_G08_TINHOC_BAI04",
+      "VN_GDPT2018_G08_TINHOC_BAI05",
+      "VN_GDPT2018_G08_TINHOC_BAI06",
+      "VN_GDPT2018_G08_TINHOC_BAI07",
+      "VN_GDPT2018_G08_TINHOC_BAI08A",
+      "VN_GDPT2018_G08_TINHOC_BAI08B",
+      "VN_GDPT2018_G08_TINHOC_BAI09A",
+      "VN_GDPT2018_G08_TINHOC_BAI09B",
+      "VN_GDPT2018_G08_TINHOC_BAI10A",
+      "VN_GDPT2018_G08_TINHOC_BAI10B",
+      "VN_GDPT2018_G08_TINHOC_BAI11A",
+      "VN_GDPT2018_G08_TINHOC_BAI11B",
+      "VN_GDPT2018_G08_TINHOC_BAI12",
+      "VN_GDPT2018_G08_TINHOC_BAI13",
+      "VN_GDPT2018_G08_TINHOC_BAI14",
+      "VN_GDPT2018_G08_TINHOC_BAI15",
+      "VN_GDPT2018_G08_TINHOC_BAI16"
+    ],
+    "transcript_lesson_count": 20,
+    "transcript_note": null,
+    "source_registry_dir": "data/curriculum_registry/tin-hoc/8/08-sgk-tin-hoc-8",
+    "exported_at": "2026-10-10T22:46:30.119403+00:00",
+    "provenance": {
+      "generated_by": [
+        "textbook-scan-structurer 0.2.0",
+        "curriculum-knowledge-lookup 0.4.0"
+      ],
+      "usage_note": "Derived from copyrighted SGK-GDPT source textbooks via a transformative, neutral-language extraction pipeline (see textbook-scan-structurer/SKILL.md 'Copyright posture'). For internal/personal use only -- not cleared for external distribution (see docs/DECISIONS_PENDING.md item 16). Real, verified content: every 'done' book passed independent spot-check against the original scanned page images, not just an automated pass."
+    },
+    "book_json_path": "08/08-sgk-tin-hoc-8/08-sgk-tin-hoc-8_book.json",
+    "full_json_path": "08/08-sgk-tin-hoc-8/08-sgk-tin-hoc-8_full.json",
+    "full_json_flat_path": "full/08-sgk-tin-hoc-8_full.json"
+  },
+  "lessons": [
+    {
+      "metadata": {
+        "grade": 8,
+        "subject": "Tin học",
+        "strand": "Máy tính và cộng đồng",
+        "topic": "Lịch sử phát triển công cụ tính toán",
+        "lesson_title": "Lược sử công cụ tính toán",
+        "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI01",
+        "curriculum": "GDPT 2018",
+        "book_id": "08-sgk-tin-hoc-8",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Trình bày được sơ lược lịch sử phát triển của công cụ tính toán từ thủ công, cơ học đến máy tính điện tử.",
+        "Nêu được ví dụ cho thấy sự phát triển của máy tính đã đem đến những thay đổi to lớn cho xã hội loài người."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Lịch sử công cụ tính toán",
+          "type": "fact",
+          "statement": "Công cụ tính toán của nhân loại tiến hóa từ bàn tính cổ đại, máy tính cơ học dùng bánh răng (Pascaline của Pascal, Leibniz, máy tính của Babbage) đến máy tính điện tử hiện đại."
+        },
+        {
+          "concept": "Kiến trúc Von Neumann",
+          "type": "definition",
+          "statement": "Kiến trúc nền tảng của máy tính điện tử gồm bộ xử lí trung tâm (CPU), bộ nhớ (Memory), các thiết bị vào/ra (I/O) và nguyên lí lưu trữ chương trình."
+        },
+        {
+          "concept": "Tác động của máy tính đối với xã hội",
+          "type": "fact",
+          "statement": "Sự phát triển của máy tính và Internet giúp tự động hoá sản xuất, rút ngắn thời gian xử lí dữ liệu, mở rộng kết nối toàn cầu và thúc đẩy kinh tế tri thức."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng địa chỉ ô tuyệt đối và tương đối hoạt động giống nhau khi kéo sao chép công thức trong bảng tính.",
+          "remediation": "Địa chỉ tương đối tự động tịnh tiến theo dòng/cột, còn địa chỉ tuyệt đối cố định hàng và cột bằng dấu $."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 1. Lược sử công cụ tính toán\n\n:::objectives\n- Trình bày được sơ lược lịch sử phát triển máy tính.\n- Nêu được ví dụ cho thấy sự phát triển máy tính đã đem đến những thay đổi lớn lao cho xã hội loài người.\n:::\n\n**Khởi động: Công cụ tính toán đầu tiên**\nCác phép tính đầu tiên được con người thực hiện bằng cách sử dụng 10 ngón tay. Cho đến nay, hệ thống ghi số thập phân (cách ghi số sử dụng các chữ số từ 0 đến 9) vẫn là cách ghi số phổ biến hơn cả. Trong tiếng Anh, từ \"chữ số\" (digit) có nguồn gốc từ chữ digitus (trong tiếng Latin có nghĩa là ngón tay).\n\n**Bàn tính**\nHơn 2000 năm trước Công nguyên, con người đã biết làm các phép tính số học. Một trong những công cụ tính toán sớm nhất là bàn tính (Hình 1.1).\n\n:::figure ref=\"Hình 1.1\" caption=\"Bàn tính hiển thị số 6 302 715 408\"\n:::\n\n### 1. MÁY TÍNH CƠ HỌC\n\n:::activity title=\"Hoạt động 1. Sự ra đời của máy tính\"\nHầu hết mọi người nghĩ về máy tính như một thiết bị điện tử, có khả năng xử lí dữ liệu đa dạng với tốc độ cao và có dung lượng lưu trữ lớn. Em hãy tìm hiểu và trả lời các câu hỏi sau:\n1. Tên của một trong những chiếc máy tính đầu tiên là gì?\n2. Chiếc máy đó có thể làm được những gì?\n3. Ý tưởng nào đã thúc đẩy sự phát minh ra máy tính?\n:::\n\n**Những chiếc bánh răng**\nÝ tưởng cơ giới hoá việc tính toán đóng vai trò quan trọng trong lịch sử phát triển của máy tính. Năm 1642, nhà bác học người Pháp Blaise Pascal, khi đó chưa đầy 20 tuổi, đã cho ra đời chiếc máy tính cơ học Pascaline (Hình 1.2) để giúp đỡ cha trong việc tính thuế.\n\n:::figure ref=\"Hình 1.2\" caption=\"Chiếc máy tính cơ học đầu tiên Pascaline\"\n:::\n\n<!-- page:7 -->\nSau Pascal, nhà Toán học người Đức Gottfried Leibniz đã cải tiến và thêm phép tính nhân, chia vào máy tính của Pascal để nó thực hiện được cả bốn phép tính số học.\n\n**Dự án máy tính của Babbage**\nNăm 1833 đánh dấu dự án đầy tham vọng của nhà Toán học, nhà phát minh, kĩ sư cơ khí người Anh Charles Babbage nhằm thiết kế và chế tạo những cỗ máy, thực hiện việc tính toán một cách tự động nhằm tránh những sai sót của con người trong việc tính toán và sao chép các con số.\n\nNguyên lí thiết kế máy tính của Babbage giống như máy tính ngày nay. Đó là loại máy đa năng, thực hiện tính toán tự động và có những ứng dụng ngoài tính toán thuần tuý. Vì vậy, mặc dù dự án của ông không được hoàn thành do hạn chế về công nghệ, ông vẫn được coi là cha đẻ của công nghệ máy tính.\n\n:::note\n- Ý tưởng cơ giới hoá việc tính toán đóng vai trò quan trọng trong lịch sử phát triển của máy tính. Năm 1642, nhà bác học Blaise Pascal đã sáng chế ra chiếc máy tính cơ học Pascaline.\n- Năm 1833, nhà Toán học Charles Babbage đã thiết kế máy tính đa năng, tính toán tự động tương tự như máy tính ngày nay.\n:::\n\n:::question\nMáy tính trong dự án của Babbage có những đặc điểm gì?\nA. Máy tính cơ học, thực hiện tự động.\nB. Máy tính có những ứng dụng ngoài tính toán thuần tuý.\nC. Có thiết kế giống với máy tính ngày nay.\nD. Cả ba đặc điểm trên.\n:::\n\n### 2. MÁY TÍNH ĐIỆN TỬ\n\n**Máy tính điện – cơ và kiến trúc Von Neumann**\nNăm 24 tuổi, Claude Shannon đã chỉ ra rằng có thể sử dụng các rơ le để thực hiện các thao tác tính toán trên các dãy bit. Đó là nền tảng cho việc thiết kế các máy tính kĩ thuật số hiện đại. Thời kì đầu, các máy tính được thiết kế dựa trên các rơ le, còn được gọi là máy tính điện – cơ.\n\nĐược thôi thúc bởi ý tưởng của Babbage, được IBM tài trợ, năm 1943, Howard Aiken đã chế tạo thành công chiếc máy tính điều khiển tuần tự tự động (ASCC Automatic Sequence Controlled Calculator), một máy tính điện – cơ đa năng, có thể hoạt động với sự can thiệp tối thiểu của con người. Nó thực hiện phép tính cộng mất gần một giây và phép tính nhân mất khoảng 6 giây. Máy tính này được giới thiệu ở Đại học Harvard vào năm 1944 nên còn được biết tới với cái tên Harvard Mark I.\n\nNăm 1945, nhà Toán học người Mỹ gốc Hung-ga-ry John Von Neumann đã trình bày nguyên lí hoạt động của máy tính với khái niệm \"chương trình được lưu trữ\". Theo đó: 1) các lệnh của chương trình được lưu trữ trong bộ nhớ giống như dữ liệu; 2) để thực hiện nhiệm vụ nào, chỉ cần tải chương trình tương ứng vào bộ nhớ; 3) chương trình được nạp từ bộ nhớ vào bộ xử lí từng lệnh một và thực hiện xong mới nạp lệnh tiếp theo (tuần tự).\n\n<!-- page:8 -->\nTheo nguyên lí đó, máy tính cần được cấu tạo dựa trên kiến trúc Von Neumann, gồm bộ xử lí, bộ nhớ, các cổng kết nối với thiết bị vào – ra và đường truyền giữa các bộ phận đó như trong Hình 1.3.\n\n:::figure ref=\"Hình 1.3\" caption=\"Sơ đồ cấu trúc máy tính\"\n:::\n\nTrải qua nhiều giai đoạn, dựa trên những tiến bộ về công nghệ, máy tính điện tử có thể được phân chia thành năm thế hệ.\n\n**Thế hệ thứ nhất (1945 – 1955)**\nCông nghệ đèn điện tử chân không đầu thế kỉ XX mau chóng thay thế rơ le điện cơ, đánh dấu kỉ nguyên đầu tiên của máy tính điện tử.\nMỗi giây, chiếc ENIAC (Hình 1.4) có thể thực hiện 5000 phép tính cộng hoặc 350 phép tính nhân.\nĐặc điểm máy tính thế hệ thứ nhất:\n- Thành phần điện tử chính: đèn điện tử chân không.\n- Bộ nhớ chính: trống từ.\n- Kích thước: rất lớn (thường chiếm một căn phòng).\n- Thiết bị vào – ra: máy đọc và tạo thẻ đục lỗ.\n- Ví dụ: Atanasoff-Berry Computer (ABC 1942), ENIAC (1943), EDVAC (1945),...\n\n:::figure ref=\"Hình 1.4\" caption=\"Máy tính tích hợp điện tử số (ENIAC)\"\n:::\n\n**Thế hệ thứ hai (1955 – 1965)**\nBóng bán dẫn là một cải tiến lớn, tạo nên thế hệ máy tính mới, có kích thước nhỏ hơn thế hệ đầu tiên. Chúng cũng rẻ hơn, tiêu thụ ít điện năng hơn, đáng tin cậy hơn và chạy nhanh hơn so với các máy tính làm bằng đèn điện tử chân không. Máy tính thế hệ thứ hai nhanh hơn máy tính thế hệ trước hàng chục lần. Chẳng hạn, chiếc IBM 7090 có thể tính được 229 000 phép tính mỗi giây. Chiếc máy tính thế hệ thứ hai được đưa vào nước ta năm 1968 là Minsk-22 (Hình 1.5) được sản xuất tại nước cộng hoà Belarus vào khoảng năm 1965.\nĐặc điểm máy tính thế hệ thứ hai:\n- Thành phần điện tử chính: bóng bán dẫn.\n- Bộ nhớ: lõi từ, băng từ.\n- Kích thước: lớn (bộ phận xử lí và tính toán lớn như những chiếc tủ).\n- Thiết bị vào – ra: máy đọc và in băng đục lỗ, máy đọc và in băng từ.\n- Ví dụ: IBM 7090 (1959), IBM 7094 (1962), UNIVAC 1107 (1960),...\n\n:::figure ref=\"Hình 1.5\" caption=\"Máy tính Minsk-22\"\n:::\n\n**Thế hệ thứ ba (1965 – 1974)**\nMáy tính thế hệ thứ ba là máy tính được chế tạo dựa trên các mạch tích hợp (IC – Integrated Circuit). Công nghệ này làm giảm kích thước và tăng tốc độ tính toán của máy tính so với thế hệ thứ hai. Chẳng hạn, IBM System/360 Model 30 có thể thực hiện khoảng 1 triệu lệnh mỗi giây và quản lí được 8 MB bộ nhớ. Chiếc máy tính thế hệ thứ ba được đưa vào nước ta năm 1967 thuộc họ IBM System/360 (Hình 1.6).\n\n:::figure ref=\"Hình 1.6\" caption=\"Máy tính IBM System/360\"\n:::\n\n<!-- page:9 -->\nĐặc điểm máy tính thế hệ thứ ba:\n- Thành phần điện tử chính: mạch tích hợp.\n- Bộ nhớ: lõi từ lớn, băng từ, đĩa từ.\n- Kích thước: lớn (tương đương một chiếc bàn làm việc).\n- Thiết bị vào – ra: được bổ sung bàn phím, màn hình, máy in,...\n- Ví dụ: dòng máy IBM System/360 (1964), IBM System/370 (1970), PDP-11 (1970), UNIVAC 1108 (1964),...\n\n**Thế hệ thứ tư (1974 – 1990)**\nMạch tích hợp cỡ rất lớn (VLSI – Very Large Scale Integration) tạo nên những bộ xử lí nguyên khối, chứa hàng chục nghìn đến hàng triệu linh kiện bán dẫn được gọi là những bộ vi xử lí. Máy tính dựa trên công nghệ vi xử lí được gọi là máy vi tính. Bộ xử lí 80386 XS (1988) của tập đoàn Intel có thể thực hiện khoảng 5 triệu phép tính mỗi giây và quản lí được 4 GB bộ nhớ. Chiếc Micral (1973) là một trong những máy vi tính đầu tiên.\nĐặc điểm máy tính thế hệ thứ tư:\n- Thành phần điện tử chính: mạch tích hợp cỡ rất lớn và bộ vi xử lí.\n- Bộ nhớ: CD, RAM, ROM, USB, SSD,...\n- Kích thước: nhỏ, có thể đặt trên bàn.\n- Thiết bị vào – ra: được bổ sung thiết bị trỏ, máy quét,...\n- Mạng: một nhóm gồm hai hoặc nhiều máy tính được liên kết với nhau.\n- Ví dụ: IBM PC, STAR 1000, APPLE II, Apple Macintosh,...\n\n**Thế hệ thứ năm (1990 – ngày nay)**\nTiến bộ công nghệ vào những năm 1980 cho phép tích hợp hàng chục triệu linh kiện bán dẫn vào một mạch được gọi là mạch tích hợp cỡ siêu lớn (ULSI – Ultra Large Scale Integration). Ngoài ra, kĩ thuật xử lí song song cũng là một bước tiến quan trọng giúp tăng hiệu suất tính toán đáng kể và giảm chi phí. Nhờ đó, máy tính thế hệ thứ năm có một số khả năng xử lí thông tin trong thế giới thực giống con người như: cảm nhận, suy luận, tương tác,... được gọi là trí tuệ nhân tạo.\nĐặc điểm máy tính thế hệ thứ năm:\n- Thành phần điện tử chính: mạch tích hợp cỡ siêu lớn.\n- Kích thước: nhỏ, có thể mang theo người (di động) và có dung lượng lưu trữ lớn.\n- Thiết bị vào – ra: được bổ sung thiết bị nhận dạng tiếng nói, hình ảnh, chuyển động,...\n- Ví dụ: điện thoại thông minh, loa thông minh, kính thông minh,...\n\n:::note\nMáy tính điện tử ra đời vào những năm 1940. Năm thế hệ của máy tính điện tử được đánh dấu bởi những tiến bộ công nghệ nhằm thu nhỏ các linh kiện điện tử, tích hợp chúng vào những thiết bị nhỏ, có tốc độ xử lí lớn, độ tin cậy cao, có khả năng kết nối toàn cầu, tiêu thụ ít năng lượng và được trang bị nhiều ứng dụng thân thiện với con người.\n:::\n\n:::question\nBộ vi xử lí là linh kiện máy tính dựa trên công nghệ nào?\nA. Đèn điện tử chân không.\nB. Linh kiện bán dẫn đơn giản.\nC. Mạch tích hợp hàng chục, hàng trăm linh kiện bán dẫn.\nD. Mạch tích hợp cỡ lớn, gồm hàng chục nghìn đến hàng triệu linh kiện bán dẫn.\n:::\n\n<!-- page:10 -->\n### 3. MÁY TÍNH THAY ĐỔI THẾ GIỚI NHƯ THẾ NÀO?\n\n:::activity title=\"Hoạt động 2. Sự thay đổi\"\nEm hãy lấy ba ví dụ cho thấy máy tính làm thay đổi sâu sắc cuộc sống của con người.\n:::\n\nMáy tính đã thay đổi thế giới theo nhiều cách. Đó là do chúng có thể tiếp nhận mệnh lệnh của con người để hoạt động một cách bền bỉ, xử lí dữ liệu chính xác, với dung lượng lớn, tốc độ cao. Hơn thế, bằng cách rút ra những quy luật trong quá trình hoạt động, tạo ra những mệnh lệnh máy tính mới, máy tính có thể tự thay đổi, trở nên thông minh hơn, cụ thể là:\n- Trong lĩnh vực y tế, những thiết bị nhỏ gọn như đồng hồ thông minh có thể theo dõi sức khoẻ thường xuyên, phát hiện kịp thời những hiện tượng bất thường của cơ thể và đưa ra những phản hồi hợp lí như tự động thông báo đến người thân, cơ sở y tế hay dịch vụ cấp cứu.\n- Trong lĩnh vực giáo dục, Internet là kho thông tin khổng lồ, giúp con người có thể học mọi nơi, mọi lúc, giúp các giáo viên hỗ trợ học sinh từ xa, giúp các nhà khoa học, các chuyên gia, các nhà giáo dục phổ biến kiến thức, kĩ năng,... một cách hiệu quả.\n- Trong lĩnh vực kinh tế, các giao dịch tăng lên nhanh chóng trong môi trường kĩ thuật số. Cả người tiêu dùng và nhà cung ứng hàng hoá, dịch vụ đều được hỗ trợ để đa dạng hoá hình thức giao dịch, giúp cho nền kinh tế trở nên năng động hơn, nền kinh tế nhờ đó được phát triển.\n- Trong lĩnh vực quốc phòng, những thiết bị bay thông minh có thể hỗ trợ quan sát vùng trời, vùng biển, lãnh thổ; những khí tài có tính tự động cao, nhanh và chính xác có thể giúp quân đội bảo vệ Tổ quốc, giữ gìn an ninh quốc phòng.\n- Trong lĩnh vực an toàn xã hội, các thiết bị thu nhận thông tin ở nơi công cộng như camera an ninh có thể phát hiện những hiện tượng vi phạm pháp luật, gây mất an toàn xã hội, giúp người dân và các cơ quan chức năng kịp thời xử lí, giữ gìn cuộc sống bình yên.\n\nVì máy tính là công cụ hỗ trợ con người đắc lực trong hoạt động trí óc, tạo nên một môi trường học tập, lao động, giải trí, giao tiếp,... nên con người cũng dần thay đổi hành vi của mình để thích nghi với môi trường mới. Sự thay đổi ấy góp phần tạo nên những chuyển biến mạnh mẽ trong mọi lĩnh vực, từ nghiên cứu khoa học, giáo dục, y tế, đến quản lí xã hội, phát triển kinh tế,...\n\n:::note\nThế giới đang biến đổi nhanh chóng và sâu sắc nhờ sự phát triển của công nghệ máy tính.\n:::\n\n**Luyện tập**\n1. Em hãy nêu một ví dụ cho thấy sự khác nhau rõ ràng trong hoạt động học tập khi chưa có và khi có các thiết bị công nghệ số hiện nay.\n2. Em hãy nêu ví dụ về một ứng dụng mà em cho là thông minh của những máy tính thế hệ mới.\n\n**Vận dụng**\n1. Em hãy cho biết vào thời điểm đất nước ta hoàn toàn thống nhất, năm 1975, những thế hệ máy tính điện tử nào đã xuất hiện ở nước ta.\n2. Em hãy đưa ra một dự báo về ứng dụng của máy tính trong tương lai. Hãy giải thích cơ sở của dự báo đó."
+    },
+    {
+      "metadata": {
+        "grade": 8,
+        "subject": "Tin học",
+        "strand": "Máy tính và cộng đồng",
+        "topic": "Thông tin trong môi trường số",
+        "lesson_title": "Thông tin trong môi trường số",
+        "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI02",
+        "curriculum": "GDPT 2018",
+        "book_id": "08-sgk-tin-hoc-8",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nêu được các đặc điểm cơ bản của thông tin số: đa dạng, thu thập nhanh, lưu trữ khổng lồ, có tính bản quyền, độ tin cậy khác nhau, xử lí hiệu quả.",
+        "Trình bày được tầm quan trọng của việc biết khai thác các nguồn thông tin đáng tin cậy."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Đặc điểm của thông tin số",
+          "type": "definition",
+          "statement": "Thông tin số dễ dàng sao chép, lan truyền nhanh chóng, có dung lượng lưu trữ lớn, nguồn phát hành đa dạng và có độ tin cậy không đồng đều."
+        },
+        {
+          "concept": "Đánh giá độ tin cậy của thông tin số",
+          "type": "procedure",
+          "statement": "Đánh giá độ tin cậy của nguồn tin dựa trên tác giả, cơ quan phát hành chính thống, tính cập nhật, bằng chứng kiểm chứng và mục đích xuất bản."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng địa chỉ ô tuyệt đối và tương đối hoạt động giống nhau khi kéo sao chép công thức trong bảng tính.",
+          "remediation": "Địa chỉ tương đối tự động tịnh tiến theo dòng/cột, còn địa chỉ tuyệt đối cố định hàng và cột bằng dấu $."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 2. Thông tin trong môi trường số\n\n:::objectives\n- Nêu được các đặc điểm của thông tin số: đa dạng, được thu thập ngày càng nhanh và nhiều, được lưu trữ với dung lượng khổng lồ bởi nhiều tổ chức và cá nhân, có tính bản quyền, có độ tin cậy rất khác nhau, có các công cụ tìm kiếm, chuyển đổi, truyền và xử lí hiệu quả.\n- Trình bày được tầm quan trọng của việc biết khai thác các nguồn thông tin đáng tin cậy, nêu được ví dụ minh hoạ.\n:::\n\n:::activity title=\"Hoạt động 1. Ảnh in và ảnh số\"\nTrong tập ảnh cũ, Khoa thấy bức ảnh ruộng bậc thang. Để chia sẻ ảnh với An mà không cần phải đến nhà bạn, Khoa đã dùng điện thoại thông minh chụp lại bức ảnh và gửi cho An qua thư điện tử. Em hãy trả lời các câu hỏi sau:\n1. An có thể nhận được ảnh bằng cách nào?\n2. Sau khi An nhận được ảnh, Khoa có bị mất bức ảnh gốc không?\n3. An có thể lưu trữ ảnh vào những thiết bị nào?\n:::\n\n:::figure ref=\"Hình 2.1\" caption=\"Bức ảnh được chụp lại và gửi qua mạng\"\n:::\n\n### 1. THÔNG TIN TRONG MÔI TRƯỜNG SỐ\n\n#### a) Thông tin số\nTrong Hoạt động 1, bằng thao tác chụp lại bức ảnh, Khoa đã tạo ra một bức ảnh số. Khác với bức ảnh trên giấy, bức ảnh số được tạo ra không tốn vật liệu và khi Khoa gửi cho An, Khoa không bị mất đi bức ảnh đó.\n\nThông tin được mã hoá thành dãy bit, được chuyển vào máy tính, điện thoại thông minh, máy tính bảng,... để có thể lan truyền, trao đổi trong môi trường kĩ thuật số còn được gọi ngắn gọn là thông tin số.\n\n<!-- page:12 -->\nThông tin số có thể được truy cập từ xa thông qua kết nối Internet. Chẳng hạn, khi được Khoa chia sẻ, An có thể vào hộp thư điện tử của mình để nhận ảnh mà không cần nhận trực tiếp từ Khoa như nhận bức ảnh in trên giấy. An có thể lưu ảnh về máy tính hoặc điện thoại của mình và chỉnh sửa bằng phần mềm ứng dụng rồi tiếp tục chia sẻ cho người khác.\n\nThông tin số dễ dàng được nhân bản và chia sẻ. Thông tin số còn có thể được lan truyền tự động do nhiều thiết bị được đồng bộ với nhau. Điều đó khiến cho em khó biết được thiết bị nào đã nhận được thông tin hoặc thông tin sẽ lan rộng đến mức nào. Thông tin số khó bị xoá bỏ hoàn toàn.\n\n:::note\nThông tin số có những đặc điểm chính sau:\n- Thông tin số dễ dàng được nhân bản và lan truyền nhưng khó bị xoá bỏ hoàn toàn.\n- Thông tin số có thể được truy cập từ xa nếu người quản lí thông tin đó cho phép.\n:::\n\n:::activity title=\"Hoạt động 2. Thông tin số\"\nKhoa gửi cho An bức ảnh ruộng bậc thang qua thư điện tử. Nhận được, An chỉnh sửa lại ảnh cho đẹp hơn và sử dụng nó làm nền cho ảnh của mình rồi đưa lên trang cá nhân trên mạng xã hội. Em hãy trả lời các câu hỏi sau:\n1. Máy chủ của dịch vụ thư điện tử có lưu trữ bức ảnh Khoa gửi không?\n2. Những ai có thể xem được bức ảnh An đưa lên mạng xã hội?\n3. An có thể gửi ảnh sau khi chỉnh sửa cho Khoa hoặc các bạn khác được không?\n:::\n\n:::figure ref=\"Hình 2.2\" caption=\"Bức ảnh được sử dụng làm nền\"\n:::\n\n#### b) Thông tin số trong xã hội\nKhi bức ảnh đã được chia sẻ qua một ứng dụng, ví dụ thư điện tử, mạng xã hội, nó sẽ được ứng dụng đó lưu trữ lại và cho phép một số người được tiếp cận hay tiếp tục chia sẻ. Thông tin số có thể được lưu trữ với dung lượng rất lớn bởi nhiều cá nhân, tổ chức và được cấp quyền truy cập khác nhau.\n\nKhông phải mọi thông tin trên mạng đều chân thực. An có thể lấy bức ảnh ruộng bậc thang được chụp ở Lào Cai làm nền cho ảnh của mình, nhưng không có nghĩa là An đã tới Lào Cai. Thông tin số dễ dàng được chỉnh sửa và lại tiếp tục được lan truyền trên mạng. Thông tin số có độ tin cậy rất khác nhau, phụ thuộc vào nguồn gốc và mục tiêu thông tin.\n\n<!-- page:13 -->\n:::note\n- Thông tin số đa dạng, được thu thập nhanh, được lưu trữ với dung lượng rất lớn bởi nhiều tổ chức và cá nhân.\n- Có nhiều công cụ hỗ trợ tìm kiếm, truy cập, lưu trữ, xử lí và chia sẻ thông tin số.\n- Quyền tác giả của thông tin số được pháp luật bảo hộ.\n- Thông tin số có mức độ tin cậy khác nhau.\n- Thông tin số cần được quản lí, khai thác an toàn và có trách nhiệm.\n:::\n\n:::question\nEm hãy chọn phương án ghép đúng:\nThông tin số được nhiều tổ chức và cá nhân lưu trữ với dung lượng rất lớn,\nA. được truy cập tự do và có độ tin cậy khác nhau.\nB. được bảo hộ quyền tác giả và không đáng tin cậy.\nC. được bảo hộ quyền tác giả và có độ tin cậy khác nhau.\nD. được bảo hộ quyền tác giả và rất đáng tin cậy.\n:::\n\n### 2. THÔNG TIN ĐÁNG TIN CẬY\n\n:::activity title=\"Hoạt động 3. Tin giả\"\n1. Em hãy kể lại một nội dung trên mạng mà em biết đó là tin giả.\n2. Tin giả đó gây ra tác hại gì nếu người đọc tin vào điều đó?\n3. Làm thế nào để em biết đó là tin giả?\n:::\n\n:::figure ref=\"Hình 2.3\" caption=\"Tin giả\"\n:::\n\nKhông phải mọi thông tin chúng ta nghe thấy, xem được hay đọc được đều là sự thật. Internet là một kho thông tin khổng lồ. Tuy nhiên, nhiều thông tin trên Internet có thể không đáng tin cậy. Thông tin không đáng tin cậy có thể là:\n- Thông tin không trung thực, mang tính chất lừa dối.\n- Thông tin đồn thổi, dẫn em đến kết luận thiếu căn cứ.\n- Thông tin thiếu kiểm chứng dẫn em đến quyết định sai lầm.\n\nThông tin không đáng tin cậy có giá trị sử dụng thấp, thậm chí không sử dụng được. Việc xác định thông tin đáng tin cậy và biết khai thác nguồn thông tin đáng tin cậy rất quan trọng vì điều đó giúp em đưa ra những quyết định đúng đắn. Chẳng hạn, nếu không biết khai thác nguồn thông tin đáng tin cậy mà tin vào những quảng cáo quá mức, em có thể tiêu tiền một cách lãng phí. Sau đây là một số gợi ý giúp em xác định được thông tin đáng tin cậy hay không:\n\n**Xác định nguồn thông tin**: Thẩm quyền và uy tín của tổ chức hay cá nhân cung cấp thông tin ảnh hưởng đến giá trị và độ tin cậy của thông tin. Chẳng hạn, thông tin từ blog có độ tin cậy thấp vì ai cũng có thể viết blog. Hoặc các nhà sản xuất có thể phóng đại lợi ích của dịch vụ hay sản phẩm mà họ cung cấp, trong khi hạ thấp vai trò của đối thủ cạnh tranh.\n\n<!-- page:14 -->\n**Phân biệt ý kiến và sự kiện**: Ý kiến là quan điểm, không phải sự kiện. Trong khi các ý kiến cần được xem xét và có thể cũng thú vị nhưng độ tin cậy của chúng thấp hơn sự kiện vì mang nhiều cảm xúc và định kiến cá nhân. Chẳng hạn phát biểu: \"Tôi tin rằng việc đó đã xảy ra!\" không có nghĩa rằng sự kiện được nói tới đã xảy ra trong thực tế.\n\n**Kiểm tra chứng cứ của kết luận**: Những kết luận không có chứng cứ, cũng giống như những ý kiến mang tính chất cá nhân nên có độ tin cậy rất thấp. Chẳng hạn, sau khi xem một bộ phim, một người nhận xét: \"Tôi nghĩ đây là bộ phim hoạt hình hay nhất mọi thời đại\". Phát biểu này rõ ràng là quan điểm cá nhân và vì vậy cần được xử lí một cách thận trọng.\n\n**Đánh giá tính thời sự của thông tin**: Thời điểm công bố thông tin quan trọng vì nó quyết định thông tin có còn ý nghĩa không hay đã trở nên lỗi thời. Chẳng hạn, nội dung những trang web đã lâu không được cập nhật thường có độ tin cậy thấp.\n\n:::note\n- Thông tin đáng tin cậy giúp em đưa ra kết luận đúng, quyết định hành động đúng và giải quyết được các vấn đề đặt ra.\n- Một số cách xác định thông tin có đáng tin cậy hay không: kiểm tra nguồn thông tin; phân biệt ý kiến với sự kiện; kiểm tra chứng cứ của kết luận; đánh giá tính thời sự của thông tin.\n:::\n\n**Luyện tập**\n1. Em hãy kể tên ba ứng dụng thu thập nhiều thông tin từ người sử dụng và trả lời các câu hỏi sau:\na) Tổ chức, cá nhân nào sở hữu các ứng dụng đó?\nb) Mỗi ứng dụng thu thập dạng thông tin nào?\n2. Em hãy đánh giá độ tin cậy của thông tin được cung cấp từ ba ứng dụng ở Câu 1.\n\n**Vận dụng**\n1. Em hãy tìm kiếm trên Internet thông tin về một đội bóng, một cầu thủ hoặc một nhân vật mà em yêu thích.\n2. Em hãy phân tích mức độ tin cậy của nguồn tin tìm được ở Câu 1 và trình bày một bài giới thiệu về đội bóng, cầu thủ hoặc nhân vật đó.\n3. Em hãy kể một ví dụ về tin đồn (trong cuộc sống hoặc trên mạng) và trả lời các câu hỏi sau:\na) Tin đồn đó xuất hiện từ sự việc nào?\nb) Tác hại của tin đồn đó là gì?\n\n<!-- page:15 -->"
+    },
+    {
+      "metadata": {
+        "grade": 8,
+        "subject": "Tin học",
+        "strand": "Máy tính và cộng đồng",
+        "topic": "Khai thác thông tin số",
+        "lesson_title": "Thực hành: Khai thác thông tin số",
+        "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI03",
+        "curriculum": "GDPT 2018",
+        "book_id": "08-sgk-tin-hoc-8",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Sử dụng thành thạo công cụ tìm kiếm, xử lí và trao đổi thông tin trong môi trường số.",
+        "Chủ động tìm kiếm thông tin phục vụ nhiệm vụ học tập và đánh giá lợi ích của thông tin thu được."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Kĩ năng tìm kiếm thông tin nâng cao",
+          "type": "procedure",
+          "statement": "Sử dụng từ khóa chính xác, toán tử tìm kiếm logic và các bộ lọc tìm kiếm (thời gian, định dạng file, trang web nguồn) để thu hẹp kết quả."
+        },
+        {
+          "concept": "Xử lí và tổng hợp thông tin",
+          "type": "procedure",
+          "statement": "Chọn lọc, trích dẫn nguồn hợp pháp, tổng hợp thông tin từ nhiều nguồn tin cậy để giải quyết vấn đề học tập và đời sống."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng địa chỉ ô tuyệt đối và tương đối hoạt động giống nhau khi kéo sao chép công thức trong bảng tính.",
+          "remediation": "Địa chỉ tương đối tự động tịnh tiến theo dòng/cột, còn địa chỉ tuyệt đối cố định hàng và cột bằng dấu $."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 3. Thực hành: Khai thác thông tin số\n\n:::objectives\n- Sử dụng được công cụ tìm kiếm, xử lí và trao đổi thông tin trong môi trường số. Nêu được ví dụ minh hoạ.\n- Chủ động tìm kiếm được thông tin để thực hiện nhiệm vụ cụ thể.\n- Đánh giá được lợi ích của thông tin tìm được trong giải quyết vấn đề, nêu được ví dụ minh hoạ.\n:::\n\n**Khởi động**\n*Minh*: Khi bật đèn để căn phòng tràn ngập ánh sáng, khi lái một chiếc ô tô, hay chỉ đơn giản là nấu cơm, mọi người đều đang sử dụng năng lượng.\n*Khoa*: Hầu hết năng lượng đến từ nhiên liệu hoá thạch như xăng và than.\n*An*: Trái Đất mất hàng triệu năm để tạo ra nhiên liệu hoá thạch. Các bạn có tưởng tượng được, một ngày nào đó, chúng sẽ cạn kiệt và biến mất không. Chúng ta có thể làm gì để tránh thảm hoạ đó?\n*Minh*: Khám phá các nguồn năng lượng khác để thay thế. Đó là những nguồn năng lượng dường như không bao giờ cạn kiệt như nắng, gió, nước và thậm chí là rác thải.\n*Khoa*: Điện gió, điện mặt trời và cả thuỷ điện nữa đều có những nhược điểm. Chúng ta cần tìm hiểu thông tin đầy đủ hơn.\n\nEm hãy tạo một bài trình chiếu với chủ đề Năng lượng tái tạo để giải quyết những băn khoăn của các bạn. Em có thể khai thác thông tin số để có thêm thông tin cho bài trình chiếu.\n\n### NHIỆM VỤ 1. HÌNH THÀNH Ý TƯỞNG VÀ CẤU TRÚC BÀI TRÌNH CHIẾU VỀ CHỦ ĐỀ NĂNG LƯỢNG TÁI TẠO\n\n**Yêu cầu**\n- Xây dựng ý tưởng cho bài trình chiếu.\n- Xây dựng cấu trúc bài trình chiếu.\n\n**Hướng dẫn**\n- *Bước 1*. Em hãy nêu một khía cạnh hay một vấn đề cụ thể về năng lượng tái tạo mà em định trình bày như thuỷ điện, điện gió, điện mặt trời,... hoặc năng lượng tái tạo tại địa phương, nơi em đang sinh sống.\n- *Bước 2*. Phát triển ý tưởng thành nội dung cụ thể của bài trình chiếu. Nội dung có thể sắp xếp theo trình tự lôgic và thể hiện dưới dạng những câu hỏi để thuận lợi cho việc tìm tư liệu. Chẳng hạn:\n  1) Năng lượng tái tạo là gì?\n  2) Nguồn năng lượng nào sản xuất ra điện ở nơi em sinh sống? Ưu, nhược điểm của nguồn năng lượng đó là gì?\n\n<!-- page:16 -->\n  3) Hãy chọn một nguồn năng lượng thay thế. Ưu, nhược điểm của nguồn năng lượng được chọn là gì?\n  4) Loại năng lượng nào sẽ thay thế xăng dầu hiện đang được sử dụng cho ô tô, xe máy,...?\n  5) Nếu được quyết định thiết kế một nhà máy điện, em sẽ chọn cách nào để sản xuất điện? Tại sao cách đó tốt hơn những cách khác?\n- *Bước 3*. Xác định mức độ, yêu cầu cụ thể với bài trình chiếu. Ví dụ:\n  - Bài trình chiếu khoảng 10 trang: trang tiêu đề, trang dàn ý, trang giới thiệu vấn đề, một số trang nội dung, trang kết luận và trang tài liệu tham khảo.\n  - Mỗi trang nội dung không quá 6 mục; mỗi mục không quá 2 dòng.\n  - Bài trình chiếu cần có ít nhất 2 hình ảnh minh hoạ cho nội dung trình bày.\n\n### NHIỆM VỤ 2. TÌM KIẾM VÀ ĐÁNH GIÁ THÔNG TIN\n\n**Yêu cầu**\n- Tìm kiếm, khai thác tư liệu trong môi trường số theo chủ đề năng lượng tái tạo.\n- Đánh giá lợi ích của thông tin tìm được để giải quyết vấn đề năng lượng tái tạo.\n\n**Hướng dẫn**\n- *Bước 1*. Tìm kiếm thông tin. Sử dụng máy tìm kiếm với các từ khoá tìm kiếm như \"năng lượng tái tạo\", \"năng lượng thay thế\", \"ưu, nhược điểm của thuỷ điện\", \"ưu, nhược điểm của điện gió\",...\n- *Bước 2*. Ghi chép kết quả tìm kiếm để thuận tiện cho việc đánh giá và tham khảo. Bảng 3.1 là một ví dụ.\n\n| STT | Nội dung | Địa chỉ trang web | Nguồn gốc | Thời gian |\n| --- | --- | --- | --- | --- |\n| 1 | Khái niệm chung về các nguồn năng lượng | https://hvacr.vn/diendan/ | Cộng đồng Cơ Điện Lạnh Việt Nam | 2008 |\n| 2 | Năng lượng tái tạo sẽ thống trị công suất điện toán thế giới | https://www.evn.com.vn/ | Tập đoàn Điện lực Việt Nam | 2022 |\n| 3 | Quy hoạch điện VIII: Ưu tiên phát triển năng lượng tái tạo | http://www.erea.gov.vn/vi-VN | Bộ Công Thương | 2021 |\n\n- *Bước 3*. Đánh giá thông tin. Trước khi sử dụng thông tin để minh hoạ cho lập luận của mình, em cần đánh giá lợi ích của thông tin bằng cách trả lời một số câu hỏi như:\n  - Thông tin có thực sự phù hợp với nội dung trình bày không? Chẳng hạn, kiến thức chung về các nguồn năng lượng sẽ không đáp ứng được yêu cầu dự báo phát triển của các nguồn năng lượng.\n  - Nguồn tin có đáng tin cậy không? Chẳng hạn, với nội dung quy hoạch cơ cấu nguồn điện, thông tin từ cơ quan chính phủ đáng tin cậy hơn thông tin trên các diễn đàn hay trang web của doanh nghiệp.\n\n<!-- page:17 -->\n:::figure ref=\"Hình 3.1\" caption=\"Trang web có địa chỉ ...gov.vn là trang thông tin của cơ quan chính phủ\"\n:::\n\n### NHIỆM VỤ 3. XỬ LÍ VÀ TRAO ĐỔI THÔNG TIN\n\n**Yêu cầu**\n- Tạo bài trình chiếu theo cấu trúc đã định.\n- Biên tập nội dung bài trình chiếu.\n- Chia sẻ bài trình chiếu trong môi trường số.\n\n**Hướng dẫn**\n- *Bước 1*. Tạo bài trình chiếu\n  - Tạo các trang của bài trình chiếu theo cấu trúc đã định (tham khảo Hình 3.2, Hình 3.3, Hình 3.4).\n  - Soạn nội dung từng trang sao cho phù hợp với lập luận của cả bài trình chiếu.\n  - Sử dụng thông tin đã được chọn làm tư liệu tham khảo cho các trang nội dung.\n\n:::figure ref=\"Hình 3.2\" caption=\"Trang dàn ý\"\n:::\n\n:::figure ref=\"Hình 3.3\" caption=\"Trang nội dung\"\n:::\n\n<!-- page:18 -->\n:::figure ref=\"Hình 3.4\" caption=\"Trang tài liệu tham khảo\"\n:::\n\n- *Bước 2*. Biên tập nội dung\n  - Biên tập nội dung sao cho mỗi trang không quá 6 mục; mỗi mục không quá 2 dòng.\n  - Sử dụng phần mềm xử lí hình ảnh để tạo và sửa hình ảnh minh hoạ phù hợp với nội dung.\n- *Bước 3*. Chia sẻ bài trình chiếu\n  - Lựa chọn phương tiện kĩ thuật số để chia sẻ bài trình chiếu: thư điện tử, mạng xã hội, không gian lưu trữ dùng chung,...\n  - Giải thích phương án lựa chọn của em theo các tiêu chí: dễ sử dụng và an toàn dữ liệu.\n\n**Luyện tập**\n1. Để tìm hiểu về cách sử dụng một chiếc máy ảnh mới, nguồn thông tin nào sau đây cần được tham khảo nhất?\nA. Hướng dẫn của một người đã từng chụp ảnh.\nB. Hướng dẫn sử dụng của nhà sản xuất.\nC. Hướng dẫn của một người giỏi Tin học.\nD. Câu trả lời trên một số diễn đàn về chụp ảnh.\n2. Để tìm hiểu về một đội bóng đá ở châu Phi, nguồn thông tin nào sau đây đáng tin cậy nhất?\nA. Nguồn tin từ câu lạc bộ người hâm mộ đội bóng đó.\nB. Nguồn tin từ câu lạc bộ của đội bóng đối thủ.\nC. Nguồn tin từ Liên đoàn bóng đá châu Phi.\nD. Nguồn tin từ diễn đàn Bóng đá Việt Nam.\n\n**Vận dụng**\nEm hãy tìm thông tin về một đội bóng, một cầu thủ hay một nghệ sĩ mà em hâm mộ. Hãy đánh giá những nguồn thông tin tìm được."
+    },
+    {
+      "metadata": {
+        "grade": 8,
+        "subject": "Tin học",
+        "strand": "Máy tính và cộng đồng",
+        "topic": "Đạo đức, pháp luật và văn hoá trong môi trường số",
+        "lesson_title": "Đạo đức và văn hoá trong sử dụng công nghệ kĩ thuật số",
+        "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI04",
+        "curriculum": "GDPT 2018",
+        "book_id": "08-sgk-tin-hoc-8",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết và giải thích được một số hành vi vi phạm đạo đức, pháp luật hoặc thiếu văn hóa trong môi trường mạng.",
+        "Có ý thức trách nhiệm, bảo đảm các sản phẩm số do bản thân tạo ra tuân thủ bản quyền, văn hóa và pháp luật."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Bản quyền và sở hữu trí tuệ số",
+          "type": "rule",
+          "statement": "Mọi sản phẩm số (bài viết, hình ảnh, âm thanh, phần mềm) đều thuộc quyền sở hữu của tác giả; việc sao chép, chia sẻ không xin phép hoặc không ghi nguồn là vi phạm bản quyền."
+        },
+        {
+          "concept": "Văn hóa ứng xử trên mạng",
+          "type": "rule",
+          "statement": "Giao tiếp lịch sự, tôn trọng người khác, không chia sẻ tin giả, không tham gia các hành vi bạo lực mạng hoặc xúc phạm nhân phẩm người khác."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng địa chỉ ô tuyệt đối và tương đối hoạt động giống nhau khi kéo sao chép công thức trong bảng tính.",
+          "remediation": "Địa chỉ tương đối tự động tịnh tiến theo dòng/cột, còn địa chỉ tuyệt đối cố định hàng và cột bằng dấu $."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 4. Đạo đức và văn hoá trong sử dụng công nghệ kĩ thuật số\n\n:::objectives\n- Nhận biết và giải thích được một số biểu hiện vi phạm đạo đức và pháp luật, biểu hiện thiếu văn hoá khi sử dụng công nghệ kĩ thuật số.\n- Bảo đảm được các sản phẩm số do bản thân tạo ra thể hiện được đạo đức, tính văn hoá và không vi phạm pháp luật.\n:::\n\n**Khởi động**\nKhoa chia sẻ cho An bức ảnh ruộng bậc thang mà mình đã chụp.\n- Trường hợp 1: An không hỏi ý kiến Khoa, tự mình chỉnh sửa bức ảnh và sử dụng làm nền cho ảnh của mình rồi đưa lên trang cá nhân trên mạng xã hội. An viết chú thích cho bức ảnh: *Thật tuyệt khi được đến thăm nơi này.*\n- Trường hợp 2: An xin phép Khoa, chỉnh sửa lại bức ảnh cho đẹp hơn rồi đưa lên trang cá nhân trên mạng xã hội. An viết chú thích cho bức ảnh: *Đất nước ta thật là đẹp (người chụp Lê Khoa).*\n\nTheo em, An nên làm theo cách nào? Vì sao?\n\n### 1. BIỂU HIỆN VI PHẠM KHI SỬ DỤNG CÔNG NGHỆ KĨ THUẬT SỐ\n\n:::activity title=\"Hoạt động 1. Biểu hiện nào là vi phạm?\"\nTừ hiểu biết của em, hãy thảo luận với các bạn về một vài biểu hiện vi phạm đạo đức và pháp luật hay biểu hiện thiếu văn hoá khi sử dụng công nghệ kĩ thuật số.\n:::\n\nCông nghệ kĩ thuật số mang đến cho em rất nhiều lợi ích nhưng cũng tiềm ẩn những vấn nạn nhất định. Đó là những biểu hiện thiếu văn hoá, vi phạm đạo đức hoặc thậm chí vi phạm pháp luật của người sử dụng hay người tạo ra những nội dung số. Có thể kể ra một số biểu hiện vi phạm đạo đức, pháp luật hay thiếu văn hoá khi sử dụng công nghệ kĩ thuật số như:\n- Quay phim trong rạp chiếu phim.\n- Chụp ảnh ở nơi không cho phép (Hình 4.1).\n- Ghi âm trái phép các cuộc nói chuyện.\n- Tải về máy tính cá nhân các tệp bài hát, video có bản quyền để sử dụng mà chưa được phép.\n- Sao chép thông tin từ một trang web và coi đó là của mình.\n- Sử dụng phần mềm bẻ khoá.\n- Phát trực tiếp (livestream) hoặc chia sẻ các vụ bạo lực học đường. Đưa lên mạng thông tin cá nhân của người khác mà chưa được phép.\n- Tham gia, chia sẻ, quảng cáo cho các trang web cổ vũ bạo lực, đánh bạc,...\n\nEm cần tìm hiểu thông tin, trang bị cho mình những hiểu biết, những kiến thức pháp luật (Hình 4.2) để có nhận thức đúng đắn và bảo đảm rằng mình sử dụng công nghệ kĩ thuật số có trách nhiệm, tránh vi phạm pháp luật và các chuẩn mực về văn hoá, đạo đức của xã hội.\n\n<!-- page:20 -->\n:::figure ref=\"Hình 4.1\" caption=\"Biển cấm quay phim, chụp ảnh\"\n:::\n\n:::figure ref=\"Hình 4.2\" caption=\"Một chương trình cung cấp kiến thức mà học sinh cần tìm hiểu\"\n:::\n\n:::note\nBa điều lưu ý để tránh các vi phạm khi sử dụng công nghệ kĩ thuật số:\n- Tìm hiểu thông tin, trang bị cho mình những kiến thức cần thiết.\n- Chỉ sử dụng những sản phẩm số khi có sự cho phép của tác giả hoặc có bản quyền sử dụng.\n- Hầu hết thông tin trên Internet là có bản quyền.\n:::\n\n:::question\n1. Hành động nào sau đây không vi phạm đạo đức và pháp luật?\nA. Đăng tải thông tin sai sự thật lên mạng.\nB. Cố ý nghe, ghi âm trái phép các cuộc nói chuyện.\nC. Tặng đĩa nhạc có bản quyền em đã mua cho người khác.\nD. Tải một bài trình chiếu của người khác từ Internet và sử dụng như là của mình tạo ra.\n2. Nêu một vài hành động chưa đúng của em khi sử dụng công nghệ kĩ thuật số mà em đã mắc phải. Nêu cách em sẽ phòng tránh hoặc từ bỏ vi phạm.\n:::\n\n### 2. TUÂN THỦ NHỮNG QUY ĐỊNH VỀ ĐẠO ĐỨC, VĂN HOÁ VÀ PHÁP LUẬT KHI TẠO RA SẢN PHẨM SỐ\n\nCó nhiều dạng sản phẩm số mà em có thể tạo ra (Hình 4.3), đáp ứng sở thích cũng như nhu cầu học tập, kết nối bạn bè.\n\n:::figure ref=\"Hình 4.3\" caption=\"Các sản phẩm số được tạo bởi học sinh\"\n:::\n\n<!-- page:21 -->\nNhờ công nghệ kĩ thuật số và các thiết bị điện tử thông minh, việc tạo ra các sản phẩm số rất dễ dàng và nhanh chóng. Tuy nhiên, em cần phải bảo đảm được sản phẩm số do bản thân tạo ra thể hiện được đạo đức, tính văn hoá và không vi phạm pháp luật. Để thực hiện được việc đó em cần trang bị cho mình những kiến thức cần thiết và chú ý một số điều sau:\n- **Luôn trung thực trong quá trình tạo ra sản phẩm số**: không sử dụng thông tin giả, thông tin không đáng tin cậy; không sao chép, chỉnh sửa thông tin của người khác rồi coi là của mình. Ở tình huống khởi động của bài, nếu An làm theo trường hợp 1, không hỏi ý kiến Khoa mà chỉnh sửa ảnh rồi viết chú thích làm người xem ảnh hiểu nhầm là An đã đến địa điểm trong ảnh, không ghi chú tác giả bức ảnh là Khoa thì đó là một việc không trung thực. Mặc dù việc này không vi phạm pháp luật nhưng vi phạm đạo đức.\n- **Nên sử dụng thông tin do mình tự tạo** (tự quay video, chụp ảnh, viết nội dung,...), không sử dụng các thông tin có bản quyền nếu chưa mua hoặc chưa xin phép.\n- **Nội dung và hình thức của sản phẩm tạo ra không được vi phạm các quy định, chuẩn mực về đạo đức, văn hoá trong xã hội nói chung**. Ví dụ: chỉ dùng ngôn ngữ lịch sự, không dùng các hình ảnh giật gân, không tiết lộ thông tin cá nhân của người khác,...\n\n:::note\nCần bảo đảm tính văn hoá, thể hiện được đạo đức và tuân thủ pháp luật khi tạo ra các sản phẩm số, giúp tránh được việc lan truyền thông tin sai trái, đồng thời góp phần tạo ra một xã hội số lành mạnh và hợp pháp.\n:::\n\n:::question\nEm có cảnh báo và lời khuyên gì với bạn trong mỗi tình huống dưới đây?\na) Bạn em quay video các bạn trong lớp có hành vi bạo lực và đăng lên mạng xã hội.\nb) Một người bạn sử dụng ảnh em chụp để tham gia một cuộc thi ảnh nhưng chưa có sự đồng ý của em.\n:::\n\n**Luyện tập**\nEm hãy xác định các hành động dưới đây là vi phạm hay không vi phạm đạo đức, pháp luật và văn hoá khi sử dụng công nghệ kĩ thuật số.\na) Chia sẻ thông tin mua bán động vật hoang dã quý hiếm.\nb) Tạo một trang cá nhân để chia sẻ những kinh nghiệm học tập của mình.\nc) Quay và lan truyền video bạo lực học đường.\nd) Sáng tác một bài thơ về lớp và gửi bạn bè cùng đọc.\ne) Tham gia cá cược bóng đá qua Internet.\nf) Chia sẻ địa chỉ một website có chứa các bộ phim không có bản quyền sử dụng.\n\n**Vận dụng**\nEm hãy tạo một sản phẩm số theo cách sáng tạo để hướng dẫn các bạn hiểu đúng về việc sử dụng công nghệ kĩ thuật số. Em hãy đảm bảo sản phẩm của mình thể hiện được đạo đức, tính văn hoá và không vi phạm pháp luật nhé."
+    },
+    {
+      "metadata": {
+        "grade": 8,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Phần mềm bảng tính nâng cao",
+        "lesson_title": "Sử dụng bảng tính giải quyết bài toán thực tế",
+        "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI05",
+        "curriculum": "GDPT 2018",
+        "book_id": "08-sgk-tin-hoc-8",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Giải thích được sự thay đổi địa chỉ tương đối trong công thức khi sao chép.",
+        "Phân biệt rõ địa chỉ tương đối và địa chỉ tuyệt đối của một ô tính.",
+        "Sử dụng bảng tính để giải quyết bài toán tính toán thực tế."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Địa chỉ tương đối",
+          "type": "definition",
+          "statement": "Địa chỉ ô tự động thay đổi tương ứng theo vị trí hàng/cột khi sao chép công thức sang ô khác (ví dụ: A1, C4)."
+        },
+        {
+          "concept": "Địa chỉ tuyệt đối",
+          "type": "definition",
+          "statement": "Địa chỉ ô được cố định và không thay đổi khi sao chép công thức, có kí hiệu $ trước tên cột và trước tên hàng (ví dụ: $F$2)."
+        },
+        {
+          "concept": "Chuyển đổi kiểu địa chỉ",
+          "type": "procedure",
+          "statement": "Nhấn phím F4 sau khi chọn địa chỉ ô để chuyển đổi luân phiên giữa địa chỉ tương đối, tuyệt đối và hỗn hợp."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng địa chỉ ô tuyệt đối và tương đối hoạt động giống nhau khi kéo sao chép công thức trong bảng tính.",
+          "remediation": "Địa chỉ tương đối tự động tịnh tiến theo dòng/cột, còn địa chỉ tuyệt đối cố định hàng và cột bằng dấu $."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 5. Sử dụng bảng tính giải quyết bài toán thực tế\n\n:::objectives\n- Giải thích được sự thay đổi địa chỉ tương đối trong công thức khi sao chép công thức.\n- Giải thích được sự khác nhau giữa địa chỉ tương đối và địa chỉ tuyệt đối của một ô tính.\n- Sử dụng được phần mềm bảng tính trợ giúp giải quyết bài toán thực tế.\n- Sao chép được dữ liệu từ các tệp văn bản, trang trình chiếu sang trang tính.\n:::\n\nBố của Khoa là giám đốc một công ty sản xuất phần mềm máy tính. Bố là người truyền cho Khoa niềm đam mê tin học. Trong kì nghỉ hè vừa qua, để giúp Khoa ôn lại kiến thức và tìm hiểu thêm về phần mềm bảng tính, bố giao cho Khoa tính toán doanh thu một số phần mềm mà công ty của bố sản xuất. Những phần mềm này được đưa lên các chợ ứng dụng trên mạng. Người sử dụng truy cập vào các chợ ứng dụng tìm kiếm phần mềm mà mình cần để mua và cài đặt. Tuỳ theo từng phần mềm, người sử dụng có thể phải trả phí hoặc được miễn phí. Để hoàn thành việc bố giao, Khoa đã tạo bảng tính để lưu thông tin về các phần mềm như minh hoạ trong Hình 5.1.\n\n| TT | Sản phẩm | Đơn giá (đồng) | Số lượt mua | Doanh thu |\n| :--- | :--- | :--- | :--- | :--- |\n| 1 | Quản lí thời gian | 39,999 | 50,000 | |\n| 2 | Trò chơi sáng tạo | 109,000 | 50,000 | |\n| 3 | Thiết kế đồ hoạ | 211,000 | 10,000 | |\n| 4 | Từ điển | 0 | 20,000 | |\n| 5 | Quản lí bán hàng cá nhân | 177,000 | 5,000 | |\n| 6 | Sổ sức khoẻ điện tử | 0 | 10,000,000 | |\n\n*Hình 5.1. Danh sách phần mềm của công ty*\n\nTheo em, bảng tính bạn Khoa tạo ra ở Hình 5.1 có cần bổ sung thông tin gì không?\n\n<!-- page:23 -->\n\n### 1. ĐỊA CHỈ TƯƠNG ĐỐI\n\n#### Hoạt động 1. Tính doanh thu phần mềm\n\nDựa vào thông tin mà bạn Khoa đã lưu trữ trong bảng tính ở Hình 5.1, em hãy thực hiện:\n1. Viết công thức để tính Doanh thu của phần mềm Quản lí thời gian dựa trên Đơn giá và Số lượt mua (đơn giá bằng 0 là phần mềm miễn phí).\n2. Thao tác nào giúp em tính toán doanh thu cho các phần mềm còn lại mà không cần gõ công thức vào từng ô? Khi thực hiện thao tác đó, địa chỉ ô trong công thức sẽ thay đổi như thế nào?\n\nMột trong những ưu điểm nổi bật của chương trình bảng tính là tính toán tự động. Có ưu điểm này là vì chương trình bảng tính cho phép tính toán theo địa chỉ ô. Chương trình bảng tính sử dụng ba loại địa chỉ ô là địa chỉ tương đối, địa chỉ tuyệt đối và địa chỉ hỗn hợp. Trong bài học này, chúng ta sẽ tìm hiểu về địa chỉ tương đối và địa chỉ tuyệt đối.\n\nVí dụ, chúng ta tính Doanh thu của mỗi phần mềm ở Hình 5.1 theo công thức:\nDoanh thu = Đơn giá × Số lượt mua\n\nVì Đơn giá và Số lượt mua thay đổi theo từng phần mềm khác nhau nên cần tạo ra công thức tính toán (tại cột E) sao cho địa chỉ ô thay đổi theo từng dòng tương ứng với mỗi phần mềm khác nhau. Trong Hình 5.2, công thức tại ô E4 là `=C4*D4`. Khi sao chép công thức này đến ô E5 thì các địa chỉ ô trong công thức sẽ tự động thay đổi, do đó công thức tại ô E5 là `=C5*D5`. Các địa chỉ C4, D4, C5, D5 trong các công thức trên đều là địa chỉ tương đối. Khi nhập địa chỉ ô cho một công thức bằng thao tác nháy chuột vào ô thì chương trình bảng tính mặc định lấy địa chỉ ô đó là địa chỉ tương đối.\n\n:::note\n- Địa chỉ tương đối tự động thay đổi khi sao chép công thức nhưng vẫn giữ nguyên vị trí tương đối giữa ô chứa công thức và ô có địa chỉ trong công thức.\n:::\n\n? Nếu sao chép công thức từ ô E4 đến các ô E6, E7, E8 và E9 (Hình 5.2) thì công thức trong các ô E6, E7, E8, E9 là gì?\n\n<!-- page:24 -->\n\n### 2. ĐỊA CHỈ TUYỆT ĐỐI\n\n#### Hoạt động 2. Địa chỉ tuyệt đối\n\nBạn Khoa đã tính được Doanh thu của mỗi phần mềm. Tìm hiểu thêm, bạn được biết \"Doanh thu là số tiền thu được của đơn vị quản lí chợ ứng dụng khi người sử dụng trả tiền mua phần mềm. Công ty của bố Khoa được trả 70% của số tiền này và gọi là Doanh thu của công ty. Giả sử tỉ lệ phần trăm doanh thu mà công ty phần mềm được hưởng lưu ở ô F2 như minh hoạ trong Hình 5.3.\n\n1. Em hãy nhập công thức để tính Doanh thu của công ty cho phần mềm Quản lí thời gian và Trò chơi sáng tạo vào ô F4 và F5, biết rằng:\nDoanh thu của công ty = Doanh thu × Tỉ lệ (được lưu tại ô F2)\n2. Nếu sao chép công thức từ ô F4 vào ô F5 thì công thức nhận được tại ô F5 có đúng yêu cầu không? Vì sao?\n\nTrong chương trình bảng tính, một địa chỉ ô trong công thức không thay đổi khi sao chép công thức thì địa chỉ đó là địa chỉ tuyệt đối. Phần mềm bảng tính quy định địa chỉ tuyệt đối có kí hiệu `$` trước tên cột và trước tên hàng. Ví dụ, `$F$2` là địa chỉ tuyệt đối. Sau khi nhập địa chỉ tương đối, em nhấn phím **F4** để chuyển địa chỉ tương đối thành địa chỉ tuyệt đối.\n\nVới yêu cầu tính Doanh thu của công ty, ta có công thức Doanh thu của công ty = Doanh thu × Tỉ lệ. Trong công thức này, giá trị của Doanh thu thay đổi theo từng phần mềm, còn giá trị của Tỉ lệ luôn cố định là 70% (như minh hoạ trong Hình 5.3).\n\nXem xét công thức tính Doanh thu của công ty cho hai phần mềm Quản lí thời gian và Trò chơi sáng tạo, tại ô F4 và F5, ta có công thức như Hình 5.4.\nTại ô F4: `=E4*$F$2`\nTại ô F5: `=E5*$F$2`\n\nNhư vậy, để công thức thực hiện chính xác yêu cầu của bài toán thì địa chỉ ô chứa giá trị Doanh thu là địa chỉ tương đối, địa chỉ ô F2 chứa Tỉ lệ là địa chỉ tuyệt đối. Vì vậy, công thức đúng tại ô F4 để tính doanh thu của công ty cho phần mềm Quản lí thời gian là `=E4*$F$2`. Khi đó, việc sao chép công thức từ ô F4 đến các ô còn lại để tính Doanh thu của công ty cho các phần mềm trong danh sách sẽ trả lại kết quả chính xác.\n\n<!-- page:25 -->\n\n:::note\n- Địa chỉ tuyệt đối không thay đổi khi sao chép công thức.\n- Địa chỉ tuyệt đối có kí hiệu `$` trước tên cột và trước tên hàng.\n:::\n\n? Em hãy chọn các đáp án đúng:\n1. Trong Hình 5.3, công thức tại ô F5 là `=E5*$F$2`. Sao chép công thức này đến ô F6, kết quả sao chép là:\nA. `=E6*F3`\nB. `=E6*$F$2`\nC. `=$E$6*F3`\nD. `=$E$6*$F$2`\n\n2. Cách nhập kí hiệu `$` cho địa chỉ tuyệt đối là:\nA. Gõ kí hiệu `$` từ bàn phím khi nhập địa chỉ ô.\nB. Sau khi nhập địa chỉ tương đối, nhấn phím F4 để chuyển thành địa chỉ tuyệt đối.\nC. Sau khi nhập địa chỉ tương đối, nhấn phím F2 để chuyển thành địa chỉ tuyệt đối.\nD. Thực hiện được theo cả hai cách A và B.\n\n### 3. THỰC HÀNH: SỬ DỤNG BẢNG TÍNH GIẢI QUYẾT BÀI TOÁN THỰC TẾ\n\n#### Nhiệm vụ\nTạo bảng tính theo mẫu như Hình 5.1. Lập công thức sử dụng địa chỉ tương đối và địa chỉ tuyệt đối để tính Doanh thu mỗi phần mềm và Doanh thu của công ty.\n\n#### Hướng dẫn\n(Hướng dẫn sau đây sử dụng phần mềm bảng tính Microsoft Excel phiên bản 2016 để minh hoạ.)\n\na) Tạo bảng dữ liệu trong chương trình bảng tính:\n- Khởi động phần mềm bảng tính.\n- Nhập dữ liệu và định dạng để được bảng tính chứa đầy đủ thông tin như Hình 5.1.\n- Lưu tệp.\n\nb) Tính Doanh thu của mỗi phần mềm:\n- Tại ô E4, nhập công thức `=C4*D4`.\n- Sao chép công thức tại ô E4 cho các ô từ E5 đến E9.\n- Lưu tệp.\n\nc) Tính Doanh thu của công ty:\n- Tại ô D2, nhập nội dung \"Tỉ lệ doanh thu của công ty\". Tại ô F2, nhập tỉ lệ là 70% như minh hoạ trong Hình 5.3.\n- Tại ô F3, nhập tiêu đề \"Doanh thu của công ty\" và định dạng để được bảng dữ liệu như minh hoạ trong Hình 5.3.\n\n<!-- page:26 -->\n\n- Tại ô F4, nhập công thức `=E4*$F$2` bằng cách nhập kí hiệu `$` từ bàn phím hoặc sau khi nhập F2 thì nhấn phím F4 trên bàn phím.\n- Sao chép công thức tại ô F4 đến các ô từ F5 đến F9.\n- Lưu tệp.\n\n### 4. THỰC HÀNH: SAO CHÉP DỮ LIỆU TỪ CÁC TỆP VĂN BẢN, TRANG TRÌNH CHIẾU SANG TRANG TÍNH\n\nTrong thực tế, có nhiều tình huống bảng dữ liệu được tạo ra trong phần mềm soạn thảo văn bản hoặc phần mềm trình chiếu. Khi cần tính toán trên các bảng dữ liệu này, em có thể sao chép bảng dữ liệu sang phần mềm bảng tính để giúp công việc được giải quyết nhanh chóng và hiệu quả.\n\n#### Nhiệm vụ\nGiả sử kết quả số học sinh chọn mỗi nhóm nghề của lĩnh vực Công nghệ thông tin được lưu trữ trong phần mềm soạn thảo văn bản hoặc phần mềm trình chiếu như Bảng 5.1.\n\n| TT | Nhóm nghề | Nghề | Số lượng HS |\n| :--- | :--- | :--- | :--- |\n| 1 | Lĩnh vực phát triển phần mềm | Lập trình viên, Thiết kế phần mềm, Kiến trúc sư phần mềm, Kiểm thử phần mềm,... | 46 |\n| 2 | Lĩnh vực mạng máy tính và an toàn thông tin | Quản trị mạng, An toàn thông tin,... | 25 |\n| 3 | Lĩnh vực đa phương tiện | Thiết kế đồ hoạ, truyền thông đa phương tiện | 78 |\n| 4 | Lĩnh vực khác của Công nghệ thông tin | Quản trị website, giảng viên Công nghệ thông tin,... | 42 |\n\n*Bảng 5.1. Số liệu thống kê lựa chọn nghề nghiệp của học sinh*\n\nEm hãy sao chép bảng số liệu này sang phần mềm bảng tính.\n\n#### Hướng dẫn\n- Trong phần mềm soạn thảo văn bản hoặc phần mềm trình chiếu, chọn các hàng, cột của bảng.\n- Trong thẻ Home, chọn lệnh Copy trong nhóm lệnh Clipboard hoặc nhấn tổ hợp phím **Ctrl + C**.\n- Trong phần mềm bảng tính, mở bảng tính mới, chọn ô ở góc trên cùng bên trái của vùng muốn dán dữ liệu và chọn lệnh Paste.\n- Đóng tệp văn bản hoặc tệp trình chiếu.\n- Lưu tệp bảng tính với tên `Khaosat.xlsx`.\n\n<!-- page:27 -->\n\n### LUYỆN TẬP\n\n1. Em hãy chọn phương án đúng.\nCông thức tại ô C1 (Hình 5.6) là `=A1*B1`. Sao chép công thức trong ô C1 vào ô E2 thì công thức tại ô E2 sau khi sao chép là:\nA. `=C1*D2`\nB. `=C2*D1`\nC. `=C2*D2`\nD. `=B2*C2`\n\n2. Nhân dịp khai giảng năm học mới, tại một số cửa hàng, nhà sách,... các mặt hàng đồ dùng học tập được giảm giá. Danh sách một số mặt hàng được giảm giá và tỉ lệ giảm giá được lưu ở ô D2 như trong Hình 5.7.\na) Hãy nhập dữ liệu và định dạng bảng tính như minh hoạ ở Hình 5.7.\nb) Em hãy tham khảo hoặc tìm thông tin đơn giá của các mặt hàng và nhập dữ liệu cho cột Đơn giá.\nc) Nhập công thức cho các ô từ D5 đến D10 để tính đơn giá mỗi mặt hàng sau khi đã được giảm, biết tỉ lệ giảm được lưu ở ô D2.\nd) Bổ sung thêm cột Số lượng vào sau cột Đơn giá đã giảm. Nhập dữ liệu số lượng mỗi loại đồ dùng học tập mà em cần mua để dùng cho năm học lớp 8 vào cột này.\ne) Bổ sung thêm cột Tổng tiền vào sau cột Số lượng. Tính Tổng tiền cần trả của mỗi mặt hàng biết Tổng tiền = Số lượng × Đơn giá đã giảm.\nf) Tại ô F11, hãy nhập công thức tính Tổng tiền phải trả cho tất cả các mặt hàng.\n\n### VẬN DỤNG\n\nEm hãy truy cập vào một số chợ ứng dụng để tìm thông tin về năm phần mềm ứng dụng mà em quan tâm (đơn giá, số lượt mua,...) và tạo bảng tính lưu lại các thông tin đó theo mẫu như ở Hình 5.5. Hãy lập công thức để tính Doanh thu và Doanh thu của công ty sản xuất phần mềm cho năm phần mềm ứng dụng đó (giả sử số tiền mà công ty sản xuất phần mềm nhận được là 75% Doanh thu).\n\n<!-- page:28 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 8,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Phần mềm bảng tính nâng cao",
+        "lesson_title": "Sắp xếp và lọc dữ liệu",
+        "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI06",
+        "curriculum": "GDPT 2018",
+        "book_id": "08-sgk-tin-hoc-8",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Thực hiện được thao tác sắp xếp dữ liệu theo thứ tự tăng dần hoặc giảm dần.",
+        "Thực hiện được thao tác lọc dữ liệu theo các tiêu chí xác định trong bảng tính."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Sắp xếp dữ liệu",
+          "type": "procedure",
+          "statement": "Sắp xếp là hoán đổi vị trí các hàng trong bảng để dữ liệu tại cột chỉ định được hiển thị theo thứ tự tăng dần (A-Z, từ nhỏ đến lớn) hoặc giảm dần (Z-A, từ lớn đến nhỏ)."
+        },
+        {
+          "concept": "Lọc dữ liệu",
+          "type": "procedure",
+          "statement": "Lọc là chọn và chỉ hiển thị các hàng thỏa mãn tiêu chí nhất định, tạm thời ẩn đi các hàng không thỏa mãn tiêu chí đó."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng địa chỉ ô tuyệt đối và tương đối hoạt động giống nhau khi kéo sao chép công thức trong bảng tính.",
+          "remediation": "Địa chỉ tương đối tự động tịnh tiến theo dòng/cột, còn địa chỉ tuyệt đối cố định hàng và cột bằng dấu $."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 6. Sắp xếp và lọc dữ liệu\n\n:::objectives\n- Sử dụng được phần mềm bảng tính trợ giúp giải quyết bài toán thực tế.\n- Nêu được một số tình huống thực tế cần sử dụng các chức năng sắp xếp và lọc dữ liệu.\n- Thực hiện được các thao tác lọc, sắp xếp dữ liệu của phần mềm bảng tính.\n:::\n\nChung niềm yêu thích môn Tin học, nhóm các bạn học sinh lớp 8A đã cùng nhau thực hiện dự án Thành lập CLB Tin học. Trước tiên, các bạn thực hiện khảo sát về những nội dung Tin học mà học sinh trong lớp muốn tìm hiểu thêm. Phiếu khảo sát có nội dung như Hình 6.1. Từ dữ liệu khảo sát thu được, sẽ tiến hành xử lí dữ liệu (sắp xếp danh sách, lọc ra các bạn học sinh cùng muốn tìm hiểu mỗi nội dung tin học,...) để thu được các thông tin cần thiết làm căn cứ tổ chức các hoạt động của CLB.\n\nPHIẾU KHẢO SÁT\nHọ và tên: ........................................ Tổ: ..........\nBạn mong muốn tìm hiểu thêm nội dung nào của môn Tin học?\n(Chọn một nội dung)\n1. Ngôn ngữ lập trình [ ]\n2. Mạng máy tính [ ]\n3. Đồ hoạ máy tính [ ]\n4. Bảng tính điện tử [ ]\n5. Soạn thảo văn bản [ ]\n6. Phần mềm trình chiếu [ ]\n\n*Hình 6.1. Phiếu khảo sát*\n\n#### Hoạt động 1. Phiếu khảo sát\nPhiếu khảo sát được phát cho các bạn trong lớp. Câu trả lời của các bạn cần được lưu trữ trong bảng tính. Theo em, bảng tính gồm các cột nào? Mỗi hàng của bảng lưu trữ dữ liệu gì?\n\n### 1. SỬ DỤNG PHẦN MỀM BẢNG TÍNH TRỢ GIÚP GIẢI QUYẾT BÀI TOÁN THỰC TẾ\n\nPhiếu khảo sát ở Hình 6.1 gồm ba thông tin chính là: Họ và tên học sinh, Tổ và Nội dung. Ba thông tin này là tiêu đề của các cột dữ liệu. Để dễ dàng quan sát tên học sinh, chúng ta sẽ tách họ tên thành hai phần là Họ đệm và Tên.\nMỗi phiếu khảo sát được trả lời là một hàng dữ liệu được lưu trong bảng tính. Hình 6.2 mô tả ví dụ một bảng tính lưu trữ kết quả của 10 phiếu khảo sát thu được, trong đó cột thứ tự (TT) được bổ sung để theo dõi số lượng phiếu khảo sát.\n\n<!-- page:29 -->\n\n| TT | Họ đệm | Tên | Tổ | Nội dung |\n| :--- | :--- | :--- | :--- | :--- |\n| 1 | Phạm Hoàng Bảo | An | 1 | Mạng máy tính |\n| 2 | Trương Thanh | Hà | 2 | Soạn thảo văn bản |\n| 3 | Vũ Thị Minh | An | 3 | Ngôn ngữ lập trình |\n| 4 | Đỗ Minh | Giang | 2 | Bảng tính điện tử |\n| 5 | Trần Minh | Châu | 2 | Ngôn ngữ lập trình |\n| 6 | Ngô Hà | Trang | 1 | Đồ hoạ máy tính |\n| 7 | Dương Gia | Khánh | 3 | Phần mềm trình chiếu |\n| 8 | Đặng Mai | Trang | 1 | Ngôn ngữ lập trình |\n| 9 | Phùng Khánh | Toàn | 1 | Ngôn ngữ lập trình |\n| 10 | Phạm Ngọc | Linh | 3 | Đồ hoạ máy tính |\n\n*Hình 6.2. Bảng kết quả khảo sát*\n\nMục đích của việc khảo sát là thu thập thông tin để quyết định CLB Tin học sẽ được tổ chức như thế nào. Các bạn học sinh của lớp 8A cần thực hiện một số thao tác xử lí dữ liệu. Ví dụ:\n1) Họ và tên học sinh trong bảng kết quả cần được sắp xếp theo thứ tự của bảng chữ cái để dễ tìm kiếm.\n2) Ở mỗi nội dung Tin học, danh sách học sinh muốn tìm hiểu thêm là những ai?\n3) Nội dung Tin học nào có nhiều học sinh lựa chọn nhất? Đó là những học sinh nào?\n4) Với mỗi nội dung, học sinh thuộc những tổ nào để có căn cứ chia nhóm học tập?\n\nChúng ta có thể sử dụng chức năng sắp xếp và lọc dữ liệu để giải quyết những yêu cầu của bài toán thực tế ở trên.\n*Lưu ý:* Việc sắp xếp theo thứ tự bảng chữ cái khi sử dụng bảng mã Unicode sẽ không hoàn toàn đúng với thứ tự trong tiếng Việt.\n\n? Em hãy nêu tiêu chí sắp xếp danh sách học sinh theo thứ tự của bảng chữ cái trong bảng kết quả ở Hình 6.2.\n\n### 2. THỰC HÀNH: SẮP XẾP DỮ LIỆU\n\n#### a) Sắp xếp dữ liệu theo một tiêu chí\n##### Nhiệm vụ\nSắp xếp cột Tên của bảng Kết quả khảo sát lớp 8A ở Hình 6.2 theo thứ tự bảng chữ cái.\n\n##### Hướng dẫn\n- Bước 1. Chọn vùng dữ liệu cần sắp xếp là A2:E12. Trong vùng dữ liệu này, hàng 2 là hàng tiêu đề của bảng, các hàng còn lại là dữ liệu cần sắp xếp.\n- Bước 2. Trong thẻ Data, tại nhóm Sort & Filter, chọn lệnh Sort để mở hộp thoại Sort. Các bước tiếp theo thực hiện như minh hoạ trong Hình 6.3:\n  1. Chọn ô \"My data has headers\" để không sắp xếp dòng tiêu đề.\n  2. Chọn cột Tên là tiêu chí sắp xếp trong ô Column Sort by.\n  3. Chọn thứ tự sắp xếp trong ô Order là A to Z.\n  Chọn OK để hoàn thành việc sắp xếp.\n\n<!-- page:30 -->\n\nKết quả: Tên học sinh được sắp xếp theo thứ tự bảng chữ cái như minh hoạ trong Hình 6.4.\n\n#### b) Sắp xếp dữ liệu theo nhiều tiêu chí\n##### Nhiệm vụ\nTrong bảng tính ở Hình 6.4, tên học sinh đã được sắp xếp theo thứ tự bảng chữ cái. Tuy nhiên, có hai học sinh cùng tên là Trang, nhưng bạn Ngô Hà Trang được sắp xếp trước bạn Đặng Mai Trang, trong khi chữ N đứng sau chữ Đ trong bảng chữ cái. Như vậy, để danh sách học sinh hiển thị đúng theo yêu cầu, em cần bổ sung thêm tiêu chí thứ hai là sắp xếp Họ đệm. Khi đó, nếu cùng giá trị trên cột Tên, các hàng của bảng tính sẽ được sắp xếp theo thứ tự chữ cái của cột Họ đệm.\n\n##### Hướng dẫn\nThực hiện các bước như hướng dẫn ở mục a) để mở hộp thoại Sort, các bước tiếp theo thực hiện như hướng dẫn trong Hình 6.5. Chọn OK để hoàn thành việc sắp xếp.\n- Chọn Add Level để thêm tiêu chí sắp xếp.\n- Chọn cột Tên là tiêu chí sắp xếp thứ nhất.\n- Chọn cột Họ đệm là tiêu chí sắp xếp thứ hai.\n*Lưu ý:* Tiếp tục chọn nút lệnh Add Level nếu muốn thêm nhiều tiêu chí sắp xếp. Chọn nút lệnh Delete Level nếu muốn xoá bỏ tiêu chí sắp xếp.\n\n<!-- page:31 -->\n\nKết quả được minh hoạ trong Hình 6.6, trong đó Tên và Họ đệm được sắp xếp theo thứ tự bảng chữ cái. Sau khi sắp xếp dữ liệu, em có thể nhập lại giá trị của cột TT cho đúng thứ tự.\n\n? Theo em có thể sắp xếp bảng kết quả khảo sát lớp 8A (Hình 6.2) theo tổ, nếu cùng tổ sắp xếp theo tên, nếu cùng tên sắp xếp theo họ đệm được không? Hãy thực hiện sắp xếp trên bảng tính.\n\n### 3. THỰC HÀNH: LỌC DỮ LIỆU\n\nChức năng lọc dữ liệu của phần mềm bảng tính được sử dụng để chọn và chỉ hiển thị các dòng thoả mãn các điều kiện nào đó. Ví dụ: danh sách học sinh muốn tìm hiểu nội dung Ngôn ngữ lập trình, danh sách học sinh Tổ 1 muốn tìm hiểu nội dung Đồ hoạ máy tính,...\n\n#### Nhiệm vụ 1 (lọc theo một tiêu chí)\nLọc danh sách học sinh theo từng nội dung Tin học mà học sinh lựa chọn (sử dụng bộ lọc nhiều tuỳ chọn).\n\n##### Hướng dẫn\n- Bước 1. Chọn vùng dữ liệu cần lọc là A2:E12.\n- Bước 2. Trong thẻ Data, tại nhóm Sort & Filter, chọn lệnh Filter. Khi đó, nút lệnh lọc dữ liệu sẽ xuất hiện ở tất cả các ô thuộc dòng tiêu đề của bảng dữ liệu.\n- Bước 3. Thực hiện lọc dữ liệu theo các bước trong Hình 6.7:\n  1. Nháy chuột vào mũi tên lọc ở cột Nội dung.\n  2. Bỏ chọn ô (Select All).\n  3. Chọn nội dung cần lọc (ví dụ: Ngôn ngữ lập trình).\n  Chọn OK để hoàn thành việc lọc.\nHình 6.8 minh hoạ kết quả lọc dữ liệu là danh sách học sinh mong muốn tìm hiểu nội dung Ngôn ngữ lập trình.\n- Bước 4. Để bỏ lọc dữ liệu, chọn Select All ở Bước 2 trong Hình 6.7.\n*Lưu ý:* Dữ liệu không đúng với điều kiện lọc sẽ bị ẩn đi.\n\n<!-- page:32 -->\n\n#### Nhiệm vụ 2 (lọc theo nhiều tiêu chí)\nLọc danh sách học sinh của Tổ 1 muốn tìm hiểu nội dung Đồ hoạ máy tính.\n\n##### Hướng dẫn\n- Bước 1. Thực hiện Bước 1 và Bước 2 như ở Nhiệm vụ 1.\n- Bước 2. Trong cột Nội dung, chọn tiêu chí lọc là Đồ hoạ máy tính.\n- Bước 3. Trong cột Tổ, chọn tiêu chí lọc là 1.\n- Bước 4. Để bỏ lọc dữ liệu, thực hiện tương tự như Bước 4 ở Nhiệm vụ 1 đối với cột Nội dung và cột Tổ.\n\n### LUYỆN TẬP\n\nĐể phục vụ cho việc thành lập CLB Tin học của trường, các bạn học sinh đã thực hiện một cuộc khảo sát trong khối 8 để tìm hiểu sự ảnh hưởng của công nghệ kĩ thuật số đến cuộc sống của học sinh. Bảng dữ liệu trong Hình 6.9 thống kê số học sinh của mỗi lớp đã trả lời câu hỏi \"Bạn dành khoảng bao nhiêu giờ mỗi ngày sử dụng thiết bị số (điện thoại thông minh, máy tính bảng, máy tính,...) ngoài giờ học ở trường?\".\n\nEm hãy thực hiện:\na) Tạo bảng dữ liệu và định dạng theo mẫu ở Hình 6.9 và lưu tệp với tên `TGSDThietbiso.xlsx`.\nb) Sắp xếp bảng dữ liệu theo thứ tự giá trị giảm dần của cột Không sử dụng.\nc) Sắp xếp bảng dữ liệu theo hai tiêu chí: giá trị giảm dần của cột Không sử dụng, nếu bằng nhau thì sắp xếp theo giá trị giảm dần của cột Dưới 1 giờ.\nd) Lọc danh sách các lớp không có học sinh sử dụng thiết bị số từ 5 giờ trở lên.\n\n### VẬN DỤNG\n\nNgoài các chức năng lọc mà em đã tìm hiểu trong phần thực hành, phần mềm bảng tính còn có chức năng lọc theo điều kiện. Khi nháy chuột vào nút lệnh lọc dữ liệu, em còn thấy tuỳ chọn Number Filters (hoặc Text Filters) nếu phần lớn các ô trong cột đó chứa dữ liệu số (hoặc kí tự).\nEm hãy mở tệp dữ liệu `TGSDThietbiso.xlsx`, tìm hiểu chức năng Number Filters để lọc danh sách các lớp có số học sinh sử dụng thiết bị số từ 3 đến 4 giờ lớn hơn hoặc bằng 10 học sinh.\n\n<!-- page:33 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 8,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Phần mềm bảng tính nâng cao",
+        "lesson_title": "Trình bày dữ liệu bằng biểu đồ",
+        "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI07",
+        "curriculum": "GDPT 2018",
+        "book_id": "08-sgk-tin-hoc-8",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết các dạng biểu đồ phổ biến (biểu đồ cột, biểu đồ đường gấp khúc, biểu đồ tròn).",
+        "Lựa chọn dạng biểu đồ thích hợp và tạo biểu đồ minh họa dữ liệu trong bảng tính."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Các dạng biểu đồ thông dụng",
+          "type": "fact",
+          "statement": "Biểu đồ cột dùng so sánh dữ liệu giữa các đối tượng; biểu đồ đường dùng quan sát xu hướng thay đổi theo thời gian; biểu đồ tròn mô tả tỉ lệ cơ cấu các phần trong tổng thể."
+        },
+        {
+          "concept": "Quy trình tạo biểu đồ",
+          "type": "procedure",
+          "statement": "Chọn vùng dữ liệu cần vẽ biểu đồ, vào thẻ Insert, chọn nhóm biểu đồ thích hợp (Column, Line, Pie) và tùy chỉnh tiêu đề, chú giải."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng địa chỉ ô tuyệt đối và tương đối hoạt động giống nhau khi kéo sao chép công thức trong bảng tính.",
+          "remediation": "Địa chỉ tương đối tự động tịnh tiến theo dòng/cột, còn địa chỉ tuyệt đối cố định hàng và cột bằng dấu $."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 7. Trình bày dữ liệu bằng biểu đồ\n\n:::objectives\n- Nêu được một số tình huống thực tế cần sử dụng các chức năng tạo biểu đồ.\n- Thực hiện được các thao tác tạo biểu đồ của phần mềm bảng tính.\n:::\n\nHình 7.1 và Hình 7.2 mô tả hai cách trình bày kết quả khảo sát những nội dung Tin học mà các bạn học sinh lớp 8A muốn tìm hiểu thêm. Em hãy nhận xét về hai cách trình bày này.\n\n*Hình 7.1. Trình bày dữ liệu bằng bảng*\n*Hình 7.2. Trình bày dữ liệu bằng biểu đồ*\n\n### 1. TRÌNH BÀY DỮ LIỆU BẰNG BIỂU ĐỒ\n\n#### Hoạt động 1. Trình bày dữ liệu bằng biểu đồ\n1. Trong hai cách trình bày dữ liệu ở Hình 7.1 và Hình 7.2, cách nào hiệu quả hơn để so sánh trực quan số học sinh quan tâm các nội dung Tin học?\n2. Nếu cần so sánh tỉ lệ phần trăm số học sinh của mỗi nội dung Tin học trên tổng số học sinh được khảo sát, em sẽ dùng cách nào để thể hiện dữ liệu?\n\nBiểu đồ được sử dụng để minh hoạ dữ liệu một cách trực quan, giúp em dễ so sánh hoặc dự đoán xu hướng tăng hay giảm của dữ liệu. Có nhiều loại biểu đồ, mỗi loại có một ý nghĩa riêng. Ví dụ:\n- Biểu đồ cột thường được sử dụng để so sánh dữ liệu. Ví dụ, từ biểu đồ cột ở Hình 7.2, dễ dàng thấy rằng nội dung Đồ hoạ máy tính thu hút sự quan tâm nhiều nhất, sau đó là nội dung Ngôn ngữ lập trình. Nội dung Soạn thảo văn bản ít học sinh quan tâm nhất.\n\n<!-- page:34 -->\n\n- Biểu đồ đoạn thẳng thường được sử dụng để quan sát xu hướng tăng giảm của dữ liệu theo thời gian hay quá trình nào đó. Ví dụ, biểu đồ đoạn thẳng ở Hình 7.3 cho thấy số lượng ứng dụng được tải về từ các chợ ứng dụng từ năm 2017 đến 2020 có xu hướng tăng dần.\n- Biểu đồ hình quạt tròn rất hữu ích trong trường hợp cần so sánh các phần với tổng thể. Ví dụ, biểu đồ ở Hình 7.4 so sánh tỉ lệ phần trăm số học sinh muốn tìm hiểu thêm mỗi nội dung Tin học trên tổng số học sinh khảo sát.\n\n:::note\n- Biểu đồ là cách minh hoạ dữ liệu trực quan. Nhờ biểu đồ, em dễ dàng so sánh, nhận định xu hướng thay đổi của dữ liệu.\n- Cần sử dụng loại biểu đồ phù hợp với mục đích của việc biểu diễn và thể hiện dữ liệu.\n:::\n\n? Em hãy nêu một số tình huống thực tế cần tạo biểu đồ.\n\n### 2. THỰC HÀNH: TẠO BIỂU ĐỒ\n\n#### a) Tạo biểu đồ cột\n##### Nhiệm vụ\nTạo biểu đồ cột so sánh trực quan số học sinh quan tâm các nội dung Tin học như Hình 7.2.\n\n##### Hướng dẫn\n- Bước 1. Khởi động phần mềm bảng tính và nhập dữ liệu như bảng trong Hình 7.1.\n- Bước 2. Chọn vùng dữ liệu B2:C8.\n- Bước 3. Trong thẻ Insert, tại nhóm Charts, chọn lệnh Insert Column or Bar Chart (Hình 7.5), danh sách các loại biểu đồ sẽ xuất hiện.\n- Bước 4. Trong nhóm biểu đồ 2-D Column, chọn kiểu biểu đồ Clustered Column. Khi đó biểu đồ kết quả sẽ xuất hiện trong bảng tính.\n\n<!-- page:35 -->\n\n- Bước 5. Bổ sung thông tin cho biểu đồ.\nNháy chuột chọn biểu đồ, sau đó chọn nút lệnh Chart Elements ở góc trên bên phải của biểu đồ. Nháy chuột chọn các loại thông tin cho biểu đồ như minh hoạ trong Hình 7.6 (Axis Titles, Data Labels,...).\n\n*Lưu ý:* Trong danh sách thông tin ở nút lệnh Chart Elements, em hãy chọn thêm các lệnh khác và quan sát sự thay đổi của biểu đồ.\n\n#### b) Tạo biểu đồ hình quạt tròn\n##### Nhiệm vụ\nTạo biểu đồ hình quạt tròn như Hình 7.4 để so sánh trực quan tỉ lệ phần trăm số học sinh của mỗi nội dung Tin học trên tổng số học sinh khảo sát.\n\n##### Hướng dẫn\n- Bước 1. Chọn vùng dữ liệu B2:C8.\n- Bước 2. Trong thẻ Insert, tại nhóm Charts, chọn lệnh Insert Pie or Doughnut Chart. Danh sách các loại biểu đồ hình quạt tròn sẽ xuất hiện.\n- Bước 3. Trong nhóm biểu đồ 2-D Pie, chọn kiểu biểu đồ Pie. Biểu đồ kết quả sẽ xuất hiện trong bảng tính.\n- Bước 4. Bổ sung thông tin cho biểu đồ.\nTrong Excel, biểu đồ hình quạt tròn thường có thông tin mặc định gồm tiêu đề và chú giải (Legend). Để hiển thị nhãn dữ liệu là tỉ lệ phần trăm, em chọn More Options... như minh hoạ trong Hình 7.7. Khi đó các tuỳ chọn định dạng nhãn dữ liệu (Label Option) sẽ xuất hiện ở khung làm việc bên phải. Em đánh dấu chọn Percentage.\n\n<!-- page:36 -->\n\n*Lưu ý:* Trong khung làm việc Format Data Label còn có nhiều tuỳ chọn khác về nhãn dữ liệu, em hãy chọn thêm các lệnh khác và quan sát sự thay đổi của biểu đồ.\n\n### LUYỆN TẬP\n\n1. Em hãy mở tệp `TGSDThietbiso.xlsx` đã lưu ở Bài 6. Dùng hàm SUM để tính tổng số học sinh sử dụng thiết bị số trong mỗi khoảng thời gian (kết quả tương tự như Hình 7.8) rồi thực hiện:\na) Vẽ biểu đồ cột thể hiện số học sinh sử dụng thiết bị số của mỗi khoảng thời gian. Từ biểu đồ kết quả, em có nhận xét gì về tình hình sử dụng thiết bị của học sinh khối 8?\nb) Vẽ biểu đồ hình quạt tròn thể hiện tỉ lệ phần trăm của số học sinh sử dụng thiết bị số theo mỗi khoảng thời gian.\n\n2. Cho biểu đồ về doanh thu công nghiệp phần mềm giai đoạn 2016 – 2020 như Hình 7.9 (Theo: Sách trắng Công nghệ thông tin năm 2021 – Bộ Thông tin và Truyền thông).\na) Từ biểu đồ, em có nhận xét gì về doanh thu công nghiệp phần mềm giai đoạn 2016 – 2020?\nb) Em hãy tạo bảng dữ liệu trong phần mềm bảng tính từ biểu đồ trên.\nc) Em hãy tạo biểu đồ cột từ bảng dữ liệu có được ở câu b.\n\n### VẬN DỤNG\n\nTừ bảng dữ liệu về doanh thu công nghiệp phần mềm giai đoạn 2016 – 2020 đã tạo ra trên phần mềm bảng tính ở Câu 2, phần Luyện tập, em hãy tạo biểu đồ đoạn thẳng, từ đó nhận xét xu hướng thay đổi của dữ liệu."
+    },
+    {
+      "metadata": {
+        "grade": 8,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Soạn thảo văn bản và trình chiếu",
+        "lesson_title": "Làm việc với danh sách dạng liệt kê và hình ảnh trong văn bản",
+        "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI08A",
+        "curriculum": "GDPT 2018",
+        "book_id": "08-sgk-tin-hoc-8",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Tạo được danh sách dạng liệt kê có thứ tự (Numbered) và không có thứ tự (Bulleted).",
+        "Chèn và định dạng vị trí, kích thước của hình ảnh minh họa trong văn bản."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Danh sách dạng liệt kê",
+          "type": "definition",
+          "statement": "Danh sách liệt kê gồm định dạng đánh dấu đầu dòng (Bullets) khi thứ tự không quan trọng và định dạng đánh số thứ tự (Numbering) khi thứ tự mang tính tuần tự."
+        },
+        {
+          "concept": "Định dạng bố trí hình ảnh trong văn bản",
+          "type": "procedure",
+          "statement": "Sử dụng tính năng Wrap Text (In Line with Text, Square, Tight, Behind Text, In Front of Text) để điều chỉnh cách văn bản bao quanh hình ảnh."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng địa chỉ ô tuyệt đối và tương đối hoạt động giống nhau khi kéo sao chép công thức trong bảng tính.",
+          "remediation": "Địa chỉ tương đối tự động tịnh tiến theo dòng/cột, còn địa chỉ tuyệt đối cố định hàng và cột bằng dấu $."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 8a. Làm việc với danh sách dạng liệt kê và hình ảnh trong văn bản\n\n:::objectives\n- Thực hiện được các thao tác: tạo danh sách dạng liệt kê; chèn thêm, xoá bỏ, co dãn hình ảnh; vẽ hình đồ hoạ trong văn bản.\n- Tạo được sản phẩm là văn bản có tính thẩm mĩ phục vụ nhu cầu thực tế.\n:::\n\nBạn An được giao nhiệm vụ thiết kế Phiếu khảo sát để sử dụng cho dự án Thành lập CLB Tin học theo mẫu như Hình 8a.1. Trong Phiếu khảo sát có một danh sách các nội dung của môn Tin học và hình ảnh một chiếc máy tính được chèn vào văn bản. Em hãy cùng bạn An tìm hiểu các công cụ của phần mềm soạn thảo văn bản để hoàn thành nhiệm vụ này nhé.\n\n### 1. DANH SÁCH DẠNG LIỆT KÊ\n\n#### Hoạt động 1. Danh sách liệt kê\n\nSo sánh hai cách trình bày danh sách công việc ở Hình 8a.2 và nhận xét:\n1. Cách trình bày nào giúp phân biệt các mục trong danh sách rõ ràng hơn?\n2. Sự khác nhau giữa danh sách dạng dấu đầu dòng (Bullet) và danh sách có thứ tự (Numbering) là gì?\n\n<!-- page:38 -->\n\nHình 8a.2a mô tả danh sách sử dụng dấu đầu dòng (danh sách không có thứ tự), còn Hình 8a.2b mô tả danh sách có thứ tự.\n\nPhần mềm soạn thảo văn bản cung cấp công cụ để tạo hai dạng danh sách liệt kê:\n- Danh sách dấu đầu dòng (Bullets): dùng khi thứ tự các mục không quan trọng.\n- Danh sách có thứ tự (Numbering): dùng khi các mục cần tuân theo một thứ tự nhất định (như các bước thực hiện một quy trình, các mục được đánh số thứ tự,...).\n\nĐể tạo danh sách liệt kê:\n- Cách 1: Tạo danh sách trước khi nhập nội dung:\n  1. Đặt con trỏ soạn thảo tại vị trí muốn bắt đầu danh sách.\n  2. Trong thẻ Home, nhóm Paragraph, nháy chọn nút lệnh Bullets hoặc Numbering.\n  3. Nhập nội dung cho mục đầu tiên, nhấn phím **Enter** để chuyển sang mục tiếp theo.\n  4. Nhấn phím **Enter** hai lần (hoặc nhấn phím **Backspace**) để kết thúc danh sách.\n- Cách 2: Tạo danh sách từ nội dung đã có:\n  1. Chọn các đoạn văn bản cần chuyển thành danh sách.\n  2. Chọn nút lệnh Bullets hoặc Numbering trong nhóm Paragraph.\n\n:::note\n- Danh sách liệt kê giúp văn bản rõ ràng, mạch lạc, người đọc dễ theo dõi.\n- Có hai dạng danh sách liệt kê: danh sách dấu đầu dòng và danh sách có thứ tự.\n:::\n\n<!-- page:39 -->\n\n? 1. Em hãy chọn phương án đúng: Khi nào nên sử dụng danh sách có thứ tự?\nA. Khi các mục không cần phân biệt thứ tự trước sau.\nB. Khi các mục cần được thực hiện theo đúng trình tự nhất định.\nC. Khi chỉ muốn làm nổi bật các đoạn văn bản.\nD. Cả A, B và C đều sai.\n\n2. Với danh sách có thứ tự ở Hình 8a.2b, nếu em đặt con trỏ soạn thảo ở cuối mục 2 và nhấn phím Enter thì điều gì sẽ xảy ra?\n\n### 2. HÌNH ẢNH VÀ HÌNH ĐỒ HOẠ TRONG VĂN BẢN\n\n#### Hoạt động 2. Hình ảnh và hình đồ hoạ\n\nQuan sát Phiếu khảo sát ở Hình 8a.1 và cho biết:\n1. Hình ảnh chiếc máy tính được đưa vào văn bản nhằm mục đích gì?\n2. Các khung viền, ô vuông để tích chọn có thể tạo bằng công cụ nào của phần mềm soạn thảo?\n\nHình ảnh và hình đồ hoạ giúp văn bản trực quan, sinh động và hấp dẫn hơn đối với người đọc.\n- **Hình ảnh (Picture):** có thể là ảnh chụp, hình vẽ có sẵn được lưu trên máy tính. Em dùng lệnh **Insert -> Pictures** để chèn hình ảnh vào văn bản.\n- **Hình đồ hoạ (Shapes):** gồm các hình cơ bản như đường thẳng, mũi tên, hình chữ nhật, hình tròn, ngôi sao,... Em dùng lệnh **Insert -> Shapes** để vẽ các hình này.\n\n<!-- page:40 -->\n\nPhần mềm soạn thảo văn bản cung cấp nhiều công cụ chỉnh sửa hình ảnh và hình đồ hoạ:\n- Co dãn kích thước: chọn hình ảnh, đưa con trỏ chuột vào các nút tròn ở góc hoặc cạnh của khung bao quanh, kéo thả chuột để thay đổi kích thước.\n- Xoay hình ảnh: dùng nút xoay hình tròn phía trên ảnh.\n- Thay đổi cách bố trí hình ảnh trong văn bản (Wrap Text): chọn hình ảnh, trên thẻ ngữ cảnh Picture Format (hoặc Format), chọn nút lệnh **Wrap Text** và chọn một trong các kiểu: In Line with Text (nằm cùng dòng với chữ), Square (chữ bao quanh khung vuông), Tight (chữ bao sát mép ảnh), Behind Text (hình ảnh nằm dưới chữ), In Front of Text (hình ảnh nằm đè lên chữ),...\n- Định dạng hình đồ hoạ: trên thẻ ngữ cảnh Shape Format, em có thể chọn kiểu dáng trong Shape Styles, màu nền (Shape Fill), màu viền (Shape Outline) hoặc hiệu ứng (Shape Effects).\n\n:::note\n- Chèn hình ảnh: Insert -> Pictures.\n- Vẽ hình đồ hoạ: Insert -> Shapes.\n- Sử dụng Wrap Text để điều chỉnh cách hiển thị tương tác giữa chữ và hình ảnh.\n:::\n\n<!-- page:41 -->\n\n### 3. THỰC HÀNH: TẠO PHIẾU KHẢO SÁT DỰ ÁN CLB TIN HỌC\n\n#### Nhiệm vụ\nThiết kế Phiếu khảo sát dự án Thành lập CLB Tin học tương tự như mẫu ở Hình 8a.1.\n\n#### Hướng dẫn\na) Nhập nội dung văn bản:\n- Gõ tiêu đề: `PHIẾU KHẢO SÁT`. Định dạng cỡ chữ lớn, in đậm, căn giữa.\n- Gõ thông tin: `Họ và tên: .......................... Lớp: ..........`.\n- Gõ câu hỏi khảo sát: `Bạn muốn tham gia nội dung nào sau đây của CLB Tin học?`.\n\nb) Tạo danh sách dạng liệt kê:\n- Sử dụng nút lệnh Bullets để tạo danh sách với các ô vuông chọn (hoặc vẽ ô vuông bằng công cụ Shapes).\n- Nhập các lựa chọn: Lập trình, Thiết kế đồ hoạ, Khám phá Internet, Tin học văn phòng,...\n\n<!-- page:42 -->\n\nc) Chèn hình ảnh và định dạng:\n- Đặt con trỏ soạn thảo ở góc trên bên phải hoặc vị trí thích hợp.\n- Chọn **Insert -> Pictures -> This Device...**, chọn tệp ảnh chiếc máy tính đã chuẩn bị sẵn và nháy **Insert**.\n- Chọn hình ảnh vừa chèn, chọn nút lệnh **Wrap Text -> Square** (hoặc Tight) rồi di chuyển ảnh về góc trên bên phải của phiếu.\n- Co dãn kích thước ảnh cho cân đối và phù hợp với bố cục chung của trang văn bản.\n\nd) Thêm hình đồ hoạ và hoàn thiện văn bản:\n- Dùng công cụ Shapes vẽ đường viền bao quanh hoặc các khung trang trí.\n- Lưu văn bản với tên `PhieuKhaosat.docx`.\n\n### LUYỆN TẬP\n1. Em hãy nêu sự khác nhau giữa chèn hình ảnh (Pictures) và vẽ hình đồ hoạ (Shapes) trong Word.\n2. Em hãy tạo một danh sách dấu đầu dòng ghi lại các quy tắc sử dụng phòng thực hành Tin học của trường em.\n\n### VẬN DỤNG\nEm hãy thiết kế một tấm bưu thiếp hoặc giấy mời tham gia một sự kiện của lớp/trường, trong đó có sử dụng danh sách liệt kê, hình ảnh minh hoạ và các hình khối đồ hoạ trang trí.\n\n<!-- page:43 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 8,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Đồ họa và chỉnh sửa ảnh số",
+        "lesson_title": "Làm quen với phần mềm chỉnh sửa ảnh",
+        "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI08B",
+        "curriculum": "GDPT 2018",
+        "book_id": "08-sgk-tin-hoc-8",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết giao diện và các công cụ cơ bản của phần mềm chỉnh sửa ảnh (GIMP/Paint.NET/Photoshop).",
+        "Mở, lưu và xuất ảnh với các định dạng tệp ảnh thông dụng."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Phần mềm chỉnh sửa ảnh",
+          "type": "definition",
+          "statement": "Phần mềm đồ họa cho phép thao tác với các điểm ảnh (pixel), hỗ trợ làm việc với các lớp ảnh (layer) để biên tập hình ảnh số."
+        },
+        {
+          "concept": "Các định dạng tệp ảnh thông dụng",
+          "type": "fact",
+          "statement": "JPEG/JPG nén dữ liệu tốt cho ảnh chụp; PNG hỗ trợ nền trong suốt; GIF hỗ trợ ảnh động; tệp dự án (như XCF của GIMP) lưu trữ đầy đủ các lớp ảnh để chỉnh sửa tiếp."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng địa chỉ ô tuyệt đối và tương đối hoạt động giống nhau khi kéo sao chép công thức trong bảng tính.",
+          "remediation": "Địa chỉ tương đối tự động tịnh tiến theo dòng/cột, còn địa chỉ tuyệt đối cố định hàng và cột bằng dấu $."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 8b. Làm quen với phần mềm chỉnh sửa ảnh\n\n:::objectives\n- Nhận biết được một số chức năng cơ bản của phần mềm chỉnh sửa ảnh.\n- Nêu được các thành phần chính trên màn hình làm việc của phần mềm chỉnh sửa ảnh.\n- Hiểu được khái niệm lớp ảnh (layer).\n- Mở được tệp ảnh, tạo ảnh mới, lưu tệp ảnh và xuất ảnh sang định dạng thông dụng.\n:::\n\nEm đã bao giờ chụp một bức ảnh nhưng khi xem lại thấy ảnh bị tối, bị nghiêng hoặc có những chi tiết thừa không mong muốn chưa? Để khắc phục những nhược điểm đó hoặc tạo ra những bức ảnh nghệ thuật độc đáo, chúng ta có thể sử dụng phần mềm chỉnh sửa ảnh. Trong bài học này, chúng ta sẽ làm quen với phần mềm GIMP - một phần mềm chỉnh sửa ảnh mã nguồn mở miễn phí và rất mạnh mẽ.\n\n### 1. PHẦN MỀM CHỈNH SỬA ẢNH VÀ MÀN HÌNH LÀM VIỆC\n\n#### Hoạt động 1. Phần mềm chỉnh sửa ảnh làm được những gì?\n\nQuan sát Hình 8b.1 và Hình 8b.2:\n1. Em hãy so sánh bức ảnh gốc và bức ảnh sau khi chỉnh sửa. Những chi tiết nào đã được cải thiện?\n2. Kể tên một số thao tác chỉnh sửa ảnh mà em biết hoặc đã từng thấy người khác thực hiện.\n\n<!-- page:58 -->\n\nChỉnh sửa ảnh là quá trình biến đổi hình ảnh số nhằm nâng cao chất lượng hoặc tạo ra tác phẩm mới theo ý đồ sáng tạo. Một số chức năng cơ bản của phần mềm chỉnh sửa ảnh gồm:\n- Cắt cúp, xoay, lật ảnh, thay đổi kích thước ảnh.\n- Điều chỉnh độ sáng, độ tương phản và màu sắc của ảnh.\n- Tẩy xoá các khuyết điểm, làm mịn da hoặc xoá chi tiết thừa.\n- Ghép nhiều ảnh, chèn chữ và thêm các hiệu ứng mĩ thuật đặc biệt.\n\n#### Hoạt động 2. Tìm hiểu màn hình làm việc của GIMP\n\nKhởi động phần mềm GIMP và quan sát giao diện chính:\n- Hộp công cụ (Toolbox): chứa các công cụ chọn, vẽ, tô màu, biến đổi hình ảnh và chèn văn bản.\n- Bảng điều khiển tuỳ chọn công cụ (Tool Options): hiển thị các thuộc tính chi tiết của công cụ đang được chọn.\n- Vùng làm việc chính (Cửa sổ hình ảnh): hiển thị bức ảnh đang mở để chỉnh sửa.\n- Bảng quản lí lớp ảnh (Layers Panel): hiển thị danh sách các lớp ảnh và các thuộc tính của từng lớp.\n\n<!-- page:59 -->\n\n### 2. KHÁI NIỆM LỚP ẢNH (LAYER)\n\n#### Hoạt động 3. Ảnh nhiều lớp\n\nQuan sát Hình 8b.3 mô phỏng bức tranh gồm nhiều tấm kính trong suốt xếp chồng lên nhau:\n1. Mỗi tấm kính vẽ một đối tượng riêng (ví dụ: tấm kính 1 vẽ cảnh nền bầu trời, tấm kính 2 vẽ ngọn núi, tấm kính 3 vẽ ngôi nhà, tấm kính 4 vẽ hàng cây). Khi nhìn thẳng từ trên xuống, em sẽ nhìn thấy hình ảnh gì?\n2. Nếu muốn dịch chuyển ngôi nhà sang vị trí khác hoặc xoá bỏ ngôi nhà, em có cần phải vẽ lại cảnh nền và hàng cây không?\n\nLớp ảnh (Layer) là một khái niệm cốt lõi trong xử lí ảnh kĩ thuật số:\n- Mỗi lớp ảnh có thể xem như một tấm kính trong suốt, trên đó chứa một phần của bức ảnh tổng thể.\n- Khi các lớp được xếp chồng lên nhau theo thứ tự từ dưới lên trên, người xem sẽ nhìn thấy hình ảnh hoàn chỉnh.\n- Ưu điểm của lớp ảnh: Cho phép chỉnh sửa, di chuyển, ẩn/hiện hoặc áp dụng hiệu ứng cho từng đối tượng trên một lớp mà không làm ảnh hưởng đến các đối tượng trên các lớp khác.\n\n<!-- page:60 -->\n\nBảng quản lí lớp ảnh (Layers Panel) cho phép:\n- Tạo lớp mới (Create a new layer), nhân đôi lớp (Duplicate layer), xoá lớp (Delete layer).\n- Thay đổi thứ tự các lớp bằng cách kéo thả chuột.\n- Ẩn hoặc hiện một lớp bằng biểu tượng con mắt bên cạnh tên lớp.\n- Điều chỉnh độ trong suốt của lớp (Opacity).\n\n:::note\n- Lớp ảnh (Layer) là các lớp hình ảnh độc lập xếp chồng lên nhau để tạo nên bức ảnh hoàn chỉnh.\n- Sử dụng lớp ảnh giúp việc chỉnh sửa từng thành phần trở nên linh hoạt, không ảnh hưởng đến các thành phần khác.\n:::\n\n? Trong phần mềm GIMP, lớp ảnh nào sẽ che khuất các lớp khác nếu nó không có phần trong suốt?\nA. Lớp ở dưới cùng danh sách.\nB. Lớp ở trên cùng danh sách.\nC. Lớp đang được chọn.\nD. Lớp có độ trong suốt cao nhất.\n\n<!-- page:61 -->\n\n### 3. CÁC THAO TÁC CƠ BẢN VỚI TỆP ẢNH\n\n- Mở tệp ảnh đã có: Chọn **File -> Open...**, tìm chọn tệp ảnh trên máy tính và nháy **Open**.\n- Tạo tệp ảnh mới: Chọn **File -> New...**, thiết lập kích thước chiều rộng (Width), chiều cao (Height) và đơn vị đo, nháy **OK**.\n- Lưu tệp dự án chỉnh sửa ảnh: Chọn **File -> Save** (hoặc **Save As...**). Tệp sẽ được lưu ở định dạng mặc định của GIMP là `.xcf`. Tệp `.xcf` lưu lại toàn bộ các lớp ảnh và lịch sử thao tác để có thể mở ra chỉnh sửa tiếp.\n- Xuất tệp ảnh ra định dạng thông dụng: Để sử dụng bức ảnh đã chỉnh sửa trên web hoặc chèn vào văn bản, cần xuất ảnh ra định dạng thông dụng (JPEG, PNG). Chọn **File -> Export As...**, chọn thư mục lưu, đặt tên tệp với phần mở rộng `.png` hoặc `.jpg` và nháy **Export**.\n\n<!-- page:62 -->\n\n### 4. THỰC HÀNH: LÀM QUEN VỚI PHẦN MỀM GIMP\n\n#### Nhiệm vụ\nKhởi động phần mềm GIMP, mở một bức ảnh có sẵn, quan sát các thành phần giao diện, phóng to/thu nhỏ ảnh và xuất ảnh sang định dạng PNG.\n\n#### Hướng dẫn\na) Khởi động GIMP:\n- Nháy đúp chuột vào biểu tượng GIMP trên màn hình nền desktop hoặc tìm trong menu Start.\n\nb) Mở tệp ảnh:\n- Chọn **File -> Open...**, chọn tệp ảnh phong cảnh đã có trên máy và nháy Open.\n- Quan sát bảng Toolbox, Tool Options, Layers Panel và cửa sổ ảnh.\n\nc) Phóng to, thu nhỏ và di chuyển vùng nhìn:\n- Chọn công cụ Zoom (phím tắt Z) trên thanh công cụ để phóng to hoặc thu nhỏ ảnh.\n- Giữ phím cách (Spacebar) kết hợp kéo rê chuột để di chuyển vùng nhìn khắp bức ảnh.\n\nd) Lưu và xuất ảnh:\n- Chọn **File -> Save As...**, lưu tệp dự án với tên `ThucHanh1.xcf`.\n- Chọn **File -> Export As...**, xuất ảnh với tên `ThucHanh1.png`.\n\n### LUYỆN TẬP\n1. Nêu sự khác nhau giữa lệnh Save và lệnh Export As... trong GIMP.\n2. Tại sao khi chỉnh sửa ảnh phức tạp người ta nên sử dụng nhiều lớp ảnh?\n\n### VẬN DỤNG\nEm hãy tìm kiếm trên Internet một hình ảnh con vật hoặc phong cảnh yêu thích, mở bằng GIMP, tìm hiểu công cụ Color Picker (chấm màu) và Pencil (bút chì) để vẽ thêm vài chi tiết đơn giản lên ảnh.\n\n<!-- page:63 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 8,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Soạn thảo văn bản và trình chiếu",
+        "lesson_title": "Tạo đầu trang, chân trang cho văn bản",
+        "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI09A",
+        "curriculum": "GDPT 2018",
+        "book_id": "08-sgk-tin-hoc-8",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Thực hiện được thao tác tạo và chỉnh sửa đầu trang (Header), chân trang (Footer).",
+        "Đánh số trang tự động cho tài liệu văn bản."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Header và Footer trong văn bản",
+          "type": "definition",
+          "statement": "Đầu trang (Header) và chân trang (Footer) là phần nội dung cố định xuất hiện ở lề trên hoặc lề dưới của các trang văn bản (chứa tiêu đề tài liệu, tên tác giả, ngày tháng)."
+        },
+        {
+          "concept": "Đánh số trang tự động",
+          "type": "procedure",
+          "statement": "Vào thẻ Insert -> Page Number để chọn vị trí và kiểu định dạng hiển thị số trang cho văn bản."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng địa chỉ ô tuyệt đối và tương đối hoạt động giống nhau khi kéo sao chép công thức trong bảng tính.",
+          "remediation": "Địa chỉ tương đối tự động tịnh tiến theo dòng/cột, còn địa chỉ tuyệt đối cố định hàng và cột bằng dấu $."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 9a. Tạo đầu trang, chân trang cho văn bản\n\n:::objectives\n- Thực hiện được thao tác tạo đầu trang (Header), chân trang (Footer) và đánh số trang (Page Number) cho văn bản.\n- Biết cách tuỳ biến và xoá bỏ đầu trang, chân trang khi không cần thiết.\n:::\n\nKhi quan sát một cuốn sách giáo khoa hoặc một tài liệu dài, em thường thấy ở mép trên hoặc mép dưới mỗi trang có in những thông tin lặp lại như: tên sách, tên chương, số trang, ngày tháng,... Những phần thông tin đó được gọi là đầu trang và chân trang. Chúng ta cùng tìm hiểu cách tạo chúng trên phần mềm soạn thảo văn bản nhé.\n\n### 1. ĐẦU TRANG, CHÂN TRANG VÀ SỐ TRANG\n\n#### Hoạt động 1. Tìm hiểu đầu trang và chân trang\n\nQuan sát một số trang trong cuốn sách này và nhận xét:\n1. Phần thông tin ở mép trên cùng của mỗi trang sách thường chứa những nội dung gì?\n2. Số trang sách thường được đặt ở đâu? Thông tin ở mép dưới cùng của trang sách gọi là gì?\n\n<!-- page:44 -->\n\n- **Đầu trang (Header):** là phần nằm ở mép trên cùng của mỗi trang văn bản. Đầu trang thường chứa tiêu đề tài liệu, tên chương mục, tên tác giả hoặc biểu trưng (logo) của cơ quan, tổ chức.\n- **Chân trang (Footer):** là phần nằm ở mép dưới cùng của mỗi trang văn bản. Chân trang thường chứa số trang, ngày soạn thảo, tác quyền,...\n- **Số trang (Page Number):** giúp người đọc dễ theo dõi thứ tự các trang trong một tài liệu dài. Số trang có thể đặt ở đầu trang hoặc chân trang, căn lề trái, giữa hoặc phải.\n\nKhi đã tạo đầu trang hoặc chân trang, nội dung đó sẽ tự động xuất hiện ở tất cả các trang của văn bản, giúp tiết kiệm thời gian và đảm bảo tính nhất quán.\n\n:::note\n- Đầu trang (Header) nằm ở lề trên, chân trang (Footer) nằm ở lề dưới của trang văn bản.\n- Đầu trang và chân trang chứa những thông tin ngắn gọn lặp lại ở mọi trang, giúp tài liệu chuyên nghiệp và dễ tra cứu.\n:::\n\n<!-- page:45 -->\n\n? Em hãy chọn phương án sai trong các phương án sau:\nA. Đánh số trang giúp người đọc dễ theo dõi và tìm kiếm thông tin trong tài liệu.\nB. Đầu trang và chân trang chỉ xuất hiện ở trang đầu tiên của văn bản.\nC. Có thể chèn hình ảnh nhỏ (như biểu trưng) vào đầu trang hoặc chân trang.\nD. Phần mềm cho phép tuỳ chọn không hiển thị đầu trang, chân trang ở trang đầu tiên (Different First Page).\n\n### 2. THỰC HÀNH: TẠO ĐẦU TRANG, CHÂN TRANG VÀ ĐÁNH SỐ TRANG\n\n#### Nhiệm vụ\nMở tệp văn bản `DuThaoCLB.docx` (kế hoạch thành lập CLB Tin học), tạo đầu trang chứa thông tin tên trường và tên CLB, tạo chân trang chứa số trang và lưu tệp.\n\n#### Hướng dẫn\na) Tạo đầu trang (Header):\n- Chọn thẻ **Insert**, trong nhóm lệnh **Header & Footer**, chọn **Header**.\n- Chọn một mẫu đầu trang có sẵn trong danh sách (ví dụ mẫu Blank).\n- Nhập nội dung: `Trường THCS Ánh Sao - CLB Tin học`.\n- Định dạng phông chữ, cỡ chữ và căn lề phải cho nội dung đầu trang.\n\n<!-- page:46 -->\n\nb) Đánh số trang (Page Number):\n- Trong thẻ **Insert**, nhóm **Header & Footer**, chọn nút lệnh **Page Number**.\n- Chọn vị trí hiển thị số trang: **Bottom of Page** (chân trang), sau đó chọn kiểu căn lề (ví dụ: Plain Number 2 để căn giữa hoặc Plain Number 3 để căn phải).\n- Số trang sẽ tự động được đánh tăng dần cho từng trang văn bản.\n\nc) Tuỳ biến và đóng chế độ soạn thảo Header & Footer:\n- Khi đang ở chế độ chỉnh sửa đầu trang và chân trang, thẻ ngữ cảnh **Header & Footer** sẽ xuất hiện trên thanh dải lệnh.\n- Nếu muốn trang đầu tiên không có đầu trang và số trang (ví dụ trang bìa), đánh dấu tích vào ô **Different First Page**.\n- Nháy chọn nút **Close Header and Footer** (hoặc nháy đúp chuột vào vùng nội dung chính của trang) để quay về soạn thảo văn bản bình thường.\n\nd) Xoá đầu trang, chân trang:\n- Để xoá đầu trang: chọn **Insert -> Header -> Remove Header**.\n- Để xoá chân trang hoặc số trang: chọn **Insert -> Footer -> Remove Footer** (hoặc chọn **Page Number -> Remove Page Numbers**).\n\n### LUYỆN TẬP\n1. Nêu các bước để chèn số trang vào chân trang của một văn bản.\n2. Em hãy mở một bài văn hoặc báo cáo của mình, tạo đầu trang có ghi tên em và lớp, chân trang có ghi số trang tự động.\n\n### VẬN DỤNG\nKhám phá tính năng Different Odd & Even Pages trong thẻ Header & Footer để tạo đầu trang khác nhau cho các trang chẵn và trang lẻ, giống như cách in ấn các cuốn sách thực tế.\n\n<!-- page:47 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 8,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Đồ họa và chỉnh sửa ảnh số",
+        "lesson_title": "Thay đổi khung hình, kích thước ảnh",
+        "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI09B",
+        "curriculum": "GDPT 2018",
+        "book_id": "08-sgk-tin-hoc-8",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Thực hiện được thao tác cắt ảnh (Crop) để lấy vùng ảnh mong muốn.",
+        "Thay đổi kích thước (Resize/Scale) và độ phân giải của bức ảnh số."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Cắt xén ảnh (Crop)",
+          "type": "procedure",
+          "statement": "Loại bỏ các phần thừa ngoài vùng chọn để tập trung vào đối tượng chính và tối ưu bố cục bức ảnh."
+        },
+        {
+          "concept": "Thu phóng kích thước ảnh (Scale/Resize)",
+          "type": "procedure",
+          "statement": "Thay đổi số lượng điểm ảnh theo chiều rộng và chiều cao; cần duy trì tỉ lệ khung hình (Aspect Ratio) để ảnh không bị méo mó."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng địa chỉ ô tuyệt đối và tương đối hoạt động giống nhau khi kéo sao chép công thức trong bảng tính.",
+          "remediation": "Địa chỉ tương đối tự động tịnh tiến theo dòng/cột, còn địa chỉ tuyệt đối cố định hàng và cột bằng dấu $."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 9b. Thay đổi khung hình, kích thước ảnh\n\n:::objectives\n- Sử dụng được công cụ cắt ảnh (Crop) để loại bỏ các phần không mong muốn và thay đổi bố cục bức ảnh.\n- Thực hiện được các thao tác xoay (Rotate), lật ảnh (Flip).\n- Thay đổi được kích thước ảnh (Scale Image) và độ phân giải của bức ảnh.\n:::\n\nKhi chụp ảnh bằng điện thoại hoặc máy ảnh, bức ảnh có thể bị nghiêng góc chụp, hoặc chứa nhiều chi tiết thừa xung quanh nhân vật chính, hoặc có dung lượng quá lớn không thể gửi qua thư điện tử. Để giải quyết các tình huống này, chúng ta cần biết cách cắt xén, xoay chỉnh và thay đổi kích thước ảnh.\n\n### 1. CÁC THAO TÁC BIẾN ĐỔI KHUNG HÌNH VÀ KÍCH THƯỚC ẢNH\n\n#### Hoạt động 1. Cắt xén và thay đổi bố cục\n\nQuan sát hai bức ảnh ở Hình 9b.1:\n1. Bức ảnh thứ hai đã loại bỏ những phần chi tiết nào so với bức ảnh thứ nhất?\n2. Sau khi loại bỏ phần thừa, đối tượng chính của bức ảnh có trở nên nổi bật và rõ ràng hơn không?\n\n<!-- page:64 -->\n\n- **Cắt xén ảnh (Crop):** là thao tác giữ lại phần ảnh mong muốn và loại bỏ các vùng xung quanh. Cắt xén giúp tập trung vào chủ thể chính và cải thiện bố cục theo quy tắc một phần ba (Rule of Thirds).\n- **Xoay ảnh (Rotate):** điều chỉnh góc nghiêng của bức ảnh theo góc tuỳ ý (ví dụ chỉnh đường chân trời bị nghiêng cho thẳng lại) hoặc xoay 90°, 180°.\n- **Lật ảnh (Flip):** lật bức ảnh theo chiều ngang (Horizontal) hoặc chiều dọc (Vertical) tạo hiệu ứng đối xứng.\n- **Thay đổi kích thước ảnh (Scale Image):** thu nhỏ hoặc phóng to kích thước của toàn bộ ảnh (tính theo pixel hoặc cm). Thu nhỏ kích thước giúp giảm dung lượng tệp ảnh, thuận tiện cho việc chia sẻ qua Internet.\n\n:::note\n- Công cụ Crop dùng để cắt ảnh, loại bỏ chi tiết thừa và thay đổi tỉ lệ khung hình.\n- Công cụ Rotate và Flip dùng để xoay và lật ảnh.\n- Lệnh Scale Image dùng để thay đổi độ phân giải và kích thước toàn bức ảnh.\n:::\n\n<!-- page:65 -->\n\n### 2. THỰC HÀNH: SỬ DỤNG MỘT SỐ CÔNG CỤ CHỈNH SỬA ẢNH\n\n#### Nhiệm vụ 1: Cắt ảnh và thay đổi bố cục\nSử dụng công cụ Crop để cắt một bức ảnh chụp phong cảnh bị vướng chi tiết thừa ở mép ngoài, làm nổi bật đối tượng chính.\n\n##### Hướng dẫn\n- Bước 1. Mở tệp ảnh cần chỉnh sửa trong GIMP.\n- Bước 2. Chọn công cụ **Crop** trên thanh Toolbox (phím tắt Shift + C).\n- Bước 3. Nháy và kéo thả chuột trên ảnh để tạo vùng khung chữ nhật bao quanh phần ảnh muốn giữ lại.\n- Bước 4. Điều chỉnh các cạnh hoặc góc của khung cắt cho vừa ý.\n- Bước 5. Nhấn phím **Enter** (hoặc nháy đúp chuột vào bên trong khung cắt) để thực hiện lệnh cắt.\n\n<!-- page:66 -->\n\n#### Nhiệm vụ 2: Xoay và lật ảnh\nSửa một bức ảnh chụp bị nghiêng và lật ảnh đối xứng.\n\n##### Hướng dẫn\n- Xoay góc chụp tự do: Chọn công cụ **Rotate** (Shift + R), nháy chuột vào ảnh, kéo xoay chuột hoặc nhập số góc quay (Angle) trong hộp thoại rồi chọn **Rotate**.\n- Lật ảnh: Chọn công cụ **Flip** (Shift + F), trong bảng Tool Options chọn Horizontal (lật ngang) hoặc Vertical (lật dọc), sau đó nháy chuột vào ảnh.\n\n#### Nhiệm vụ 3: Thay đổi kích thước ảnh\nThu nhỏ kích thước bức ảnh để đưa lên trang web của trường.\n\n##### Hướng dẫn\n- Chọn menu **Image -> Scale Image...**.\n- Trong hộp thoại Scale Image, nhập giá trị mới cho chiều rộng (Width) hoặc chiều cao (Height). Chú ý biểu tượng móc xích khoá tỉ lệ để kích thước không bị méo.\n- Chọn nút **Scale** để hoàn thành.\n- Xuất ảnh ra định dạng JPEG bằng lệnh **File -> Export As...**.\n\n### LUYỆN TẬP\n1. Khi thay đổi kích thước ảnh bằng lệnh Scale Image, nếu mở khoá biểu tượng móc xích giữa Width và Height thì điều gì sẽ xảy ra với bức ảnh?\n2. Em hãy thực hành cắt một bức ảnh chân dung cá nhân để làm ảnh thẻ học sinh.\n\n### VẬN DỤNG\nTìm hiểu công cụ Perspective (biến đổi phối cảnh) trong nhóm công cụ Transform của GIMP để uốn thẳng một bức ảnh chụp biển hiệu bị nghiêng méo góc nhìn.\n\n<!-- page:67 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 8,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Soạn thảo văn bản và trình chiếu",
+        "lesson_title": "Định dạng nâng cao cho bài trình chiếu",
+        "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI10A",
+        "curriculum": "GDPT 2018",
+        "book_id": "08-sgk-tin-hoc-8",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Sử dụng được các mẫu định dạng (Themes) chuyên nghiệp cho bài trình chiếu.",
+        "Thiết lập hiệu ứng chuyển trang (Transitions) và hiệu ứng xuất hiện đối tượng (Animations) phù hợp."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Mẫu định dạng Themes",
+          "type": "definition",
+          "statement": "Theme là bộ thiết kế đồng bộ gồm bảng màu, kiểu phông chữ và hiệu ứng nền áp dụng cho toàn bộ các trang trong bài trình chiếu."
+        },
+        {
+          "concept": "Hiệu ứng hoạt hình",
+          "type": "procedure",
+          "statement": "Phân biệt Transition (hiệu ứng chuyển cảnh giữa các trang chiếu) và Animation (hiệu ứng chuyển động của từng đối tượng văn bản, hình ảnh trên trang chiếu)."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng địa chỉ ô tuyệt đối và tương đối hoạt động giống nhau khi kéo sao chép công thức trong bảng tính.",
+          "remediation": "Địa chỉ tương đối tự động tịnh tiến theo dòng/cột, còn địa chỉ tuyệt đối cố định hàng và cột bằng dấu $."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 10a. Định dạng nâng cao cho bài trình chiếu\n\n:::objectives\n- Sử dụng được các công cụ định dạng nâng cao cho bài trình chiếu: phối màu nền, định dạng văn bản đồng bộ bằng Master Slide hoặc chủ đề (Theme).\n- Thiết lập được các liên kết (Hyperlink) trong bài trình chiếu để liên kết các trang chiếu hoặc mở các tài liệu, trang web khác.\n:::\n\nMột bài trình chiếu ấn tượng không chỉ cần nội dung hay mà còn cần hình thức trình bày trang nhã, màu sắc hài hoà và bố cục nhất quán. Bài học này sẽ giúp em làm chủ các công cụ định dạng nâng cao trong phần mềm trình chiếu PowerPoint để tạo nên những sản phẩm đẹp mắt, chuyên nghiệp.\n\n### 1. PHỐI MÀU CHO TRANG CHIẾU\n\n#### Hoạt động 1. Màu sắc và cảm xúc\n\nQuan sát các mẫu phối màu ở Hình 10a.1 và cho biết:\n1. Màu sắc chủ đạo nào thường mang lại cảm giác tươi vui, năng động? Màu sắc nào mang lại cảm giác trang trọng, tin cậy?\n2. Để bài trình chiếu dễ đọc, cần lưu ý điều gì về độ tương phản giữa màu chữ và màu nền?\n\n<!-- page:48 -->\n\nMàu sắc đóng vai trò quan trọng trong việc truyền tải thông điệp và tạo ấn tượng với người nghe:\n- Màu nóng (đỏ, cam, vàng): tạo cảm giác nhiệt huyết, kích thích sự chú ý nhưng nếu dùng quá nhiều có thể gây chói mắt, căng thẳng.\n- Màu lạnh (xanh dương, xanh lá cây): tạo cảm giác bình yên, vững chãi, khoa học và đáng tin cậy.\n- Nguyên tắc tương phản: Chữ màu tối phải đi với nền sáng, ngược lại chữ màu sáng phải đi với nền tối. Tránh dùng chữ màu vàng nhạt trên nền trắng hoặc chữ màu xanh đậm trên nền đen vì sẽ rất khó đọc.\n- Để thay đổi màu nền trang chiếu: nháy nút phải chuột vào trang chiếu, chọn **Format Background...**, chọn kiểu tô màu (Solid fill, Gradient fill,...) và chọn màu sắc phù hợp.\n\n:::note\n- Phối màu hợp lí giúp bài trình chiếu hài hoà, tăng tính biểu cảm và tập trung sự chú ý của người xem.\n- Đảm bảo độ tương phản cao giữa màu chữ và màu nền để khán giả dễ đọc nội dung.\n:::\n\n<!-- page:49 -->\n\n### 2. TẠO TÍNH NHẤT QUÁN BẰNG CHỦ ĐỀ (THEME)\n\n#### Hoạt động 2. Tìm hiểu về Theme\n\nTại sao khi tạo bài trình chiếu nhiều trang, chúng ta không nên chọn mỗi trang một kiểu phông chữ và màu nền hoàn toàn khác nhau?\n\nChủ đề (Theme) trong phần mềm trình chiếu là một tập hợp các thiết lập định dạng được thiết kế sẵn gồm: bảng màu (Color palette), bộ phông chữ (Fonts) và hiệu ứng hình ảnh (Effects).\n- Khi áp dụng một Theme, tất cả các trang chiếu trong bài sẽ có cùng phong cách thiết kế, tạo nên sự đồng bộ và chuyên nghiệp.\n- Để áp dụng Theme: chọn thẻ **Design**, chọn một trong các mẫu giao diện trong nhóm **Themes**. Em có thể thay đổi biến thể màu sắc trong nhóm **Variants**.\n\n### 3. THIẾT LẬP LIÊN KẾT (HYPERLINK)\n\nLiên kết giúp điều hướng linh hoạt giữa các trang chiếu hoặc mở nhanh các tệp ngoài, trang web, địa chỉ email trong khi trình chiếu:\n1. Chọn đối tượng muốn tạo liên kết (từ ngữ, hình ảnh, nút bấm,...).\n2. Chọn thẻ **Insert -> Link** (hoặc Hyperlink).\n3. Trong hộp thoại Insert Hyperlink, chọn kiểu liên kết:\n   - **Place in This Document:** liên kết đến một trang chiếu cụ thể trong bài.\n   - **Existing File or Web Page:** liên kết đến một tệp dữ liệu trên máy tính hoặc trang web ngoài.\n4. Chọn OK.\n\n<!-- page:50 -->\n\n### 4. THỰC HÀNH: TẠO BÀI TRÌNH CHIẾU CHO LỄ RA MẮT CLB TIN HỌC\n\n#### Nhiệm vụ\nTạo bài trình chiếu gồm 4 trang giới thiệu về CLB Tin học, áp dụng Theme thống nhất, phối màu hài hoà và tạo nút liên kết giữa các trang chiếu.\n\n#### Hướng dẫn\na) Khởi động phần mềm PowerPoint và chọn Theme:\n- Mở PowerPoint, vào thẻ **Design**, chọn một mẫu Theme phù hợp (ví dụ mẫu Ion hoặc Organic).\n- Tuỳ chỉnh bảng màu trong nhóm Variants nếu cần.\n\nb) Nhập nội dung cho các trang chiếu:\n- Trang 1 (Trang tiêu đề): `LỄ RA MẮT CÂU LẠC BỘ TIN HỌC`. Ghi tên người trình bày/lớp.\n- Trang 2: `Mục đích thành lập CLB`.\n- Trang 3: `Kế hoạch hoạt động`.\n- Trang 4: `Ban chủ nhiệm và Liên hệ`.\n\nc) Tạo liên kết điều hướng:\n- Tại Trang 1 hoặc Trang 2, chèn một hình mũi tên hoặc nút bấm từ **Insert -> Shapes**.\n- Nháy chuột phải vào nút bấm, chọn **Link (Hyperlink)**.\n- Chọn **Place in This Document**, chọn trang chiếu đích (ví dụ: Trang 3 - Kế hoạch hoạt động).\n- Nhấn phím **F5** để chạy trình chiếu thử và nháy chuột vào nút liên kết để kiểm tra kết quả điều hướng.\n\n<!-- page:51 -->\n\nd) Lưu tệp với tên `GioithieuCLB.pptx`.\n\n### LUYỆN TẬP\n1. Em hãy nêu các lợi ích của việc sử dụng Theme trong bài trình chiếu.\n2. Em hãy tạo liên kết từ một từ khoá trong bài trình chiếu đến một trang web tìm kiếm thông tin trên Internet.\n\n### VẬN DỤNG\nTìm hiểu công cụ **Slide Master** trong thẻ **View** của PowerPoint để biết cách chèn biểu trưng của trường tự động vào tất cả các trang chiếu của bài trình chiếu.\n\n<!-- page:52 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 8,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Đồ họa và chỉnh sửa ảnh số",
+        "lesson_title": "Thêm văn bản, tạo hiệu ứng cho ảnh",
+        "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI10B",
+        "curriculum": "GDPT 2018",
+        "book_id": "08-sgk-tin-hoc-8",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Chèn văn bản (Text) vào ảnh với màu sắc, phông chữ và kích thước phù hợp.",
+        "Áp dụng một số hiệu ứng cơ bản (bộ lọc Filters, điều chỉnh độ sáng, độ tương phản) cho bức ảnh."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Lớp văn bản trong phần mềm đồ họa",
+          "type": "definition",
+          "statement": "Khi chèn chữ vào ảnh, phần mềm tạo ra một lớp văn bản (text layer) độc lập, cho phép tùy chỉnh nội dung và hiệu ứng chữ mà không làm hỏng bức ảnh gốc."
+        },
+        {
+          "concept": "Bộ lọc và hiệu ứng",
+          "type": "procedure",
+          "statement": "Áp dụng các bộ lọc màu, làm mờ (Blur), làm sắc nét (Sharpen) hoặc hiệu ứng nghệ thuật để nâng cao giá trị thẩm mỹ của tác phẩm."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng địa chỉ ô tuyệt đối và tương đối hoạt động giống nhau khi kéo sao chép công thức trong bảng tính.",
+          "remediation": "Địa chỉ tương đối tự động tịnh tiến theo dòng/cột, còn địa chỉ tuyệt đối cố định hàng và cột bằng dấu $."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 10b. Thêm văn bản, tạo hiệu ứng cho ảnh\n\n:::objectives\n- Sử dụng được công cụ Text để chèn chữ vào hình ảnh và định dạng văn bản (phông chữ, cỡ chữ, màu sắc, căn lề).\n- Điều chỉnh được độ sáng (Brightness) và độ tương phản (Contrast) của ảnh.\n- Áp dụng được một số bộ lọc hiệu ứng (Filters) để bức ảnh thêm ấn tượng.\n:::\n\nĐể tạo ra một tấm áp phích cổ động, một tờ rơi quảng cáo hay một bức ảnh bìa sinh động, chúng ta thường cần chèn thêm các dòng văn bản truyền tải thông điệp và áp dụng các hiệu ứng mĩ thuật. Bài học này sẽ hướng dẫn các em sử dụng công cụ chèn văn bản và các bộ lọc hiệu ứng trong GIMP.\n\n### 1. CHÈN VĂN BẢN VÀO ẢNH\n\n#### Hoạt động 1. Thêm chữ vào hình ảnh\n\nQuan sát tấm thiệp chúc mừng ở Hình 10b.1 và cho biết:\n1. Dòng chữ chúc mừng được đặt ở vị trí nào và có màu sắc ra sao so với nền ảnh?\n2. Khi chèn chữ vào ảnh, phần mềm tạo ra một lớp ảnh mới hay viết trực tiếp lên ảnh nền?\n\n<!-- page:68 -->\n\n- Công cụ **Text** (phím tắt T) trên thanh Toolbox dùng để chèn chữ vào ảnh.\n- Khi chọn công cụ Text và nháy chuột lên ảnh, GIMP sẽ tự động tạo một **lớp văn bản (Text Layer)** riêng biệt nằm trên lớp ảnh gốc. Nhờ đó, em có thể dễ dàng di chuyển, đổi chữ, đổi phông mà không làm hỏng bức ảnh phía dưới.\n- Các thuộc tính định dạng văn bản trong bảng Tool Options:\n  + Phông chữ (Font): chọn phông chữ hỗ trợ tiếng Việt (như Arial, Times New Roman, Calibri,...).\n  + Cỡ chữ (Size): tăng giảm độ lớn của chữ theo pixel.\n  + Màu chữ (Color): nháy chọn ô màu để chọn màu sắc tương phản nổi bật với nền ảnh.\n  + Căn lề (Justify): căn trái, căn giữa, căn phải hoặc căn đều hai bên.\n\n### 2. TẠO HIỆU ỨNG CHO ẢNH\n\n#### Hoạt động 2. Độ sáng và độ tương phản\n\nSo sánh bức ảnh chụp thiếu sáng và bức ảnh sau khi tăng độ sáng ở Hình 10b.2. Nhận xét về độ rõ nét của các chi tiết.\n\n<!-- page:69 -->\n\n- **Chỉnh độ sáng và độ tương phản (Brightness-Contrast):**\n  + Chọn menu **Colors -> Brightness-Contrast...**.\n  + Thanh trượt Brightness: kéo sang phải để làm ảnh sáng lên, kéo sang trái để làm ảnh tối đi.\n  + Thanh trượt Contrast: tăng độ chênh lệch giữa vùng sáng và vùng tối, giúp hình ảnh sắc nét và có chiều sâu hơn.\n- **Sử dụng bộ lọc (Filters):**\n  GIMP cung cấp hàng trăm bộ lọc hiệu ứng mĩ thuật trong menu **Filters**:\n  + Làm mờ (Blur): tạo hiệu ứng làm mờ hậu cảnh để làm nổi bật đối tượng chính (Filters -> Blur -> Gaussian Blur...).\n  + Tăng độ nét (Enhance): làm sắc nét chi tiết (Sharpen).\n  + Hiệu ứng nghệ thuật (Artistic): biến ảnh chụp thành tranh sơn dầu, tranh vẽ chì, hoạt hình,...\n\n<!-- page:70 -->\n\n### 3. THỰC HÀNH: THIẾT KẾ ẢNH BÌA CHO CLB TIN HỌC\n\n#### Nhiệm vụ 1: Chèn văn bản vào ảnh\nMở bức ảnh chụp hoạt động của lớp, chèn dòng chữ \"CHÀO MỪNG ĐẾN VỚI CLB TIN HỌC\", định dạng phông chữ đẹp mắt và màu sắc nổi bật.\n\n##### Hướng dẫn\n- Bước 1. Mở tệp ảnh trong GIMP.\n- Bước 2. Chọn công cụ **Text** trên Toolbox.\n- Bước 3. Nháy chuột vào vị trí muốn viết chữ, gõ nội dung: `CHÀO MỪNG ĐẾN VỚI CLB TIN HỌC`.\n- Bước 4. Bôi đen văn bản, chọn phông chữ Arial (hoặc phông chữ đậm nét), cỡ chữ 40, màu vàng hoặc trắng.\n- Bước 5. Dùng công cụ Move (phím tắt M) để căn chỉnh vị trí dòng chữ cho cân đối.\n\n#### Nhiệm vụ 2: Chỉnh sửa độ sáng và áp dụng hiệu ứng\nĐiều chỉnh độ sáng cho bức ảnh và làm mờ nhẹ phần viền ảnh.\n\n##### Hướng dẫn\n- Chọn lớp ảnh gốc trong bảng Layers.\n- Vào menu **Colors -> Brightness-Contrast...**, tăng Brightness lên +15, tăng Contrast lên +10, nháy OK.\n- Thử nghiệm bộ lọc làm mờ nét viền: chọn **Filters -> Decor -> Vignette...** để tạo hiệu ứng tối dần ở 4 góc ảnh.\n- Lưu tệp dự án `AnhBiaCLB.xcf` và xuất ra tệp `AnhBiaCLB.jpg`.\n\n### LUYỆN TẬP\n1. Nêu các bước để chỉnh sửa màu sắc và kích thước của văn bản đã chèn vào ảnh.\n2. Em hãy mở một bức ảnh bị mờ hoặc tối của mình và dùng công cụ Brightness-Contrast để cải thiện.\n\n### VẬN DỤNG\nEm hãy thiết kế một tấm thiệp chúc mừng sinh nhật bạn hoặc chúc mừng ngày 20/11 có ảnh nền, dòng chữ chúc mừng và hiệu ứng trang trí đẹp mắt.\n\n<!-- page:71 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 8,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Soạn thảo văn bản và trình chiếu",
+        "lesson_title": "Sử dụng bản mẫu tạo bài trình chiếu",
+        "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI11A",
+        "curriculum": "GDPT 2018",
+        "book_id": "08-sgk-tin-hoc-8",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Hiểu và sử dụng được bản mẫu (Template) và trang chiếu cái (Slide Master) để tạo bài trình chiếu nhất quán, thẩm mỹ."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Bản mẫu Template và Slide Master",
+          "type": "definition",
+          "statement": "Slide Master là trang chiếu cái điều khiển bố cục, định dạng phông chữ, biểu tượng và đồ họa nền chung cho toàn bộ các trang chiếu trong bài thuyết trình."
+        },
+        {
+          "concept": "Lợi ích của việc dùng Slide Master",
+          "type": "fact",
+          "statement": "Giúp tiết kiệm thời gian định dạng, đảm bảo tính nhất quán chuyên nghiệp và dễ dàng cập nhật phong cách toàn bộ bài trình chiếu bằng một thao tác."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng địa chỉ ô tuyệt đối và tương đối hoạt động giống nhau khi kéo sao chép công thức trong bảng tính.",
+          "remediation": "Địa chỉ tương đối tự động tịnh tiến theo dòng/cột, còn địa chỉ tuyệt đối cố định hàng và cột bằng dấu $."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 11a. Sử dụng bản mẫu tạo bài trình chiếu\n\n:::objectives\n- Sử dụng được bản mẫu (Template) có sẵn trong phần mềm trình chiếu để tạo bài trình chiếu nhanh chóng, chuyên nghiệp.\n- Nhận biết được ưu điểm của bản mẫu so với việc tự thiết kế bài trình chiếu từ đầu.\n- Thay thế và điều chỉnh nội dung mẫu sao cho phù hợp với chủ đề thuyết trình thực tế.\n:::\n\nTrong thực tế, để chuẩn bị một bài thuyết trình hoàn chỉnh về cả nội dung lẫn thiết kế mĩ thuật đòi hỏi rất nhiều thời gian và công sức. Nhằm hỗ trợ người dùng, các phần mềm trình chiếu cung cấp sẵn rất nhiều bản mẫu (Template) với đầy đủ bố cục, gợi ý nội dung và thiết kế chuyên nghiệp. Chúng ta cùng khám phá cách khai thác kho tài nguyên quý giá này nhé.\n\n### 1. BẢN MẪU (TEMPLATE) LÀ GÌ?\n\n#### Hoạt động 1. So sánh bài trình chiếu trống và bản mẫu\n\nKhi bắt đầu tạo một bài trình chiếu mới, em thường chọn Blank Presentation (trang chiếu trống) hay chọn một bản mẫu có sẵn? Bản mẫu cung cấp những gì sẵn có cho người dùng?\n\n<!-- page:53 -->\n\nBản mẫu (Template) là một tệp trình chiếu mẫu đã được thiết kế sẵn về toàn bộ cấu trúc:\n- Màu sắc, phông chữ, hình nền và đồ hoạ trang trí đồng bộ.\n- Bố cục trang chiếu (Layout) phong phú, thích hợp cho nhiều nội dung khác nhau như so sánh, giới thiệu thành viên, trình bày bảng biểu, sơ đồ tiến trình,...\n- Gợi ý cấu trúc nội dung bài thuyết trình theo từng chủ đề cụ thể (như báo cáo khoa học, kế hoạch dự án, bài giảng giáo dục, bảo vệ môi trường,...).\n\nSử dụng bản mẫu giúp người dùng:\n- Tiết kiệm thời gian thiết kế hình thức.\n- Bài thuyết trình có tính thẩm mĩ cao và tính thuyết phục tốt hơn.\n- Cung cấp định hướng rõ ràng về những thông tin cần có trong bài thuyết trình.\n\n:::note\n- Bản mẫu (Template) là bài trình chiếu được thiết kế sẵn cả về phong cách hình thức và bố cục gợi ý nội dung.\n- Sử dụng bản mẫu giúp tạo bài trình chiếu chuyên nghiệp một cách nhanh chóng và dễ dàng.\n:::\n\n<!-- page:54 -->\n\n### 2. TẠO BÀI TRÌNH CHIẾU TỪ BẢN MẪU\n\nĐể tạo một bài trình chiếu từ bản mẫu có sẵn trong PowerPoint:\n1. Mở phần mềm PowerPoint, chọn **File -> New**.\n2. Một danh sách các bản mẫu xuất hiện. Em có thể:\n   - Chọn một bản mẫu phù hợp trong danh mục gợi ý (như Presentations, Themes, Education, Business,...).\n   - Nhập từ khoá vào ô tìm kiếm trực tuyến (Search for online templates and themes) để tìm bản mẫu theo chủ đề mong muốn (ví dụ: Science, Environment, Project,...).\n3. Nháy chuột chọn bản mẫu ưng ý, xem trước các trang chiếu mẫu và nháy nút **Create**.\n4. Bản mẫu được tải về và mở ra trong không gian làm việc của PowerPoint.\n\n<!-- page:55 -->\n\n### 3. THỰC HÀNH: TẠO BÀI THUYẾT TRÌNH VỀ AN TOÀN TRONG PHÒNG THỰC HÀNH\n\n#### Nhiệm vụ\nSử dụng một bản mẫu thuộc chủ đề Giáo dục (Education) có sẵn trong PowerPoint để tạo bài thuyết trình về an toàn phòng thực hành Tin học của trường em.\n\n#### Hướng dẫn\na) Tìm kiếm và chọn bản mẫu:\n- Chọn **File -> New**.\n- Chọn danh mục **Education** hoặc gõ từ khoá `Safety` vào ô tìm kiếm.\n- Chọn mẫu bài trình chiếu phù hợp (ví dụ mẫu Lab Safety hoặc quy tắc an toàn học đường) và nháy nút **Create**.\n\nb) Chỉnh sửa và tuỳ biến nội dung:\n- Thay thế các đoạn văn bản mẫu (placeholder text) bằng nội dung thực tế về quy định an toàn phòng máy tính của trường:\n  + Giữ gìn vệ sinh, không mang đồ ăn nước uống vào phòng máy.\n  + Không tự ý cắm rút các dây cáp nguồn điện, thiết bị ngoại vi.\n  + Báo cáo ngay cho giáo viên khi phát hiện sự cố chập điện hoặc hỏng hóc máy móc.\n- Thay thế các hình ảnh mẫu bằng ảnh chụp phòng máy tính thực tế của trường em.\n\n<!-- page:56 -->\n\nc) Hoàn thiện và lưu tệp:\n- Xoá bớt các trang chiếu không dùng đến trong bản mẫu bằng cách chọn trang chiếu và nhấn phím **Delete**.\n- Bổ sung trang chiếu mới nếu cần (Home -> New Slide).\n- Lưu tệp bài trình chiếu với tên `AnToanPhongMay.pptx`.\n\n### LUYỆN TẬP\n1. Bản mẫu khác với Theme như thế nào?\n2. Hãy nêu các bước tìm kiếm một bản mẫu về chủ đề Môi trường trên PowerPoint.\n\n### VẬN DỤNG\nEm hãy sử dụng một bản mẫu phù hợp để thiết kế bài thuyết trình giới thiệu về quê hương hoặc danh lam thắng cảnh ở địa phương em nhằm quảng bá với bạn bè."
+    },
+    {
+      "metadata": {
+        "grade": 8,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Đồ họa và chỉnh sửa ảnh số",
+        "lesson_title": "Thực hành tổng hợp",
+        "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI11B",
+        "curriculum": "GDPT 2018",
+        "book_id": "08-sgk-tin-hoc-8",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Vận dụng kết hợp các kĩ năng cắt ảnh, ghép ảnh, chèn chữ và hiệu ứng để tạo ra sản phẩm đồ họa hoàn chỉnh (thiệp, poster, banner)."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Quy trình thiết kế sản phẩm đồ họa số",
+          "type": "procedure",
+          "statement": "Lên ý tưởng thiết kế -> Thu thập tư liệu ảnh -> Xử lí và cắt ghép các lớp ảnh -> Thêm chữ và thông điệp -> Tinh chỉnh hiệu ứng -> Xuất file sản phẩm."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng địa chỉ ô tuyệt đối và tương đối hoạt động giống nhau khi kéo sao chép công thức trong bảng tính.",
+          "remediation": "Địa chỉ tương đối tự động tịnh tiến theo dòng/cột, còn địa chỉ tuyệt đối cố định hàng và cột bằng dấu $."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 11b. Thực hành tổng hợp\n\n:::objectives\n- Kết hợp được các kĩ năng đã học: cắt ghép ảnh, quản lí các lớp ảnh, chỉnh sửa màu sắc, thêm văn bản và hiệu ứng.\n- Tạo được sản phẩm đồ hoạ hoàn chỉnh phục vụ một dự án thực tế trong trường học hoặc đời sống (như áp phích, tờ rơi, ảnh bìa).\n:::\n\nĐể chuẩn bị cho sự kiện ra mắt CLB Tin học trường THCS Ánh Sao, các bạn học sinh trong ban tổ chức muốn thiết kế một tờ rơi (Flyer) quảng bá thật bắt mắt. Tờ rơi này cần có ảnh chụp phòng thực hành, các biểu trưng công nghệ, tên CLB, thời gian, địa điểm và các hoạt động hấp dẫn của CLB. Chúng ta hãy cùng thực hiện sản phẩm này nhé!\n\n### 1. Ý TƯỞNG VÀ KẾ HOẠCH THIẾT KẾ TỜ RƠI\n\n#### Hoạt động 1. Phân tích sản phẩm tờ rơi\n\nQuan sát mẫu tờ rơi ở Hình 11b.1 và trả lời các câu hỏi:\n1. Tờ rơi gồm những đối tượng nào (ảnh nền, ảnh ghép, hình khối, văn bản)?\n2. Các đối tượng được sắp xếp theo bố cục và các lớp như thế nào để không bị che khuất nhau?\n\n<!-- page:72 -->\n\nĐể thiết kế một sản phẩm đồ hoạ hoàn chỉnh, chúng ta cần lập kế hoạch theo các bước:\n- Bước 1. Xác định mục đích và kích thước sản phẩm (ví dụ tờ rơi khổ A5 hoặc khổ ảnh đăng Facebook).\n- Bước 2. Chuẩn bị tư liệu: thu thập ảnh nền, ảnh minh hoạ, biểu trưng, nội dung văn bản truyền thông.\n- Bước 3. Tạo tệp dự án mới và tạo nền sản phẩm: có thể dùng màu đơn sắc hoặc hiệu ứng chuyển màu (Gradient Tool).\n- Bước 4. Ghép các hình ảnh minh hoạ vào các lớp riêng biệt, cắt cúp và điều chỉnh kích thước phù hợp.\n- Bước 5. Chèn các khối hình trang trí và các đoạn văn bản thông tin.\n- Bước 6. Hoàn thiện, cân chỉnh bố cục, áp dụng hiệu ứng và xuất sản phẩm ra tệp ảnh chất lượng cao.\n\n<!-- page:73 -->\n\n### 2. THỰC HÀNH: THIẾT KẾ TỜ RƠI QUẢNG BÁ CLB TIN HỌC\n\n#### Nhiệm vụ\nThiết kế tờ rơi quảng bá sự kiện thành lập CLB Tin học có kích thước 1200 x 800 pixel gồm ảnh nền, biểu trưng, ảnh phòng máy và thông tin thời gian, địa điểm.\n\n#### Hướng dẫn\na) Tạo tệp ảnh mới và tô nền Gradient:\n- Chọn **File -> New...**, nhập Width = 1200 px, Height = 800 px, nháy OK.\n- Chọn công cụ **Gradient** (phím tắt G), chọn dải màu từ xanh dương đậm sang xanh ngọc nhạt, kéo chuột chéo góc trên màn hình làm việc để tạo nền chuyển màu hiện đại.\n\nb) Ghép ảnh minh hoạ:\n- Mở ảnh phòng máy tính: Chọn **File -> Open as Layers...**, chọn tệp ảnh phòng máy.\n- Dùng công cụ **Scale** (Shift + S) để co nhỏ ảnh về góc dưới bên phải.\n- Dùng công cụ **Crop** hoặc tẩy mềm để làm mờ nhẹ các mép ảnh cho hoà vào nền.\n\nc) Chèn biểu trưng và các hình trang trí:\n- Chọn **File -> Open as Layers...**, mở tệp ảnh logo CLB có nền trong suốt (PNG), đặt vào góc trên bên trái.\n\nd) Thêm văn bản và thông điệp truyền thông:\n- Dùng công cụ **Text**, tạo tiêu đề chính: `CÂU LẠC BỘ TIN HỌC - NƠI ĐAM MÊ BẮT ĐẦU`. Phông chữ to, màu trắng viền vàng.\n- Tạo các khối văn bản thông tin:\n  + Thời gian: 8h30 sáng Thứ Bảy, ngày 15/10.\n  + Địa điểm: Phòng thực hành Tin học số 2.\n  + Nội dung nổi bật: Trải nghiệm Lập trình Scratch, Đồ hoạ GIMP, Lắp ráp Robotics.\n\ne) Hoàn thiện và xuất sản phẩm:\n- Kiểm tra lại chính tả và bố cục các lớp ảnh trong Layers Panel.\n- Lưu tệp dự án: `ToRoiCLB.xcf`.\n- Xuất tệp ảnh để in ấn và đăng mạng: `ToRoiCLB.png`.\n\n### LUYỆN TẬP\nEm hãy nêu vai trò của lệnh Open as Layers... khi cần ghép nhiều hình ảnh vào chung một sản phẩm đồ hoạ.\n\n### VẬN DỤNG\nEm hãy thiết kế một áp phích tuyên truyền về chủ đề \"Bảo vệ môi trường học đường\" hoặc \"Nói không với bạo lực học đường\" bằng phần mềm GIMP."
+    },
+    {
+      "metadata": {
+        "grade": 8,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Lập trình trực quan và thuật toán",
+        "lesson_title": "Từ thuật toán đến chương trình",
+        "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI12",
+        "curriculum": "GDPT 2018",
+        "book_id": "08-sgk-tin-hoc-8",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Hiểu rõ mối quan hệ giữa thuật toán và chương trình máy tính.",
+        "Mô tả được thuật toán bằng sơ đồ khối hoặc ngôn ngữ tự nhiên và chuyển hóa thành chương trình."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Mối quan hệ giữa thuật toán và chương trình",
+          "type": "definition",
+          "statement": "Thuật toán là dãy các chỉ dẫn từng bước để giải quyết một bài toán; chương trình là sự diễn đạt thuật toán đó bằng một ngôn ngữ lập trình cụ thể."
+        },
+        {
+          "concept": "Biểu diễn thuật toán",
+          "type": "procedure",
+          "statement": "Sử dụng ngôn ngữ tự nhiên (liệt kê từng bước) hoặc sơ đồ khối (hình oval cho bắt đầu/kết thúc, hình bình hành cho vào/ra, hình chữ nhật cho tính toán, hình thoi cho rẽ nhánh)."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng địa chỉ ô tuyệt đối và tương đối hoạt động giống nhau khi kéo sao chép công thức trong bảng tính.",
+          "remediation": "Địa chỉ tương đối tự động tịnh tiến theo dòng/cột, còn địa chỉ tuyệt đối cố định hàng và cột bằng dấu $."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 12. Từ thuật toán đến chương trình\n\n:::objectives\n- Mô tả được kịch bản đơn giản dưới dạng thuật toán và tạo được một chương trình đơn giản.\n- Hiểu được chương trình là dãy các lệnh điều khiển máy tính thực hiện một thuật toán.\n:::\n\nBằng ngôn ngữ lập trình trực quan, bạn Khoa muốn tạo chương trình điều khiển nhân vật di chuyển theo đường đi là các hình như: tam giác đều, hình vuông,... Theo em, bạn Khoa cần thực hiện những công việc gì?\n\n### 1. TỪ THUẬT TOÁN ĐẾN CHƯƠNG TRÌNH\n\n#### Hoạt động 1. Mô tả kịch bản dưới dạng thuật toán\n\nVới trường hợp nhân vật di chuyển theo đường đi là một tam giác đều, em hãy:\n1. Xác định góc quay của nhân vật khi đi hết một cạnh.\n2. Liệt kê lần lượt các bước của thuật toán điều khiển nhân vật (bằng ngôn ngữ tự nhiên).\n\nTam giác đều là hình có ba cạnh bằng nhau, ba góc bằng nhau và bằng 60 độ. Để di chuyển theo một hình tam giác đều, nhân vật cần lặp lại ba lần việc thực hiện hai hành động sau đây:\n- Di chuyển về phía trước một số bước bằng độ dài cạnh tam giác. Ví dụ, di chuyển 60 bước.\n- Quay trái 120 độ.\n\nThuật toán sử dụng cấu trúc tuần tự và cấu trúc lặp, trong đó số bước lặp bằng 3 (bằng số cạnh của tam giác đều). Khi thực hiện đủ ba lần thì vòng lặp kết thúc. Kịch bản chương trình được mô tả bằng sơ đồ khối của thuật toán như minh hoạ ở Hình 12.3a.\n\n<!-- page:75 -->\n\nEm đã biết, để mô tả thuật toán, ngoài cách liệt kê các bước bằng ngôn ngữ tự nhiên hoặc dùng sơ đồ khối, chúng ta có thể viết chương trình để máy tính \"hiểu\" và thực hiện được thuật toán.\n\nĐể điều khiển nhân vật trên máy tính thực hiện thuật toán được mô tả bằng sơ đồ khối ở Hình 12.3a, em viết chương trình Scratch như Hình 12.3b, trong đó mỗi bước của thuật toán mô tả ở sơ đồ khối đã được thực hiện bằng lệnh tương ứng của ngôn ngữ lập trình Scratch. Như vậy, chương trình là dãy lệnh điều khiển máy tính thực hiện một thuật toán.\n\n- Khi bấm vào cờ xanh:\n  + Lặp lại 3 lần:\n    * di chuyển 60 bước\n    * xoay trái 120 độ\n\n:::note\n- Chương trình là dãy các lệnh điều khiển máy tính thực hiện một thuật toán.\n:::\n\n? Bạn An muốn bổ sung lệnh \"đợi 1 giây\" để điều khiển nhân vật dừng lại 1 giây sau khi đi hết mỗi cạnh của tam giác. Em hãy bổ sung lệnh này vào sơ đồ khối mô tả thuật toán và nêu vị trí đặt câu lệnh trong chương trình Scratch tương ứng ở Hình 12.3.\n\n### 2. THỰC HÀNH: TẠO CHƯƠNG TRÌNH ĐIỀU KHIỂN MÁY TÍNH THỰC HIỆN THUẬT TOÁN\n\n#### Nhiệm vụ 1: Tạo chương trình điều khiển nhân vật di chuyển theo đường đi là một tam giác đều như minh hoạ trong Hình 12.3.\n\n##### Hướng dẫn\n(Hướng dẫn sau đây sử dụng ngôn ngữ lập trình Scratch phiên bản 3.0 với giao diện tiếng Việt để minh hoạ.)\n- Bước 1. Khởi động phần mềm Scratch, chọn chế độ hiển thị tiếng Việt.\n- Bước 2. Xoá nhân vật chú Mèo, thêm nhân vật chú Bọ rùa.\n- Bước 3. Kéo thả các lệnh để được chương trình như minh hoạ trong Hình 12.3.\n- Bước 4. Nháy chuột vào nút Cờ xanh để chạy chương trình và xem kết quả.\n\n<!-- page:76 -->\n\n#### Nhiệm vụ 2: Thêm một số lệnh để nhân vật vừa di chuyển, vừa vẽ tam giác đều.\n\n##### Hướng dẫn\n- Bước 1. Nháy chuột vào nhóm lệnh **Bút vẽ** (mở rộng), kéo thả các lệnh của nhóm này vào chương trình như minh hoạ trong Hình 12.4:\n  + Xóa tất cả\n  + đặt bút\n  + chọn bút màu\n- Bước 2. Nháy chuột vào nhóm lệnh **Điều khiển**, kéo thả lệnh `đợi 1 giây` vào chương trình như trong Hình 12.4:\n  + lặp lại 3:\n    * di chuyển 60 bước\n    * xoay trái 120 độ\n    * đợi 1 giây\n  + nhấc bút\n- Bước 3. Nháy chuột vào nút Cờ xanh để chạy chương trình và xem kết quả.\n- Bước 4. Lưu tệp với tên `VeHinh.sb3` và thoát khỏi chương trình.\n\n### LUYỆN TẬP\n1. Em hãy mô tả thuật toán bằng sơ đồ khối trong trường hợp đường đi của nhân vật là một hình vuông.\n2. Em hãy nâng cấp chương trình `VeHinh.sb3` bằng cách bổ sung một nhân vật mới và lập trình để khi nháy chuột vào nhân vật này thì chương trình thực hiện thuật toán vẽ hình vuông.\n3. Bạn Khoa viết kịch bản mô tả hoạt động của xe ô tô chạy trên đường như sau: \"Khi xe cách hòn đá nhỏ hơn 120 bước, xe sẽ dừng lại\" (Hình 12.5).\na) Em hãy hoàn thành sơ đồ khối theo kịch bản trên bằng cách ghép mỗi lệnh dưới đây với một ô phù hợp được đánh số 1 và 2 trong Hình 12.6: `Di chuyển 5 bước`, `Cách hòn đá < 120 bước?`.\nb) Em hãy viết chương trình Scratch thực hiện thuật toán.\n\n### VẬN DỤNG\nTrong bài học trên, đường đi của nhân vật là hình tam giác đều. Đường đi đó có thể là hình vuông, lục giác đều,... Khi đó các con số nào trong chương trình ở Hình 12.3 cần phải thay đổi?\n\n<!-- page:77 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 8,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Lập trình trực quan và thuật toán",
+        "lesson_title": "Biểu diễn dữ liệu",
+        "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI13",
+        "curriculum": "GDPT 2018",
+        "book_id": "08-sgk-tin-hoc-8",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Hiểu khái niệm biến (Variable) và hằng (Constant) trong chương trình.",
+        "Biết cách tạo và sử dụng biến để lưu trữ và cập nhật dữ liệu khi lập trình."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Biến trong lập trình",
+          "type": "definition",
+          "statement": "Biến là một vùng nhớ được đặt tên dùng để lưu trữ dữ liệu; giá trị của biến có thể thay đổi trong quá trình thực hiện chương trình."
+        },
+        {
+          "concept": "Các kiểu dữ liệu cơ bản",
+          "type": "fact",
+          "statement": "Các kiểu dữ liệu thông dụng gồm số nguyên, số thực, chuỗi kí tự (xâu văn bản) và kiểu logic (đúng/sai)."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng địa chỉ ô tuyệt đối và tương đối hoạt động giống nhau khi kéo sao chép công thức trong bảng tính.",
+          "remediation": "Địa chỉ tương đối tự động tịnh tiến theo dòng/cột, còn địa chỉ tuyệt đối cố định hàng và cột bằng dấu $."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 13. Biểu diễn dữ liệu\n\n:::objectives\n- Nêu được khái niệm hằng, biến, kiểu dữ liệu, biểu thức và sử dụng được các khái niệm này ở các chương trình đơn giản trong môi trường lập trình trực quan.\n:::\n\nTrong chương trình Tin học lớp 7, em đã được học về các kiểu dữ liệu trong phần mềm bảng tính. Em hãy cho biết đó là những kiểu dữ liệu nào.\n\n### 1. KIỂU DỮ LIỆU\n\n#### Hoạt động 1. Kiểu dữ liệu\n\n1. Em hãy ghép mỗi dòng ở cột Dữ liệu với một dòng phù hợp ở cột Kiểu dữ liệu trong Hình 13.1:\n- Dữ liệu: `Tin học`, `3.141592`\n- Kiểu dữ liệu: `Số`, `Văn bản`\n2. Em hãy nhập dữ liệu và công thức theo mẫu trong Hình 13.2 vào phần mềm bảng tính và cho biết kết quả được hiển thị ở các ô tính C1, C2 và C3.\n- C1: `=A1+B1` (với A1=3, B1=5)\n- C2: `=A1&B1`\n- C3: `=A1<B1`\n\nTrong Hình 13.1, `Tin học` là dữ liệu thuộc kiểu văn bản, `3.141592` là dữ liệu thuộc kiểu số. Các công thức ở các ô tính C1, C2 và C3 trong Hình 13.2 trả lại kết quả như Hình 13.3:\n- Ô C1 thực hiện phép cộng số 3 và số 5, cho kết quả 8 là một giá trị số.\n- Ô C2 thực hiện phép ghép kí tự 3 và kí tự 5, cho kết quả là xâu kí tự `35`.\n- Ô C3 kiểm tra xem số 3 có nhỏ hơn số 5 hay không, cho kết quả `TRUE` (đúng) là giá trị thuộc kiểu lôgic.\n\nTrong các ngôn ngữ lập trình, dữ liệu được phân loại thành những kiểu khác nhau để có thể lưu trữ và áp dụng những phép toán phù hợp. Số được phân loại thành kiểu số nguyên hoặc số thực, văn bản được phân loại thành kiểu kí tự hoặc xâu kí tự, các điều kiện hay các phép so sánh được phân loại thành kiểu lôgic,...\n\nMỗi kiểu dữ liệu bao gồm một tập hợp giá trị và một số phép toán trên những giá trị đó. Ngôn ngữ lập trình Scratch có ba kiểu dữ liệu là kiểu số, kiểu xâu kí tự và kiểu lôgic. Bảng 13.1 mô tả tập hợp giá trị của ba kiểu dữ liệu này.\n\n<!-- page:78 -->\n\n| Kiểu dữ liệu | Tập hợp giá trị | Ví dụ |\n| :--- | :--- | :--- |\n| Số | Số nguyên và số thập phân | 15; -20; 3.141592 |\n| Xâu kí tự | Kí tự hoặc xâu kí tự | Computer; Xin chao |\n| Lôgic | Đúng (True) hoặc Sai (False) | True, False |\n\n*Bảng 13.1. Tập hợp giá trị của các kiểu dữ liệu trong ngôn ngữ lập trình Scratch*\n\nCác phép toán tương ứng với các kiểu dữ liệu trong Scratch:\n- Phép toán số học: `+`, `-`, `*`, `/`, chia lấy dư (`mod`), làm tròn (`round`),...\n- Phép toán xâu kí tự: kết hợp xâu (`join`), lấy kí tự thứ i của xâu (`letter of`), độ dài xâu (`length of`),...\n- Phép toán quan hệ và lôgic: `<`, `=`, `>`, `và` (and), `hoặc` (or), `không` (not).\n\n:::note\n- Mỗi kiểu dữ liệu là một tập hợp các giá trị mà một biến hay một biểu thức thuộc kiểu đó có thể nhận và một tập hợp các phép toán có thể thực hiện trên các giá trị đó.\n- Trong Scratch có ba kiểu dữ liệu cơ bản: số, xâu kí tự và lôgic.\n:::\n\n? Trong ngôn ngữ lập trình Scratch, câu lệnh nào sau đây cho kết quả là kiểu lôgic?\nA. `3 + 5`\nB. `kết hợp \"Hà\" và \"Nội\"`\nC. `15 > 8`\nD. `độ dài của \"Việt Nam\"`\n\n<!-- page:79 -->\n\n### 2. HẰNG, BIẾN, BIỂU THỨC\n\n#### Hoạt động 2. Hằng, biến, biểu thức\n\nTrong Bài 12, em đã tạo ra chương trình để chú Bọ rùa di chuyển theo đường đi là một hình tam giác đều. Làm thế nào để tổng quát bài toán với đường đi của nhân vật là một đa giác đều có số cạnh n bất kì được nhập từ bàn phím?\n\n- **Hằng (Constant):** là đại lượng có giá trị không đổi trong quá trình thực hiện chương trình. Ví dụ: các số cụ thể như `60`, `120`, xâu kí tự `\"Xin chào\"`,...\n- **Biến (Variable):** là đại lượng được đặt tên, dùng để lưu trữ giá trị và giá trị của biến có thể thay đổi trong quá trình thực hiện chương trình. Trước khi sử dụng, biến cần được tạo và đặt tên. Trong Scratch, em tạo biến trong nhóm lệnh **Các biến số (Variables)**.\n- **Biểu thức (Expression):** là sự kết hợp của hằng, biến và các phép toán để tạo ra một giá trị mới. Ví dụ: biểu thức `360 / n` dùng để tính góc quay của đa giác đều n cạnh.\n\n:::note\n- Hằng là đại lượng có giá trị không thay đổi trong quá trình thực hiện chương trình.\n- Biến là đại lượng dùng để lưu trữ dữ liệu, có giá trị có thể thay đổi trong quá trình thực hiện chương trình.\n- Biểu thức là sự kết hợp giữa các biến, hằng và phép toán để tính toán ra một giá trị.\n:::\n\n<!-- page:80 -->\n\n### 3. THỰC HÀNH: TẠO CHƯƠNG TRÌNH VẼ ĐA GIÁC ĐỀU N CẠNH\n\n#### Nhiệm vụ\nLập trình điều khiển chú Bọ rùa vẽ một đa giác đều có n cạnh, độ dài mỗi cạnh là d bước, trong đó n và d được nhập vào từ bàn phím.\n\n#### Hướng dẫn\n- Bước 1. Khởi động Scratch, tạo dự án mới.\n- Bước 2. Tạo hai biến số trong nhóm lệnh Các biến số:\n  + Biến `n`: lưu số cạnh của đa giác đều.\n  + Biến `d`: lưu độ dài cạnh.\n- Bước 3. Kéo thả các khối lệnh:\n  + Nhóm Cảm biến: `hỏi \"Hãy nhập số cạnh n:\" và đợi`, đặt `n` thành `câu trả lời`.\n  + Nhóm Cảm biến: `hỏi \"Hãy nhập độ dài cạnh d:\" và đợi`, đặt `d` thành `câu trả lời`.\n  + Nhóm Bút vẽ: `xóa tất cả`, `đặt bút`.\n  + Nhóm Điều khiển: `lặp lại n lần`:\n    * `di chuyển d bước`\n    * `xoay trái (360 / n) độ`\n    * `đợi 1 giây`\n  + `nhấc bút`.\n- Bước 4. Chạy thử chương trình với n = 4, d = 80 (vẽ hình vuông); n = 5, d = 60 (vẽ ngũ giác đều); n = 6, d = 50 (vẽ lục giác đều).\n- Bước 5. Lưu tệp với tên `DaGiacDeu.sb3`.\n\n### LUYỆN TẬP\n1. Nêu sự khác nhau giữa biến và hằng. Cho ví dụ.\n2. Em hãy viết biểu thức tính diện tích hình thang có hai đáy a, b và chiều cao h trong Scratch.\n\n### VẬN DỤNG\nEm hãy bổ sung vào chương trình `DaGiacDeu.sb3` lệnh để nhân vật thông báo tên hình đa giác sau khi vẽ xong (ví dụ: \"Đường đi là hình tam giác đều\", \"Đường đi là hình vuông\",...).\n\n<!-- page:81 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 8,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Lập trình trực quan và thuật toán",
+        "lesson_title": "Cấu trúc điều khiển",
+        "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI14",
+        "curriculum": "GDPT 2018",
+        "book_id": "08-sgk-tin-hoc-8",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết và sử dụng được ba cấu trúc điều khiển cơ bản: cấu trúc tuần tự, cấu trúc rẽ nhánh và cấu trúc lặp."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Ba cấu trúc điều khiển cơ bản",
+          "type": "rule",
+          "statement": "Mọi thuật toán phức tạp đều có thể xây dựng từ ba cấu trúc: Tuần tự (thực hiện theo thứ tự), Rẽ nhánh (kiểm tra điều kiện để chọn hướng đi), và Lặp (lặp lại một khối lệnh khi điều kiện thỏa mãn)."
+        },
+        {
+          "concept": "Cấu trúc rẽ nhánh và lặp",
+          "type": "procedure",
+          "statement": "Sử dụng câu lệnh điều kiện (Nếu ... thì ...) và các dạng vòng lặp (lặp với số lần biết trước, lặp với điều kiện) để điều khiển luồng thực thi của chương trình."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng địa chỉ ô tuyệt đối và tương đối hoạt động giống nhau khi kéo sao chép công thức trong bảng tính.",
+          "remediation": "Địa chỉ tương đối tự động tịnh tiến theo dòng/cột, còn địa chỉ tuyệt đối cố định hàng và cột bằng dấu $."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 14. Cấu trúc điều khiển\n\n:::objectives\n- Thể hiện được cấu trúc tuần tự, rẽ nhánh và lặp ở chương trình trong môi trường lập trình trực quan.\n:::\n\nAn: Ở lớp 6, chúng ta đã biết cách biểu diễn thuật toán bằng cách sử dụng các cấu trúc điều khiển cơ bản. Trong ngôn ngữ lập trình Scratch, có cách nào để biểu diễn các cấu trúc đó không?\nKhoa: Giống như hầu hết các ngôn ngữ lập trình, ngôn ngữ lập trình trực quan như Scratch cũng có các khối lệnh tương ứng với các cấu trúc điều khiển cơ bản.\nAn: Bạn có thể giới thiệu cho tớ cách biểu diễn các cấu trúc tuần tự, rẽ nhánh và lặp trong Scratch không?\n\n### 1. CẤU TRÚC ĐIỀU KHIỂN CƠ BẢN\n\n#### Hoạt động 1. Trò chơi Đoán số\n\nGiả sử em cần xây dựng một trò chơi trên máy tính. Trong trò chơi, em cần tìm một số bí mật mà máy tính đã lấy ngẫu nhiên trong khoảng từ 1 đến 100. Em được đoán nhiều lần cho đến khi đoán đúng số bí mật đó. Mỗi lần em đoán sai, máy tính sẽ cho em biết số em đoán là nhỏ hơn hay lớn hơn số bí mật. Em hãy mô tả kịch bản của trò chơi đó dưới dạng một thuật toán.\n\n#### a) Cấu trúc tuần tự\nDựa trên kịch bản đã xây dựng, em sẽ từng bước lập chương trình của trò chơi này bằng ngôn ngữ lập trình trực quan. Nhận xét rằng, trong trò chơi, chỉ cần sử dụng hai biến số: số thứ nhất do máy tính lấy ngẫu nhiên, được đặt tên là `số bí mật` và số thứ hai do người chơi đoán và nhập vào máy tính là `trả lời`. Biến này có sẵn trong Scratch.\n\nKịch bản của trò chơi được mô tả bằng cấu trúc tuần tự dưới dạng liệt kê bằng ngôn ngữ tự nhiên như Hình 14.1a:\n1) Bắt đầu.\n2) Gán cho số bí mật một giá trị ngẫu nhiên trong khoảng từ 1 đến 100.\n3) Hỏi và nhận giá trị từ bàn phím, lưu vào biến `trả lời`.\n4) Hiển thị `số bí mật` trong 2 giây.\n5) Hiển thị `trả lời` trong 2 giây.\n6) Kết thúc.\n\n<!-- page:82 -->\n\nTrong ngôn ngữ lập trình trực quan, cấu trúc tuần tự được thể hiện bằng cách lắp ghép các khối lệnh thành phần theo đúng trình tự từ trên xuống dưới.\n\n#### b) Cấu trúc rẽ nhánh\nTrong trò chơi Đoán số, sau khi người chơi nhập vào một số, máy tính cần so sánh `trả lời` với `số bí mật`.\n- Nếu `trả lời = số bí mật`: thông báo \"Chúc mừng, bạn đã đoán đúng!\".\n- Nếu `trả lời > số bí mật`: thông báo \"Số bạn đoán quá lớn!\".\n- Nếu `trả lời < số bí mật`: thông báo \"Số bạn đoán quá nhỏ!\".\n\nTrong Scratch có hai khối lệnh rẽ nhánh:\n- Cấu trúc rẽ nhánh dạng thiếu: khối lệnh `nếu <điều kiện> thì`.\n- Cấu trúc rẽ nhánh dạng đủ: khối lệnh `nếu <điều kiện> thì ... nếu không thì ...`.\n\n<!-- page:83 -->\n\n#### c) Cấu trúc lặp\nTrong trò chơi, việc đoán số không chỉ được thực hiện một lần mà được người chơi thực hiện lặp đi lặp lại cho đến khi đoán đúng số bí mật. Mỗi khi người chơi đoán sai, máy tính thông báo và yêu cầu đoán lại.\n\nTrong ngôn ngữ lập trình Scratch có ba khối lệnh lặp:\n- Lặp với số lần biết trước: khối lệnh `lặp lại (n)`.\n- Lặp vô hạn: khối lệnh `liên tục`.\n- Lặp với điều kiện: khối lệnh `lặp lại cho đến khi <điều kiện>`.\n\nTrong trò chơi Đoán số, khối lệnh `lặp lại cho đến khi <trả lời = số bí mật>` là khối lệnh phù hợp nhất để điều khiển trò chơi.\n\n:::note\n- Ba cấu trúc điều khiển cơ bản trong lập trình: cấu trúc tuần tự, cấu trúc rẽ nhánh và cấu trúc lặp.\n- Scratch cung cấp đầy đủ các khối lệnh để thể hiện ba cấu trúc điều khiển này.\n:::\n\n<!-- page:84 -->\n\n### 2. THỰC HÀNH: XÂY DỰNG TRÒ CHƠI ĐOÁN SỐ\n\n#### Nhiệm vụ\nLập chương trình trò chơi đoán số như đã được mô tả trong Hoạt động 1.\n\n#### Hướng dẫn\n- Bước 1. Tạo các biến:\n  Tạo biến `số bí mật` (trong nhóm Các biến số).\n  Biến `trả lời` đã có sẵn trong nhóm Cảm biến.\n  Tạo thêm biến `số lần đoán` để đếm số lượt đoán của người chơi.\n\n- Bước 2. Thiết lập giá trị ban đầu và khởi tạo trò chơi:\n  + Khi bấm vào cờ xanh.\n  + Đặt `số bí mật` thành `lấy ngẫu nhiên từ 1 đến 100`.\n  + Đặt `số lần đoán` thành 0.\n\n- Bước 3. Tạo vòng lặp đoán số:\n  + Sử dụng khối lệnh `lặp lại cho đến khi <trả lời = số bí mật>`:\n    * Thay đổi `số lần đoán` một lượng 1.\n    * `hỏi \"Hãy nhập số bạn đoán (1-100):\" và đợi`.\n\n<!-- page:85 -->\n\n- Bước 4. Tạo khối lệnh rẽ nhánh kiểm tra kết quả trong vòng lặp:\n  + `nếu <trả lời > số bí mật> thì`:\n    * `nói \"Số bạn đoán quá lớn!\" trong 2 giây`.\n  + `nếu <trả lời < số bí mật> thì`:\n    * `nói \"Số bạn đoán quá nhỏ!\" trong 2 giây`.\n\n- Bước 5. Thông báo chiến thắng khi thoát khỏi vòng lặp:\n  + `nói (kết hợp \"Chúc mừng bạn đã đoán đúng số bí mật sau \" (kết hợp số lần đoán \" lần đoán!\")) trong 3 giây`.\n  + Dừng lại tất cả.\n\n- Bước 6. Chạy thử nghiệm và lưu tệp dự án với tên `DoanSo.sb3`.\n\n<!-- page:86 -->\n\n### LUYỆN TẬP\n1. Em hãy chỉ ra các khối lệnh thể hiện cấu trúc tuần tự, rẽ nhánh và lặp trong chương trình trò chơi Đoán số vừa tạo.\n2. Em hãy sửa đổi điều kiện lặp để giới hạn người chơi chỉ được đoán tối đa 7 lần. Nếu sau 7 lần vẫn chưa đoán đúng thì thông báo \"Bạn đã thua cuộc!\".\n\n### VẬN DỤNG\nEm hãy ghép các khối lệnh phù hợp để được chương trình giải phương trình bậc nhất `ax + b = 0` trong ngôn ngữ lập trình Scratch với các hệ số a, b nhập từ bàn phím (xét đầy đủ các trường hợp: vô số nghiệm, vô nghiệm và nghiệm duy nhất `x = -b/a`).\n\n<!-- page:87 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 8,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Lập trình trực quan và thuật toán",
+        "lesson_title": "Gỡ lỗi chương trình",
+        "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI15",
+        "curriculum": "GDPT 2018",
+        "book_id": "08-sgk-tin-hoc-8",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Phân biệt được lỗi cú pháp và lỗi logic (lỗi ngữ nghĩa) trong chương trình.",
+        "Biết sử dụng các bộ dữ liệu thử (test cases) và công cụ gỡ lỗi để tìm và sửa lỗi chương trình."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Phân loại lỗi lập trình",
+          "type": "definition",
+          "statement": "Lỗi cú pháp (Syntax Error) vi phạm ngữ pháp của ngôn ngữ lập trình; lỗi logic (Semantic/Logic Error) làm cho chương trình chạy được nhưng cho kết quả sai."
+        },
+        {
+          "concept": "Quy trình gỡ lỗi (Debugging)",
+          "type": "procedure",
+          "statement": "Chạy thử với các bộ dữ liệu kiểm thử biên, theo dõi giá trị biến tại từng bước và định vị dòng lệnh gây ra kết quả sai lệch để điều chỉnh."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng địa chỉ ô tuyệt đối và tương đối hoạt động giống nhau khi kéo sao chép công thức trong bảng tính.",
+          "remediation": "Địa chỉ tương đối tự động tịnh tiến theo dòng/cột, còn địa chỉ tuyệt đối cố định hàng và cột bằng dấu $."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 15. Gỡ lỗi chương trình\n\n:::objectives\n- Nhận biết và phân loại được lỗi cú pháp và lỗi lôgic trong chương trình.\n- Nêu được các bước cơ bản để tìm và sửa lỗi (gỡ lỗi) cho chương trình.\n- Thực hiện được việc gỡ lỗi trong một số tình huống đơn giản.\n:::\n\nAn: Chúng ta đã tạo ra một chương trình máy tính trong Bài 14 và thế là tớ đã biết lập trình.\nKhoa: Chưa xong đâu, các lập trình viên thường nói: \"Viết mã chỉ chiếm một nửa thời gian, nửa thời gian còn lại là để tìm và sửa lỗi!\".\nAn: Lỗi trong chương trình là gì? Làm thế nào để tìm và sửa được lỗi?\nChúng ta cùng tìm hiểu qua bài học này nhé!\n\n### 1. LỖI VÀ PHÂN LOẠI LỖI TRONG CHƯƠNG TRÌNH\n\n#### Hoạt động 1. Nhận biết lỗi\n\nKhi chạy chương trình trò chơi Đoán số, bạn An gặp tình huống: dù nhập số nào máy tính cũng báo \"Số bạn đoán quá nhỏ!\". Theo em, chương trình của bạn An có bị lỗi không? Lỗi đó bắt nguồn từ đâu?\n\n<!-- page:88 -->\n\nTrong quá trình lập trình, chương trình có thể gặp lỗi (bug) khiến chương trình không hoạt động hoặc cho ra kết quả không như mong muốn. Các lỗi trong chương trình thường được chia thành hai loại chính:\n\n- **Lỗi cú pháp (Syntax error):**\n  Xảy ra khi câu lệnh viết sai quy tắc ngữ pháp của ngôn ngữ lập trình (ví dụ: gõ sai từ khoá lệnh, thiếu dấu ngoặc, đặt sai kiểu dữ liệu tham số,...). Trong ngôn ngữ lập trình trực quan như Scratch, lỗi cú pháp rất ít khi xảy ra vì các khối lệnh đã được định hình sẵn theo các khớp nối tương thích, không cho phép ghép sai kiểu khối lệnh.\n\n- **Lỗi lôgic (Logic error):**\n  Chương trình vẫn chạy bình thường từ đầu đến cuối không bị dừng đột ngột, nhưng kết quả trả lại bị sai so với yêu cầu bài toán. Nguyên nhân thường do lập trình viên xác định sai thuật toán, đặt nhầm điều kiện rẽ nhánh (ví dụ: viết nhầm dấu `>` thành `<`), gán nhầm giá trị cho biến số hoặc nhầm thứ tự các bước thực hiện.\n\n:::note\n- Lỗi cú pháp là lỗi do vi phạm quy tắc viết lệnh của ngôn ngữ lập trình.\n- Lỗi lôgic là lỗi khiến chương trình chạy được nhưng trả lại kết quả không đúng mục đích.\n:::\n\n<!-- page:89 -->\n\n### 2. CÁC BƯỚC GỠ LỖI (DEBUGGING)\n\nGỡ lỗi là quá trình phát hiện, khoanh vùng và sửa chữa các lỗi trong chương trình. Quy trình gỡ lỗi thường gồm ba bước cơ bản:\n- **Bước 1. Xác định lỗi (Xác định sự cố):** Quan sát hành vi bất thường của chương trình, xác định kết quả nhận được khác với kết quả mong đợi ở điểm nào.\n- **Bước 2. Khoanh vùng và tìm vị trí lỗi:**\n  + Cách 1: Phân tích lôgic chương trình và đọc lại các câu lệnh liên quan.\n  + Cách 2: Chạy thử từng khối lệnh độc lập hoặc chạy từng bước (chạy từng câu lệnh).\n  + Cách 3: Hiển thị giá trị của các biến số lên màn hình sân khấu để theo dõi sự thay đổi của dữ liệu qua từng bước.\n- **Bước 3. Sửa lỗi và kiểm thử lại:** Sửa câu lệnh hoặc thuật toán bị sai, sau đó chạy lại chương trình với nhiều bộ dữ liệu thử nghiệm khác nhau để đảm bảo lỗi đã được khắc phục hoàn toàn và không sinh ra lỗi mới.\n\n<!-- page:90 -->\n\n? Em hãy gỡ lỗi đoạn chương trình xác định một số n được nhập từ bàn phím là số chẵn hay số lẻ được cho ở Hình 15.3:\nChương trình hiện tại:\n`hỏi \"Nhập số n:\" và đợi`\n`nếu <(n mod 2) = 1> thì`\n`  nói (kết hợp n \" là số chẵn\")`\n`nếu không thì`\n`  nói (kết hợp n \" là số lẻ\")`\nĐoạn chương trình trên mắc lỗi gì? Hãy sửa lại cho đúng.\n\n### 3. THỰC HÀNH: TÌM VÀ SỬA LỖI CHO CHƯƠNG TRÌNH\n\n#### Nhiệm vụ\nMở tệp chương trình `TinhTong.sb3` (tính tổng các số từ 1 đến n) và tệp `TimMax.sb3` (tìm số lớn nhất trong hai số a và b) bị lỗi do bạn An viết. Em hãy tìm ra lỗi và sửa lại để chương trình chạy đúng.\n\n<!-- page:91 -->\n\n#### Hướng dẫn\n- **Tình huống 1: Tệp `TinhTong.sb3`**\n  + Hiện tượng: Khi nhập n = 5, kết quả tổng hiển thị ra là 10 (trong khi kết quả đúng phải là 1 + 2 + 3 + 4 + 5 = 15).\n  + Tìm lỗi: Bật hiển thị các biến `i` và `Tổng` lên sân khấu. Quan sát thấy biến `i` chỉ chạy từ 1 đến 4 vì điều kiện lặp là `lặp lại cho đến khi <i = n>`. Khi `i = 5`, vòng lặp đã dừng trước khi cộng số 5 vào Tổng!\n  + Sửa lỗi: Đổi điều kiện lặp thành `lặp lại cho đến khi <i > n>` hoặc lặp `n` lần.\n\n- **Tình huống 2: Tệp `TimMax.sb3`**\n  + Hiện tượng: Nhập a = 8, b = 12 nhưng chương trình lại thông báo \"Số lớn nhất là 8\".\n  + Tìm lỗi: Khối lệnh rẽ nhánh viết nhầm điều kiện thành `nếu <a < b> thì đặt Max thành a`.\n  + Sửa lỗi: Sửa điều kiện thành `nếu <a > b> thì đặt Max thành a nếu không thì đặt Max thành b`.\n\n### LUYỆN TẬP\n1. Lỗi lôgic khác với lỗi cú pháp như thế nào? Lỗi nào khó phát hiện hơn? Tại sao?\n2. Nêu các phương pháp em có thể sử dụng để theo dõi giá trị của các biến trong khi chương trình đang chạy.\n\n### VẬN DỤNG\nEm hãy chia sẻ một kinh nghiệm thực tế của bản thân khi gặp lỗi trong quá trình lập trình và cách em đã tìm ra để khắc phục lỗi đó."
+    },
+    {
+      "metadata": {
+        "grade": 8,
+        "subject": "Tin học",
+        "strand": "Hướng nghiệp với tin học",
+        "topic": "Nghề nghiệp trong kỉ nguyên số",
+        "lesson_title": "Tin học với nghề nghiệp",
+        "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI16",
+        "curriculum": "GDPT 2018",
+        "book_id": "08-sgk-tin-hoc-8",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nêu được vai trò quan trọng của Tin học trong các ngành nghề hiện đại.",
+        "Kể tên một số ngành nghề liên quan trực tiếp đến công nghệ thông tin và kĩ năng cần chuẩn bị."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Ứng dụng Tin học trong các ngành nghề",
+          "type": "fact",
+          "statement": "Tin học được ứng dụng sâu rộng trong y tế, giáo dục, tài chính, nông nghiệp, sản xuất thông minh và quản lí hành chính."
+        },
+        {
+          "concept": "Các ngành nghề công nghệ thông tin",
+          "type": "fact",
+          "statement": "Các ngành nghề cốt lõi gồm lập trình viên, kĩ sư mạng và bảo mật, chuyên viên phân tích dữ liệu, thiết kế đa phương tiện và chuyên viên hỗ trợ kĩ thuật."
+        },
+        {
+          "concept": "Năng lực số cho người lao động tương lai",
+          "type": "rule",
+          "statement": "Kĩ năng sử dụng máy tính thành thạo, tư duy máy tính, khả năng học tập liên tục và đạo đức số là những năng lực thiết yếu cho mọi công dân trong kỉ nguyên số."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng địa chỉ ô tuyệt đối và tương đối hoạt động giống nhau khi kéo sao chép công thức trong bảng tính.",
+          "remediation": "Địa chỉ tương đối tự động tịnh tiến theo dòng/cột, còn địa chỉ tuyệt đối cố định hàng và cột bằng dấu $."
+        }
+      ],
+      "worked_examples": [],
+      "full_transcript": "## Bài 16. Tin học với nghề nghiệp\n\n:::objectives\n- Nêu được một số nghề nghiệp mà ứng dụng tin học sẽ làm tăng hiệu quả công việc.\n- Nêu được tên một số nghề thuộc lĩnh vực tin học và một số nghề liên quan đến ứng dụng tin học.\n- Nhận thức được phụ nữ cũng có thể làm việc trong lĩnh vực tin học và bình đẳng giới trong kỉ nguyên số.\n:::\n\nTin học ngày nay đã thâm nhập sâu rộng vào mọi lĩnh vực của đời sống xã hội. Dù em theo đuổi bất kì ngành nghề nào trong tương lai, kiến thức và kĩ năng tin học cũng sẽ là hành trang không thể thiếu giúp em làm việc hiệu quả và thích ứng với thế giới số luôn biến đổi.\n\n### 1. TIN HỌC LÀM TĂNG HIỆU QUẢ CÔNG VIỆC\n\n#### Hoạt động 1. Tin học trong các ngành nghề\n\nEm hãy kể tên một số ngành nghề quen thuộc xung quanh em và cho biết trong các nghề đó, người lao động đã sử dụng máy tính hay thiết bị số để làm những việc gì.\n\n<!-- page:93 -->\n\nỨng dụng tin học giúp nâng cao năng suất lao động, giảm thiểu sai sót, tiết kiệm thời gian và mở rộng khả năng sáng tạo của con người trong hầu hết các ngành nghề:\n- **Y tế:** Máy tính hỗ trợ bác sĩ lưu trữ bệnh án điện tử, phân tích hình ảnh chụp X-quang, MRI, chẩn đoán bệnh từ xa và quản lí dược phẩm chính xác.\n- **Giáo dục:** Giáo viên sử dụng bài giảng điện tử, phần mềm mô phỏng thí nghiệm trực quan, tổ chức lớp học trực tuyến và quản lí điểm số học sinh.\n- **Giao thông vận tải:** Các ứng dụng đặt xe công nghệ, bản đồ số dẫn đường GPS, hệ thống đèn tín hiệu giao thông thông minh giúp tối ưu hoá lộ trình và giảm ùn tắc.\n- **Thương mại và Dịch vụ:** Bán hàng trực tuyến qua sàn thương mại điện tử, quét mã vạch thanh toán không dùng tiền mặt, tự động hoá kho hàng.\n- **Nông nghiệp:** Nông nghiệp công nghệ cao ứng dụng các cảm biến đo độ ẩm đất, thiết bị bay không người lái để tưới tiêu và bón phân tự động.\n\n<!-- page:94 -->\n\n### 2. CÁC NGHỀ TRONG LĨNH VỰC TIN HỌC VÀ LIÊN QUAN ĐẾN TIN HỌC\n\n#### Hoạt động 2. Phân biệt các nhóm nghề\n\nTheo em, có sự khác nhau như thế nào giữa một người làm nghề lập trình phần mềm và một người làm nghề kế toán sử dụng phần mềm Excel để tính lương?\n\nCó hai nhóm nghề chính liên quan đến công nghệ thông tin:\n1. **Các nghề thuộc lĩnh vực tin học (chuyên môn công nghệ thông tin):**\n   Là những người trực tiếp nghiên cứu, phát triển, xây dựng và vận hành các sản phẩm, hệ thống công nghệ thông tin:\n   - Kĩ sư phát triển phần mềm (Software Developer): viết mã nguồn, thiết kế ứng dụng cho máy tính và điện thoại.\n   - Chuyên viên an ninh mạng (Cybersecurity Specialist): bảo vệ hệ thống máy tính và mạng khỏi các cuộc tấn công mạng.\n   - Quản trị viên cơ sở dữ liệu (Database Administrator): tổ chức, lưu trữ và bảo mật dữ liệu của các cơ quan, doanh nghiệp.\n   - Kĩ sư trí tuệ nhân tạo (AI Engineer) và khoa học dữ liệu (Data Scientist).\n2. **Các nghề ứng dụng tin học:**\n   Là những nghề nghiệp mà người làm việc sử dụng các công cụ, phần mềm tin học để thực hiện công việc chuyên môn của ngành mình:\n   - Kế toán viên sử dụng phần mềm kế toán và bảng tính điện tử.\n   - Kiến trúc sư sử dụng phần mềm thiết kế đồ hoạ 3D (CAD) để vẽ bản thiết kế công trình.\n   - Nhà báo sử dụng máy tính để thu thập thông tin, soạn thảo bài viết và dựng video phóng sự.\n   - Hoạ sĩ thiết kế đồ hoạ truyền thông đa phương tiện.\n\n<!-- page:95 -->\n\n### 3. BÌNH ĐẲNG GIỚI TRONG LĨNH VỰC TIN HỌC\n\n#### Hoạt động 3. Phụ nữ và công nghệ\n\nNhiều người từng nghĩ rằng nghề lập trình viên hay kĩ sư máy tính chỉ phù hợp với nam giới. Quan niệm đó có đúng không? Em hãy kể tên một số gương mặt nữ tiêu biểu trong lịch sử công nghệ mà em biết.\n\nTrong lịch sử máy tính, người lập trình viên đầu tiên trên thế giới chính là một phụ nữ: bà Ada Lovelace (thế kỉ XIX). Bà đã viết ra thuật toán đầu tiên để chạy trên cỗ máy giải tích cơ học của Charles Babbage. Trong thế kỉ XX, nhà khoa học máy tính Margaret Hamilton đã dẫn đầu nhóm phát triển phần mềm cho tàu vũ trụ Apollo đưa con người lên Mặt Trăng.\n\nNgày nay, phụ nữ ngày càng khẳng định vị trí quan trọng của mình trong tất cả các lĩnh vực công nghệ: từ lập trình, nghiên cứu trí tuệ nhân tạo đến điều hành các tập đoàn công nghệ lớn. Các sáng kiến toàn cầu như DigiGirlZ (của tập đoàn Microsoft) đã và đang truyền cảm hứng cho hàng triệu nữ sinh theo đuổi đam mê khoa học công nghệ. Bình đẳng giới trong kỉ nguyên số mở ra cơ hội bình đẳng cho mọi giới tính đóng góp tài năng của mình cho sự phát triển của xã hội.\n\n:::note\n- Tin học làm tăng năng suất và hiệu quả lao động trong mọi ngành nghề.\n- Có các nhóm nghề chuyên sâu về tin học và các nhóm nghề ứng dụng tin học.\n- Nam giới và phụ nữ đều có năng lực và cơ hội bình đẳng để thành công trong lĩnh vực công nghệ thông tin.\n:::\n\n### LUYỆN TẬP\n1. Em hãy chọn phương án ghép nối đúng giữa ngành nghề và ứng dụng tin học tương ứng.\n2. Nêu sự khác nhau giữa kĩ sư phần mềm và kế toán viên ứng dụng phần mềm bảng tính.\n\n### VẬN DỤNG\nEm hãy tìm hiểu và viết một bài giới thiệu ngắn về một nghề nghiệp trong lĩnh vực công nghệ thông tin mà em mơ ước trong tương lai."
+    }
+  ],
+  "provenance": {
+    "pipeline": "Google Gemini Multimodal Vision Pipeline",
+    "model": "gemini-3.8-flash",
+    "provider": "google",
+    "mode": "single",
+    "verbatim": true,
+    "currency": "USD",
+    "organization": "Elixverse Labs",
+    "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+  },
+  "title": "Tin học 8"
+}

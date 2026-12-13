@@ -1,0 +1,816 @@
+{
+  "book": {
+    "book_id": "05-sgk-tin-hoc-5",
+    "grade": 5,
+    "subject_slug": "tin-hoc",
+    "subject_vi": "Tin học",
+    "track": "kntt",
+    "variant": null,
+    "volume": null,
+    "priority": null,
+    "lesson_count": 18,
+    "lesson_ids": [
+      "VN_GDPT2018_G05_TINHOC_BAI01",
+      "VN_GDPT2018_G05_TINHOC_BAI02",
+      "VN_GDPT2018_G05_TINHOC_BAI03",
+      "VN_GDPT2018_G05_TINHOC_BAI04",
+      "VN_GDPT2018_G05_TINHOC_BAI05",
+      "VN_GDPT2018_G05_TINHOC_BAI06",
+      "VN_GDPT2018_G05_TINHOC_BAI07",
+      "VN_GDPT2018_G05_TINHOC_BAI08A",
+      "VN_GDPT2018_G05_TINHOC_BAI08B",
+      "VN_GDPT2018_G05_TINHOC_BAI09A",
+      "VN_GDPT2018_G05_TINHOC_BAI09B",
+      "VN_GDPT2018_G05_TINHOC_BAI10",
+      "VN_GDPT2018_G05_TINHOC_BAI11",
+      "VN_GDPT2018_G05_TINHOC_BAI12",
+      "VN_GDPT2018_G05_TINHOC_BAI13",
+      "VN_GDPT2018_G05_TINHOC_BAI14",
+      "VN_GDPT2018_G05_TINHOC_BAI15",
+      "VN_GDPT2018_G05_TINHOC_BAI16"
+    ],
+    "transcript_lesson_count": 18,
+    "transcript_note": null,
+    "source_registry_dir": "data/curriculum_registry/tin-hoc/5/05-sgk-tin-hoc-5",
+    "exported_at": "2026-10-10T22:46:30.119403+00:00",
+    "provenance": {
+      "generated_by": [
+        "textbook-scan-structurer 0.2.0",
+        "curriculum-knowledge-lookup 0.4.0"
+      ],
+      "usage_note": "Derived from copyrighted SGK-GDPT source textbooks via a transformative, neutral-language extraction pipeline (see textbook-scan-structurer/SKILL.md 'Copyright posture'). For internal/personal use only -- not cleared for external distribution (see docs/DECISIONS_PENDING.md item 16). Real, verified content: every 'done' book passed independent spot-check against the original scanned page images, not just an automated pass."
+    },
+    "book_json_path": "05/05-sgk-tin-hoc-5/05-sgk-tin-hoc-5_book.json",
+    "full_json_path": "05/05-sgk-tin-hoc-5/05-sgk-tin-hoc-5_full.json",
+    "full_json_flat_path": "full/05-sgk-tin-hoc-5_full.json"
+  },
+  "lessons": [
+    {
+      "metadata": {
+        "grade": 5,
+        "subject": "Tin học",
+        "strand": "Máy tính và em",
+        "topic": "Chủ đề 1: Máy tính và em",
+        "lesson_title": "Em có thể làm gì với máy tính?",
+        "lesson_id": "VN_GDPT2018_G05_TINHOC_BAI01",
+        "curriculum": "GDPT 2018",
+        "book_id": "05-sgk-tin-hoc-5",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nêu được ví dụ máy tính hỗ trợ học tập, giải trí, tìm kiếm, trao đổi thông tin, hợp tác và tạo ra sản phẩm số.",
+        "Hình thành ý thức và thói quen sử dụng máy tính thành thạo, đúng cách trong các hoạt động hằng ngày."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Vai trò của máy tính",
+          "type": "fact",
+          "statement": "Máy tính là thiết bị đa năng hỗ trợ con người trong nhiều lĩnh vực: học tập (học trực tuyến, làm bài tập), giải trí (nghe nhạc, xem phim, chơi trò chơi trí tuệ), giao tiếp trao đổi thông tin (gửi email, trò chuyện video) và sáng tạo sản phẩm số (soạn thảo văn bản, vẽ tranh, tạo bài trình chiếu)."
+        },
+        {
+          "concept": "Sản phẩm số của học sinh",
+          "type": "definition",
+          "statement": "Sản phẩm số là các tác phẩm hoặc tài liệu được tạo ra và lưu trữ bằng máy tính hoặc thiết bị số, ví dụ như tệp văn bản, tệp âm thanh, video clip hoặc hình vẽ số hóa."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng máy tính chỉ dùng để chơi điện tử hoặc xem phim hoạt hình.",
+          "remediation": "Cần hướng dẫn học sinh thấy rằng ngoài giải trí lành mạnh, máy tính là công cụ học tập và làm việc mạnh mẽ phục vụ sáng tạo tri thức và hợp tác số."
+        }
+      ],
+      "full_transcript": "## Bài 1. EM CÓ THỂ LÀM GÌ VỚI MÁY TÍNH?\n\n:::objectives\n- Nêu được ví dụ máy tính giúp học tập, giải trí, tìm kiếm, trao đổi thông tin, hợp tác với bạn bè và tạo ra sản phẩm số theo ý tưởng của bản thân.\n- Thể hiện được mong muốn biết sử dụng máy tính thành thạo để làm được nhiều việc hơn.\n:::\n\n:::activity title=\"Khởi động\"\nLà học sinh lớp 5, An đã học sử dụng chuột, bàn phím đúng cách và tắt máy tính một cách an toàn. An cũng biết cách truy cập Internet để tìm kiếm thông tin. An còn có thể tạo ra những sản phẩm số như văn bản hay bài trình chiếu và quản lí chúng dưới dạng tệp trong máy tính.\n\nAn biết máy tính còn giúp bạn nhiều hơn nữa trong các hoạt động như học tập, giải trí, trao đổi thông tin,... Em hãy cùng tìm hiểu với An xem máy tính còn có thể giúp chúng ta làm được những gì nữa nhé!\n:::\n\n### 1. EM CÓ THỂ LÀM GÌ VỚI MÁY TÍNH?\n\n:::activity title=\"Hoạt động: Em đã sử dụng phần mềm máy tính để làm gì?\"\nEm hãy kể tên một số phần mềm mà em đã từng sử dụng. Những phần mềm đó đã giúp em làm gì?\n:::\n\nPhần mềm luyện gõ bàn phím giúp em gõ phím nhanh và đúng cách, phần mềm trình chiếu giúp em chia sẻ thông tin một cách sinh động, hấp dẫn,... Trong máy tính còn có nhiều phần mềm khác, mỗi phần mềm đều có chức năng riêng, giúp người sử dụng nâng cao chất lượng công việc và tiết kiệm thời gian, chẳng hạn:\n\n*Học tập*: Em có thể tìm hiểu thế giới tự nhiên bằng phần mềm Kids Games Learning Science, biết thêm những điều mới mẻ về lịch sử, văn hoá qua các\n\n<!-- page:7 -->\nvideo hay dịch những từ tiếng Anh mà em chưa biết bằng Google Translate,... Em cũng có thể làm bài tập trên phần mềm soạn thảo văn bản hay chuẩn bị báo cáo trước lớp bằng phần mềm trình chiếu.\n\n*Giải trí*: Em có thể xem video, nghe nhạc, đọc truyện hay chơi những trò chơi (dành cho thiếu nhi) trên máy tính hoặc điện thoại với đồ hoạ tuyệt đẹp và âm thanh sống động.\n\n*Trao đổi thông tin*: Hằng ngày, em có thể thấy người lớn trao đổi công việc với nhau bằng nhiều cách như sử dụng thư điện tử, nhắn tin, gọi điện thoại, gọi video hoặc truy cập mạng xã hội,... qua Internet trên máy tính hoặc điện thoại thông minh.\n\n*Hợp tác với các bạn*: Em có thể hỗ trợ, giúp đỡ, tương tác hoặc thảo luận với các bạn của mình qua các phần mềm như Zoom, Google Meet, Microsoft Teams. Em cũng có thể tham gia các nhóm, câu lạc bộ học tập trên Internet với bạn cùng lớp hoặc những bạn có cùng nhu cầu học tập.\n\n*Tạo ra sản phẩm số*: Em có thể sử dụng phần mềm trên máy tính hoặc điện thoại thông minh để tạo sản phẩm số theo ý tưởng của mình như viết truyện bằng phần mềm soạn thảo, thiết kế album ảnh bằng phần mềm trình chiếu hay viết chương trình trò chơi bằng Scratch.\n\n:::note\n- Máy tính có thể giúp em học tập, giải trí, tìm kiếm, trao đổi thông tin, hợp tác với bạn bè và tạo ra sản phẩm số theo ý tưởng của mình.\n- Sử dụng máy tính thành thạo, em sẽ làm được nhiều việc hơn.\n:::\n\n:::question\nHãy kể về một phần mềm trên máy tính hoặc trên điện thoại thông minh mà em đã sử dụng và thấy thích thú.\n:::\n\n### 2. THỰC HÀNH CHƠI TRÒ CHƠI MÊ CUNG TRÊN MÁY TÍNH\n\n**Nhiệm vụ**: Chơi trò chơi Mê cung.\n\nMê cung (Hình 1) là hệ thống lối đi được ngăn cách bằng những bức tường hoặc hàng rào rất phức tạp. Khi đã vào mê cung thì việc tìm thấy lối ra là một thách thức lớn. Trong trò chơi, một chú chuột xuất phát từ Lối vào. Em hãy sử dụng các phím mũi tên để điều khiển chú chuột thoát khỏi mê cung, đi tới Lối ra.\n\n<!-- page:8 -->\n**Hướng dẫn**\n\n- *Bước 1*: Khởi động phần mềm Scratch và mở tệp MeCung. Giao diện trò chơi được mở ra trên màn hình tương tự Hình 1.\n- *Bước 2*: Nháy chuột vào nút lệnh Lá cờ xanh để bắt đầu chơi. Sử dụng các phím mũi tên để điều khiển chú chuột di chuyển từ Lối vào đến Lối ra.\n\n:::figure caption=\"Hình 1. Mê cung\"\n:::\n\n:::figure caption=\"Hình 2. Ngón tay nhấn các phím mũi tên\"\n:::\n\n:::note title=\"Lưu ý\"\n- Em sử dụng ngón trỏ, ngón giữa và ngón áp út của bàn tay phải để nhấn các phím mũi tên (Hình 2).\n- Thời gian chơi, tính bằng giây, được tính từ lúc bắt đầu chơi đến khi chú chuột đến được Lối ra.\n:::\n\nTrò chơi mê cung là một chương trình được viết bằng Scratch. Nếu chăm chỉ học tập và tìm hiểu, em cũng có thể tự mình viết được những chương trình trò chơi thú vị như vậy.\n\n### LUYỆN TẬP\n\n:::question\nHãy nêu một ví dụ mà máy tính giúp em trong học tập, giải trí hoặc hợp tác với bạn tạo ra sản phẩm số. Trong ví dụ ấy, em đã sử dụng phần mềm nào?\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\nHãy kể tên một sản phẩm số mà em có thể cùng bạn tạo ra (bức ảnh, bản ghi âm, đoạn video quay em đang hát, thiệp chúc mừng sinh nhật,...). Máy tính giúp các em tạo ra sản phẩm đó như thế nào?\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 5,
+        "subject": "Tin học",
+        "strand": "Mạng máy tính và Internet",
+        "topic": "Chủ đề 2: Mạng máy tính và Internet",
+        "lesson_title": "Tìm kiếm thông tin trên website",
+        "lesson_id": "VN_GDPT2018_G05_TINHOC_BAI02",
+        "curriculum": "GDPT 2018",
+        "book_id": "05-sgk-tin-hoc-5",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Tìm được trên một website cho trước các thông tin phù hợp và có ích phục vụ nhiệm vụ học tập.",
+        "Biết hợp tác và chia sẻ thông tin thu nhận được với các thành viên trong nhóm."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Cách tìm kiếm thông tin trên một website cụ thể",
+          "type": "procedure",
+          "statement": "Để tìm kiếm thông tin trong một website xác định, người dùng có thể duyệt theo cây chủ đề hoặc thanh chuyên mục ở phần đầu trang, hoặc nhập từ khóa tìm kiếm vào ô tìm kiếm chuyên dụng (biểu tượng kính lúp) của website đó."
+        },
+        {
+          "concept": "Cấu trúc cơ bản của trang thông tin điện tử",
+          "type": "fact",
+          "statement": "Giao diện website thường chứa các thành phần dẫn hướng cơ bản: nút về trang chủ (thường biểu tượng ngôi nhà hoặc logo), menu chuyên mục chủ đề và công cụ tìm kiếm nội bộ."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Cứ tìm kiếm là phải dùng máy tìm kiếm Google chứ không thể tìm trực tiếp trên website chuyên ngành.",
+          "remediation": "Làm rõ sự khác biệt giữa tìm kiếm toàn cục Internet qua máy tìm kiếm và tìm kiếm nội bộ nhanh, tin cậy bên trong một website cụ thể thông qua mục lục hoặc thanh tìm kiếm của trang đó."
+        }
+      ],
+      "full_transcript": "## Bài 2. TÌM KIẾM THÔNG TIN TRÊN WEBSITE\n\n:::objectives\n- Tìm được trên website cho trước những thông tin phù hợp và có ích cho nhiệm vụ đặt ra.\n- Hợp tác, chia sẻ được thông tin với các bạn trong nhóm để hoàn thành công việc được giao.\n:::\n\n:::activity title=\"Khởi động\"\nNhóm ba bạn An, Minh, Khoa được cô giáo giao nhiệm vụ tạo bài trình chiếu để trình bày trước lớp về Ngày hội Trạng Nguyên nhỏ tuổi. Để hoàn thành được nhiệm vụ, các bạn cần tìm thông tin về Ngày hội Trạng Nguyên nhỏ tuổi trên website của báo Thiếu niên Tiền phong và Nhi đồng tại địa chỉ thieunien.vn. Theo em, các bạn sẽ tìm kiếm thông tin như thế nào?\n:::\n\n### 1. TÌM KIẾM THÔNG TIN TRÊN WEBSITE\n\n:::activity title=\"Hoạt động 1: Truy cập website\"\nAn truy cập vào website của báo Thiếu niên Tiền phong và Nhi đồng theo địa chỉ thieunien.vn. Giao diện trang web tương tự như Hình 3. Trên trang web có rất nhiều thông tin. Để tìm được thông tin về Ngày hội Trạng Nguyên nhỏ tuổi, theo em, An nên làm theo cách nào?\n:::\n\n:::figure caption=\"Hình 3. Website báo Thiếu niên Tiền phong và Nhi đồng (ảnh chụp ngày 07/11/2022)\"\n:::\n\n<!-- page:10 -->\nKhi truy cập website, trang chủ (homepage) sẽ xuất hiện đầu tiên. Hình 4 là một phần giao diện trang chủ của website báo Thiếu niên Tiền phong và Nhi đồng.\n\nThông tin trên website thường được sắp xếp theo chủ đề. Ví dụ các chủ đề của website báo Thiếu niên Tiền phong và Nhi đồng là Chuyển động, Học đường, Giải trí,... (tương tự Hình 4). Nhờ việc sắp xếp đó, người sử dụng dễ dàng tìm được thông tin. Chẳng hạn, để tìm thông tin về các bộ phim phù hợp với lứa tuổi thiếu niên, em chọn chủ đề Giải trí, chọn mục Phim.\n\n:::figure caption=\"Hình 4. Các chủ đề của website báo Thiếu niên Tiền phong và Nhi đồng\"\n:::\n\nCác website còn cung cấp công cụ (nút tìm kiếm) để tìm kiếm thông tin trong website. Thao tác tìm kiếm thông tin trong website tương tự thao tác tìm kiếm thông tin trên Internet mà em đã biết ở lớp 4. Ví dụ, em nháy chuột vào nút tìm kiếm trên website báo Thiếu niên Tiền phong và Nhi đồng (Hình 4). Ô tìm kiếm được hiển thị (Hình 5), em nhập từ khoá vào ô tìm kiếm rồi nháy chuột vào nút Tìm kiếm.\n\n:::figure caption=\"Hình 5. Ô tìm kiếm trên website báo Thiếu niên Tiền phong và Nhi đồng\"\n:::\n\n:::note\n- Nút về trang chủ thường có hình ngôi nhà.\n- Nút tìm kiếm thường có hình kính lúp.\n- Các chủ đề thường được đặt ở phần đầu trang.\n:::\n\n<!-- page:11 -->\n:::note\nĐể tìm kiếm thông tin trên một website em có thể:\n- Duyệt theo các chủ đề của website.\n- Sử dụng công cụ tìm kiếm của website.\n:::\n\n:::question\nMuốn tìm kiếm thông tin liên quan đến bóng đá trên website báo Thiếu niên Tiền phong và Nhi đồng (Hình 4) em nên tìm ở chủ đề nào?\nA. Chuyển động.\nB. Học đường.\nC. Giải trí.\nD. Thể thao.\n:::\n\n### 2. HỢP TÁC, CHIA SẺ THÔNG TIN\n\n:::activity title=\"Hoạt động 2: Hợp tác, chia sẻ thông tin\"\nSản phẩm của nhóm là bài trình chiếu trước lớp về Ngày hội Trạng Nguyên nhỏ tuổi. An đã tìm được thông tin và trình bày lại trong tệp văn bản lưu trên máy tính. Minh vẽ hình minh hoạ và tìm hình ảnh cho bài trình chiếu. Các tệp hình ảnh Minh lưu trữ trong một thư mục trên máy tính. Khoa là người tạo bài trình chiếu từ thông tin mà các bạn tìm được. Theo em, làm thế nào để Khoa lấy được thông tin từ các bạn và hoàn thành nhiệm vụ của mình?\n:::\n\nThông tin mà các bạn lưu trên máy tính có thể được chia sẻ bằng cách sao chép và gửi đi nhờ các thiết bị lưu trữ di động (ví dụ USB), nhờ mạng máy tính (ví dụ gửi qua thư điện tử, mạng xã hội,...).\n\nĐể chia sẻ thông tin, An có thể nhờ mẹ gửi cho Khoa qua thư điện tử. Minh có thể sao chép tệp vào thiết bị lưu trữ rồi mang đến nhà Khoa. Khoa sử dụng thông tin mà các bạn đã chia sẻ để tạo bài trình chiếu. Nhờ đó mà các bạn có thể hoàn thành được nhiệm vụ.\n\n:::figure caption=\"Hình 6. Chia sẻ thông tin\"\n:::\n\n:::note\n- Các em cần hợp tác và chia sẻ thông tin để hoàn thành công việc chung.\n- Có nhiều cách để chia sẻ thông tin, ví dụ gửi qua mạng hay sử dụng các thiết bị lưu trữ di động.\n:::\n\n<!-- page:12 -->\n:::question\nEm hãy chọn những cách có thể giúp chia sẻ thông tin lưu trên máy tính:\nA. Gửi tệp qua thư điện tử.\nB. Gửi tệp qua mạng xã hội.\nC. Sao chép tệp vào thiết bị lưu trữ di động.\nD. Gọi điện thoại, truyền đạt thông tin.\n:::\n\n### 3. THỰC HÀNH TÌM KIẾM THÔNG TIN TRÊN WEBSITE VÀ CHIA SẺ THÔNG TIN\n\n**Nhiệm vụ 1**: Tìm thông tin về Ngày hội Trạng Nguyên nhỏ tuổi trên website báo Thiếu niên Tiền phong và Nhi đồng tại địa chỉ thieunien.vn bằng công cụ tìm kiếm của website. Sao chép hoặc trình bày lại thông tin tìm được vào tệp văn bản, tệp hình ảnh trên máy tính.\n\n**Hướng dẫn**\n\n- *Bước 1*: Khởi động trình duyệt web, nhập địa chỉ thieunien.vn vào thanh địa chỉ rồi nhấn phím Enter. Trang chủ của website được mở ra.\n- *Bước 2*: Thực hiện các thao tác như hướng dẫn trong Hình 7.\n\n:::figure caption=\"Hình 7. Tìm kiếm thông tin trên website\"\n:::\n\nKết quả tìm kiếm được hiển thị như Hình 8.\n\n:::figure caption=\"Hình 8. Kết quả tìm kiếm\"\n:::\n\n- *Bước 3*: Nháy chuột vào kết quả ở đầu danh sách để mở trang web chứa thông tin về cuộc thi. Nháy chuột vào dòng chữ Xem chi tiết để mở phần thông tin chi tiết.\n\n<!-- page:13 -->\n- *Bước 4*: Đọc thông tin. Em cần ghi lại những thông tin chính của cuộc thi như: đối tượng, nội dung, hình thức, thời gian, địa điểm, giải thưởng,...\n- *Bước 5*: Để có thông tin cho bài trình chiếu, em có thể chọn lọc và sao chép về máy tính các thông tin chính và hình ảnh, biểu tượng của cuộc thi. Ví dụ muốn sao chép biểu tượng cuộc thi, em nháy nút phải chuột vào hình ảnh biểu tượng, chọn Save image as... (Hình 9). Cửa sổ Save As hiện ra, em chọn thư mục lưu tệp, nhập tên tệp là Logo rồi nhấn nút Save để hoàn thành.\n\n:::figure caption=\"Hình 9. Lưu tệp về máy tính\"\n:::\n\n- *Bước 6*: Với các thông tin dạng văn bản, em chọn đoạn văn bản muốn sao chép (tương tự cách chọn trong phần mềm soạn thảo văn bản), nhấn giữ phím Ctrl và gõ phím C để sao chép, mở tệp văn bản trên máy tính, nhấn giữ phím Ctrl và gõ phím V để dán vào tệp văn bản. Lưu lại tệp văn bản với tên ThongtinCuocthi.\n\n**Nhiệm vụ 2**: Sử dụng USB để chia sẻ tệp.\n\n**Hướng dẫn**\n\nEm có thể sao chép tệp vào USB rồi chuyển cho người cần. Cách thực hiện như sau:\n\n- *Bước 1*: Kết nối USB vào máy tính.\n  - Cắm USB vào cổng USB trên thân máy tính. Chú ý quan sát để cắm đúng chiều, nhẹ tay (Hình 10, Hình 11). Em có thể nhờ người lớn trợ giúp.\n  - Khi cắm USB, máy tính sẽ coi USB như một ổ đĩa tương tự như minh hoạ ở Hình 12. Việc sao chép tệp trong USB tương tự như việc sao chép tệp trong máy tính mà em đã biết.\n\n:::figure caption=\"Hình 10. Cổng USB trên máy tính\"\n:::\n\n:::figure caption=\"Hình 11. USB đã được cắm vào cổng\"\n:::\n\n:::figure caption=\"Hình 12. Cửa sổ hiển thị nội dung ổ đĩa USB\"\n:::\n\n<!-- page:14 -->\n- *Bước 2*: Ngắt kết nối USB khỏi máy tính.\n  Sau khi sao chép tệp, em cần ngắt USB khỏi máy tính đúng cách để tránh làm hỏng USB và tệp.\n  - Nháy chuột vào mũi tên nhỏ ở phía dưới, bên phải màn hình nền.\n  - Chọn biểu tượng USB, chọn Eject trong hộp thoại vừa được mở.\n  - Máy tính hiện thông báo như Hình 13 cho biết em có thể rút USB ra khỏi máy tính an toàn.\n  - Rút USB ra khỏi cổng USB.\n\n:::figure caption=\"Hình 13. Thông báo có thể rút USB ra khỏi máy tính an toàn\"\n:::\n\n### LUYỆN TẬP\n\n:::question\nEm hãy quan sát Hình 14 và thực hiện các yêu cầu sau:\na) Nêu địa chỉ website.\nb) Nêu tên các chủ đề thông tin trong website.\nc) Chỉ ra vị trí của công cụ tìm kiếm thông tin.\n:::\n\n:::figure caption=\"Hình 14. Một phần giao diện website\"\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\nEm hãy truy cập vào website ở Hình 14, xem thông tin theo các chủ đề, sử dụng chức năng tìm kiếm của website để tìm kiếm thông tin về thời tiết ở địa phương em.\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 5,
+        "subject": "Tin học",
+        "strand": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "topic": "Chủ đề 3: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson_title": "Tìm kiếm thông tin trong giải quyết vấn đề",
+        "lesson_id": "VN_GDPT2018_G05_TINHOC_BAI03",
+        "curriculum": "GDPT 2018",
+        "book_id": "05-sgk-tin-hoc-5",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Xác định được mục tiêu và thông tin cần tìm khi giải quyết một vấn đề cụ thể.",
+        "Chọn được từ khóa tìm kiếm phù hợp và đánh giá được tính xác thực, hữu ích của thông tin tìm thấy."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Xác định nhu cầu thông tin",
+          "type": "procedure",
+          "statement": "Khi đối diện với một vấn đề cần giải quyết, bước đầu tiên là xác định rõ mình cần biết những thông tin gì, cần tìm dữ liệu ở đâu và cách thức chọn từ khóa ngắn gọn, đúng trọng tâm."
+        },
+        {
+          "concept": "Đánh giá và lựa chọn thông tin",
+          "type": "rule",
+          "statement": "Thông tin tìm kiếm trên Internet cần được chọn lọc, kiểm chứng từ các nguồn tin cậy, chính thống trước khi sử dụng để giải quyết vấn đề học tập hoặc thực tiễn."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Cho rằng mọi kết quả hiển thị trên Internet khi tìm kiếm đều hoàn toàn chính xác và có thể dùng ngay mà không cần đối chiếu.",
+          "remediation": "Cần hình thành tư duy phản biện cho học sinh, biết phân biệt nguồn tin đáng tin cậy (báo chí giáo dục, cơ quan nhà nước) với các bài đăng tự do chưa kiểm chứng."
+        }
+      ],
+      "full_transcript": "## Bài 3. TÌM KIẾM THÔNG TIN TRONG GIẢI QUYẾT VẤN ĐỀ\n\n:::objectives\n- Giải thích được sự cần thiết, tầm quan trọng của việc thu thập và tìm kiếm thông tin trong giải quyết vấn đề.\n- Tìm kiếm và chọn được thông tin phù hợp với vấn đề cần giải quyết.\n- Thể hiện được sự hợp tác với người khác để giải quyết vấn đề cụ thể.\n:::\n\n:::activity title=\"Khởi động\"\nVào đầu năm học, cô giáo giao cho mỗi nhóm ba bạn hoàn thành một bài trình chiếu về kì nghỉ hè vừa qua và nêu những kinh nghiệm, bài học rút ra từ kì nghỉ đó.\n\nCả ba bạn An, Minh, Khoa đều được bố mẹ cho đi nghỉ hè. An đi Nha Trang, Khoa đi Đà Lạt, Minh đi thăm họ hàng ở Úc. Vấn đề cần giải quyết của các bạn là chuẩn bị đồ dùng mang theo. Như mọi kì nghỉ hè trước đó, cả ba bạn đều háo hức chuẩn bị và xếp vào va li những đồ dùng như: quần áo bơi, ô, kính bơi, kem chống nắng, những bộ quần áo mùa hè mát mẻ,... và hi vọng sẽ tận hưởng một chuyến đi thú vị.\n\nEm hãy đoán xem kì nghỉ hè của ba bạn có thành công không.\n:::\n\n### 1. SỰ CẦN THIẾT, TẦM QUAN TRỌNG CỦA VIỆC THU THẬP, TÌM KIẾM THÔNG TIN\n\n:::activity title=\"Hoạt động 1: Những vấn đề mà ba bạn có thể gặp phải trong kì nghỉ hè\"\n1. Nha Trang là điểm du lịch biển, thời tiết quanh năm nắng nóng. Với những gì chuẩn bị, An có kì nghỉ như thế nào?\n2. Đà Lạt là vùng đất cao nguyên, thời tiết quanh năm mát mẻ, tối và đêm khá lạnh. Với những gì chuẩn bị, Khoa có kì nghỉ như thế nào?\n\n<!-- page:16 -->\n3. Úc là nước nằm ở Nam bán cầu, lúc này ở Úc đang là mùa đông. Với những gì chuẩn bị, Minh có kì nghỉ như thế nào?\n:::\n\n:::figure caption=\"Hình 15. Kì nghỉ của An\"\n:::\n\n:::figure caption=\"Hình 16. Kì nghỉ của Minh\"\n:::\n\nĐể giải quyết vấn đề em cần đưa ra quyết định. Để có được quyết định thì cần phải có thông tin.\n\nVí dụ, để chuẩn bị đồ mang theo cho kì nghỉ hè, các bạn cần thu thập, tìm hiểu thông tin về địa điểm mà mình sẽ đến. Trước khi đi nghỉ hè ở Nha Trang, An tìm thông tin và biết Nha Trang là điểm du lịch biển, quanh năm nắng nóng vì vậy chỉ cần mang quần áo mùa hè, đồ bơi, kính bơi, kem chống nắng,... Khi chuẩn bị cho chuyến đi nghỉ hè, cả Khoa và Minh đều không tìm hiểu thông tin. Khoa không biết thời tiết ở Đà Lạt mát mẻ và lạnh về đêm, Minh không biết vào thời gian ở Việt Nam là mùa hè thì ở Úc là mùa đông. Vì mang toàn quần áo mùa hè nên Khoa và Minh không có đủ quần áo ấm để đi ra ngoài vui chơi, tham quan các cảnh đẹp ở nơi mình đến. Kì nghỉ hè của Khoa và Minh vì thế không thành công như mong đợi.\n\nTừ ví dụ trên, em có thể thấy được sự cần thiết và tầm quan trọng của việc thu thập, tìm kiếm thông tin liên quan đến vấn đề cần giải quyết. Thiếu thông tin sẽ khiến em gặp khó khăn trong giải quyết vấn đề. Có đủ thông tin sẽ giúp em giải quyết vấn đề tốt hơn.\n\n:::note\n- Thu thập và tìm kiếm thông tin là cần thiết và quan trọng trong giải quyết vấn đề.\n- Có đầy đủ thông tin sẽ giúp em giải quyết vấn đề tốt hơn.\n:::\n\n:::question\nĐể chuẩn bị cho chuyến đi tham quan với lớp, em cần những thông tin gì?\nA. Thông tin về vị trí của điểm tham quan.\nB. Thông tin dự báo thời tiết ngày đi tham quan.\nC. Thông tin về chương trình tham quan.\nD. Đánh giá, nhận xét, kinh nghiệm của những người đã tham quan ở địa điểm đó.\n:::\n\n<!-- page:17 -->\n### 2. HỢP TÁC ĐỂ GIẢI QUYẾT VẤN ĐỀ\n\n:::activity title=\"Hoạt động 2: Cách giải quyết vấn đề\"\nĐể hoàn thành bài trình chiếu mà cô giáo giao cho, theo em các bạn An, Minh, Khoa nên thực hiện theo phương án nào sau đây? Tại sao?\nA. Ai có khả năng và thích làm thì làm hộ cả nhóm, các bạn khác đỡ phải làm.\nB. Mỗi bạn làm một bài trình chiếu của riêng mình, rồi chọn bài nào hay nhất trình bày.\nC. Chia công việc thành nhiều công việc nhỏ hơn, phân công mỗi bạn làm một việc tuỳ vào điểm mạnh của từng người.\n:::\n\nCó nhiều cách khác nhau để tạo bài trình chiếu. Tuy nhiên, cách hợp lí nhất là cả ba bạn cùng đóng góp công sức để hoàn thành công việc chung. Khi làm việc nhóm để giải quyết một vấn đề nào đó, các em thảo luận, phân công công việc dựa vào điểm mạnh của từng người. Trong quá trình thực hiện, mỗi người đều cần có ý thức, tinh thần trách nhiệm hoàn thành phần việc của mình và hợp tác, giúp đỡ nhau để cùng hoàn thành công việc chung.\n\nVí dụ, với bài trình chiếu của nhóm, dựa vào những việc cần làm và điểm mạnh của từng bạn, cả nhóm thảo luận và phân công như sau: Mỗi bạn tự chuẩn bị nội dung văn bản, hình ảnh, video,... cho ba trang chiếu nói về kì nghỉ hè và một trang chiếu nói về những trải nghiệm, bài học thu được của riêng mình. An giúp các bạn chỉnh sửa văn bản, Minh giúp các bạn chỉnh sửa hình ảnh cho đẹp hơn, Khoa sẽ ghép các trang chiếu để hoàn thành bài trình chiếu. Như vậy, cả ba bạn đều có ý thức và trách nhiệm hoàn thành công việc của mình.\n\n:::note\n- Khi làm việc nhóm, cần thảo luận, phân công công việc dựa vào điểm mạnh của mỗi người.\n- Khi được phân công, cần có ý thức, tinh thần trách nhiệm; hợp tác và giúp đỡ nhau.\n:::\n\n:::question\nChọn phát biểu đúng.\nA. Khi làm việc nhóm, cần có tinh thần trách nhiệm.\nB. Hợp tác để giải quyết vấn đề sẽ hiệu quả hơn.\nC. Khi làm việc nhóm, bạn nào giỏi thì nên làm hộ cả nhóm.\n:::\n\n<!-- page:18 -->\n### 3. THỰC HÀNH TÌM KIẾM VÀ LỰA CHỌN THÔNG TIN\n\n**Nhiệm vụ 1**: Gia đình em có kế hoạch đi du lịch ở Sa Pa vào dịp tết Dương lịch. Em hãy tìm kiếm thông tin về các điểm tham quan ở Sa Pa.\n\n**Hướng dẫn**\n\nThông tin có thể tìm kiếm và thu thập từ nhiều nguồn khác nhau: ti vi, sách, báo, từ mọi người xung quanh,... đặc biệt là từ Internet.\n- Em có thể tìm kiếm thông tin ở các website chính thức của tỉnh Lào Cai và Sa Pa.\n- Ví dụ: Em thực hiện các bước sau để tìm kiếm thông tin trên Internet.\n- *Bước 1*: Sử dụng máy tìm kiếm google.com để tìm kiếm với từ khoá Các điểm tham quan ở Sa Pa.\nEm sẽ nhận được kết quả tương tự Hình 17.\n\n:::figure caption=\"Hình 17. Kết quả tìm kiếm\"\n:::\n\n- *Bước 2*: Các thông tin phù hợp nhất với từ khoá được xếp ở đầu danh sách kết quả. Em nháy chuột vào từng kết quả để mở các trang web chứa thông tin, đọc và thu thập thông tin liên quan đến vấn đề em đang quan tâm.\n\n<!-- page:19 -->\n**Nhiệm vụ 2**: Dựa vào thông tin tìm được ở Nhiệm vụ 1, em hãy lựa chọn các điểm tham quan ở Sa Pa phù hợp với gia đình em.\n\n**Hướng dẫn**\n\n- Kết quả tìm kiếm cho thấy Sa Pa có rất nhiều điểm tham quan:\n  + Các điểm tham quan ở gần: nhà thờ đá Sa Pa, hồ Sa Pa, chợ đêm Sa Pa,...\n  + Các điểm tham quan phải đi xa: đèo Ô Quy Hồ, Cầu Mây,...\n  + Các điểm tham quan phải trèo đèo, lội suối: đỉnh Phan Xi Păng, thung lũng Mường Hoa,...\n  + Các điểm tham quan có chỗ chụp ảnh đẹp: ruộng bậc thang, Cổng trời,...\n- Việc lựa chọn điểm tham quan phụ thuộc vào đặc điểm của chuyến đi như: số ngày tham quan; thành phần tham gia; nhu cầu chung của mọi người,...\n- Dựa vào kết quả tìm kiếm và đặc điểm của chuyến đi, em sẽ lựa chọn được các điểm tham quan phù hợp với gia đình. Ví dụ: Trong đoàn có nhiều người già, trẻ em thì không nên đi các điểm tham quan ở xa, đường đi vất vả, phải trèo đèo, lội suối.\n\n### LUYỆN TẬP\n\n:::question\n1. Chọn phương án sai:\nA. Để giải quyết vấn đề em cần đưa ra quyết định.\nB. Để có được quyết định em cần có thông tin.\nC. Thông tin không có vai trò gì trong giải quyết vấn đề.\nD. Thu thập, tìm kiếm thông tin liên quan rất quan trọng trong việc giải quyết vấn đề.\n\n2. Em hãy truy cập vào website có địa chỉ sodulich.hanoi.gov.vn của Sở Du lịch Hà Nội để tìm kiếm thông tin và lập một danh sách các địa điểm tham quan ở Thủ đô.\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\nMẹ em có ý định mua một bộ truyện để tặng em nhân dịp sinh nhật. Em hãy truy cập vào Internet và thực hiện:\na) Tìm thông tin về những bộ truyện hay dành cho lứa tuổi thiếu niên.\nb) Chọn một bộ mà em thích rồi tìm thông tin về giá tiền, nơi bán.\nc) Ghi lại thông tin tìm được vào một tệp văn bản trên máy tính.\n:::\n\n<!-- page:20 -->"
+    },
+    {
+      "metadata": {
+        "grade": 5,
+        "subject": "Tin học",
+        "strand": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "topic": "Chủ đề 3: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson_title": "Cây thư mục",
+        "lesson_id": "VN_GDPT2018_G05_TINHOC_BAI04",
+        "curriculum": "GDPT 2018",
+        "book_id": "05-sgk-tin-hoc-5",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Hiểu được cấu trúc cây thư mục trong máy tính.",
+        "Biết cách tổ chức, tạo mới và quản lí thư mục, tệp hợp lí theo cấu trúc phân cấp để phục vụ tìm kiếm nhanh chóng."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Cấu trúc cây thư mục",
+          "type": "definition",
+          "statement": "Cây thư mục là cách tổ chức lưu trữ tệp và thư mục theo cấu trúc phân cấp (hình nhánh cây), trong đó thư mục gốc chứa các thư mục con và các tệp, mỗi thư mục con lại có thể chứa tiếp các thư mục con và tệp khác."
+        },
+        {
+          "concept": "Nguyên tắc tổ chức lưu trữ",
+          "type": "rule",
+          "statement": "Nên đặt tên thư mục và tệp rõ ràng, gợi nhớ nội dung và sắp xếp theo môn học hoặc chủ đề khoa học để dễ dàng quản lí, sao lưu và tìm kiếm khi cần."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng tệp có thể chứa thư mục.",
+          "remediation": "Nhấn mạnh thư mục là vật chứa (như ngăn kéo, cặp đựng), có thể chứa tệp và thư mục con; tệp là đơn vị lưu trữ dữ liệu cụ thể và không thể chứa thư mục khác."
+        }
+      ],
+      "full_transcript": "## Bài 4. CÂY THƯ MỤC\n\n:::objectives\n- Tạo được các thư mục được minh hoạ với cấu trúc cây hợp lí.\n- Sử dụng được công cụ tìm kiếm trên máy tính để tìm các thư mục và các tệp.\n:::\n\n:::activity title=\"Khởi động\"\nTrong chương trình Tin học lớp 3, em đã biết các tệp và thư mục trong máy tính được sắp xếp theo cấu trúc cây. Cấu trúc cây được sử dụng để biểu diễn một cách sắp xếp, phân loại cụ thể. Em cũng biết việc sắp xếp, phân loại hợp lí sẽ giúp em dễ tìm kiếm và tìm kiếm nhanh hơn. Vậy cách sắp xếp, phân loại thế nào là hợp lí? Cấu trúc cây thư mục thế nào là hợp lí?\n:::\n\n### 1. TẠO THƯ MỤC VỚI CẤU TRÚC CÂY HỢP LÍ\n\n:::activity title=\"Hoạt động: Thế nào là một cấu trúc cây thư mục hợp lí?\"\nEm hãy quan sát hai cây thư mục được minh hoạ trong Hình 18, Hình 19 và trả lời các câu hỏi sau:\nCây thư mục nào có cấu trúc hợp lí hơn? Tại sao?\n:::\n\n:::figure caption=\"Hình 18. Cây thư mục 1\"\n:::\n\n:::figure caption=\"Hình 19. Cây thư mục 2\"\n:::\n\n<!-- page:21 -->\nSố lượng các tệp và thư mục trong một máy tính rất lớn. Nếu em không sắp xếp và lưu trữ chúng một cách hợp lí thì sẽ rất khó khăn khi cần tìm.\n\nĐể tạo được một cấu trúc cây thư mục hợp lí, em thực hiện:\n- *Đặt tên thư mục hoặc tệp theo một cách thống nhất*. Tên cần rõ ràng, gợi nhớ nội dung của thư mục hoặc tệp.\n- *Phân loại tệp và sắp xếp vào các thư mục*: Em cần phân loại các tệp. Ví dụ: phân theo loại tệp (tệp ảnh, phim, văn bản, trình chiếu,...), theo thời gian (theo từng năm, từng tháng,...), theo đối tượng (ảnh gia đình, ảnh bạn bè,...). Hình 19 minh hoạ cây thư mục trong máy tính của Khoa, lưu trữ các tệp được dùng để tạo bài trình chiếu của nhóm. Các tệp được phân theo loại tệp (tệp ảnh) và được lưu trữ trong các thư mục có tên là tên của người sở hữu các tệp đó.\n\n:::note\nThường xuyên dọn dẹp và sắp xếp lại các thư mục và tệp trong máy tính.\n:::\n\n:::note\n- Sắp xếp các thư mục và tệp bằng cấu trúc cây hợp lí sẽ giúp tìm kiếm dễ dàng và tiết kiệm thời gian.\n- Để có được cấu trúc cây hợp lí em cần phân loại các tệp theo các tiêu chí như thời gian, nội dung, loại tệp, người sở hữu,...\n:::\n\n:::question\nVì sao việc đặt tên cho thư mục và tệp lại quan trọng?\n:::\n\n### 2. CÔNG CỤ TÌM KIẾM TRÊN MÁY TÍNH\n\nNgoài việc tìm kiếm thư mục và tệp dựa vào cách sắp xếp, em còn có thể sử dụng công cụ tìm kiếm có sẵn trên máy tính.\n\nKhi mở cửa sổ This PC (Hình 20), em sẽ nhìn thấy công cụ tìm kiếm nằm ở góc trên, bên phải cửa sổ.\n\nCông cụ tìm kiếm rất hữu ích khi em chỉ nhớ được tên hoặc một phần tên tệp mà không nhớ chính xác tệp đó được lưu ở thư mục nào.\n\n<!-- page:22 -->\n:::figure caption=\"Hình 20. Công cụ tìm kiếm trên máy tính\"\n:::\n\nNháy chuột vào ô tìm kiếm, nhập tên thư mục hoặc tệp mà em muốn tìm kiếm rồi nhấn phím Enter. Công cụ tìm kiếm sẽ tìm trong thư mục đang mở và hiển thị kết quả nếu tìm thấy.\n\n:::note\n- Công cụ tìm kiếm trên máy tính được cung cấp trong cửa sổ phần mềm File Explorer.\n- Sử dụng công cụ tìm kiếm trên máy tính em sẽ nhanh chóng tìm thấy thư mục và tệp muốn tìm.\n:::\n\n:::question\nQuan sát Hình 21 và chọn phương án trả lời đúng.\nSau khi nhập cụm từ Ho-Than-tho vào ô tìm kiếm và nhấn phím Enter thì công cụ tìm kiếm sẽ tìm kiếm thư mục hoặc tệp có tên Ho-Than-tho ở đâu?\nA. Trong ổ đĩa D:.\nB. Trong thư mục Anh-Bai-tap-nhom.\nC. Trong máy tính.\nD. Trong thư mục An.\n:::\n\n:::figure caption=\"Hình 21. Tìm kiếm thư mục và tệp\"\n:::\n\n<!-- page:23 -->\n### 3. THỰC HÀNH TẠO CÂY THƯ MỤC VÀ SỬ DỤNG CÔNG CỤ TÌM KIẾM TRÊN MÁY TÍNH\n\n**Nhiệm vụ 1**: Tạo cây thư mục có cấu trúc như Hình 19.\n\n**Hướng dẫn**\n\n- *Bước 1*: Mở cửa sổ This PC.\n- *Bước 2*: Nháy chuột vào ổ đĩa D: trong khung bên trái của cửa sổ This PC.\n- *Bước 3*: Tạo thư mục có tên Anh-Bai-tap-nhom.\n- *Bước 4*: Nháy đúp chuột vào biểu tượng thư mục Anh-Bai-tap-nhom vừa tạo để mở thư mục.\n- *Bước 5*: Tạo ba thư mục có tên lần lượt là An, Minh, Khoa.\n- *Bước 6*: Sao chép các tệp ảnh của mỗi bạn vào thư mục có tên tương ứng để được kết quả tương tự như Hình 22.\n\n:::figure caption=\"Hình 22. Kết quả thực hành\"\n:::\n\n**Nhiệm vụ 2**: Khoa đã hoàn thành việc tạo bài trình chiếu có tên Ki-nghi-he và lưu lại trên ổ D: của máy tính nhưng không nhớ cụ thể ở thư mục nào. Em hãy giúp Khoa tìm lại tệp trình chiếu bằng công cụ tìm kiếm trên máy tính.\n\n**Hướng dẫn**\n\n- *Bước 1*: Mở cửa sổ This PC.\n- *Bước 2*: Nháy chuột vào ổ đĩa D: trong khung bên trái của cửa sổ This PC.\n- *Bước 3*: Nháy chuột vào ô tìm kiếm, nhập tên bài trình chiếu là Ki-nghi-he và nhấn phím Enter. Kết quả tìm kiếm là các tệp và thư mục có tên chứa từ khoá sẽ được hiển thị trên cửa sổ tương tự như Hình 23.\n\n<!-- page:24 -->\n:::figure caption=\"Hình 23. Kết quả tìm kiếm\"\n:::\n\nEm nháy đúp chuột vào tên tệp để mở hoặc nháy nút phải chuột vào tên tệp và chọn Open file location để mở thư mục lưu tệp.\n\n### LUYỆN TẬP\n\n:::question\n1. Theo em, phương án nào là hợp lí để tạo cây thư mục lưu trữ các tệp của bạn An trong thư mục cá nhân? (Quan sát các phương án A, B, C trong hình)\n\n2. Em hãy thực hành tạo cây thư mục trên máy tính theo phương án em đã chọn ở Câu 1.\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\nEm hãy vận dụng những kiến thức trong bài để đặt lại tên, phân loại, sắp xếp các thư mục và tệp trong thư mục của em trên máy tính thực hành ở trường.\n\n*Lưu ý*: Không thay đổi cấu trúc các thư mục khác trên máy tính.\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 5,
+        "subject": "Tin học",
+        "strand": "Đạo đức, pháp luật và văn hoá trong môi trường số",
+        "topic": "Chủ đề 4: Đạo đức, pháp luật và văn hoá trong môi trường số",
+        "lesson_title": "Bản quyền nội dung thông tin",
+        "lesson_id": "VN_GDPT2018_G05_TINHOC_BAI05",
+        "curriculum": "GDPT 2018",
+        "book_id": "05-sgk-tin-hoc-5",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết được ý nghĩa của quyền tác giả và bản quyền nội dung thông tin.",
+        "Biết tôn trọng bản quyền bằng cách xin phép hoặc trích dẫn nguồn khi sử dụng thông tin, hình ảnh của người khác."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Bản quyền nội dung thông tin",
+          "type": "definition",
+          "statement": "Bản quyền (quyền tác giả) là quyền pháp lí của cá nhân hoặc tổ chức đối với sản phẩm trí tuệ do họ sáng tạo ra hoặc sở hữu, gồm văn bản, bài hát, tranh vẽ, ảnh chụp, video và phần mềm."
+        },
+        {
+          "concept": "Quy tắc tôn trọng bản quyền",
+          "type": "rule",
+          "statement": "Khi sử dụng tài liệu, văn bản, tranh ảnh từ Internet trong sản phẩm của mình, học sinh cần trích dẫn rõ tên tác giả và nguồn lấy tài liệu, không được tự nhận là sản phẩm của mình."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng bất kì tài liệu, ảnh nào tải miễn phí được trên mạng thì đều thuộc về mình và được sử dụng tùy ý không cần ghi nguồn.",
+          "remediation": "Giải thích rõ việc tài liệu công khai để đọc không đồng nghĩa với việc từ bỏ quyền tác giả; sao chép mà không trích dẫn nguồn là vi phạm đạo đức và bản quyền nội dung."
+        }
+      ],
+      "full_transcript": "## Bài 5. BẢN QUYỀN NỘI DUNG THÔNG TIN\n\n:::objectives\n- Giải thích được một số khái niệm liên quan đến bản quyền nội dung thông tin.\n- Nhận biết và giải thích sơ lược được một số vấn đề đạo đức và tính hợp lệ của việc truy cập nội dung, việc bảo mật thông tin.\n- Thể hiện được sự tôn trọng tính riêng tư và bản quyền nội dung thông tin.\n- Thể hiện được sự không đồng tình với hiện tượng sai trái, gian dối trong học tập và đời sống như xem thư riêng hay sao chép tệp của bạn khi chưa được sự đồng ý,...\n:::\n\n:::activity title=\"Khởi động\"\nCác bạn học sinh lớp 5A làm báo tường chào mừng ngày Nhà giáo Việt Nam. Trong tờ báo tường, nhiều nội dung thông tin như bài thơ, bài viết, hình ảnh,... được các bạn tự sáng tác hoặc sưu tầm để thể hiện tình cảm của mình tới các thầy cô giáo.\n\nChúng ta hãy cùng tìm hiểu để biết các bạn lớp 5A đã sử dụng nội dung thông tin như thế nào nhé.\n:::\n\n:::activity title=\"Hoạt động 1: Tác giả là ai?\"\nEm hãy quan sát hai bài báo tường của các bạn lớp 5A (Hình 24 và Hình 25) và cho biết:\n1. Bài thơ trong Hình 24 là của tác giả nào? Bài viết trong Hình 25 là của ai?\n2. Theo em, tại sao phải ghi rõ tên tác giả?\n:::\n\n<!-- page:25 -->\n:::figure caption=\"Hình 24. Bài thơ\"\n:::\n\n:::figure caption=\"Hình 25. Bài viết\"\n:::\n\n### 1. BẢN QUYỀN NỘI DUNG THÔNG TIN\n\nTrong tờ báo tường của các bạn lớp 5A có bài thơ \"Cô giáo của em\" của nhà thơ Xuân Quỳnh (Hình 24) và bài viết về cô giáo của bạn Ngô Hà Trang (Hình 25). Bài thơ, bài viết, hình ảnh minh hoạ đó là những ví dụ cụ thể về nội dung thông tin.\n\nNội dung thông tin được thể hiện dưới dạng văn bản, hình ảnh, âm thanh hay đa phương tiện,... Tác giả (cá nhân hoặc tổ chức sở hữu nội dung thông tin) có quyền cho phép hoặc không cho phép người khác sử dụng nội dung thông tin của mình.\n\n:::note\n- Bản quyền nội dung thông tin là quyền của tác giả cho phép hoặc không cho phép người khác sử dụng nội dung thông tin.\n- Chỉ được sử dụng nội dung thông tin khi được phép.\n:::\n\n:::question\nHãy chọn phát biểu sai:\nA. Tác giả có quyền cho phép người khác sử dụng nội dung thông tin của mình.\nB. Tác giả có quyền không cho phép người khác sử dụng nội dung thông tin của mình.\nC. Nội dung thông tin được thể hiện dưới dạng văn bản, hình ảnh, âm thanh hay đa phương tiện,...\nD. Nội dung thông tin phải gồm đầy đủ các dạng văn bản, hình ảnh, âm thanh.\n:::\n\n<!-- page:26 -->\n### 2. TRUY CẬP VÀ BẢO MẬT NỘI DUNG THÔNG TIN\n\nKhi sử dụng nội dung thông tin của người khác, cần được tác giả cho phép và ghi rõ nguồn tin. Ví dụ, khi trình bày một bài thơ sưu tầm, cần ghi rõ tên tác giả như minh hoạ ở Hình 24, hoặc ghi nguồn là \"sưu tầm\" trong trường hợp không rõ tên tác giả. Người sử dụng có thể không trích dẫn nguyên văn mà diễn đạt lại nội dung thông tin bằng ngôn ngữ của mình. Trường hợp này cũng cần ghi nguồn tin, ví dụ, \"phỏng theo truyện Rùa và Thỏ\".\n\nKhi truy cập nội dung thông tin của người khác mà không được phép, dù vô tình hay cố ý, đều là hành vi vi phạm đạo đức. Ví dụ như sao chép bài của bạn trong giờ kiểm tra.\n\nTrong quá trình tạo ra sản phẩm, tác giả cần có ý thức bảo vệ, giữ bí mật thông tin để tránh bị đánh cắp. Thông tin bản quyền cần được công khai trên sản phẩm đã hoàn thành như ghi tên tác giả lên sản phẩm (Hình 25) hay đăng kí bản quyền và ghi thông tin lên sản phẩm (Hình 26).\n\n:::figure caption=\"Hình 26. Thông tin bản quyền sách giáo khoa của Nhà xuất bản Giáo dục Việt Nam\"\n:::\n\n:::note\n- Khi sử dụng nội dung thông tin cần được cho phép và ghi rõ nguồn.\n- Trong quá trình tạo ra nội dung thông tin, cần có ý thức giữ gìn, bảo mật thông tin.\n- Tác giả có thể ghi tên hoặc đăng kí bản quyền để bảo vệ quyền tác giả đối với nội dung thông tin.\n:::\n\n:::question\nGhép mỗi tình huống ở cột bên trái với một cách ghi nguồn thông tin ở cột bên phải sao cho phù hợp:\n\n| Tình huống | Cách ghi nguồn |\n| :--- | :--- |\n| 1) Sử dụng một bức ảnh của tác giả Nguyễn A. | a) Phỏng theo truyện Cây khế |\n| 2) Sử dụng một bài thơ không rõ tên tác giả. | b) Tác giả: Nguyễn A |\n| 3) Kể câu chuyện dựa trên nội dung của truyện cổ tích Cây khế. | c) Sưu tầm |\n:::\n\n<!-- page:27 -->\n### 3. TÔN TRỌNG TÍNH RIÊNG TƯ VÀ BẢN QUYỀN NỘI DUNG THÔNG TIN\n\n:::activity title=\"Hoạt động 2: Em cần làm gì khi chứng kiến những tình huống sau?\"\n1. An vô tình để quên nhật kí trong ngăn bàn. Bình thấy được liền đọc lén, sau đó kể cho một số bạn về những điều đọc được từ nhật kí của An.\n2. Minh vẽ một bức tranh phong cảnh rất đẹp trên máy tính. Hoa đã lấy bức tranh đó sử dụng mà không hỏi ý kiến Minh.\n:::\n\nThông tin trong cuốn nhật kí hay họ tên, ngày sinh, địa chỉ,... là thông tin cá nhân, mang tính riêng tư của mỗi người, chỉ người đó mới có quyền quyết định cho người khác biết hay không.\n\nTrong Hoạt động 2, ở tình huống thứ nhất, Bình đã đọc nhật kí của An và kể lại cho các bạn khác, đây là hành vi vi phạm tính riêng tư. Các em cần tôn trọng tính riêng tư và không nên hành động giống như Bình.\n\nỞ tình huống thứ hai, Hoa lấy bức tranh của Minh mà chưa hỏi ý kiến là việc làm sai. Hoa cần được Minh cho phép sử dụng bức tranh đó. Khi đã được Minh cho phép sử dụng Hoa cần ghi rõ Minh là tác giả của bức tranh. Đó là hành động tôn trọng bản quyền nội dung thông tin.\n\n:::note\n- Chỉ sử dụng khi được phép\n- Ghi rõ nguồn thông tin\n- Diễn đạt lại và ghi \"phỏng theo\"\n- Tôn trọng bản quyền nội dung thông tin\n:::\n\nTrong thực tế, khi gặp những hiện tượng sai trái, gian dối trong học tập và đời sống như xem thư riêng hay sao chép tệp của bạn,... mà chưa có sự đồng ý thì em cần thể hiện rõ thái độ không đồng tình, góp ý, nhắc nhở để các hiện tượng đó không tiếp diễn.\n\n<!-- page:28 -->\n:::question\nGhép mỗi tình huống ở cột bên trái với một thái độ ở cột bên phải sao cho phù hợp.\n\n| Tình huống | Thái độ |\n| :--- | :--- |\n| 1) Bạn An nêu tên tác giả bài thơ mà bạn đọc trong buổi sinh hoạt ngoại khoá. | a) Đồng tình |\n| 2) Bạn Bình xem sổ ghi chép của anh trai mà không xin phép. | |\n| 3) Bạn Khoa xin phép bạn Minh trước khi sao chép tệp trình chiếu của bạn Minh. | b) Không đồng tình |\n:::\n\n### LUYỆN TẬP\n\n:::question\n1. Em hãy quan sát một phần trang sách trong Sách giáo khoa Mĩ thuật 4, bộ sách Kết nối tri thức với cuộc sống, xuất bản năm 2023 (Hình 27) và cho biết nguồn thông tin của mỗi bức ảnh là gì? Tại sao phải ghi rõ nguồn?\n\n2. Với mỗi hành động sau đây, em đồng tình hay không đồng tình? Vì sao?\na) Đọc tin nhắn trên điện thoại của người khác mà không được phép.\nb) Xin phép sử dụng hình ảnh, bài viết của người khác trong bài trình chiếu và ghi rõ nguồn thông tin.\nc) Chia sẻ thông tin riêng tư (nhật kí, hình ảnh,...) của người khác mà không xin phép.\n:::\n\n:::figure caption=\"Hình 27. Nội dung thông tin\"\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\nTrong bài trình chiếu về Ngày hội Trạng Nguyên nhỏ tuổi, các bạn đã sử dụng một số thông tin từ website thieunien.vn. Theo em, các bạn cần làm gì để thể hiện sự tôn trọng bản quyền nội dung thông tin?\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 5,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 5: Ứng dụng tin học",
+        "lesson_title": "Định dạng kí tự và bố trí hình ảnh trong văn bản",
+        "lesson_id": "VN_GDPT2018_G05_TINHOC_BAI06",
+        "curriculum": "GDPT 2018",
+        "book_id": "05-sgk-tin-hoc-5",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Thực hiện được các thao tác định dạng kí tự (phông chữ, cỡ chữ, màu sắc, kiểu chữ) trong phần mềm soạn thảo.",
+        "Chèn được hình ảnh vào văn bản và bố trí vị trí hình ảnh phù hợp so với nội dung chữ xung quanh."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Định dạng kí tự",
+          "type": "procedure",
+          "statement": "Định dạng kí tự bao gồm việc thay đổi phông chữ (Font), cỡ chữ (Font Size), kiểu chữ (đậm B, nghiêng I, gạch chân U) và màu chữ (Font Color) nhằm làm nổi bật tiêu đề và nội dung quan trọng."
+        },
+        {
+          "concept": "Bố trí hình ảnh trong văn bản",
+          "type": "rule",
+          "statement": "Hình ảnh chèn vào văn bản cần có kích thước cân đối, nội dung phù hợp minh họa cho bài viết và được chọn cách bố trí vị trí (Wrap Text: trên cùng dòng văn bản, văn bản bao quanh hình ảnh) hài hòa, đẹp mắt."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Dùng quá nhiều kiểu phông chữ và màu sắc sặc sỡ khác nhau trong cùng một đoạn văn bản ngắn.",
+          "remediation": "Hướng dẫn tính thẩm mĩ và chuẩn mực soạn thảo: chỉ nên dùng từ 1 đến 2 phông chữ thống nhất, màu sắc hài hòa để văn bản rõ ràng, dễ đọc."
+        }
+      ],
+      "full_transcript": "## Bài 6. ĐỊNH DẠNG KÍ TỰ VÀ BỐ TRÍ HÌNH ẢNH TRONG VĂN BẢN\n\n:::objectives\n- Định dạng được kí tự để trình bày văn bản đẹp hơn: chọn phông, kiểu, kích thước, màu sắc cho chữ.\n- Thay đổi được cách bố trí hình ảnh trong văn bản.\n:::\n\n:::activity title=\"Khởi động: Hai điều tích cực và một điều mong muốn thay đổi\"\nNhững góp ý hữu ích có thể giúp chúng ta thực hiện công việc tốt hơn.\n\nHình 28 là nội dung hướng dẫn cách làm kem được trình bày bằng phần mềm soạn thảo văn bản. Em hãy góp ý về hình thức của văn bản này bằng cách chỉ ra hai điều tích cực và một điều em mong muốn thay đổi.\n:::\n\n:::figure caption=\"Hình 28. Văn bản hướng dẫn cách làm kem\"\n:::\n\n### 1. ĐỊNH DẠNG KÍ TỰ VÀ BỐ TRÍ HÌNH ẢNH TRONG VĂN BẢN\n\nHình 29 và Hình 30 là góp ý của hai bạn An và Minh về cách trình bày văn bản *Kem cầu vồng hoa quả*.\n\n<!-- page:30 -->\n:::figure caption=\"Hình 29. Nhận xét của An\"\n:::\n\n:::figure caption=\"Hình 30. Nhận xét của Minh\"\n:::\n\nĐể văn bản dễ đọc và dễ ghi nhớ, em có thể thực hiện các thao tác định dạng kí tự cho văn bản. Bên cạnh đó, sau khi chèn hình ảnh minh hoạ vào văn bản, em có thể di chuyển hình ảnh đến vị trí hợp lí để văn bản được trình bày đẹp hơn.\n\n#### a) Định dạng kí tự\n\nEm đã biết định dạng văn bản khi tạo bài trình chiếu. Tương tự như vậy, để định dạng kí tự trong phần mềm soạn thảo văn bản, trước tiên em cần chọn phần văn bản, sau đó em sử dụng các lệnh trong nhóm lệnh Font của dải lệnh Home (Hình 31). Thực hiện theo góp ý của bạn An, các tiêu đề của văn bản ở Hình 28 đã được định dạng để nổi bật, giúp em dễ đọc và dễ ghi nhớ hơn (Hình 32).\n\n:::figure caption=\"Hình 31. Các lệnh định dạng kí tự\"\n:::\n\n:::figure caption=\"Hình 32. Kết quả định dạng thực hiện nhận xét của An\"\n:::\n\n#### b) Thay đổi cách bố trí hình ảnh trong văn bản\n\nEm chọn hình ảnh và nháy chuột vào lệnh xuất hiện ở bên cạnh hình ảnh. Khi đó bảng chọn các cách bố trí hình ảnh sẽ xuất hiện (Hình 33). Em nháy chuột để chọn một cách bố trí hợp lí cho hình ảnh.\n\n:::figure caption=\"Hình 33. Thay đổi cách bố trí hình ảnh\"\n:::\n\n<!-- page:31 -->\n:::note\n- Định dạng kí tự (phông chữ, kiểu chữ, cỡ chữ, màu chữ,...) giúp em trình bày văn bản đẹp hơn, dễ đọc và dễ ghi nhớ.\n- Có thể thay đổi cách bố trí hình ảnh trong văn bản để văn bản được trình bày đẹp hơn.\n:::\n\n:::question\nĐể định dạng cho tiêu đề Kem cầu vồng hoa quả trong Hình 28, em sẽ chọn các lệnh nào trong các lệnh ở Hình 31?\n:::\n\n### 2. THỰC HÀNH ĐỊNH DẠNG KÍ TỰ VÀ BỐ TRÍ HÌNH ẢNH TRONG VĂN BẢN\n\n*(Hướng dẫn sau đây sử dụng phần mềm soạn thảo văn bản Microsoft Word để minh hoạ.)*\n\n**Nhiệm vụ 1**: Định dạng kí tự theo yêu cầu như ở Hình 34.\n\n:::figure caption=\"Hình 34. Yêu cầu định dạng kí tự\"\n:::\n\n**Hướng dẫn**\n\nMở tệp CongThucLamKem và thực hiện các công việc sau:\n\n*a) Định dạng toàn bộ văn bản*\n- *Bước 1*: Chọn toàn bộ văn bản.\n- *Bước 2*: Nháy chuột vào lệnh phông chữ để chọn phông Verdana.\n- *Bước 3*: Nháy chuột vào lệnh cỡ chữ và chọn cỡ chữ 12.\n\n*b) Định dạng tiêu đề văn bản*\n- *Bước 1*: Chọn dòng tiêu đề.\n\n<!-- page:32 -->\n- *Bước 2*: Lần lượt nháy chuột vào các lệnh phông chữ, cỡ chữ, kiểu chữ (Hình 31) để chọn phông chữ Tahoma, cỡ chữ 16 và kiểu chữ đậm.\n- *Bước 3*: Nháy chuột vào lệnh chọn màu chữ và chọn màu xanh Blue (Hình 35).\n\n:::figure caption=\"Hình 35. Chọn màu sắc\"\n:::\n\n*c) Định dạng các đầu mục*\n- *Bước 1*: Chọn đầu mục Nguyên liệu.\n- *Bước 2*: Lần lượt nháy chuột vào các nút lệnh phông chữ, cỡ chữ, kiểu chữ (Hình 31) để chọn phông chữ Verdana, cỡ chữ 12 và kiểu chữ đậm, nghiêng.\n- *Bước 3*: Nháy chuột vào lệnh chọn màu chữ và chọn màu tím Purple.\n- *Bước 4*: Thực hiện tương tự các Bước 1, 2, 3 để định dạng cho hai đầu mục Dụng cụ và Hướng dẫn.\n\nNháy chuột vào nút lệnh Lưu để lưu tệp.\n\n**Nhiệm vụ 2**: Thay đổi vị trí của hình ảnh.\n\n**Hướng dẫn**\n\nThực hiện các bước sau để di chuyển hình ảnh đến vị trí như minh hoạ trong Hình 36.\n\n:::figure caption=\"Hình 36. Hình ảnh đã được thay đổi vị trí\"\n:::\n\n<!-- page:33 -->\n- *Bước 1*: Chọn hình ảnh. Khi đó nút lệnh Layout Options xuất hiện ở bên cạnh hình ảnh.\n- *Bước 2*: Nháy chuột vào nút lệnh Layout Options và chọn cách bố trí Square (văn bản dàn xung quanh hình ảnh) như minh hoạ trong Hình 33.\n- *Bước 3*: Nháy chuột vào hình ảnh, nhấn giữ và di chuyển chuột để đưa ảnh đến vị trí mới.\n\n### LUYỆN TẬP\n\nLớp 5A của các bạn An, Minh, Khoa chuẩn bị đi tham quan. Hình 37 là văn bản trình bày lịch trình chuyến đi.\n\n:::figure caption=\"Hình 37. Lịch trình chuyến đi tham quan\"\n:::\n\na) Tệp văn bản ChuyenThamQuan được lưu trong máy tính và có nội dung như minh hoạ trong Hình 37. Em hãy mở tệp văn bản và thực hiện thao tác định dạng kí tự theo yêu cầu sau đây:\n- Tiêu đề Lịch trình chuyến đi tham quan có phông chữ Arial, cỡ chữ 15, kiểu chữ đậm, màu đỏ.\n- Các mốc thời gian: kiểu chữ đậm và nghiêng, màu xanh.\nb) Em hãy chèn hình ảnh minh hoạ cho văn bản.\nc) Em hãy đưa ra hai điều tích cực và một mong muốn thay đổi về cách trình bày văn bản sau khi thực hiện các yêu cầu ở Câu a và Câu b.\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\nEm hãy định dạng, chỉnh sửa văn bản để thực hiện điều mong muốn thay đổi đã nêu trong Câu c của phần Luyện tập.\n:::\n\n<!-- page:34 -->"
+    },
+    {
+      "metadata": {
+        "grade": 5,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 5: Ứng dụng tin học",
+        "lesson_title": "Thực hành soạn thảo văn bản",
+        "lesson_id": "VN_GDPT2018_G05_TINHOC_BAI07",
+        "curriculum": "GDPT 2018",
+        "book_id": "05-sgk-tin-hoc-5",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Vận dụng tổng hợp các kĩ năng soạn thảo, định dạng kí tự, căn lề đoạn văn bản, sao chép/di chuyển và chèn hình ảnh minh họa.",
+        "Tạo ra một văn bản hoàn chỉnh và lưu tệp an toàn vào thư mục cá nhân."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Quy trình hoàn thiện văn bản số",
+          "type": "procedure",
+          "statement": "Quy trình thực hiện gồm: gõ nội dung thô chính xác chính tả -> áp dụng định dạng kí tự và căn lề đoạn văn -> chèn và điều chỉnh vị trí kích thước hình ảnh minh họa -> ghi chú nguồn gốc ảnh -> kiểm tra tổng thể và lưu tệp với tên gợi nhớ."
+        },
+        {
+          "concept": "Sao chép và di chuyển đoạn văn bản",
+          "type": "procedure",
+          "statement": "Sử dụng lệnh Sao chép (Copy) và Dán (Paste) để nhân bản phần văn bản giống nhau; sử dụng lệnh Cắt (Cut) và Dán (Paste) để thay đổi thứ tự các đoạn trong văn bản."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Gõ lại thủ công từng dòng lặp lại thay vì dùng công cụ Copy/Paste.",
+          "remediation": "Rèn luyện thao tác phím tắt và nút lệnh sao chép văn bản để tiết kiệm thời gian và tránh sai sót chính tả khi gặp đoạn văn bản lặp lại."
+        }
+      ],
+      "full_transcript": "## Bài 7. THỰC HÀNH SOẠN THẢO VĂN BẢN\n\n:::objectives\n- Thực hiện thành thạo các thao tác chọn, xoá, sao chép, di chuyển một đoạn văn bản.\n- Đưa được hình ảnh vào trong văn bản một cách thành thạo.\n:::\n\n:::activity title=\"Khởi động\"\nEm hãy quan sát văn bản ở Hình 38 và cho biết cần thực hiện các thao tác nào để có được văn bản như vậy.\n:::\n\n:::figure caption=\"Hình 38. Lời bài hát soạn thảo trên máy tính\"\n:::\n\n### THỰC HÀNH\n\n**Nhiệm vụ 1**: Soạn thảo và định dạng để được văn bản như Hình 38.\n\n**Hướng dẫn**\n\nKhởi động phần mềm soạn thảo văn bản và thực hiện các việc sau:\n\n*a) Gõ nội dung bài hát*\n\n*Lưu ý*:\n- Quan sát Hình 38 để nhận biết những phần văn bản giống nhau.\n\n<!-- page:35 -->\n- Thực hiện gõ và sao chép những phần văn bản giống nhau để không phải gõ lại nhiều lần.\n- Nếu gõ nhầm hoặc sai thì sử dụng phím Delete hoặc Backspace để xoá.\n- Để gõ chữ hoa em nhấn giữ phím Shift và gõ phím chữ.\n\n*b) Chèn hình ảnh*\n- *Bước 1*: Chèn hình ảnh minh hoạ vào văn bản. Gõ thông tin nguồn hình ảnh tương tự dòng văn bản cuối cùng ở Hình 38.\n- *Bước 2*: Thay đổi kích thước và vị trí của hình ảnh cho phù hợp.\n\n*c) Định dạng văn bản*\n- *Bước 1*: Chọn toàn bộ văn bản. Trong nhóm lệnh Font của dải lệnh Home, thực hiện các lệnh định dạng chữ màu xanh, phông chữ Calibri, cỡ chữ 13.\n- *Bước 2*: Chọn tên bài hát TRẺ EM HÔM NAY THẾ GIỚI NGÀY MAI, thực hiện các lệnh định dạng kiểu chữ đậm, cỡ chữ 16, chữ màu đỏ.\n- *Bước 3*: Chọn dòng 2, 3 (thông tin tác giả), thực hiện định dạng kiểu chữ nghiêng. Thực hiện tương tự với dòng cuối cùng (nguồn hình ảnh).\n- *Bước 4*: Thực hiện định dạng màu chữ cho các cụm từ Trẻ em hôm nay, Thế giới ngày mai thành màu vàng như minh hoạ ở Hình 38.\n\n*d) Hoàn thiện và lưu văn bản*\n- *Bước 1*: Xem lại và sửa các lỗi chính tả để hoàn thiện văn bản.\n- *Bước 2*: Lưu văn bản với tên tệp TreEmHomNay.\n\n**Nhiệm vụ 2**: Chỉnh sửa tệp văn bản TreEmHomNay để bổ sung lời hát lần 2.\n\n**Hướng dẫn**\n\n*a) Chỉnh sửa văn bản*\n- *Bước 1*: Nháy chuột để đặt con trỏ soạn thảo ở vị trí cuối câu của dòng 3. Nhấn phím Enter để xuống dòng. Gõ (Lần 1) và định dạng kiểu chữ gạch chân và chữ nghiêng như minh hoạ trong Hình 39.\n\n:::figure caption=\"Hình 39. Kết quả sau khi thực hiện Bước 1\"\n:::\n\n<!-- page:36 -->\n- *Bước 2*: Sao chép phần văn bản từ dòng 4 đến hết, đặt vào vị trí cuối cùng của văn bản.\n- *Bước 3*: Chỉnh sửa (Lần 1) của phần văn bản mới được sao chép thành (Lần 2).\n- *Bước 4*: Xoá dòng nguồn hình ảnh ở trước dòng (Lần 2).\n\n*d) Hoàn thiện và lưu văn bản*\n- *Bước 1*: Xem lại và sửa các lỗi chính tả để hoàn thiện văn bản.\n- *Bước 2*: Lưu văn bản.\n\n### LUYỆN TẬP\n\nQuan sát Hình 40 và thực hiện các việc sau:\n\n:::figure caption=\"Hình 40. Văn bản lời bài hát\"\n:::\n\na) Sử dụng phần mềm soạn thảo văn bản để gõ văn bản ở Hình 40. *(Lưu ý: Thực hiện thao tác sao chép với những phần văn bản giống nhau).*\nb) Thực hiện các thao tác định dạng:\n- Toàn bộ văn bản có phông chữ Tahoma, cỡ chữ 13.\n- Màu chữ của văn bản như minh hoạ trong Hình 40.\n- Tên bài hát cỡ chữ 16, kiểu chữ đậm.\n- Dòng thông tin tác giả nhạc và lời (hai dòng cuối cùng) kiểu chữ nghiêng.\nc) Di chuyển hai dòng cuối cùng (thông tin tác giả nhạc và lời) lên vị trí sau tên bài hát.\nd) Chèn một hình ảnh minh hoạ phù hợp với lời bài hát và ghi rõ nguồn hình ảnh vào cuối văn bản.\ne) Lưu văn bản vào thư mục của em.\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\nEm hãy chia sẻ tệp văn bản đã tạo trong phần Luyện tập với bạn, lắng nghe góp ý của bạn và thực hiện các thao tác chỉnh sửa để được văn bản hợp lí hơn.\n:::\n\n<!-- page:37 -->\n## A. SỬ DỤNG PHẦN MỀM ĐỒ HOẠ TẠO SẢN PHẨM SỐ ĐƠN GIẢN\n"
+    },
+    {
+      "metadata": {
+        "grade": 5,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 5: Ứng dụng tin học",
+        "lesson_title": "Làm quen với phần mềm đồ hoạ",
+        "lesson_id": "VN_GDPT2018_G05_TINHOC_BAI08A",
+        "curriculum": "GDPT 2018",
+        "book_id": "05-sgk-tin-hoc-5",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết được mục đích của phần mềm đồ họa và các thành phần chính trong giao diện phần mềm (hộp công cụ, hộp màu, vùng trang vẽ).",
+        "Sử dụng được một số công cụ cơ bản: vẽ hình có sẵn, tô màu, chọn hình (Select), sao chép (Copy/Paste), thay đổi kích thước và lật hình (Flip)."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Phần mềm đồ họa",
+          "type": "definition",
+          "statement": "Phần mềm đồ họa (như MS Paint) cung cấp công cụ vẽ, tô màu và chỉnh sửa hình ảnh kỹ thuật số trên máy tính."
+        },
+        {
+          "concept": "Các công cụ chỉnh sửa hình ảnh cơ bản",
+          "type": "procedure",
+          "statement": "Công cụ Chọn (Select) dùng để bao quanh một vùng hình vẽ; sau khi chọn có thể sao chép (Copy/Paste), lật (Rotate/Flip), hoặc co giãn kích thước bằng các điểm điều khiển ở góc khung."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng khi vẽ hình mới thì không thể chỉnh sửa hay di chuyển được nữa.",
+          "remediation": "Chỉ ra cách dùng công cụ Select (chọn trong suốt - Transparent selection) để di chuyển, nhân bản hoặc lật đối tượng hình vẽ linh hoạt."
+        }
+      ],
+      "full_transcript": "## Bài 8A. LÀM QUEN VỚI PHẦN MỀM ĐỒ HOẠ\n\n:::objectives\n- Biết được phần mềm đồ hoạ và các công cụ chính của phần mềm đồ hoạ.\n- Sử dụng được một số công cụ cơ bản của phần mềm đồ hoạ để tạo sản phẩm đơn giản.\n:::\n\n:::activity title=\"Khởi động: Tạo thiệp chúc mừng bằng phần mềm gì?\"\nHình 41 là một tấm thiệp chúc mừng sinh nhật. Theo em, có thể sử dụng những loại phần mềm nào sau đây để tạo ra tấm thiệp đó?\nA. Phần mềm soạn thảo văn bản.\nB. Phần mềm trình chiếu.\nC. Phần mềm đồ hoạ.\nD. Phần mềm luyện tập chuột.\n:::\n\n:::figure caption=\"Hình 41. Thiệp chúc mừng sinh nhật\"\n:::\n\n### 1. PHẦN MỀM ĐỒ HOẠ GIÚP EM LÀM GÌ?\n\nPhần mềm đồ hoạ cung cấp các công cụ và tính năng hỗ trợ việc thiết kế đồ hoạ trên máy tính. Em có thể sử dụng phần mềm đồ hoạ để vẽ tranh, thiết kế biểu tượng, thiết kế thiệp chúc mừng. Tấm thiệp chúc mừng sinh nhật ở Hình 41 là một ví dụ về sản phẩm mà em có thể tạo ra bằng phần mềm đồ hoạ.\n\n<!-- page:38 -->\n:::note\nPhần mềm đồ hoạ cung cấp các công cụ giúp em vẽ hình, chỉnh sửa hình,... để có thể tạo các sản phẩm đồ hoạ.\n:::\n\n### 2. CÁC CÔNG CỤ CỦA PHẦN MỀM ĐỒ HOẠ\n\n:::activity title=\"Hoạt động 2: Em cần những công cụ gì để tạo tấm thiệp?\"\n1. Em hãy quan sát tấm thiệp ở Hình 41 và chọn phương án đúng để trả lời câu hỏi.\nTấm thiệp gồm những thông tin dạng nào?\nA. Dạng chữ và dạng hình ảnh.\nB. Dạng chữ và dạng âm thanh.\nC. Dạng hình ảnh và dạng âm thanh.\nD. Dạng chữ, dạng hình ảnh và dạng âm thanh.\n2. Để giúp em tạo tấm thiệp thì phần mềm đồ hoạ cần có những công cụ gì?\n:::\n\nPhần mềm đồ hoạ có rất nhiều công cụ giúp em làm việc với hình ảnh: công cụ chọn để chọn một phần hình ảnh; công cụ vẽ hình (ô van, hình chữ nhật, đường thẳng, đường cong,...); công cụ viết chữ, tô màu, tẩy, thay đổi kích thước, quay,... Với tấm thiệp ở Hình 41, em có thể dùng công cụ vẽ hình để vẽ một quả bóng bay, dùng công cụ chọn để chọn quả bóng bay rồi sao chép thành nhiều quả, dùng công cụ tô màu để tô mỗi quả bóng một màu, công cụ viết chữ để viết lên thiệp dòng chữ Happy Birthday.\n\n:::note\nPhần mềm đồ hoạ có các công cụ chọn, vẽ hình, viết chữ, tô màu,... giúp em vẽ hình hiệu quả, dễ dàng chỉnh sửa.\n:::\n\n:::question\n1. Phần mềm đồ hoạ cho phép em làm gì?\nA. Xem ảnh và xem video.\nB. Soạn thảo văn bản và tạo bài trình chiếu.\nC. Vẽ hình, tô màu và chỉnh sửa hình.\nD. Chơi trò chơi.\n\n2. Em đã từng biết hoặc sử dụng phần mềm đồ hoạ nào?\n:::\n\n<!-- page:39 -->\n### 3. THỰC HÀNH LÀM QUEN VỚI CÁC CÔNG CỤ TRONG PHẦN MỀM ĐỒ HOẠ\n\n**Nhiệm vụ 1**: Khởi động phần mềm đồ hoạ, làm quen với giao diện phần mềm.\n\n**Hướng dẫn**\n\n*(Hướng dẫn sau đây sử dụng phần mềm đồ hoạ Microsoft Paint để minh hoạ.)*\n\n- *Bước 1*: Nháy đúp chuột vào biểu tượng Paint trên màn hình nền. Giao diện phần mềm đồ hoạ Microsoft Paint (Paint) tương tự như Hình 42.\n\n:::figure caption=\"Hình 42. Giao diện phần mềm đồ hoạ Paint\"\n:::\n\n- *Bước 2*: Quan sát Hình 42, làm quen với giao diện làm việc của phần mềm:\n  + Hộp màu nằm ở phía trên, bên phải màn hình, gồm màu 1 (dùng cho bút chì, bút vẽ, công cụ tô màu, đường viền của hình,...), màu 2 (dùng cho tẩy, màu của hình) và các ô màu (Hình 43). Để chọn màu cho màu 1, em nháy chuột vào Color 1 rồi nháy chuột chọn màu trong ô màu. Thực hiện tương tự để chọn màu 2.\n\n:::figure caption=\"Hình 43. Hộp màu\"\n:::\n\n<!-- page:40 -->\n  + Hộp công cụ nằm ở phía trên bên trái màn hình (Hình 44). Muốn sử dụng công cụ nào em nháy chuột vào công cụ đó để chọn rồi thực hiện thao tác trên trang vẽ.\n\n:::figure caption=\"Hình 44. Hộp công cụ\"\n:::\n\n  + Trang vẽ là vùng hình chữ nhật màu trắng. Trang vẽ tương tự như tờ giấy vẽ. Em sử dụng các công cụ để vẽ, chỉnh sửa,... tạo nên sản phẩm trên trang vẽ.\n\n**Nhiệm vụ 2**: Làm quen với công cụ vẽ hình, tô màu; vẽ hình và tô màu quả bóng bay.\n\n**Hướng dẫn**\n\n- *Bước 1*: Nháy chuột chọn công cụ Oval trong nhóm công cụ vẽ hình, kéo thả chuột trong trang vẽ để vẽ hình một quả bóng bay (Hình 45).\n- *Bước 2*: Nháy chuột chọn công cụ Line trong nhóm công cụ vẽ hình, kéo thả chuột để vẽ hình dây bóng bay (Hình 46).\n- *Bước 3*: Nháy chuột chọn công cụ tô màu Fill, nháy chuột vào bên trong hình quả bóng bay để tô màu cho quả bóng (Hình 47).\n\n:::figure caption=\"Hình 45. Vẽ hình quả bóng bay\"\n:::\n\n:::figure caption=\"Hình 46. Vẽ thêm dây bóng bay\"\n:::\n\n:::figure caption=\"Hình 47. Tô màu cho bóng bay\"\n:::\n\n- *Bước 4*: Lưu tệp với tên BongBay (thực hiện tương tự như các phần mềm đã học).\n\n*Lưu ý*: Khi em vẽ hình và tô màu cho quả bóng bay thì màu của quả bóng bay chính là màu hiện tại trong ô màu 1. Nếu muốn đổi màu khác, em cần chọn màu trước khi thực hiện vẽ và tô màu.\n\n<!-- page:41 -->\n**Nhiệm vụ 3**: Sử dụng công cụ chọn (Select), thay đổi kích thước (Resize), công cụ quay (Rotate) để tạo chùm bóng bay nhiều màu.\n\n**Hướng dẫn**\n\n- *Bước 1*: Nháy chuột chọn công cụ chọn Select, kéo thả chuột để tạo thành một hình chữ nhật bao quanh quả bóng bay (Hình 48). Phần hình chữ nhật chứa quả bóng bay trên trang vẽ đã được chọn.\n*Lưu ý*: Nếu không muốn chọn cả phần nền màu trắng xung quanh quả bóng bay, em nháy chuột vào mũi tên bên dưới công cụ Select, chọn Transparent selection để chuyển thành đánh dấu chọn. Khi đó, phần nền màu trắng sẽ được chuyển thành trong suốt.\n- *Bước 2*: Nháy chuột chọn lệnh Copy để sao chép phần hình ảnh đã chọn, nháy chuột chọn lệnh Paste để tạo ra phần hình chữ nhật chứa quả bóng bay thứ hai (Hình 49).\n- *Bước 3*: Dùng chuột kéo thả các hình vuông nhỏ ở khung chữ nhật bao quanh quả bóng để thay đổi kích thước, làm cho quả bóng thứ hai nhỏ hơn, tròn hơn quả bóng thứ nhất (Hình 50).\n\n:::figure caption=\"Hình 48. Chọn hình quả bóng\"\n:::\n\n:::figure caption=\"Hình 49. Quả bóng thứ hai được tạo ra\"\n:::\n\n:::figure caption=\"Hình 50. Thay đổi kích thước quả bóng thứ hai\"\n:::\n\n- *Bước 4*: Nháy chuột vào mũi tên bên cạnh lệnh Rotate, chọn lệnh Flip horizontal để lật quả bóng thứ hai. Em được kết quả như Hình 51.\n- *Bước 5*: Chọn công cụ tô màu, nháy chuột chọn màu tím trong hộp màu rồi tô màu cho quả bóng thứ hai, được kết quả tương tự Hình 52.\n- *Bước 6*: Thực hiện tương tự các bước từ Bước 1 đến Bước 5 để tạo ra một chùm bóng bay nhiều màu như Hình 53.\n\n<!-- page:42 -->\n:::figure caption=\"Hình 51. Kết quả sau khi lật quả bóng thứ hai\"\n:::\n\n:::figure caption=\"Hình 52. Kết quả sau khi đổi màu quả bóng thứ hai\"\n:::\n\n:::figure caption=\"Hình 53. Chùm bóng bay nhiều màu\"\n:::\n\n- *Bước 7*: Lưu tệp với tên ChumBongBay.\n\n### LUYỆN TẬP\n\n1. Để vẽ cột đèn giao thông như Hình 54, em cần sử dụng những công cụ nào?\n2. Công cụ nào của phần mềm Paint dùng để chọn một phần của trang vẽ?\n\n:::figure caption=\"Hình 54. Cột đèn giao thông\"\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\nEm hãy sử dụng phần mềm đồ hoạ để vẽ hình cột đèn giao thông như Hình 54.\n:::\n\n<!-- page:43 -->"
+    },
+    {
+      "metadata": {
+        "grade": 5,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 5: Ứng dụng tin học",
+        "lesson_title": "Làm sản phẩm thủ công theo video hướng dẫn",
+        "lesson_id": "VN_GDPT2018_G05_TINHOC_BAI08B",
+        "curriculum": "GDPT 2018",
+        "book_id": "05-sgk-tin-hoc-5",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Tìm kiếm và mở được video hướng dẫn làm sản phẩm thủ công (gấp giấy origami) trên Internet.",
+        "Biết sử dụng các nút điều khiển xem video (phát, tạm dừng, tua lại tiến trình) để làm theo từng bước."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Khai thác video hướng dẫn trên Internet",
+          "type": "procedure",
+          "statement": "Các nền tảng video (như YouTube) cung cấp kho hướng dẫn trực quan; người dùng sử dụng từ khóa tìm kiếm rõ ràng để tìm đúng nội dung thực hành cần học."
+        },
+        {
+          "concept": "Kĩ năng điều khiển phát video khi thực hành",
+          "type": "procedure",
+          "statement": "Khi làm theo hướng dẫn trong video, cần kết hợp xem tổng thể một lượt trước, sau đó dùng nút Tạm dừng (Pause) tại từng thao tác khó và kéo thanh tiến trình (Progress bar) để xem lại khi chưa rõ."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Cố gắng làm theo ngay khi video đang chạy ở tốc độ bình thường mà không sử dụng phím tạm dừng.",
+          "remediation": "Hướng dẫn thói quen làm chủ công cụ đa phương tiện: chủ động bấm dừng sau mỗi bước hướng dẫn để thao tác tay cho chuẩn xác trước khi tiếp tục."
+        }
+      ],
+      "full_transcript": "## Bài 8B. LÀM SẢN PHẨM THỦ CÔNG THEO VIDEO HƯỚNG DẪN\n\n:::objectives\n- Tạo được sản phẩm thủ công đơn giản theo video hướng dẫn.\n:::\n\n:::activity title=\"Khởi động\"\n- Bạn có thể gấp giấy thành bông hoa không?\n- Tớ chưa biết gấp hoa nhưng có thể gấp máy bay. Trên Internet còn có video hướng dẫn gấp giấy thành rất nhiều sản phẩm khác nữa.\n- Thế là chúng ta có thêm một việc thú vị: Tìm hiểu và làm được một sản phẩm gấp giấy mới theo video hướng dẫn.\n\nEm hãy cùng các bạn học gấp giấy bằng cách làm theo video hướng dẫn để tạo các sản phẩm thủ công nhé.\n:::\n\n### 1. TÌM KIẾM VÀ XEM VIDEO HƯỚNG DẪN TRÊN INTERNET\n\n:::activity title=\"Hoạt động: Tìm video gấp giấy\"\nEm hãy tìm trên YouTube một video hướng dẫn gấp con hạc bằng giấy.\n:::\n\nTrên Internet có nhiều website chia sẻ video, YouTube (youtube.com) là một website như thế. Em có thể gấp giấy tạo thành hình con vật, đồ vật, bông hoa,... hay tạo ra những sản phẩm thủ công đơn giản bằng cách tìm và xem các video hướng dẫn trên YouTube.\n\n<!-- page:48 -->\nSử dụng từ khoá \"gấp hạc giấy\", em có thể tìm được video hướng dẫn gấp con hạc bằng giấy.\n\n:::figure caption=\"Hình 62. Tìm video bằng từ khoá trên YouTube\"\n:::\n\nCách xem video trên YouTube cũng tương tự như phần mềm xem video mà em đã được học ở lớp 4 (Hình 63).\n\n:::figure caption=\"Hình 63. Hướng dẫn cách xem video trên YouTube\"\n:::\n\n*Lưu ý*: Em cũng có thể dùng phần mềm YouTube trên ti vi thông minh (Hình 64) hoặc trên điện thoại thông minh để tìm và xem video.\n\n:::figure caption=\"Hình 64. Tìm video trên ti vi thông minh\"\n:::\n\n:::note\n- Em có thể tìm thấy trên Internet những video hướng dẫn tạo sản phẩm thủ công đơn giản.\n- Thực hiện theo hướng dẫn của video, em có thể tạo ra những sản phẩm thủ công hữu ích.\n:::\n\n:::question\nKhi làm theo video hướng dẫn gấp con hạc bằng giấy, gặp bước khó thực hiện, em sử dụng công cụ nào sau đây để xem lại đoạn video hướng dẫn thực hiện bước đó?\nA. Nút phát video.\nB. Nút tiến trình.\nC. Nút xem ở chế độ toàn màn hình.\nD. Nút đến video tiếp theo.\n:::\n\n### 2. THỰC HÀNH LÀM SẢN PHẨM THỦ CÔNG THEO VIDEO\n\n**Nhiệm vụ**: Em hãy tìm kiếm và xem video hướng dẫn để gấp một con hạc bằng giấy (Hình 65).\n\n:::figure caption=\"Hình 65. Hạc giấy\"\n:::\n\n<!-- page:49 -->\n**Hướng dẫn**\n\n- *Bước 1*: Tìm kiếm và mở video: Truy cập địa chỉ youtube.com; Sử dụng từ khoá \"gấp hạc giấy\" để tìm kiếm video; Chọn và mở một video mà em có thể làm theo.\n- *Bước 2*: Xem video. Xem một lượt để biết tổng thể nội dung và những vật dụng cần chuẩn bị.\n- *Bước 3*: Xem từng bước và làm theo: Thực hiện theo hướng dẫn trong video; Sử dụng các nút điều khiển để tạm dừng, xem lại,... giúp em xem kĩ hơn và có đủ thời gian gấp giấy.\n\n:::figure caption=\"Hình 66. Nút tạm dừng video\"\n:::\n\n*Lưu ý*: Khi xem video trên YouTube, em có thể kéo thả nút tiến trình để xem từng đoạn (Hình 63). Khi video đang được phát thì nút phát video chuyển thành nút tạm dừng (Hình 66).\n\n### LUYỆN TẬP\n\n1. Trong khi video đang được phát, những biểu tượng nào hiển thị trên thanh điều khiển?\n2. Em hãy tìm trên Internet một video hướng dẫn cách gấp giấy thành một hình mà em thích (ví dụ hình con ếch, con chó, máy bay,...).\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\nEm hãy sử dụng từ khoá \"gấp giấy origami\" để tìm kiếm trên YouTube một video hướng dẫn tạo sản phẩm gấp giấy. Xem video và thực hiện theo để tạo ra sản phẩm.\n\n*Origami (ô-ri-ga-mi)* là nghệ thuật gấp giấy Nhật Bản. Origami có thể biến những tờ giấy hình chữ nhật hay hình vuông thành những hình khối sinh động chỉ bằng cách gấp mà không cần cắt dán (Hình 67).\n:::\n\n:::figure caption=\"Hình 67. Một cách gấp giấy theo origami tạo hình con chó\"\n:::\n\n<!-- page:50 -->"
+    },
+    {
+      "metadata": {
+        "grade": 5,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 5: Ứng dụng tin học",
+        "lesson_title": "Sử dụng phần mềm đồ hoạ tạo sản phẩm số",
+        "lesson_id": "VN_GDPT2018_G05_TINHOC_BAI09A",
+        "curriculum": "GDPT 2018",
+        "book_id": "05-sgk-tin-hoc-5",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Xác định được các thành phần cần có trong một sản phẩm đồ họa (thiệp chúc mừng: khung, họa tiết, chữ lời chúc).",
+        "Sử dụng phối hợp các công cụ vẽ hình, tô màu, chèn chữ (Text) để hoàn thiện tấm thiệp mừng theo chủ đề."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Thiết kế sản phẩm đồ họa theo chủ đề",
+          "type": "procedure",
+          "statement": "Quy trình thiết kế sản phẩm gồm: xác định chủ đề và các thành phần cần vẽ -> tạo khung nền viền -> vẽ và trang trí các họa tiết minh họa -> thêm văn bản lời chúc mừng bằng công cụ Text và định dạng màu chữ -> lưu tệp sản phẩm."
+        },
+        {
+          "concept": "Công cụ viết chữ Text trong đồ họa",
+          "type": "rule",
+          "statement": "Khi sử dụng công cụ Text để chèn chữ vào trang vẽ, cần thiết lập phông chữ, kích thước và màu chữ phù hợp trước khi kết thúc vùng nhập chữ."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng chữ vẽ trong Paint sau khi nhấp chuột ra ngoài vẫn có thể nháy đúp để sửa lỗi chính tả như trong Word.",
+          "remediation": "Nhắc nhở học sinh trong đồ họa bitmap cổ điển (Paint), văn bản sau khi hoàn tất sẽ trở thành các điểm ảnh; do đó cần định dạng và rà soát lỗi chính tả cẩn thận ngay khi hộp chữ còn mở."
+        }
+      ],
+      "full_transcript": "## Bài 9A. SỬ DỤNG PHẦN MỀM ĐỒ HOẠ TẠO SẢN PHẨM SỐ\n\n:::objectives\n- Sử dụng được phần mềm đồ hoạ để tạo sản phẩm số.\n:::\n\n:::activity title=\"Khởi động\"\nEm hãy quan sát những tấm thiệp trong Hình 55.\n\nEm có mong muốn tự mình làm được các tấm thiệp đẹp và ý nghĩa như vậy để tặng người thân, thầy cô giáo và bạn bè không? Hãy cùng tìm hiểu cách tạo những tấm thiệp bằng phần mềm Paint nhé.\n:::\n\n:::figure caption=\"Hình 55. Thiệp chúc mừng\"\n:::\n\n### 1. XÁC ĐỊNH CÁC THÀNH PHẦN CỦA TẤM THIỆP\n\n:::activity title=\"Hoạt động: Trong tấm thiệp thường có những thành phần gì?\"\nQuan sát các tấm thiệp trong Hình 55 và trả lời các câu hỏi sau:\n1. Thiệp chúc mừng thường được tặng vào những dịp đặc biệt nào?\n2. Trong các tấm thiệp thường có những thành phần gì?\n:::\n\nThiệp chúc mừng thường được sử dụng để gửi đến người thân, bạn bè, thầy cô giáo nhân một dịp đặc biệt như sinh nhật, ngày Nhà giáo Việt Nam, ngày Quốc tế Phụ nữ, ngày Tết. Nội dung của tấm thiệp được thể hiện qua các thành phần như hình ảnh, văn bản,... Ví dụ:\n- Thiệp sinh nhật thường có hình nến, bánh, bóng bay,... và dòng chữ \"Chúc mừng sinh nhật\".\n- Thiệp chúc mừng ngày Nhà giáo thường có hình hoa, những lời tri ân thầy cô giáo,...\n\n<!-- page:44 -->\n- Thiệp chúc mừng năm mới thường có hình phong bao lì xì, hình con giáp của năm mới,... và dòng chữ \"Chúc mừng năm mới\".\n\n:::note\n- Thiệp chúc mừng thường được tặng vào những dịp vui vẻ, thể hiện tình cảm của người tặng.\n- Để tạo được thiệp chúc mừng phù hợp cần xác định chủ đề và những thành phần xuất hiện trong tấm thiệp.\n:::\n\n:::question\nEm hãy ghép tên chủ đề với tấm thiệp phù hợp trong Hình 56:\n1) Thiệp chúc mừng sinh nhật.\n2) Thiệp chúc mừng ngày Nhà giáo Việt Nam.\n3) Thiệp chúc mừng năm mới.\n:::\n\n:::figure caption=\"Hình 56. Thiệp chúc mừng\"\n:::\n\n### 2. THỰC HÀNH TẠO THIỆP CHÚC MỪNG SINH NHẬT\n\n**Nhiệm vụ**: Tạo một tấm thiệp chúc mừng sinh nhật.\n\n**Hướng dẫn**\n\n*a) Xác định các hình ảnh có trong tấm thiệp*: Tấm thiệp có màu sắc vui tươi, chùm bóng bay, trái tim trang trí, lời chúc mừng sinh nhật.\n\n*b) Tạo khung cho tấm thiệp*\n<!-- page:45 -->\n- *Bước 1*: Chọn công cụ vẽ hình chữ nhật Rectangle, chọn màu vẽ, chọn ô màu tím nhạt, nháy chuột vào mũi tên bên dưới lệnh Size, chọn nét vẽ dày nhất, kéo thả chuột để tạo thành một hình chữ nhật có kích thước lớn làm khung cho tấm thiệp (Hình 57).\n- *Bước 2*: Chọn ô màu đỏ, chọn nét vẽ dày thứ hai, kéo thả chuột trên trang vẽ để tạo một hình chữ nhật màu đỏ bao quanh hình chữ nhật màu tím nhạt (Hình 58).\n- *Bước 3*: Chọn công cụ vẽ hình trái tim Heart, vẽ bốn hình trái tim ở viền trên của khung (Hình 59).\n\n:::figure caption=\"Hình 57. Bước 1\"\n:::\n\n:::figure caption=\"Hình 58. Bước 2\"\n:::\n\n:::figure caption=\"Hình 59. Bước 3\"\n:::\n\n<!-- page:46 -->\n*Lưu ý*: Để thuận tiện cho việc sao chép, hình muốn sao chép phải vẽ ở vùng trống.\n\n*c) Tạo hình chùm bóng bay*: Thực hiện các bước tương tự Nhiệm vụ 2 và Nhiệm vụ 3 ở Bài 8a để tạo chùm bóng bay nhiều màu.\n\n*d) Tạo lời chúc mừng*\nChọn công cụ viết chữ Text, nháy chuột vào nền tấm thiệp và nhập vào dòng chữ CHÚC MỪNG SINH NHẬT. Em có thể chọn phông chữ, cỡ chữ, màu chữ cho lời chúc bằng các thao tác tương tự trong phần mềm soạn thảo văn bản. Các lệnh định dạng văn bản sẽ hiển thị trên hộp công cụ khi em nhập văn bản bằng công cụ Text.\n\n*Lưu ý*: Khi nhập đoạn văn bản xong, em cần định dạng ngay cho đoạn văn bản đó. Em sẽ nhận được kết quả tương tự như Hình 60.\n\n:::figure caption=\"Hình 60. Tấm thiệp kết quả\"\n:::\n\n*e) Lưu tệp*: Lưu lại tệp với tên ThiepMungSinhNhat.\n\n### LUYỆN TẬP\n\nEm hãy sử dụng các công cụ của phần mềm đồ hoạ để tạo tấm thiệp theo gợi ý ở Hình 61a.\n\n:::figure caption=\"Hình 61a\"\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\nEm hãy sử dụng các công cụ của phần mềm đồ hoạ để thêm lời chúc và các ngôi sao vào tấm thiệp đã tạo ở phần Luyện tập theo gợi ý ở Hình 61b.\n:::\n\n:::figure caption=\"Hình 61b\"\n:::\n\n<!-- page:47 -->\n## B. SỬ DỤNG CÔNG CỤ ĐA PHƯƠNG TIỆN HỖ TRỢ TẠO SẢN PHẨM ĐƠN GIẢN\n"
+    },
+    {
+      "metadata": {
+        "grade": 5,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 5: Ứng dụng tin học",
+        "lesson_title": "Thực hành tạo đồ dùng gia đình theo video hướng dẫn",
+        "lesson_id": "VN_GDPT2018_G05_TINHOC_BAI09B",
+        "curriculum": "GDPT 2018",
+        "book_id": "05-sgk-tin-hoc-5",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Tìm kiếm được video hướng dẫn làm đồ dùng hữu ích từ vật liệu tái chế (hộp bút, thùng rác nhỏ mini).",
+        "Tạo được sản phẩm thủ công gia đình hoàn chỉnh bằng cách kết hợp thông tin đa phương tiện và thực hành khéo léo."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Học tập qua tài nguyên số đa phương tiện",
+          "type": "fact",
+          "statement": "Video hướng dẫn kết hợp hình ảnh chuyển động và âm thanh là phương tiện hỗ trợ trực quan giúp người học tự học các kĩ năng thực hành đời sống và tái chế vật liệu bảo vệ môi trường."
+        },
+        {
+          "concept": "Quy trình thực hành theo video",
+          "type": "procedure",
+          "statement": "Gồm 3 bước: Tìm kiếm và mở video phù hợp -> Xem tổng thể để nắm danh sách vật liệu cần chuẩn bị -> Xem chi tiết từng bước, dừng lại để thực hiện và kiểm tra sản phẩm."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng Internet chỉ chứa các nội dung thuần túy lí thuyết tin học chứ không hỗ trợ kĩ năng thực tế đời sống.",
+          "remediation": "Mở rộng góc nhìn cho học sinh về Internet như một bách khoa toàn thư đa phương tiện hỗ trợ giải quyết các nhu cầu thiết thực của đời sống và gia đình."
+        }
+      ],
+      "full_transcript": "## Bài 9B. THỰC HÀNH TẠO ĐỒ DÙNG GIA ĐÌNH THEO VIDEO HƯỚNG DẪN\n\n:::objectives\n- Tạo được sản phẩm thủ công (đồ dùng gia đình) theo video hướng dẫn.\n:::\n\n:::activity title=\"Khởi động\"\n- Hoá ra gấp hạc giấy không khó. Tớ còn muốn làm một sản phẩm thực tế hơn.\n- Có thể là hộp bút, thùng rác nhỏ,... giúp cho góc học tập của chúng mình gọn gàng, ngăn nắp.\n- Nên tạo sản phẩm từ vật liệu tái chế để bảo vệ môi trường.\n\nEm hãy cùng các bạn tạo ra một đồ dùng hữu ích từ vật liệu đã qua sử dụng bằng cách làm theo video hướng dẫn nhé.\n:::\n\n### THỰC HÀNH\n\nNếu trong bài trước, em chỉ sử dụng giấy thì ở bài này em có thể sử dụng nhiều loại vật liệu khác nhau. Em cũng có thể sử dụng kéo (để cắt) và keo, băng dính (để dán) để tạo ra những vật dụng hữu ích như cốc nước, hộp bút, mô hình nhà, đồ chơi hay một chiếc thùng rác nhỏ.\n\n*Lưu ý*: Để tìm một video trên YouTube hướng dẫn làm thùng rác từ vật liệu tái chế, em có thể sử dụng từ khoá \"làm thùng rác từ vật liệu tái chế\".\n\n<!-- page:51 -->\n:::figure caption=\"Hình 68. Một số sản phẩm thủ công được làm từ vật liệu tái chế theo video hướng dẫn\"\n:::\n\n**Nhiệm vụ**: Em hãy tìm kiếm và xem video hướng dẫn để làm một chiếc thùng rác nhỏ từ vật liệu tái chế (Hình 69).\n\n:::figure caption=\"Hình 69. Thùng rác từ vật liệu tái chế\"\n:::\n\n**Hướng dẫn**\n\n- *Bước 1*: Tìm kiếm và mở video: Truy cập địa chỉ youtube.com; Sử dụng từ khoá \"làm thùng rác từ vật liệu tái chế\" để tìm kiếm video; Chọn và mở một video mà em có thể làm theo.\n- *Bước 2*: Xem video. Xem một lượt để biết tổng thể nội dung và những vật dụng cần chuẩn bị.\n- *Bước 3*: Xem từng bước và làm theo: Thực hiện từng bước theo hướng dẫn trong video; Sử dụng các nút điều khiển để tạm dừng, xem lại,... giúp em xem kĩ hơn và có đủ thời gian thực hiện.\n\n<!-- page:52 -->\n### LUYỆN TẬP\n\n:::question\nEm hãy sử dụng từ khoá \"đồ dùng thủ công từ vật liệu tái chế\" để tìm kiếm trên YouTube và cho biết có thể sử dụng vật liệu tái chế để làm ra những đồ dùng nào phục vụ các hoạt động trong gia đình.\n:::\n\n:::figure caption=\"Hình 70. Một số đồ dùng thủ công làm từ ống hút nhựa\"\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\nEm hãy tìm trên YouTube một video hướng dẫn làm khung ảnh với vật liệu sẵn có trong điều kiện thực tế của em như giấy, bìa, ống hút nhựa,...\n:::\n\n:::figure caption=\"Hình 71. Một số khung ảnh được làm từ vật liệu tái chế\"\n:::\n"
+    },
+    {
+      "metadata": {
+        "grade": 5,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson_title": "Cấu trúc tuần tự",
+        "lesson_id": "VN_GDPT2018_G05_TINHOC_BAI10",
+        "curriculum": "GDPT 2018",
+        "book_id": "05-sgk-tin-hoc-5",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết được cấu trúc tuần tự trong thuật toán và chương trình Scratch.",
+        "Tạo và chạy thử được chương trình gồm chuỗi các lệnh thực hiện nối tiếp nhau theo thứ tự từ trên xuống dưới."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Cấu trúc tuần tự",
+          "type": "definition",
+          "statement": "Cấu trúc tuần tự là cấu trúc điều khiển trong đó các câu lệnh được máy tính thực hiện lần lượt từng lệnh một, nối tiếp nhau theo đúng thứ tự xuất hiện từ trên xuống dưới."
+        },
+        {
+          "concept": "Tầm quan trọng của thứ tự lệnh",
+          "type": "rule",
+          "statement": "Trong cấu trúc tuần tự, việc thay đổi trật tự giữa các lệnh có thể làm thay đổi hoàn toàn hành vi hoặc kết quả hoạt động của nhân vật trong chương trình."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng máy tính thực hiện tất cả các khối lệnh ghép với nhau cùng một lúc.",
+          "remediation": "Giải thích rõ nguyên lí thực thi tuần tự: máy tính luôn đọc và làm xong lệnh thứ nhất rồi mới chuyển sang thực hiện lệnh thứ hai kế tiếp."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Chương trình điều khiển nhân vật mèo vẽ hình tam giác",
+          "code": "khi bấm vào lá cờ xanh\nxoá tất cả\nđặt bút\ndi chuyển (100) bước\nxoay phải (120) độ\ndi chuyển (100) bước\nxoay phải (120) độ\ndi chuyển (100) bước",
+          "explanation": "Các lệnh được thực hiện lần lượt từ trên xuống dưới để nhân vật di chuyển và xoay góc tạo nên ba cạnh của hình tam giác."
+        }
+      ],
+      "full_transcript": "## BÀI 10. CẤU TRÚC TUẦN TỰ\n\n:::objectives\nSau bài này em sẽ:\n- Nêu được ví dụ cụ thể mô tả cấu trúc tuần tự.\n- Nhận biết được cấu trúc tuần tự trong một số chương trình đơn giản.\n- Chạy thử được chương trình.\n:::\n\n### KHỞI ĐỘNG\n\nKhi đi bộ trên vỉa hè đến nơi có đường giao nhau, em thực hiện những việc gì để qua đường an toàn? Việc nào được thực hiện trước, việc nào được thực hiện sau?\n\n1. Dừng lại bên đường.\n2. Quan sát hai bên đường xem có xe nào đang đến gần không.\n3. Nếu không có xe hoặc xe ở xa thì em qua đường.\n\nThứ tự thực hiện các việc trên là: 1 -> 2 -> 3. Em hãy kể thêm ví dụ về các việc em thực hiện theo thứ tự.\n\n### 1. CẤU TRÚC TUẦN TỰ\n\n:::activity{title=\"Chuẩn bị đi học\"}\nHình 70 mô tả các việc An làm trước khi đi học. Em hãy sắp xếp các việc theo thứ tự An thực hiện trước khi đi học.\n\n:::figure{caption=\"Hình 70. Chuẩn bị đi học\"}\na) Ăn sáng\nb) Thức dậy, rửa mặt, đánh răng\nc) Mặc quần áo, đi giày\nd) Đi bộ đến trường\n:::\n:::\n\nCác việc em làm chuẩn bị đi học trong Hoạt động 1 được thực hiện lần lượt theo thứ tự: thức dậy, rửa mặt, đánh răng; ăn sáng; mặc quần áo, đi giày; đi bộ đến trường.\n\nThứ tự thực hiện các công việc lần lượt từ việc này đến việc khác gọi là **cấu trúc tuần tự**.\n\n:::note\nCấu trúc tuần tự mô tả các công việc được thực hiện lần lượt theo thứ tự, việc này xong rồi mới đến việc khác.\n:::\n\n<!-- page:54 -->\n\n:::question\nTrong các ví dụ sau, ví dụ nào thể hiện cấu trúc tuần tự?\nA. Khi chuẩn bị pha sữa hộp: Mở hộp sữa, lấy sữa vào cốc, rót nước sôi vào cốc rồi khuấy đều.\nB. Đi bộ trên đường: Đi thẳng khoảng 100m, gặp ngã tư rẽ phải rồi đi tiếp khoảng 200m nữa thì đến trường.\nC. Nếu ngày mai trời không mưa thì lớp em đi cắm trại.\nD. Trong giờ ra chơi, các bạn học sinh lớp 5A chơi đá cầu.\n:::\n\n### 2. CẤU TRÚC TUẦN TỰ TRONG CHƯƠNG TRÌNH\n\n:::activity{title=\"Mèo hoạt hình\"}\nBạn Khoa tạo chương trình Scratch để điều khiển nhân vật mèo hoạt hình như Hình 71. Khi nháy chuột vào cờ xanh, nhân vật mèo thực hiện lần lượt các lệnh trong chương trình. Em hãy ghép mỗi lệnh ở cột bên trái với một hành động tương ứng ở cột bên phải.\n\n:::figure{caption=\"Hình 71. Chương trình Mèo hoạt hình\"}\nKhi bấm vào lá cờ xanh\ntrang phục kế tiếp\ndi chuyển 10 bước\nđợi 0.5 giây\ntrang phục kế tiếp\ndi chuyển 10 bước\n:::\n\n| Lệnh | Hành động của nhân vật mèo |\n| --- | --- |\n| 1) `trang phục kế tiếp` | a) Tạm dừng 0,5 giây trước khi thực hiện lệnh tiếp theo |\n| 2) `di chuyển 10 bước` | b) Đổi sang trang phục tiếp theo làm cho nhân vật như đang cử động chân |\n| 3) `đợi 0.5 giây` | c) Di chuyển 10 bước về phía trước |\n:::\n\nTrong chương trình ở Hình 71, các lệnh được ghép nối tiếp nhau tạo thành cấu trúc tuần tự. Khi thực hiện, các lệnh sẽ được thực hiện lần lượt từ trên xuống dưới.\n\n<!-- page:55 -->\n\n:::note\nTrong chương trình, các lệnh ghép nối tiếp nhau tạo thành cấu trúc tuần tự. Khi chạy chương trình, các lệnh được thực hiện lần lượt từ trên xuống dưới.\n:::\n\n:::question\nTrong đoạn chương trình ở Hình 71, lệnh `đợi 0.5 giây` được thực hiện sau lệnh nào và trước lệnh nào?\n:::\n\n### 3. THỰC HÀNH CẤU TRÚC TUẦN TỰ\n\n:::activity{title=\"NHIỆM VỤ: Tạo chương trình Mèo hoạt hình\"}\nEm hãy tạo chương trình Scratch để điều khiển nhân vật mèo hoạt hình theo mô tả trong Hoạt động 2.\n\n**Hướng dẫn:**\n- **Bước 1:** Khởi động phần mềm Scratch.\n- **Bước 2:** Chọn các lệnh trong bảng sau và ghép nối tiếp nhau tạo thành chương trình như Hình 71.\n  - Nhóm lệnh Sự kiện: lệnh `khi bấm vào [lá cờ xanh]`.\n  - Nhóm lệnh Chuyển động: lệnh `di chuyển (10) bước`.\n  - Nhóm lệnh Hiển thị: lệnh `trang phục kế tiếp`.\n  - Nhóm lệnh Điều khiển: lệnh `đợi (0.5) giây`.\n- **Bước 3:** Nháy chuột vào nút lá cờ xanh để chạy thử chương trình và quan sát nhân vật mèo hoạt hình.\n- **Bước 4:** Lưu tệp với tên `MeoHoatHinh` vào thư mục của em.\n:::\n\n<!-- page:56 -->\n\n:::activity{title=\"LUYỆN TẬP\"}\n1. Trong các việc sau, việc nào được thực hiện theo cấu trúc tuần tự?\nA. Rửa tay theo quy trình 6 bước của Bộ Y tế.\nB. Học sinh làm bài tập: Bài nào dễ làm trước, bài nào khó làm sau.\nC. Quy trình nấu cơm bằng nồi cơm điện: Vo gạo, cho nước vào nồi, cắm điện và bật nút nấu.\n\n2. Cho đoạn chương trình như Hình 72. Em hãy cho biết nhân vật sẽ thực hiện lần lượt các hành động nào sau khi nháy chuột vào cờ xanh.\n\n:::figure{caption=\"Hình 72. Đoạn chương trình\"}\nKhi bấm vào lá cờ xanh\nnói [Xin chào!] trong (2) giây\ndi chuyển (50) bước\nnói [Tạm biệt!] trong (2) giây\n:::\n:::\n\n:::activity{title=\"VẬN DỤNG\"}\nEm hãy tạo chương trình Scratch điều khiển nhân vật mèo: khi nháy chuột vào lá cờ xanh, nhân vật chào bạn, đi 50 bước rồi nói lời tạm biệt bạn như minh hoạ ở Hình 72. Chạy thử chương trình và lưu tệp với tên `MeoChaoTamBiet`.\n:::\n<!-- page:57 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 5,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson_title": "Cấu trúc lặp",
+        "lesson_id": "VN_GDPT2018_G05_TINHOC_BAI11",
+        "curriculum": "GDPT 2018",
+        "book_id": "05-sgk-tin-hoc-5",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết được cấu trúc lặp trong cuộc sống và trong chương trình máy tính.",
+        "Phân biệt được cấu trúc lặp với số lần biết trước và lặp liên tục (vô tận) trong môi trường lập trình trực quan Scratch."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Cấu trúc lặp",
+          "type": "definition",
+          "statement": "Cấu trúc lặp mô tả công việc hoặc khối lệnh được thực hiện lặp đi lặp lại nhiều lần."
+        },
+        {
+          "concept": "Các dạng lệnh lặp trong Scratch",
+          "type": "rule",
+          "statement": "Khối lệnh 'lặp lại (n)' dùng để lặp lại một nhóm lệnh với số lần cố định n; khối lệnh 'liên tục' dùng để lặp lại các lệnh bên trong vô hạn lần cho đến khi nhấn nút dừng chương trình."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Viết lặp lại 10 lần một khối lệnh bằng cách ghép 10 đoạn mã giống hệt nhau nối tiếp nhau.",
+          "remediation": "Chỉ ra lợi ích của cấu trúc lặp: giúp chương trình ngắn gọn, rõ ràng, dễ chỉnh sửa tham số và giảm thiểu nhầm lẫn khi cần lặp lại nhiều lần."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Chương trình vẽ hình vuông sử dụng cấu trúc lặp",
+          "code": "khi bấm vào lá cờ xanh\nxoá tất cả\nđặt bút\nlặp lại (4)\n    di chuyển (100) bước\n    xoay phải (90) độ",
+          "explanation": "Thay vì lặp lại 4 cặp lệnh tuần tự, sử dụng khối 'lặp lại 4' giúp mã ngắn gọn và vẽ chính xác 4 cạnh của hình vuông."
+        }
+      ],
+      "full_transcript": "## BÀI 11. CẤU TRÚC LẶP\n\n:::objectives\nSau bài này em sẽ:\n- Nêu được ví dụ cụ thể mô tả cấu trúc lặp.\n- Nhận biết được cấu trúc lặp trong một số chương trình đơn giản.\n- Nhận biết được lệnh lặp trong Scratch.\n:::\n\n### KHỞI ĐỘNG\n\nKhi thực hiện động tác vươn thở trong bài thể dục buổi sáng, em thực hiện mấy lần? Các động tác trong mỗi lần có giống nhau không?\n\nViệc lặp đi lặp lại một số lần các động tác thể dục gọi là cấu trúc lặp. Em hãy kể thêm ví dụ về các việc có cấu trúc lặp.\n\n### 1. CẤU TRÚC LẶP\n\n:::activity{title=\"Vẽ hình vuông\"}\nĐể vẽ một hình vuông bằng bút chì và thước kẻ, em thực hiện vẽ 4 cạnh của hình vuông.\n1. Em hãy cho biết các thao tác vẽ một cạnh của hình vuông có giống nhau không.\n2. Thao tác vẽ một cạnh của hình vuông được lặp lại mấy lần?\n:::\n\nKhi vẽ hình vuông, em thực hiện thao tác vẽ một cạnh và quay góc 90 độ, thao tác này được lặp lại 4 lần để vẽ đủ 4 cạnh.\n\nViệc thực hiện lặp đi lặp lại một công việc một số lần gọi là **cấu trúc lặp**.\n\n:::note\nCấu trúc lặp mô tả một công việc hay một nhóm công việc được lặp đi lặp lại nhiều lần.\n:::\n\n<!-- page:58 -->\n\n:::question\nTrong các ví dụ sau, ví dụ nào thể hiện cấu trúc lặp?\nA. Kim giây của đồng hồ quay đều đặn từng giây một vòng tròn quanh trục.\nB. Hằng ngày, em đi bộ từ nhà đến trường.\nC. Hằng tuần, vào sáng thứ Hai em tham gia lễ chào cờ dưới cờ trường.\nD. Mỗi lần qua đường em đều dừng lại quan sát xe cộ.\n:::\n\n### 2. CẤU TRÚC LẶP TRONG CHƯƠNG TRÌNH\n\n:::activity{title=\"Mèo hoạt hình liên tục\"}\nTrong chương trình Mèo hoạt hình ở Bài 10, để nhân vật mèo tiếp tục cử động, em phải làm gì? Em có thể dùng lệnh nào để các hành động của nhân vật được lặp đi lặp lại?\n:::\n\nTrong Scratch, nhóm lệnh **Điều khiển** có các lệnh lặp giúp lặp lại một khối lệnh nhiều lần mà không phải viết lại các lệnh đó.\n\nVí dụ:\n- Lệnh `lặp lại (10)`: Lặp lại khối lệnh bên trong đúng 10 lần (hoặc số lần do em đặt).\n- Lệnh `liên tục`: Lặp lại khối lệnh bên trong mãi mãi không dừng (chỉ dừng khi bấm nút dừng màu đỏ).\n\n<!-- page:59 -->\n\n:::note\nTrong chương trình có cấu trúc lặp, một lệnh hoặc một khối lệnh được thực hiện lặp lại nhiều lần.\n- Lệnh `lặp lại (số lần)` thực hiện lặp lại một khối lệnh theo số lần xác định.\n- Lệnh `liên tục` thực hiện lặp lại một khối lệnh liên tục không dừng.\n:::\n\n:::question\nĐoạn chương trình ở Hình 76 thực hiện công việc gì và khối lệnh bên trong được lặp lại bao nhiêu lần?\n\n:::figure{caption=\"Hình 76. Đoạn chương trình lặp\"}\nKhi bấm vào lá cờ xanh\nlặp lại (4)\n    di chuyển (100) bước\n    xoay phải (90) độ\n:::\n:::\n\n:::activity{title=\"LUYỆN TẬP\"}\n1. Trong các việc sau, việc nào có cấu trúc lặp với số lần biết trước?\nA. Hằng ngày đập bóng bàn 100 lần.\nB. Bác đồng hồ tích tắc từng giây không ngừng.\nC. Nhảy dây 50 cái mỗi buổi sáng.\n\n2. Đoạn chương trình nào dưới đây điều khiển nhân vật thực hiện hành động liên tục không dừng?\nA. Chương trình dùng khối lệnh `lặp lại (10)`.\nB. Chương trình dùng khối lệnh `liên tục`.\nC. Chương trình không dùng lệnh lặp.\n:::\n\n:::activity{title=\"VẬN DỤNG\"}\nEm hãy nêu một ví dụ về hoạt động trong cuộc sống hằng ngày của em có lặp lại với số lần xác định và một hoạt động lặp lại liên tục.\n:::\n\n<!-- page:60 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 5,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson_title": "Thực hành sử dụng lệnh lặp",
+        "lesson_id": "VN_GDPT2018_G05_TINHOC_BAI12",
+        "curriculum": "GDPT 2018",
+        "book_id": "05-sgk-tin-hoc-5",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Sử dụng thành thạo khối lệnh lặp để điều khiển hành động và chuyển động của nhân vật trong Scratch.",
+        "Tạo được chương trình hoạt hình chú cá bơi qua lại liên tục trên sân khấu bể cá."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Ứng dụng lệnh lặp liên tục tạo chuyển động",
+          "type": "procedure",
+          "statement": "Để tạo cảm giác hoạt hình chuyển động liên tục, đặt các lệnh thay đổi trang phục (Next costume), di chuyển một khoảng bước nhỏ và lệnh bật lại nếu chạm cạnh sân khấu (if on edge, bounce) vào bên trong khối lệnh 'liên tục'."
+        },
+        {
+          "concept": "Lệnh chờ tạo nhịp điệu",
+          "type": "rule",
+          "statement": "Cần chèn thêm lệnh 'đợi ... giây' giữa các lần đổi hình dạng trang phục để mắt người kịp quan sát chuyển động mượt mà, không bị đổi hình dạng quá nhanh."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Quên lệnh 'nếu tiếp xúc với cạnh, bật lại' khiến nhân vật bơi mất hút ra khỏi biên sân khấu.",
+          "remediation": "Nhắc nhở học sinh luôn kiểm tra điều kiện biên của sân khấu trong các chuyển động lặp vô hạn."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Chương trình chú cá bơi liên tục",
+          "code": "khi bấm vào lá cờ xanh\nđặt kiểu xoay [trái-phải v]\nliên tục\n    di chuyển (10) bước\n    sang trang phục kế tiếp\n    đợi (0.2) giây\n    nếu tiếp xúc với cạnh, bật lại",
+          "explanation": "Nhân vật cá liên tục bơi về phía trước, đổi động tác vây đuôi mượt mà và tự động quay đầu khi chạm mép sân khấu."
+        }
+      ],
+      "full_transcript": "## BÀI 12. THỰC HÀNH SỬ DỤNG LỆNH LẶP\n\n:::objectives\nSau bài này em sẽ:\n- Sử dụng được lệnh lặp trong một số chương trình đơn giản.\n- Chạy thử được chương trình.\n:::\n\n### KHỞI ĐỘNG\n\nTrong trò chơi hoạt hình, để nhân vật bước đi liên tục qua lại trên sân khấu, em cần sử dụng lệnh lặp nào?\n\n### THỰC HÀNH\n\n:::activity{title=\"NHIỆM VỤ 1: Tạo chương trình Mèo đi bộ liên tục\"}\nTạo chương trình điều khiển nhân vật mèo đi bộ liên tục trên sân khấu, khi chạm vào cạnh sân khấu thì bật lại.\n\n**Hướng dẫn:**\n- **Bước 1:** Khởi động phần mềm Scratch.\n- **Bước 2:** Chọn khối lệnh lặp `liên tục` trong nhóm lệnh Điều khiển.\n- **Bước 3:** Đặt các lệnh sau vào bên trong khối lệnh `liên tục`:\n  - `di chuyển (10) bước`\n  - `trang phục kế tiếp`\n  - `đợi (0.1) giây`\n  - `bật lại nếu chạm cạnh`\n- **Bước 4:** Nháy nút cờ xanh để chạy thử chương trình.\n- **Bước 5:** Lưu tệp với tên `MeoDiBo` vào thư mục của em.\n:::\n\n<!-- page:61 -->\n\n:::activity{title=\"NHIỆM VỤ 2: Tạo chương trình vẽ hình vuông\"}\nTạo chương trình điều khiển nhân vật vẽ một hình vuông có cạnh 100 bước bằng cách sử dụng khối lệnh `lặp lại (4)`.\n\n**Hướng dẫn:**\n- **Bước 1:** Mở rộng nhóm lệnh Bút vẽ (Pen).\n- **Bước 2:** Lập trình các lệnh ban đầu:\n  - `xoá tất cả`\n  - `đặt bút`\n- **Bước 3:** Thêm khối lệnh `lặp lại (4)`:\n  - `di chuyển (100) bước`\n  - `xoay phải (90) độ`\n  - `đợi (1) giây`\n- **Bước 4:** Chạy thử chương trình và quan sát nhân vật vẽ hình vuông.\n- **Bước 5:** Lưu tệp với tên `VeHinhVuong` vào thư mục của em.\n:::\n\n<!-- page:62 -->\n\n:::activity{title=\"LUYỆN TẬP\"}\n1. Muốn nhân vật vẽ hình tam giác đều có 3 cạnh bằng nhau, em cần thay đổi số lần lặp và góc xoay trong chương trình vẽ hình vuông như thế nào?\n2. Em hãy giải thích tác dụng của lệnh `đợi (0.1) giây` trong chương trình Mèo đi bộ liên tục.\n:::\n\n:::activity{title=\"VẬN DỤNG\"}\nEm hãy chỉnh sửa chương trình để nhân vật mèo vừa đi bộ liên tục vừa phát ra tiếng kêu Meow sau mỗi 10 bước đi.\n:::\n<!-- page:63 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 5,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson_title": "Cấu trúc rẽ nhánh",
+        "lesson_id": "VN_GDPT2018_G05_TINHOC_BAI13",
+        "curriculum": "GDPT 2018",
+        "book_id": "05-sgk-tin-hoc-5",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết được cấu trúc rẽ nhánh dạng thiếu và dạng đủ trong thực tế và trong lập trình Scratch.",
+        "Sử dụng được khối lệnh 'nếu ... thì' và 'nếu ... thì ... nếu không thì' cùng với biểu thức điều kiện cảm biến."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Cấu trúc rẽ nhánh dạng thiếu",
+          "type": "definition",
+          "statement": "Cấu trúc 'nếu <điều kiện> thì <khối lệnh>': khối lệnh bên trong chỉ được thực hiện nếu điều kiện kiểm tra có giá trị Đúng; nếu điều kiện Sai thì bỏ qua khối lệnh này."
+        },
+        {
+          "concept": "Cấu trúc rẽ nhánh dạng đủ",
+          "type": "definition",
+          "statement": "Cấu trúc 'nếu <điều kiện> thì <khối lệnh 1> nếu không thì <khối lệnh 2>': nếu điều kiện Đúng thì thực hiện khối lệnh 1; ngược lại nếu điều kiện Sai thì thực hiện khối lệnh 2."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng máy tính sẽ thực hiện cả hai nhánh lệnh trong cấu trúc 'nếu ... thì ... nếu không thì'.",
+          "remediation": "Nhấn mạnh bản chất rẽ nhánh: tại mỗi thời điểm chỉ có duy nhất một trong hai nhánh lệnh được thực hiện phụ thuộc vào tính đúng/sai của biểu thức điều kiện."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Chương trình đổi màu nhân vật mèo khi chạm chuột",
+          "code": "khi bấm vào lá cờ xanh\nliên tục\n    nếu <đang chạm [con trỏ chuột v] ?> thì\n        thay đổi hiệu ứng [màu v] một lượng (25)\n    nếu không thì\n        xoá các hiệu ứng đồ hoạ",
+          "explanation": "Khi con trỏ chuột chạm vào mèo (điều kiện đúng), mèo đổi màu; khi chuột rời khỏi (điều kiện sai), mèo quay về màu sắc gốc."
+        }
+      ],
+      "full_transcript": "## BÀI 13. CẤU TRÚC RẼ NHÁNH\n\n:::objectives\nSau bài này em sẽ:\n- Nêu được ví dụ cụ thể mô tả cấu trúc rẽ nhánh.\n- Sử dụng được cấu trúc rẽ nhánh trong một số chương trình đơn giản.\n- Chạy thử được chương trình.\n:::\n\n### KHỞI ĐỘNG\n\nKhi chuẩn bị qua đường, em quan sát đèn tín hiệu giao thông dành cho người đi bộ (Hình 83). Em qua đường nếu đèn màu xanh và dừng lại nếu đèn màu đỏ. Việc qua đường, được thực hiện hay không tuỳ thuộc vào màu của đèn tín hiệu, gọi là công việc có cấu trúc rẽ nhánh. Em hãy kể thêm ví dụ về công việc có cấu trúc rẽ nhánh.\n\n:::figure{caption=\"Hình 83. Đèn tín hiệu giao thông\"}\n:::\n\n### 1. CẤU TRÚC RẼ NHÁNH\n\n:::activity{title=\"Mèo đổi màu\"}\nMột chương trình Scratch điều khiển nhân vật mèo như sau:\nKhi chạm vào con trỏ chuột, nhân vật đổi từ màu này sang màu khác.\n1. Em hãy cho biết điều kiện để mèo đổi màu là gì.\n2. Hãy sử dụng cách nói nếu... thì... để mô tả hành động đổi màu của nhân vật.\n:::\n\nTrong tình huống khởi động, khi thấy đèn dành cho người đi bộ màu xanh, em sẽ đi qua đường. Tình huống này được diễn đạt như sau:\n\n*Nếu đèn tín hiệu cho người đi bộ màu xanh thì em đi qua đường.*\n\nTương tự như vậy, trong Hoạt động 1, nhân vật mèo đổi màu khi nó chạm vào con trỏ chuột. Điều kiện để mèo đổi màu là \"chạm vào con trỏ chuột\". Hành động của mèo có thể được mô tả như sau:\n\n*Nếu chạm con trỏ chuột thì mèo đổi màu.*\n\nMột công việc được thực hiện hay không được thực hiện tuỳ thuộc vào một điều kiện được thoả mãn hay không gọi là công việc có cấu trúc rẽ nhánh.\n\n<!-- page:64 -->\n\n:::activity{title=\"Mèo trở về màu vàng\"}\nGiả sử kịch bản trong Hoạt động 1 thay đổi như sau:\n- Khi chạm vào con trỏ chuột, nhân vật đổi từ màu này sang màu khác.\n- Khi con trỏ chuột không còn chạm vào mèo, nhân vật trở về màu vàng ban đầu.\n1. Em hãy cho biết nhân vật thay đổi như thế nào khi con trỏ chuột không còn chạm vào nó.\n2. Hãy sử dụng cách nói nếu... thì... để mô tả hành động của nhân vật trong trường hợp này.\n:::\n\nHành động của nhân vật trong Hoạt động 2 có thể được mô tả theo cách nói nếu... thì... bằng hai câu như sau:\n\n*Nếu chạm con trỏ chuột thì mèo đổi màu.*\n\n*Nếu không chạm con trỏ chuột thì mèo trở về màu ban đầu.*\n\nĐây là cách mô tả công việc bằng cấu trúc rẽ nhánh dạng thiếu.\n\nHành động của nhân vật trong Hoạt động 2 cũng có thể được mô tả gọn bằng một câu như sau:\n\n*Nếu chạm con trỏ chuột thì mèo đổi màu nếu không thì mèo trở về màu ban đầu.*\n\nĐây là cách mô tả công việc bằng cấu trúc rẽ nhánh dạng đủ.\n\n:::note\nCấu trúc rẽ nhánh có hai dạng:\n- **Cấu trúc rẽ nhánh dạng thiếu:**\n  `nếu <điều kiện> thì <công việc>`\n- **Cấu trúc rẽ nhánh dạng đủ:**\n  `nếu <điều kiện> thì <công việc 1> nếu không thì <công việc 2>`\n:::\n\n:::question\nHãy sử dụng cấu trúc rẽ nhánh dạng đủ và điều kiện \"đèn tín hiệu cho người đi bộ màu đỏ\" để mô tả hoạt động qua đường của người đi bộ.\n:::\n\n<!-- page:65 -->\n\n### 2. CÁC LỆNH RẼ NHÁNH\n\nScratch có hai lệnh điều khiển cấu trúc rẽ nhánh thuộc nhóm lệnh **Điều khiển** như trong bảng sau:\n\n| Lệnh rẽ nhánh | Ví dụ | Mô tả |\n| --- | --- | --- |\n| **a) Lệnh nếu... thì...**<br>(Dạng thiếu) | `nếu <đang chạm [con trỏ chuột v] ?> thì [thay đổi hiệu ứng [màu v] một lượng (3)]` | Nếu điều kiện \"đang chạm con trỏ chuột\" được thoả mãn thì thực hiện lệnh \"thay đổi hiệu ứng màu...\". |\n| **b) Lệnh nếu... thì... nếu không thì...**<br>(Dạng đủ) | `nếu <đang chạm [con trỏ chuột v] ?> thì [thay đổi hiệu ứng [màu v] một lượng (3)] nếu không thì [bỏ các hiệu ứng đồ hoạ]` | Nếu điều kiện \"đang chạm con trỏ chuột\" được thoả mãn thì thực hiện lệnh \"thay đổi hiệu ứng màu...\", nếu không thì thực hiện lệnh \"bỏ các hiệu ứng đồ hoạ\". |\n\n:::note\n**Lưu ý:**\n- Điều kiện chạm con trỏ chuột `đang chạm [con trỏ chuột v] ?` (trong nhóm lệnh Cảm biến) thoả mãn khi con trỏ chuột chạm vào nhân vật.\n- Lệnh `thay đổi hiệu ứng [màu v] một lượng (2)` (trong nhóm lệnh Hiển thị) được sử dụng để thay đổi màu của nhân vật.\n- Lệnh `bỏ các hiệu ứng đồ hoạ` (trong nhóm lệnh Hiển thị) huỷ bỏ các hiệu ứng đồ hoạ (trong đó có đổi màu) được sử dụng để trả nhân vật về màu ban đầu của nó.\n:::\n\n:::note\nTrong chương trình có cấu trúc rẽ nhánh, một lệnh hoặc khối lệnh được thực hiện hay không được thực hiện tuỳ thuộc vào điều kiện đúng hay sai.\n:::\n\n<!-- page:66 -->\n\n:::question\nĐoạn chương trình nào sau đây có cấu trúc rẽ nhánh?\nA. Khi bấm vào cờ xanh -> trang phục kế tiếp -> di chuyển 10 bước -> đợi 0.5 giây -> trang phục kế tiếp -> di chuyển 10 bước\nB. Khi bấm phím trắng -> nếu <đang chạm con trỏ chuột ?> thì [trang phục kế tiếp; di chuyển 10 bước]\nC. Khi bấm vào cờ xanh -> lặp lại 8 [trang phục kế tiếp; di chuyển 10 bước; đợi 0.5 giây]\n:::\n\n### 3. THỰC HÀNH SỬ DỤNG CẤU TRÚC RẼ NHÁNH\n\n:::activity{title=\"NHIỆM VỤ: Viết chương trình Mèo đổi màu\"}\nHãy viết chương trình Mèo đổi màu như ý tưởng được mô tả trong Hoạt động 1: Nhân vật mèo thực hiện lặp liên tục \"nếu chạm con trỏ chuột thì đổi màu\".\n\n**Hướng dẫn:**\n- **Bước 1:** Ghép các lệnh và điều kiện sau thành chương trình thực hiện ý tưởng đã nêu:\n  - Khối lệnh `liên tục`\n  - Lệnh rẽ nhánh `nếu <đang chạm [con trỏ chuột v] ?> thì`\n  - Lệnh `thay đổi hiệu ứng [màu v] một lượng (3)`\n  - Ghép vào sau khối sự kiện `khi bấm vào [lá cờ xanh]`:\n    - Lặp để nhân vật thực hiện liên tục khối lệnh bên trong\n    - Tại mỗi bước lặp: Nếu nhân vật chạm con trỏ chuột thì thay đổi màu một lượng bằng 3\n:::\n\n<!-- page:67 -->\n\n:::activity{title=\"Hướng dẫn (tiếp theo)\"}\n- **Bước 2:** Chạy chương trình và quan sát kết quả.\n- **Bước 3:** Lưu chương trình với tên `MeoDoiMau` vào thư mục của em.\n:::\n\n:::activity{title=\"LUYỆN TẬP\"}\nKhối lệnh nào sau đây điều khiển nhân vật hành động theo mô tả trong Hoạt động 2?\nA. `nếu <chuột được nhấn?> thì [bỏ các hiệu ứng đồ hoạ] nếu không thì [thay đổi hiệu ứng màu một lượng 3]`\nB. `nếu <đang chạm con trỏ chuột?> thì [bỏ các hiệu ứng đồ hoạ] nếu không thì [thay đổi hiệu ứng màu một lượng 3]`\nC. `nếu <đang chạm con trỏ chuột?> thì [thay đổi hiệu ứng màu một lượng 3] nếu không thì [bỏ các hiệu ứng đồ hoạ]`\n:::\n\n:::activity{title=\"VẬN DỤNG\"}\nHãy viết chương trình mèo đổi màu như ý tưởng được mô tả trong Hoạt động 2: Nhân vật mèo thực hiện lặp liên tục \"nếu chạm con trỏ chuột thì đổi màu nếu không thì trở về màu ban đầu\". Lưu chương trình với tên tệp `MeoTroVeMauVang`.\n:::\n\n<!-- page:68 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 5,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson_title": "Sử dụng biến trong chương trình",
+        "lesson_id": "VN_GDPT2018_G05_TINHOC_BAI14",
+        "curriculum": "GDPT 2018",
+        "book_id": "05-sgk-tin-hoc-5",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Hiểu được khái niệm biến trong chương trình là nơi lưu trữ giá trị có thể thay đổi.",
+        "Biết cách tạo biến mới, gán giá trị cho biến qua lệnh 'đặt ... thành', tăng giảm giá trị bằng lệnh 'thay đổi ... một lượng' và nhận giá trị nhập từ bàn phím bằng biến 'trả lời'."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Biến trong chương trình",
+          "type": "definition",
+          "statement": "Biến là vùng nhớ trong máy tính có tên gọi xác định, được dùng để lưu trữ dữ liệu (số hoặc chữ) và giá trị của biến có thể thay đổi trong quá trình chạy chương trình."
+        },
+        {
+          "concept": "Các thao tác với biến trong Scratch",
+          "type": "procedure",
+          "statement": "Bao gồm: tạo biến trong nhóm 'Các biến số', thiết lập giá trị khởi tạo bằng lệnh 'đặt [tên biến] thành [giá trị]', và cập nhật biến bằng lệnh 'thay đổi [tên biến] một lượng [giá trị]'."
+        },
+        {
+          "concept": "Biến hệ thống 'trả lời'",
+          "type": "fact",
+          "statement": "Khi thực hiện lệnh 'hỏi [...] và đợi' trong nhóm Cảm biến, nội dung người dùng gõ vào từ bàn phím sẽ tự động được lưu vào biến đặc biệt có tên là 'trả lời'."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nhầm lẫn giữa lệnh 'đặt [biến] thành (x)' (gán đè giá trị mới) với lệnh 'thay đổi [biến] một lượng (x)' (cộng thêm vào giá trị hiện tại).",
+          "remediation": "Lấy ví dụ đếm điểm số: muốn tăng 1 điểm thì phải dùng 'thay đổi Điểm một lượng 1', còn dùng 'đặt Điểm thành 1' sẽ làm điểm số luôn bằng 1."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Chương trình hỏi tên và chào người dùng",
+          "code": "khi bấm vào lá cờ xanh\nhỏi [Bạn tên là gì?] và đợi\nnói (kết hợp [Xin chào bạn ] (trả lời)) trong (2) giây",
+          "explanation": "Câu trả lời của người dùng được lưu vào biến 'trả lời' và ghép vào câu chào hiển thị lên màn hình."
+        }
+      ],
+      "full_transcript": "## BÀI 14. SỬ DỤNG BIẾN TRONG CHƯƠNG TRÌNH\n\n:::objectives\nSau bài này em sẽ:\n- Sử dụng được biến nhớ trong một số chương trình đơn giản.\n:::\n\n### KHỞI ĐỘNG\n\n:::activity{title=\"Chương trình 'Xin chào bạn...'\"}\nBạn An tạo chương trình như minh hoạ ở Hình 84. Khi chạy chương trình, nhân vật đưa ra câu hỏi \"Tên của bạn là gì?\" và ô để nhập câu trả lời (Hình 85a). Sau khi nhập câu trả lời và nhấn phím Enter, màn hình hiển thị câu chào của mèo theo tên vừa nhập (Hình 85b). Em có biết tại sao mèo lại chào đúng theo tên không?\n\n:::figure{caption=\"Hình 84. Chương trình 'Xin chào bạn...'\"}\nKhi bấm vào lá cờ xanh\nhỏi [Tên của bạn là gì?] và đợi\nnói (kết hợp [Xin chào bạn ] (trả lời))\n:::\n\n:::figure{caption=\"Hình 85. Màn hình của chương trình 'Xin chào bạn...'\"}\na) Màn hình nhập câu trả lời (có ô để nhập câu trả lời: Minh)\nb) Màn hình kết quả (mèo nói: Xin chào bạn Minh)\n:::\n:::\n\n### 1. SỬ DỤNG BIẾN \"TRẢ LỜI\" TRONG SCRATCH\n\nTrong chương trình ở phần Khởi động, câu trả lời nhập vào từ bàn phím được lưu vào biến **trả lời**. Sau khi nhập dữ liệu, biến **trả lời** có giá trị là tên mà người sử dụng vừa nhập từ bàn phím (Hình 85b). Biến **trả lời** là biến có sẵn của Scratch, được đặt trong nhóm lệnh **Cảm biến** như minh hoạ ở Hình 86.\n\n:::figure{caption=\"Hình 86. Biến trả lời trong nhóm lệnh Cảm biến\"}\n:::\n\n<!-- page:69 -->\n\n:::note\n**Lưu ý:** Nháy chuột chọn hộp kiểm ngay trước tên biến `trả lời` (Hình 87) để hiển thị giá trị của biến này trên sân khấu.\n:::\n\n:::figure{caption=\"Hình 87. Hiển thị giá trị biến trả lời\"}\n:::\n\n#### a) Nhập giá trị cho biến trả lời\nSử dụng lệnh `hỏi [Tên của bạn là gì?] và đợi` (trong nhóm lệnh **Cảm biến**) để nhập giá trị cho biến `trả lời`. Khi thực hiện lệnh, trên màn hình xuất hiện câu hỏi và ô để nhập câu trả lời như Hình 85a. Sau khi người sử dụng nhập câu trả lời và xác nhận bằng cách nhấn phím Enter, giá trị vừa nhập được đưa vào biến `trả lời`.\n\n#### b) Hiển thị giá trị của biến trả lời ra màn hình\nSử dụng lệnh `nói [Xin chào!] trong (2) giây` hoặc `nói [Xin chào!]` để hiển thị giá trị của biến (Hình 88).\n\n:::figure{caption=\"Hình 88. Chương trình sử dụng biến trả lời\"}\nKhi bấm vào lá cờ xanh\nhỏi [Tên của bạn là gì?] và đợi\nnói (trả lời)\n:::\n\nCó thể sử dụng lệnh `kết hợp [táo] [chuối]` của nhóm lệnh **Các phép toán** để có câu thông báo đầy đủ hơn. Ví dụ, lệnh `nói (kết hợp [Xin chào bạn ] (trả lời))` sẽ điều khiển nhân vật thông báo ra màn hình câu \"Xin chào bạn Minh\" nếu người sử dụng nhập dữ liệu cho biến `trả lời` là \"Minh\".\n\n:::note\n- Sử dụng lệnh `hỏi [...] và đợi` để nhập thông tin từ bàn phím.\n- Thông tin nhập vào từ bàn phím được lưu trong biến `trả lời`.\n:::\n\n:::question\nNếu trên sân khấu hiển thị `trả lời: 7` thì giá trị của biến `trả lời` bằng bao nhiêu? Người sử dụng đã nhập thông tin gì từ bàn phím?\n:::\n\n<!-- page:70 -->\n\n### 2. TẠO VÀ SỬ DỤNG BIẾN\n\n#### a) Tạo biến\nTrong Scratch, ngoài biến có sẵn, em có thể tạo biến với tên tự đặt. Các lệnh về biến được đặt trong nhóm lệnh **Các biến số**.\n\nĐể tạo biến, em sử dụng lệnh **Tạo một biến** và đặt tên cho biến như minh hoạ ở Hình 89. Khi đó một biến mới được tạo như minh hoạ ở Hình 90.\n\n:::figure{caption=\"Hình 89. Tạo biến\"}\nHộp thoại Biến mới: Tên biến mới: Tuổi. Tuỳ chọn: Cho tất cả nhân vật / Chỉ nhân vật này. Nút Huỷ, OK.\n:::\n\n:::figure{caption=\"Hình 90. Kết quả tạo biến\"}\nTrong nhóm Các biến số xuất hiện biến Tuổi có hộp kiểm trước tên biến.\n:::\n\n:::note\n**Lưu ý:** Nháy chuột chọn hộp kiểm ngay trước tên biến như minh hoạ ở Hình 90 để hiển thị giá trị của biến trên sân khấu.\n:::\n\n#### b) Đặt giá trị cho biến\nEm sử dụng lệnh `đặt [Tuổi v] thành [0]` để đặt giá trị cho biến và lệnh `thay đổi [Tuổi v] một lượng (1)` để thay đổi giá trị của biến như minh hoạ ở Hình 91 và Hình 92.\n\n:::figure{caption=\"Hình 91. Đặt giá trị cho biến\"}\nKhối lệnh `đặt [Tuổi v] thành [0]`: Ô chứa tên biến [Tuổi v], ô chứa giá trị của biến [0].\n:::\n\n:::figure{caption=\"Hình 92. Thay đổi giá trị của biến\"}\nKhối lệnh `thay đổi [Tuổi v] một lượng (1)`: Tên biến số [Tuổi v], giá trị của biến sẽ được cộng thêm giá trị trong ô này [1].\n:::\n\n#### c) Hiển thị giá trị của biến ra màn hình\nTương tự như cách hiển thị giá trị của biến `trả lời`, em sử dụng lệnh `nói [Xin chào!]` hoặc `nói [Xin chào!] trong (2) giây` để hiển thị giá trị của biến.\n\n<!-- page:71 -->\n\nVí dụ, chương trình ở Hình 93 sử dụng biến `Tuổi` và giá trị của biến được nhập vào từ bàn phím.\n\n:::figure{caption=\"Hình 93. Chương trình thông báo tuổi\"}\na) Chương trình:\nKhi bấm vào lá cờ xanh\nhỏi [Bạn An bao nhiêu tuổi?] và đợi\nđặt [Tuổi v] thành (trả lời)\nnói (kết hợp [Tuổi của bạn An là ] (Tuổi))\n\nb) Kết quả chạy chương trình: Mèo nói \"Tuổi của bạn An là 10\"\n:::\n\n:::note\n- Em có thể tạo biến để sử dụng khi tạo chương trình.\n- Trong Scratch, các lệnh về biến thuộc nhóm lệnh **Các biến số**.\n:::\n\n:::question\nSau khi thực hiện khối lệnh ở Hình 94 thì giá trị của biến `a` là bao nhiêu?\n`đặt [a v] thành [4]`\n`thay đổi [a v] một lượng (2)`\nA. 2.\nB. 4.\nC. 5.\nD. 6.\n:::\n\n### 3. THỰC HÀNH SỬ DỤNG BIẾN\n\n:::activity{title=\"NHIỆM VỤ 1: Tạo chương trình sử dụng biến trả lời của Scratch\"}\nTạo chương trình \"Xin chào bạn...\" có nhân vật mèo và thực hiện yêu cầu được mô tả trong phần Khởi động.\n\n**Hướng dẫn:**\n- **Bước 1:** Tạo lệnh yêu cầu người sử dụng nhập tên từ bàn phím như Hình 95: Lệnh `hỏi [Tên của bạn là gì?] và đợi`.\n:::\n\n<!-- page:72 -->\n\n:::activity{title=\"Hướng dẫn Nhiệm vụ 1 (tiếp theo)\"}\n- **Bước 2:** Tạo lệnh để nhân vật nói \"Xin chào bạn...\" theo tên vừa nhập:\n  - Đưa lệnh `nói [Xin chào!]` vào vùng soạn thảo chương trình.\n  - Trong nhóm lệnh Các phép toán, kéo lệnh `kết hợp [táo] [chuối]` thả vào vị trí ô trống \"Xin chào\" như minh hoạ trong Hình 96a.\n  - Đưa biến `trả lời` đặt vào vị trí như Hình 96b.\n  - Chỉnh sửa câu chào như minh hoạ trong Hình 96c: `nói (kết hợp [Xin chào bạn ] (trả lời))`.\n  - Ghép lệnh tạo được như Hình 96c vào sau lệnh ở Bước 1.\n- **Bước 3:** Ghép lệnh `khi bấm vào [lá cờ xanh]` vào khối lệnh tạo được sau Bước 2 để được chương trình như Hình 84.\n- **Bước 4:** Chạy thử chương trình và quan sát kết quả.\n- **Bước 5:** Lưu tệp với tên là `ChaoHoi` vào thư mục của em.\n:::\n\n:::activity{title=\"NHIỆM VỤ 2: Tạo chương trình sử dụng biến\"}\nTạo chương trình sử dụng biến `Tuổi` với giá trị của biến được nhập vào từ bàn phím và hiển thị giá trị của biến ra màn hình.\n\n**Hướng dẫn:**\n- **Bước 1:** Tạo biến mới có tên là `Tuổi`.\n- **Bước 2:** Nhập giá trị cho biến `Tuổi` từ bàn phím:\n  - Tạo lệnh `hỏi [Bạn An bao nhiêu tuổi?] và đợi` để nhập thông tin từ bàn phím.\n- **Bước 3:** Đặt giá trị của biến `Tuổi` là thông tin nhập từ bàn phím:\n:::\n\n<!-- page:73 -->\n\n:::activity{title=\"Hướng dẫn Nhiệm vụ 2 (tiếp theo)\"}\n- Kéo thả lệnh `đặt [Tuổi v] thành [0]` vào vùng soạn thảo chương trình.\n- Kéo thả biến `trả lời` vào ô chứa giá trị của biến để được lệnh: `đặt [Tuổi v] thành (trả lời)`.\n- Ghép lệnh này vào khối lệnh ở Bước 2.\n- **Bước 4:** Thông báo giá trị của biến `Tuổi` ra màn hình. Thực hiện tương tự Bước 2 của Nhiệm vụ 1 để được lệnh: `nói (kết hợp [Tuổi của bạn An là ] (Tuổi))`. Ghép lệnh này vào khối lệnh ở Bước 3.\n- **Bước 5:** Chạy thử chương trình và quan sát kết quả.\n- **Bước 6:** Lưu tệp với tên là `HoiTuoi` vào thư mục của em.\n:::\n\n:::activity{title=\"LUYỆN TẬP\"}\nMở tệp chương trình `HoiTuoi` và thực hiện các yêu cầu sau:\na) Bổ sung lệnh thay đổi giá trị của biến `Tuổi` một lượng là 2.\nb) Thông báo ra màn hình giá trị của biến `Tuổi` sau khi thay đổi.\n:::\n\n:::activity{title=\"VẬN DỤNG\"}\nEm hãy tạo chương trình thực hiện các yêu cầu sau:\na) Chương trình đưa ra câu hỏi \"Bạn là học sinh lớp nào?\".\nb) Sau khi nhập câu trả lời, chương trình đưa ra lời chào. Ví dụ \"Xin chào bạn học sinh lớp 5A\", trong đó `5A` là câu trả lời vừa được nhập vào từ bàn phím.\n:::\n<!-- page:74 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 5,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson_title": "Sử dụng biểu thức trong chương trình",
+        "lesson_id": "VN_GDPT2018_G05_TINHOC_BAI15",
+        "curriculum": "GDPT 2018",
+        "book_id": "05-sgk-tin-hoc-5",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Sử dụng được biểu thức toán học số học (+, -, *, /) và biểu thức điều kiện so sánh trong Scratch.",
+        "Tạo và chạy thử được chương trình tính toán đơn giản (tính chu vi, diện tích hình học) với dữ liệu nhập từ bàn phím."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Biểu thức trong Scratch",
+          "type": "definition",
+          "statement": "Biểu thức trong Scratch được ghép từ các số, biến và các khối lệnh phép toán thuộc nhóm 'Các phép toán' (cộng, trừ, nhân, chia, so sánh lớn hơn, bằng, bé hơn)."
+        },
+        {
+          "concept": "Thứ tự thực hiện phép toán lồng nhau",
+          "type": "rule",
+          "statement": "Scratch không dùng cặp dấu ngoặc tròn để ghi biểu thức như môn Toán; thứ tự tính toán được xác định theo cấu trúc lồng nhau: khối phép toán nằm ở lớp bên trong được tính trước, kết quả đó mới truyền cho khối phép toán bên ngoài tính sau."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng biểu thức nhiều phép toán trong Scratch luôn tính từ trái sang phải mà không phụ thuộc vào vị trí lồng nhau của các khối lệnh.",
+          "remediation": "Minh họa trực quan cách kéo thả khối phép toán bên trong vào ô chứa của khối bên ngoài để học sinh thấy quy tắc tính từ trong ra ngoài."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Chương trình tính chu vi hình chữ nhật",
+          "code": "khi bấm vào lá cờ xanh\nhỏi [Nhập giá trị cho biến a] và đợi\nđặt [a v] thành (trả lời)\nhỏi [Nhập giá trị cho biến b] và đợi\nđặt [b v] thành (trả lời)\nnói (kết hợp [Chu vi hình chữ nhật là ] ((a + b) * 2)) trong (5) giây",
+          "explanation": "Chương trình nhập độ dài hai cạnh a và b, tính tổng (a + b) ở khối trong rồi nhân với 2 ở khối ngoài, sau đó thông báo kết quả."
+        }
+      ],
+      "full_transcript": "## BÀI 15. SỬ DỤNG BIỂU THỨC TRONG CHƯƠNG TRÌNH\n\n:::objectives\nSau bài này em sẽ:\n- Sử dụng được biểu thức trong một số chương trình đơn giản.\n- Chạy thử được chương trình.\n:::\n\n### KHỞI ĐỘNG\n\n:::activity{title=\"Biểu thức\"}\nGiả sử biến `Canh` được dùng để lưu độ dài cạnh của hình vuông. Scratch có các phép toán cộng, trừ, nhân, chia như trong môn Toán. Theo em biểu thức nào sau đây tính chu vi hình vuông trong Scratch?\nA. `(4) + (Canh)`\nB. `(4) - (Canh)`\nC. `(4) * (Canh)`\nD. `(4) / (Canh)`\n:::\n\n### 1. BIỂU THỨC TRONG SCRATCH\n\nNếu biểu thức trong môn Toán gồm các số, chữ, phép toán và dấu ngoặc thì biểu thức trong Scratch gồm các số, biến và phép toán.\n\nNhóm lệnh **Các phép toán** trong Scratch có các lệnh tạo biểu thức với một số phép toán như sau:\n\n- Bốn phép toán số học: cộng, trừ, nhân, chia. Ví dụ minh hoạ được trình bày trong bảng sau:\n\n| Biến a | Biến b | Biểu thức `a + b` | Biểu thức `15 - b` | Biểu thức `4 * b` | Biểu thức `a * b` | Biểu thức `a / b` |\n| --- | --- | --- | --- | --- | --- | --- |\n| 15 | 5 | 20 | 10 | 20 | 75 | 3 |\n| 6 | 3 | 9 | 12 | 12 | 18 | 2 |\n\n<!-- page:75 -->\n\n- Ba phép toán so sánh: bé hơn, bằng, lớn hơn. Các phép toán này được dùng để tạo biểu thức điều kiện. Ví dụ minh hoạ được trình bày trong các bảng sau:\n\n| Biến a | Biểu thức `a > 30` | Biểu thức `a = 50` |\n| --- | --- | --- |\n| 15 | đúng (true) | sai (false) |\n| 50 | đúng | đúng |\n| 30 | đúng | sai |\n\n| Biến a | Biến b | Biểu thức `a = b` | Biểu thức `a > b` | Biểu thức `a < b` |\n| --- | --- | --- | --- | --- |\n| 15 | 50 | sai | sai | đúng |\n| 50 | 28 | sai | đúng | sai |\n| 30 | 30 | đúng | sai | sai |\n\n- Một số phép toán đặc biệt khác:\n\n| Phép toán | Ví dụ | Ý nghĩa |\n| --- | --- | --- |\n| Phép lấy số ngẫu nhiên | `lấy ngẫu nhiên từ (1) đến (10)` | Có kết quả là một số tự nhiên bất kì từ 1 đến 10. |\n| Phép chia lấy dư | `(15) chia lấy dư (4)` | Có kết quả là 3, là số dư trong phép chia 15 cho 4. |\n\n:::note\n**Lưu ý:** Scratch không có dấu ngoặc để quy định thứ tự thực hiện phép toán. Với biểu thức có nhiều phép toán, khi chạy chương trình, các phép toán được thực hiện theo thứ tự từ trong ra ngoài. Ví dụ minh hoạ như Hình 97.\n\nKhối bên trong thực hiện trước: `7 - 5 = 2`.\nKhối bên ngoài thực hiện sau: `2 + 8 = 10`.\nBiểu thức: `((7 - 5) + 8)`.\n:::\n\n:::figure{caption=\"Hình 97. Biểu thức lồng nhau\"}\n:::\n\n:::note\n- Scratch cung cấp các phép toán để em tạo biểu thức số, biểu thức điều kiện.\n- Các phép toán tạo biểu thức thuộc nhóm lệnh **Các phép toán**.\n:::\n\n<!-- page:76 -->\n\n:::question\nGiả sử hai biến `a` và `b` lưu độ dài hai cạnh của hình chữ nhật.\na) Hãy ghép mỗi biểu thức trong Scratch ở cột bên trái với một biểu thức toán học tương ứng ở cột bên phải:\n1) `(a + b) * 2` -> b) 2 x (a + b) hoặc d) (a + b) x 2\n2) `(a * b) + 2` -> a) a + b x 2 hoặc c) a x b + 2\n3) `a + (b * 2)` -> a) a + b x 2\n4) `2 * (a + b)` -> b) 2 x (a + b)\n\nb) Trong các biểu thức ở trên, chỉ ra những biểu thức trong Scratch để tính chu vi của hình chữ nhật.\n:::\n\n### 2. THỰC HÀNH SỬ DỤNG BIỂU THỨC\n\n:::activity{title=\"NHIỆM VỤ: Tạo chương trình sử dụng biến\"}\nTạo chương trình tính chu vi hình chữ nhật với độ dài hai cạnh nhập vào từ bàn phím.\n\n**Hướng dẫn:**\n- **Bước 1:** Tạo hai biến có tên là `a` và `b` để lưu độ dài hai cạnh của hình chữ nhật.\n- **Bước 2:** Tạo khối lệnh nhập giá trị cho hai biến `a` và `b` từ bàn phím. Sử dụng các lệnh trong bảng sau để được khối lệnh như minh hoạ trong Hình 98.\n  - Lệnh `hỏi [Nhập giá trị cho biến a] và đợi`\n  - Lệnh `đặt [a v] thành (trả lời)`\n  - Lệnh `hỏi [Nhập giá trị cho biến b] và đợi`\n  - Lệnh `đặt [b v] thành (trả lời)`\n:::\n\n:::figure{caption=\"Hình 98. Khối lệnh nhập giá trị cho hai biến a, b\"}\nKhi bấm vào lá cờ xanh\nhỏi [Nhập giá trị cho biến a] và đợi\nđặt [a v] thành (trả lời)\nhỏi [Nhập giá trị cho biến b] và đợi\nđặt [b v] thành (trả lời)\n:::\n\n<!-- page:77 -->\n\n:::activity{title=\"Hướng dẫn (tiếp theo)\"}\n- **Bước 3:** Tạo lệnh thông báo ra màn hình chu vi hình chữ nhật:\n  - Kéo thả phép toán cộng vào vùng soạn thảo chương trình, tạo biểu thức `a + b`. Kéo thả phép toán nhân vào vùng soạn thảo. Kéo thả biểu thức `a + b` vào phép toán nhân để tạo biểu thức tính chu vi hình chữ nhật: `(a + b) * 2`.\n  - Kéo thả phép toán `kết hợp [táo] [chuối]` vào vùng soạn thảo chương trình, kéo thả biểu thức `(a + b) * 2` vào ô chứa từ \"chuối\". Chỉnh sửa nội dung ô \"táo\" để được biểu thức `kết hợp [Chu vi hình chữ nhật là ] ((a + b) * 2)`.\n  - Kéo thả lệnh `nói [Xin chào!] trong (2) giây` ghép vào khối lệnh ở Bước 2.\n  - Kéo thả biểu thức `kết hợp [Chu vi hình chữ nhật là ] ((a + b) * 2)` vừa tạo vào ô \"Xin chào!\". Thay đổi số giây hiển thị thông báo thành 5 giây, em được chương trình như minh hoạ ở Hình 99.\n- **Bước 4:** Chạy thử chương trình và quan sát kết quả.\n- **Bước 5:** Lưu tệp với tên là `HinhChuNhat` vào thư mục của em.\n:::\n\n:::figure{caption=\"Hình 99. Chương trình thông báo ra màn hình chu vi hình chữ nhật\"}\nKhi bấm vào lá cờ xanh\nhỏi [Nhập giá trị cho biến a] và đợi\nđặt [a v] thành (trả lời)\nhỏi [Nhập giá trị cho biến b] và đợi\nđặt [b v] thành (trả lời)\nnói (kết hợp [Chu vi hình chữ nhật là ] ((a + b) * 2)) trong (5) giây\n:::\n\n<!-- page:78 -->\n\n:::activity{title=\"LUYỆN TẬP\"}\n1. Hãy viết biểu thức toán học tương ứng của mỗi biểu thức sau trong Scratch:\na) `a * b`\nb) `(a * h) / 2`\nc) `r * r * 3.14`\nd) `((a + b) * h) / 2`\n\n2. Hai biến `a`, `b` lưu độ dài hai cạnh của hình chữ nhật. Giá trị của hai biến hiện tại đang là `a = 3`, `b = 4`.\nKhi đó, lệnh `nói (kết hợp [Diện tích hình chữ nhật là ] (a * b)) trong (5) giây` sẽ đưa thông báo nào ra màn hình?\nA. Diện tích hình chữ nhật là 3.\nB. Diện tích hình chữ nhật là 12.\nC. Diện tích hình chữ nhật là 4.\nD. Diện tích hình chữ nhật là 7.\n:::\n\n:::activity{title=\"VẬN DỤNG\"}\nTạo chương trình tính diện tích hình vuông có độ dài cạnh nhập vào từ bàn phím.\n:::\n\n<!-- page:79 -->\n"
+    },
+    {
+      "metadata": {
+        "grade": 5,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson_title": "Từ kịch bản đến chương trình",
+        "lesson_id": "VN_GDPT2018_G05_TINHOC_BAI16",
+        "curriculum": "GDPT 2018",
+        "book_id": "05-sgk-tin-hoc-5",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Biết hợp tác theo nhóm để viết kịch bản mô tả hành động của các nhân vật và bối cảnh trước khi lập trình.",
+        "Chuyển đổi được kịch bản thành chương trình hoàn chỉnh trong Scratch và chạy thử, gỡ lỗi đáp ứng yêu cầu kịch bản."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Kịch bản chương trình",
+          "type": "definition",
+          "statement": "Kịch bản chương trình là bản mô tả chi tiết bằng ngôn ngữ tự nhiên về các thành phần của trò chơi/dự án gồm: danh sách nhân vật, bối cảnh sân khấu và hành vi, tương tác cụ thể của từng nhân vật."
+        },
+        {
+          "concept": "Quy trình phát triển chương trình từ kịch bản",
+          "type": "procedure",
+          "statement": "Gồm các bước: Xây dựng ý tưởng và viết kịch bản chi tiết -> Lựa chọn nhân vật, bối cảnh và tạo biến số -> Viết mã lệnh Scratch cho từng nhân vật theo kịch bản -> Chạy thử nghiệm, đối chiếu kết quả với kịch bản và tinh chỉnh sửa lỗi."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Bắt tay vào kéo thả khối lệnh ngay mà không thảo luận và viết kịch bản trước.",
+          "remediation": "Nhấn mạnh tầm quan trọng của việc lập kịch bản và kế hoạch: kịch bản giúp phân chia công việc rõ ràng, chọn đúng cấu trúc điều khiển (tuần tự, lặp, rẽ nhánh) và tránh sai sót logic phức tạp khi tạo dự án lớn."
+        }
+      ],
+      "worked_examples": [
+        {
+          "title": "Chương trình trò chơi 'Mèo bắt bóng'",
+          "code": "# Kịch bản bóng Beachball:\nkhi bấm vào lá cờ xanh\nliên tục\n    lướt trong (1) giây tới [vị trí ngẫu nhiên v]\n\n# Kịch bản mèo Cat:\nkhi bấm vào lá cờ xanh\nđặt [Điểm v] thành [0]\nliên tục\n    đi tới [con trỏ chuột v]\n    nếu <đang chạm [Beachball v] ?> thì\n        thay đổi [Điểm v] một lượng (1)",
+          "explanation": "Dự án kết hợp hai nhân vật với các cấu trúc lặp liên tục, bám chuột và rẽ nhánh kiểm tra va chạm để tính điểm số cho người chơi."
+        }
+      ],
+      "full_transcript": "## BÀI 16. TỪ KỊCH BẢN ĐẾN CHƯƠNG TRÌNH\n\n:::objectives\nSau bài này em sẽ:\n- Hợp tác được theo nhóm để viết kịch bản và tạo chương trình thể hiện kịch bản.\n- Chạy thử được chương trình.\n:::\n\n### KHỞI ĐỘNG\n\n:::activity{title=\"Ý tưởng chương trình trò chơi 'Mèo bắt bóng'\"}\nNhóm bạn An, Minh và Khoa muốn tạo chương trình trò chơi \"Mèo bắt bóng\" (Hình 100), trong đó có một con mèo và một trái bóng. Bóng liên tục di chuyển trong sân khấu. Mèo di chuyển theo con trỏ chuột, con trỏ chuột di chuyển đến đâu mèo di chuyển theo đến đó. Người chơi dùng chuột để điều khiển mèo di chuyển sao cho mèo chạm được vào bóng. Mỗi lần mèo chạm vào bóng thì điểm số của người chơi được tăng thêm 1.\n\nEm hãy thảo luận với bạn để trả lời các câu hỏi sau:\n1. Chương trình gồm những nhân vật nào?\n2. Các nhân vật hành động như thế nào?\n:::\n\n:::figure{caption=\"Hình 100. Trò chơi 'Mèo bắt bóng'\"}\nBiến Điểm: 0. Nhân vật mèo và quả bóng (Beachball).\n:::\n\n### 1. VIẾT KỊCH BẢN\n\nTrong các bài học trước, ý tưởng của mỗi chương trình Scratch đều đã được mô tả cụ thể theo cách chia nhỏ công việc để dễ hiểu và dễ thực hiện. Việc mô tả như vậy chính là viết kịch bản chương trình. Kịch bản chương trình nên được viết để trả lời các câu hỏi sau:\n1. Chương trình có nhân vật nào?\n2. Chương trình diễn ra trong bối cảnh (sân khấu) nào?\n3. Hành động của các nhân vật là gì?\n\nDựa trên ý tưởng được nêu ở hoạt động Khởi động, kịch bản chương trình \"Mèo bắt bóng\" được mô tả như sau:\n\n<!-- page:80 -->\n\n1. Nhân vật: Có hai nhân vật là mèo và trái bóng.\n2. Sân khấu mặc định nền trắng.\n3. Hành động của các nhân vật như sau:\n- Trái bóng di chuyển liên tục trong sân khấu.\n- Mèo di chuyển theo con trỏ chuột. Trong lúc di chuyển, nếu chạm vào bóng thì tăng điểm lên 1.\n\nTừ kịch bản chương trình, em sử dụng lệnh Scratch tương ứng để thực hiện các công việc được mô tả trong kịch bản.\n\n:::note\nKịch bản giúp em xác định cụ thể các công việc mà chương trình cần thực hiện. Từ kịch bản, em dễ dàng tạo ra chương trình để thực hiện ý tưởng.\n:::\n\n:::question\n1. Em hãy ghép mỗi hành động của nhân vật ở cột bên trái với một cấu trúc phù hợp ở cột bên phải.\n\n| Hành động | Cấu trúc |\n| --- | --- |\n| 1) Trái bóng di chuyển liên tục trong sân khấu. | a) Cấu trúc lặp |\n| 2) Mèo liên tục di chuyển theo con trỏ chuột. | a) Cấu trúc lặp |\n| 3) Nếu mèo chạm vào bóng thì tăng điểm lên 1. | b) Cấu trúc rẽ nhánh |\n\n2. Em hãy chọn lệnh phù hợp với cấu trúc đã xác định trong Câu 1.\n- Cấu trúc lặp: a) `liên tục`, b) `lặp lại (10)`, c) `lặp lại cho đến khi`\n- Cấu trúc rẽ nhánh: d) `nếu ... thì`, e) `nếu ... thì ... nếu không thì`\n:::\n\n### 2. THỰC HÀNH TẠO VÀ CHẠY THỬ CHƯƠNG TRÌNH\n\n:::activity{title=\"NHIỆM VỤ 1: Tạo chương trình thể hiện kịch bản trò chơi 'Mèo bắt bóng' được mô tả ở Mục 1\"}\n**Hướng dẫn:** Nhiệm vụ 1 được chia thành các công việc nhỏ hơn như sau:\n:::\n\n<!-- page:81 -->\n\n1. Tạo hai nhân vật mèo và trái bóng.\n2. Tạo biến `Điểm` để lưu điểm số.\n3. Tạo chương trình điều khiển hành động của từng nhân vật theo kịch bản mô tả ở Mục 1.\n\nKhởi động phần mềm Scratch và thực hiện các bước sau:\n- **Bước 1:** Ngoài nhân vật Cat đã có sẵn, thêm một nhân vật trái bóng `Beachball`.\n- **Bước 2:** Tạo biến mới `Điểm` để lưu điểm số của người chơi.\n- **Bước 3:** Tạo chương trình cho nhân vật `Beachball` như minh hoạ ở Hình 101:\n  - Di chuyển liên tục trong sân khấu: khối `liên tục` chứa `lướt trong (1) giây tới [vị trí ngẫu nhiên v]`.\n  - Bắt đầu khi nháy cờ xanh.\n- **Bước 4:** Tạo chương trình cho nhân vật `Cat` như minh hoạ ở Hình 102:\n  - Khi bấm vào lá cờ xanh: `đặt [Điểm v] thành [0]`.\n  - Khối `liên tục`:\n    - `đi tới [con trỏ chuột v]`\n    - `nếu <đang chạm [Beachball v] ?> thì [thay đổi [Điểm v] một lượng (1)]`\n- **Bước 5:** Lưu tệp với tên là `MeoBatBong` vào thư mục của em.\n\n:::figure{caption=\"Hình 101. Chương trình điều khiển nhân vật trái bóng\"}\nKhi bấm vào lá cờ xanh\nliên tục\n    lướt trong (1) giây tới [vị trí ngẫu nhiên v]\n:::\n\n:::figure{caption=\"Hình 102. Chương trình điều khiển nhân vật mèo\"}\nKhi bấm vào lá cờ xanh\nđặt [Điểm v] thành [0]\nliên tục\n    đi tới [con trỏ chuột v]\n    nếu <đang chạm [Beachball v] ?> thì\n        thay đổi [Điểm v] một lượng (1)\n:::\n\n<!-- page:82 -->\n\n:::activity{title=\"NHIỆM VỤ 2: Chạy thử chương trình tạo được ở Nhiệm vụ 1\"}\nChạy chương trình và thực hiện các công việc sau:\n1. Quan sát kết quả.\n2. So sánh kết quả chạy chương trình với kịch bản xem đã đúng chưa.\n3. Chương trình có điều gì chưa đạt yêu cầu không? Nếu có thì tìm cách cải tiến hoặc sửa lỗi chương trình.\n\n**Hướng dẫn:**\n- **Bước 1:** Nháy nút lệnh lá cờ xanh để chạy chương trình, di chuyển liên tục con trỏ chuột đuổi theo bóng và quan sát kết quả để thấy điểm số tăng lên khi mèo chạm bóng.\n- **Bước 2:** Nháy nút đỏ để dừng chương trình.\n- **Bước 3:** Chạy lại chương trình nhiều lần để đảm bảo thực hiện đủ các yêu cầu của nhiệm vụ.\n:::\n\n:::note\nSau khi tạo chương trình, em cần chạy thử, quan sát kết quả và chỉnh sửa để chương trình thực hiện đúng yêu cầu.\n:::\n\n:::activity{title=\"LUYỆN TẬP\"}\n1. Kịch bản chương trình được viết để trả lời những câu hỏi nào sau đây?\nA. Chương trình có những nhân vật nào?\nB. Sân khấu là gì?\nC. Hành động của các nhân vật là gì?\nD. Làm thế nào để chạy chương trình?\n\n2. Em hãy cho biết tại sao cần phải chạy thử chương trình.\n:::\n\n:::activity{title=\"VẬN DỤNG\"}\nEm hãy tạo chương trình thực hiện kịch bản \"Mèo bắt bóng\", trong đó chương trình cho nhân vật mèo như Hình 103. Hãy chạy thử chương trình để thực hiện các công việc như yêu cầu trong Nhiệm vụ 2.\n:::\n\n<!-- page:83 -->\n\n:::figure{caption=\"Hình 103. Chương trình cho nhân vật mèo\"}\nKhi bấm vào lá cờ xanh\nliên tục\n    đi tới [con trỏ chuột v]\n    nếu <đang chạm [Beachball v] ?> thì\n        thay đổi [Điểm v] một lượng (1)\n:::\n\n*Gợi ý:* Quan sát giá trị của biến `Điểm` khi bắt đầu mỗi lần chạy chương trình.\n\n:::note\n**Lưu ý:**\nEm có thể tạo chương trình thực hiện kịch bản \"Mèo bắt bóng\", trong đó chương trình cho nhân vật mèo ở Hình 103, theo cách sau:\n1. Mở tệp `MeoBatBong`.\n2. Chọn lệnh Lưu về máy tính trong bảng chọn Tệp tin để lưu tệp với tên khác, ví dụ: `MeoBatBong1`.\n3. Chọn nhân vật mèo, chỉnh sửa để được chương trình như Hình 103.\n:::\n"
+    }
+  ],
+  "provenance": {
+    "pipeline": "Google Gemini Multimodal Vision Pipeline",
+    "model": "gemini-3.8-flash",
+    "provider": "google",
+    "mode": "single",
+    "verbatim": true,
+    "currency": "USD",
+    "organization": "Elixverse Labs",
+    "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+  },
+  "title": "Tin học 5"
+}

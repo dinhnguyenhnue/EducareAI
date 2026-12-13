@@ -9,7 +9,9 @@ import {
   Network,
   AlertCircle,
   Link2,
+  BookOpen,
 } from "lucide-react";
+import type { SgkTeacherTemplateBook } from "@/lib/sgk-tin-hoc-library";
 import { Modal } from "@/components/ui";
 import {
   MultiFileAssetUploader,
@@ -25,17 +27,43 @@ import { DriveMaterialCard } from "@/components/materials/DriveMaterialViewer";
 export function TeacherLessonsClient({
   initialLessons,
   topics,
+  sgkTemplates = [],
 }: {
   initialLessons: any[];
   topics: any[];
+  sgkTemplates?: SgkTeacherTemplateBook[];
 }) {
   const [lessons, setLessons] = useState(initialLessons);
   const [showModal, setShowModal] = useState(false);
+  const [selectedSgkBookId, setSelectedSgkBookId] = useState(
+    sgkTemplates[0]?.bookId || ""
+  );
+  const [selectedSgkLessonSlug, setSelectedSgkLessonSlug] = useState(
+    sgkTemplates[0]?.lessons[0]?.slug || ""
+  );
   const [topicId, setTopicId] = useState(topics[0]?.id || "");
   const [title, setTitle] = useState("");
   const [objectiveText, setObjectiveText] = useState("");
   const [summaryParagraph, setSummaryParagraph] = useState("");
   const [activityContent, setActivityContent] = useState("");
+
+  const activeSgkBook = useMemo(
+    () =>
+      sgkTemplates.find((b) => b.bookId === selectedSgkBookId) ||
+      sgkTemplates[0] ||
+      null,
+    [sgkTemplates, selectedSgkBookId]
+  );
+
+  const handleApplySgkTemplate = () => {
+    const lesson = activeSgkBook?.lessons.find(
+      (l) => l.slug === selectedSgkLessonSlug
+    );
+    if (!lesson) return;
+    setTitle(lesson.lessonTitle);
+    setObjectiveText(lesson.objectiveText);
+    setSummaryParagraph(lesson.summaryParagraph);
+  };
 
   // Primary: Google Drive Link state
   const [driveFileUrl, setDriveFileUrl] = useState("");
@@ -230,6 +258,53 @@ export function TeacherLessonsClient({
             >
               <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" />
               <span>{formError}</span>
+            </div>
+          )}
+
+          {sgkTemplates.length > 0 && (
+            <div className="p-3.5 rounded-xl bg-sky-50/70 border border-sky-200 space-y-2.5">
+              <div className="flex items-center gap-1.5 font-bold text-sky-900">
+                <BookOpen className="w-4 h-4 text-sky-700" />
+                <span>Nạp mẫu kiến thức chuẩn từ SGK Tin học KNTT (Lớp 3–12)</span>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-12 gap-2 items-center">
+                <select
+                  aria-label="Chọn sách SGK Tin học"
+                  value={selectedSgkBookId}
+                  onChange={(e) => {
+                    const nextBookId = e.target.value;
+                    setSelectedSgkBookId(nextBookId);
+                    const book = sgkTemplates.find((b) => b.bookId === nextBookId);
+                    setSelectedSgkLessonSlug(book?.lessons[0]?.slug || "");
+                  }}
+                  className="sm:col-span-4 px-3 py-2 rounded-button bg-surface border border-sky-200 text-ink"
+                >
+                  {sgkTemplates.map((book) => (
+                    <option key={book.bookId} value={book.bookId}>
+                      Lớp {book.grade} — {book.trackLabel}
+                    </option>
+                  ))}
+                </select>
+                <select
+                  aria-label="Chọn bài học SGK Tin học"
+                  value={selectedSgkLessonSlug}
+                  onChange={(e) => setSelectedSgkLessonSlug(e.target.value)}
+                  className="sm:col-span-5 px-3 py-2 rounded-button bg-surface border border-sky-200 text-ink"
+                >
+                  {(activeSgkBook?.lessons || []).map((lesson) => (
+                    <option key={lesson.slug} value={lesson.slug}>
+                      {lesson.lessonTitle} ({lesson.topicTitle})
+                    </option>
+                  ))}
+                </select>
+                <button
+                  type="button"
+                  onClick={handleApplySgkTemplate}
+                  className="sm:col-span-3 min-h-[36px] px-3 py-2 rounded-button bg-ocean-600 hover:bg-ocean-700 text-white font-semibold transition-colors"
+                >
+                  Điền vào khung soạn bài
+                </button>
+              </div>
             </div>
           )}
 

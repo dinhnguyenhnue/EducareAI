@@ -86,7 +86,7 @@ export function IntegrationsDiagnosticsClient({
   );
 
   const [geminiModelName, setGeminiModelName] = useState(
-    initialGeminiState?.modelName || "gemini-2.5-flash"
+    initialGeminiState?.modelName || "gemini-3.8-flash"
   );
   const [geminiApiKey, setGeminiApiKey] = useState("");
   const [geminiStateInfo, setGeminiStateInfo] = useState<{
@@ -134,7 +134,7 @@ export function IntegrationsDiagnosticsClient({
         });
       }
       if (data.geminiServer) {
-        setGeminiModelName(data.geminiServer.modelName || "gemini-2.5-flash");
+        setGeminiModelName(data.geminiServer.modelName || "gemini-3.8-flash");
         setGeminiStateInfo({
           isConfigured: Boolean(data.geminiServer.isConfigured),
           source: data.geminiServer.source || "NONE",
@@ -566,7 +566,7 @@ export function IntegrationsDiagnosticsClient({
                 type="text"
                 value={geminiModelName}
                 onChange={(e) => setGeminiModelName(e.target.value)}
-                placeholder="gemini-2.5-flash"
+                placeholder="gemini-3.8-flash"
                 className="w-full px-3 py-2 rounded-lg border border-border bg-surface text-xs font-mono text-ink"
               />
             </div>
@@ -582,7 +582,7 @@ export function IntegrationsDiagnosticsClient({
                 placeholder={
                   geminiStateInfo?.hasApiKey
                     ? "•••••••••••• (Đã lưu, nhập mới để thay)"
-                    : "AIza..."
+                    : "AIza... hoặc AQ...."
                 }
                 className="w-full px-3 py-2 rounded-lg border border-border bg-surface text-xs font-mono text-ink"
               />

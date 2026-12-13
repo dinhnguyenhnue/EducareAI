@@ -1,0 +1,702 @@
+{
+  "book": {
+    "book_id": "03-sgk-tin-hoc-3",
+    "grade": 3,
+    "subject_slug": "tin-hoc",
+    "subject_vi": "Tin học",
+    "track": "kntt",
+    "variant": null,
+    "volume": null,
+    "priority": null,
+    "lesson_count": 16,
+    "lesson_ids": [
+      "VN_GDPT2018_G03_TINHOC_BAI01",
+      "VN_GDPT2018_G03_TINHOC_BAI02",
+      "VN_GDPT2018_G03_TINHOC_BAI03",
+      "VN_GDPT2018_G03_TINHOC_BAI04",
+      "VN_GDPT2018_G03_TINHOC_BAI05",
+      "VN_GDPT2018_G03_TINHOC_BAI06",
+      "VN_GDPT2018_G03_TINHOC_BAI07",
+      "VN_GDPT2018_G03_TINHOC_BAI08",
+      "VN_GDPT2018_G03_TINHOC_BAI09",
+      "VN_GDPT2018_G03_TINHOC_BAI10",
+      "VN_GDPT2018_G03_TINHOC_BAI11",
+      "VN_GDPT2018_G03_TINHOC_BAI12",
+      "VN_GDPT2018_G03_TINHOC_BAI13",
+      "VN_GDPT2018_G03_TINHOC_BAI14",
+      "VN_GDPT2018_G03_TINHOC_BAI15",
+      "VN_GDPT2018_G03_TINHOC_BAI16"
+    ],
+    "transcript_lesson_count": 16,
+    "transcript_note": null,
+    "source_registry_dir": "data/curriculum_registry/tin-hoc/3/03-sgk-tin-hoc-3",
+    "exported_at": "2026-10-10T22:46:30.119403+00:00",
+    "provenance": {
+      "generated_by": [
+        "textbook-scan-structurer 0.2.0",
+        "curriculum-knowledge-lookup 0.4.0"
+      ],
+      "usage_note": "Derived from copyrighted SGK-GDPT source textbooks via a transformative, neutral-language extraction pipeline (see textbook-scan-structurer/SKILL.md 'Copyright posture'). For internal/personal use only -- not cleared for external distribution (see docs/DECISIONS_PENDING.md item 16). Real, verified content: every 'done' book passed independent spot-check against the original scanned page images, not just an automated pass."
+    },
+    "book_json_path": "03/03-sgk-tin-hoc-3/03-sgk-tin-hoc-3_book.json",
+    "full_json_path": "03/03-sgk-tin-hoc-3/03-sgk-tin-hoc-3_full.json",
+    "full_json_flat_path": "full/03-sgk-tin-hoc-3_full.json"
+  },
+  "lessons": [
+    {
+      "metadata": {
+        "grade": 3,
+        "subject": "Tin học",
+        "strand": "Máy tính và em",
+        "topic": "Chủ đề 1: Máy tính và em",
+        "lesson_title": "Thông tin và quyết định",
+        "lesson_id": "VN_GDPT2018_G03_TINHOC_BAI01",
+        "curriculum": "GDPT 2018",
+        "book_id": "03-sgk-tin-hoc-3",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nêu được ví dụ đơn giản minh hoạ vai trò của thông tin đối với việc ra quyết định.",
+        "Nhận biết được thông tin và quyết định trong các tình huống cụ thể.",
+        "Nhận biết được ba dạng thông tin thường gặp: chữ, âm thanh, hình ảnh."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Thông tin và quyết định",
+          "type": "definition",
+          "statement": "Thông tin là những hiểu biết về sự vật, hiện tượng thu nhận được qua các giác quan. Từ thông tin thu nhận được, con người suy nghĩ và đưa ra quyết định hành động phù hợp."
+        },
+        {
+          "concept": "Ba dạng thông tin cơ bản",
+          "type": "fact",
+          "statement": "Trong đời sống hằng ngày, thông tin thường được tiếp nhận dưới ba dạng cơ bản gồm văn bản (chữ, số), hình ảnh và âm thanh."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng quyết định xuất hiện ngẫu nhiên không cần thông tin.",
+          "remediation": "Mọi quyết định hợp lí đều dựa trên thông tin đã tiếp nhận và được bộ não xử lí trước đó."
+        }
+      ],
+      "full_transcript": "## Bài 1. Thông tin và quyết định\n\n:::objectives\n- Nêu được ví dụ đơn giản minh hoạ cho vai trò quan trọng của thông tin thu nhận hằng ngày đối với việc ra quyết định của con người.\n- Nhận biết được thông tin và quyết định trong ví dụ cụ thể.\n- Nhận biết được ba dạng thông tin thường gặp là chữ, âm thanh, hình ảnh.\n:::\n\n:::activity title=\"Khởi động\"\nXin chào các bạn! Tên tớ là Minh. Hằng ngày, chúng ta đều có những quyết định của riêng mình! Mỗi sáng, khi tiếng chuông đồng hồ báo thức reo lên, tớ quyết định thức dậy, rời khỏi giường để vệ sinh cá nhân, ăn sáng và đi học.\n:::\n\n### 1. THÔNG TIN VÀ QUYẾT ĐỊNH\n\n:::activity title=\"Hoạt động 1: Tìm hiểu thông tin và quyết định\"\n1. Trong Hoạt động khởi động, tiếng chuông cho bạn Minh biết điều gì? Từ những điều đó, bạn Minh đã ra những quyết định gì?\n2. Em hãy kể một vài quyết định của em trong cuộc sống.\n:::\n\nTiếng chuông báo thức mỗi sáng nhắc bạn Minh sắp đến giờ đi học. Đó là thông tin giúp bạn Minh đưa ra các quyết định thức dậy, rời khỏi giường, vệ sinh cá nhân, ăn sáng và đi học.\n\n<!-- page:7 -->\nMỗi khi ra khỏi nhà, Minh đều chọn trang phục phù hợp. Khi đi đá bóng, Minh mặc bộ quần áo thể thao và không bao giờ quên đi đôi giày yêu thích. Nếu đi học, Minh mặc đồng phục. Dự định Minh muốn thực hiện khi ra khỏi nhà là thông tin giúp Minh quyết định chọn trang phục phù hợp, cụ thể:\n\n| Thông tin | Quyết định |\n|---|---|\n| Ra khỏi nhà để đi đá bóng | Mặc bộ quần áo thể thao và đi đôi giày yêu thích |\n| Ra khỏi nhà để đi học | Mặc đồng phục |\n\n:::note\nNhững điều em biết là thông tin. Từ thông tin thu được, sau khi suy nghĩ, em sẽ đưa ra quyết định của mình.\n:::\n\n:::question\n1. Trong lớp, Minh thấy An vui vẻ, hoà đồng, dễ nói chuyện, Minh muốn kết bạn với An. Em hãy cho biết câu nào sau đây là thông tin, câu nào là quyết định.\nA. Minh thấy An vui vẻ, hoà đồng, dễ nói chuyện.\nB. Minh muốn kết bạn với An.\n2. Mẹ chuẩn bị đi làm. Thấy trời mưa, Khoa đưa áo mưa cho mẹ. Em hãy chỉ ra thông tin và quyết định trong tình huống trên.\n:::\n\n### 2. VAI TRÒ CỦA THÔNG TIN TRONG QUYẾT ĐỊNH\n\n:::activity title=\"Hoạt động 2: Vai trò của thông tin\"\nTheo thời khoá biểu, hôm nay có tiết Giáo dục thể chất nên Minh mang giày thể thao đi học để thuận tiện cho việc tập đội hình, đội ngũ.\na) Bạn Minh đã quyết định điều gì?\nb) Dựa trên thông tin nào Minh đã quyết định điều đó?\n:::\n\nThông tin \"hôm nay có tiết Giáo dục thể chất\" đã đưa tới quyết định của Minh \"đi học bằng đôi giày thể thao\". Thông tin giúp Minh ra quyết định.\n\nKhi đến trường, nhờ có thông tin, Minh còn có nhiều quyết định khác nữa. Chẳng hạn, An cho Minh biết ở thư viện trường có quyển \"Truyện cổ tích Việt Nam\". Giờ ra chơi, Minh quyết định rủ An lên thư viện mượn đọc quyển truyện ấy.\n\n<!-- page:8 -->\n:::figure ref=\"Sơ đồ\" caption=\"Mối quan hệ: Thông tin -> Quyết định\"\n:::\n\n:::note\nCần phải có thông tin để ra quyết định.\n:::\n\n:::question\n1. Đã 12 giờ trưa. Minh chợt thấy cuốn \"Truyện cổ tích Việt Nam\" và mở truyện ra đọc. Mẹ nhắc Minh: \"Hãy ngủ đi một lát, con sẽ thấy khoẻ khoắn cả buổi chiều\". Nghe lời mẹ, Minh nằm và nhắm mắt lại. Minh thiếp đi lúc nào không biết.\na) Minh đã ra quyết định gì?\nb) Điều gì giúp Minh ra quyết định ấy?\n2. Em hãy nêu một ví dụ về quyết định của mình. Thông tin nào giúp em có quyết định đó?\n:::\n\n### 3. BA DẠNG THÔNG TIN THƯỜNG GẶP\n\n:::activity title=\"Hoạt động 3: Thế giới quanh ta\"\nQuan sát tình huống Minh và An đến trường ở Hình 1. Em hãy cho biết hai bạn có thể nhìn thấy và nghe thấy những gì?\n:::\n\n:::figure ref=\"Hình 1\" caption=\"Minh và An trên đường đến trường quan sát thấy biển tên trường Kim Đồng, tranh vẽ cổ động và nghe tiếng chim hót\"\n:::\n\nThông tin có trong mọi sự vật, hiện tượng quanh em và được nhận biết qua các giác quan. Có ba dạng thông tin thường gặp là dạng chữ, dạng hình ảnh và dạng âm thanh.\n\nTrong Hoạt động 3, dòng chữ tên trường là thông tin dạng chữ; hình vẽ trên bức tranh cạnh cổng trường là thông tin dạng hình ảnh; tiếng chim hót mà hai bạn nghe thấy là thông tin dạng âm thanh.\n\n:::note\nBa dạng thông tin thường gặp là dạng chữ, dạng hình ảnh và dạng âm thanh.\n:::\n\n<!-- page:9 -->\n:::question\nỞ hành lang lớp học có một tấm biển như Hình 2.\na) Thông tin em nhận được từ tấm biển là gì?\nb) Thông tin đó thuộc dạng thông tin nào?\n:::\n\n:::figure ref=\"Hình 2\" caption=\"Tấm biển ở hành lang lớp học với khẩu hiệu: Muốn biết thì hỏi, Muốn giỏi thì học.\"\n:::\n\n### LUYỆN TẬP\n\n:::question\n1. Đi học về, An xem trước bài hôm sau để đến lớp hiểu bài tốt hơn. Câu nào sau đây là thông tin, câu nào là quyết định?\nA. Xem trước bài cho ngày hôm sau sẽ giúp em hiểu bài tốt hơn.\nB. An xem trước bài hôm sau khi đi học về.\n2. Có ba loại thùng rác như Hình 3.\na) Điều gì giúp em bỏ rác vào đúng thùng?\nb) Đó là thông tin thuộc dạng nào?\n:::\n\n:::figure ref=\"Hình 3\" caption=\"Ba loại thùng rác phân loại: Rác hữu cơ, Giấy loại, Rác khác kèm hình vẽ minh hoạ\"\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\n1. Ngày mai, ngoài giờ đi học, em dự kiến làm việc gì? Hãy mô tả việc em định làm và cho biết thông tin nào giúp em đưa ra quyết định đó.\n2. Em hãy lấy ví dụ về việc thông tin thay đổi dẫn đến quyết định thay đổi.\n:::\n\n<!-- page:10 -->"
+    },
+    {
+      "metadata": {
+        "grade": 3,
+        "subject": "Tin học",
+        "strand": "Máy tính và em",
+        "topic": "Chủ đề 1: Máy tính và em",
+        "lesson_title": "Xử lí thông tin",
+        "lesson_id": "VN_GDPT2018_G03_TINHOC_BAI02",
+        "curriculum": "GDPT 2018",
+        "book_id": "03-sgk-tin-hoc-3",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết được thông tin thu nhận và được xử lí, kết quả xử lí là hành động hay ý nghĩ.",
+        "Nêu được ví dụ minh hoạ bộ não con người là bộ phận xử lí thông tin.",
+        "Nêu được ví dụ cho thấy máy móc cũng tiếp nhận và xử lí thông tin để quyết định hành động."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Xử lí thông tin ở người",
+          "type": "definition",
+          "statement": "Bộ não con người tiếp nhận thông tin từ các giác quan, thực hiện xử lí, ghi nhớ và đưa ra quyết định điều khiển suy nghĩ cùng hành động."
+        },
+        {
+          "concept": "Xử lí thông tin ở máy móc",
+          "type": "fact",
+          "statement": "Nhiều thiết bị công nghệ và máy móc có khả năng tiếp nhận tín hiệu thông tin đầu vào, tự động xử lí và thực hiện hành động tương ứng."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Cho rằng chỉ con người mới có khả năng xử lí thông tin còn máy móc thì không.",
+          "remediation": "Máy móc hiện đại (như điều hoà, quạt điều khiển, bếp từ, máy tính) đều tiếp nhận tín hiệu điều khiển và xử lí tự động."
+        }
+      ],
+      "full_transcript": "## Bài 2. Xử lí thông tin\n\n:::objectives\n- Nhận biết được thông tin thu nhận và được xử lí, kết quả của xử lí là hành động hay ý nghĩ gì.\n- Nêu được ví dụ minh hoạ cho thấy bộ não của con người là một bộ phận xử lí thông tin.\n- Nêu được ví dụ cho thấy có những máy móc cũng tiếp nhận thông tin để quyết định hành động.\n- Nhận biết được máy móc đã xử lí thông tin gì và kết quả xử lí ra sao.\n:::\n\n:::activity title=\"Khởi động - Hoạt động 1: Hát theo video\"\nHãy hình dung một người hát theo video.\n1. Tai và mắt của người đó làm nhiệm vụ gì trong lúc hát?\n2. Bộ não của người đó làm nhiệm vụ gì trong lúc hát?\n:::\n\n### 1. CON NGƯỜI XỬ LÍ THÔNG TIN\n\nKhi hát, mắt theo dõi lời bài hát, tai nghe tiếng nhạc, bộ não kết hợp chúng lại tạo nên hứng thú, chuyển thành câu hát. Thông tin được thu nhận là lời và nhạc bài hát. Những thông tin này được bộ não xử lí, chuyển thành cảm xúc và hành động (hát).\n\n:::figure ref=\"Hình 4\" caption=\"Quá trình xử lí thông tin của con người: Thu nhận thông tin -> Xử lí thông tin -> Quyết định\"\n:::\n\n<!-- page:11 -->\n:::note\nBộ não là nơi xử lí thông tin, tạo ra quyết định, điều khiển các suy nghĩ và hành động của con người.\n:::\n\n:::question\n1. Bộ phận nào của con người làm nhiệm vụ xử lí thông tin?\nA. Chân tay.\nB. Đôi tai.\nC. Bộ não.\nD. Đôi mắt.\n2. Quan sát một người đang thả diều. Khi dây diều bị chùng, diều không lên cao, người đó quyết định chạy ngược chiều gió để dây diều căng ra. Em hãy ghép mỗi mục ở cột A với một mục thích hợp ở cột B.\n- Cột A: 1) Thông tin được thu nhận và xử lí; 2) Kết quả của việc xử lí thông tin.\n- Cột B: a) Chạy ngược chiều gió để dây diều căng ra; b) Dây diều bị chùng, diều không lên cao.\n:::\n\n### 2. MÁY XỬ LÍ THÔNG TIN\n\n:::activity title=\"Hoạt động 2: Thiết bị điều khiển được\"\nHãy kể tên một số thiết bị điện trong gia đình có thể điều khiển được. Em hãy cho biết những thiết bị đó được điều khiển như thế nào?\n:::\n\nCó nhiều thiết bị điện điều khiển được như ti vi, máy giặt, điều hoà nhiệt độ,... Con người điều khiển một thiết bị bằng cách cung cấp thông tin cho nó. Từ thông tin nhận được, thiết bị sẽ xử lí và thực hiện yêu cầu của người điều khiển.\n\n<!-- page:12 -->\nEm bấm phím số trên điều khiển, ti vi chuyển đến kênh tương ứng. Ví dụ, khi em bấm phím 3, thông tin ti vi nhận được là số 3. Khi đó, bộ phận xử lí trong ti vi quyết định chuyển kênh. Kết quả, ti vi hiển thị chương trình trên kênh số 3, chẳng hạn VTV3.\n\n:::figure ref=\"Hình 5\" caption=\"Điều khiển ti vi: bấm phím kênh trên điều khiển, ti vi xử lí và chuyển sang kênh tương ứng\"\n:::\n\nHiện nay đã có ti vi được điều khiển bằng giọng nói. Khi đó, thông tin ti vi nhận được thuộc dạng âm thanh.\n\n:::note\nCó nhiều thiết bị tiếp nhận thông tin để quyết định hành động.\n:::\n\n:::question\n1. Minh chụp ảnh cánh đồng lúa bằng điện thoại thông minh. Khi đó, thông tin được điện thoại thu nhận thuộc dạng gì? Sau khi xử lí, kết quả là gì?\n2. Em hãy nêu ví dụ về một hoạt động của chiếc quạt điện có điều khiển từ xa. Trong hoạt động đó thông tin tiếp nhận là gì? Chiếc quạt quyết định hành động thế nào?\n:::\n\n:::figure ref=\"Hình 6\" caption=\"Quạt điện có điều khiển từ xa\"\n:::\n\n<!-- page:13 -->\n### LUYỆN TẬP\n\n:::question\n1. Bố vừa kể cho Minh nghe một câu chuyện hay. Minh nghĩ là sẽ kể lại cho An và Khoa. Em hãy ghép mỗi mục ở cột A với một mục thích hợp ở cột B.\n- Cột A: 1) Câu chuyện hay mà Minh được bố kể cho nghe; 2) Minh quyết định sẽ kể lại cho An và Khoa.\n- Cột B: a) Thông tin bộ não tiếp nhận; b) Kết quả xử lí thông tin của bộ não.\n2. Khi nhấn vào nút dấu cộng (+) của bếp từ, bếp đã tiếp nhận được thông tin gì và đã quyết định hành động như thế nào?\n:::\n\n:::figure ref=\"Hình 7\" caption=\"Bếp từ hiển thị nhiệt độ/công suất và các nút điều khiển cảm ứng\"\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\n1. Em hãy lấy ví dụ một việc làm hằng ngày của em và cho biết thông tin được thu nhận là gì? Kết quả của việc xử lí là gì?\n2. Em hãy cho biết điểm giống nhau của các thiết bị tiếp nhận thông tin để quyết định hành động là gì?\n:::\n\n<!-- page:14 -->"
+    },
+    {
+      "metadata": {
+        "grade": 3,
+        "subject": "Tin học",
+        "strand": "Máy tính và em",
+        "topic": "Chủ đề 1: Máy tính và em",
+        "lesson_title": "Máy tính và em",
+        "lesson_id": "VN_GDPT2018_G03_TINHOC_BAI03",
+        "curriculum": "GDPT 2018",
+        "book_id": "03-sgk-tin-hoc-3",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết được các loại máy tính thông dụng: máy tính để bàn, máy tính xách tay, máy tính bảng.",
+        "Nhận biết được bốn thành phần cơ bản của máy tính để bàn: thân máy, màn hình, bàn phím, chuột.",
+        "Nêu được chức năng cơ bản của từng thành phần máy tính."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Các loại máy tính thông dụng",
+          "type": "fact",
+          "statement": "Các loại máy tính phổ biến gồm máy tính để bàn (desktop), máy tính xách tay (laptop), máy tính bảng (tablet) và điện thoại thông minh."
+        },
+        {
+          "concept": "Bốn thành phần cơ bản của máy tính để bàn",
+          "type": "definition",
+          "statement": "Máy tính để bàn gồm thân máy (chứa bộ xử lí trung tâm), màn hình (hiển thị kết quả), bàn phím (nhập văn bản và lệnh) và chuột (điều khiển thao tác)."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng màn hình máy tính chính là bộ phận xử lí trung tâm của máy tính để bàn.",
+          "remediation": "Màn hình chỉ có chức năng hiển thị hình ảnh; thân máy (CPU) mới là nơi xử lí và lưu trữ dữ liệu chính."
+        }
+      ],
+      "full_transcript": "## Bài 3. Máy tính và em\n\n:::objectives\n- Nhận diện và phân biệt được hình dạng thường gặp của những máy tính thông dụng cùng các bộ phận cơ bản (màn hình, thân máy, bàn phím, chuột).\n- Nêu được sơ lược về chức năng của thân máy, bàn phím, chuột, màn hình và loa. Nhận biết được màn hình cảm ứng của máy tính bảng, điện thoại thông minh,... cũng là thiết bị tiếp nhận thông tin vào.\n- Biết thực hiện quy tắc an toàn về điện, có ý thức đề phòng tai nạn về điện khi sử dụng máy tính.\n:::\n\n:::activity title=\"Khởi động\"\nTrò chơi \"Ai nhanh - Ai đúng\". Học sinh kể tên các bộ phận của máy tính để bàn mà em biết.\n:::\n\n### 1. CÁC BỘ PHẬN CƠ BẢN CỦA MÁY TÍNH ĐỂ BÀN\n\n:::activity title=\"Hoạt động 1: Các bộ phận cơ bản của máy tính để bàn\"\nEm hãy gọi tên các bộ phận cơ bản của máy tính để bàn được đánh số trong Hình 8.\n:::\n\n:::figure ref=\"Hình 8\" caption=\"Các bộ phận cơ bản của máy tính để bàn: 1 - Màn hình, 2 - Thân máy, 3 - Bàn phím, 4 - Chuột\"\n:::\n\n<!-- page:15 -->\n**Các bộ phận cơ bản của máy tính**\n- **Thân máy** là bộ phận quan trọng nhất của máy tính. Trong thân máy, có **bộ xử lí**, nó giống như bộ não điều khiển mọi hoạt động của máy tính.\n- **Màn hình** trông giống như ti vi. Màn hình là nơi hiển thị kết quả làm việc của máy tính.\n- **Bàn phím** gồm nhiều phím. Khi gõ các phím, em gửi tín hiệu vào máy tính.\n- **Chuột máy tính** giúp em điều khiển máy tính thuận tiện hơn.\n\n:::figure ref=\"Hình 9-12\" caption=\"Hình 9: Thân máy; Hình 10: Màn hình; Hình 11: Bàn phím; Hình 12: Chuột máy tính\"\n:::\n\n:::note\nMáy tính để bàn có các bộ phận cơ bản là thân máy, màn hình, bàn phím và chuột.\n:::\n\nNgoài các bộ phận cơ bản kể trên, máy tính còn có các thiết bị khác kèm theo như **loa** để phát âm thanh từ máy tính.\n\n:::figure ref=\"Hình 13\" caption=\"Loa máy tính\"\n:::\n\n:::question\n1. Các bộ phận cơ bản của máy tính để bàn là:\nA. Màn hình, máy in, bàn phím.\nB. Màn hình, bàn phím, thân máy, chuột.\nC. Thân máy, loa, bàn phím.\n2. Bộ phận nào sau đây của máy tính dùng để nhập thông tin?\nA. Màn hình.\nB. Bàn phím.\nC. Thân máy.\n:::\n\n<!-- page:16 -->\n### 2. MỘT SỐ LOẠI MÁY TÍNH THÔNG DỤNG KHÁC\n\n:::activity title=\"Hoạt động 2: Nhận biết các bộ phận của máy tính xách tay\"\nEm hãy quan sát Hình 14 và ghép các cụm từ thân máy, màn hình, chuột, bàn phím tương ứng với các bộ phận được đánh số của máy tính xách tay. Em hãy chỉ ra hai đặc điểm khác so với máy tính để bàn.\n:::\n\n:::figure ref=\"Hình 14\" caption=\"Máy tính xách tay với màn hình, bàn phím, vùng cảm ứng chuột gắn liền trên thân máy\"\n:::\n\nCác thiết bị như máy tính xách tay, điện thoại thông minh, máy tính bảng thường được thiết kế thuận tiện cho việc di chuyển nên các bộ phận như màn hình, bàn phím, chuột được gắn với thân máy.\n\nMáy tính xách tay có **vùng cảm ứng chuột**. Em có thể sử dụng chuột bằng cách di chuyển ngón tay trên đó.\n\n:::figure ref=\"Hình 15\" caption=\"Vùng cảm ứng chuột của máy tính xách tay\"\n:::\n\nĐiện thoại thông minh, máy tính bảng có **màn hình cảm ứng** vừa là chuột vừa là bàn phím. Em có thể dùng ngón tay di chuyển trên màn hình cảm ứng thay cho chuột. Em cũng có thể điều khiển để bàn phím ảo xuất hiện trên màn hình cảm ứng.\n\n:::figure ref=\"Hình 16\" caption=\"Màn hình cảm ứng của điện thoại thông minh và máy tính bảng\"\n:::\n\n:::note\nMáy tính xách tay, máy tính bảng và điện thoại thông minh cũng có các bộ phận cơ bản như máy tính để bàn. Màn hình cảm ứng của điện thoại thông minh, máy tính bảng còn được sử dụng để đưa thông tin vào.\n:::\n\n:::question\nBộ phận nào của điện thoại thông minh thực hiện chức năng của chuột và bàn phím?\n:::\n\n<!-- page:17 -->\n### 3. AN TOÀN VỀ ĐIỆN KHI SỬ DỤNG MÁY TÍNH\n\n:::activity title=\"Hoạt động 3: An toàn về điện\"\nHành động của mỗi bạn trong hình sau đúng hay sai? Giải thích tại sao?\n:::\n\n:::figure ref=\"Hình 17\" caption=\"An toàn về điện khi dùng máy tính\"\n:::\n\nMáy tính là thiết bị điện, khi muốn sử dụng phải kết nối máy tính với nguồn điện. Điện có thể gây nguy hiểm đến tính mạng của con người. Để tránh các tai nạn về điện khi sử dụng máy tính các em cần phải thực hiện các quy tắc an toàn sau:\n\n| NÊN | KHÔNG NÊN |\n|---|---|\n| 1. Hỏi người lớn khi muốn bật hoặc tắt máy tính. | 1. Tự cắm hoặc rút các dây kết nối với máy tính, dây kết nối với ổ điện. |\n| 2. Thông báo cho người lớn khi các dây kết nối ngắt khỏi máy tính hay phát hiện dây điện, ổ cắm lỏng hoặc hở. | 2. Dùng tay hoặc các vật sắc nhọn (dao, kéo, tô vít, chìa khoá, bút,...) cắm vào nguồn điện hoặc các bộ phận của máy tính. |\n| 3. Dùng khăn mềm hoặc chổi phủi bụi để vệ sinh máy tính. | 3. Dùng khăn ướt để lau máy tính. |\n| 4. Giữ máy tính và khu vực xung quanh luôn sạch sẽ. | 4. Ăn uống quanh khu vực để máy tính. |\n| 5. Sạc đầy pin điện thoại thông minh, máy tính bảng,... trước khi sử dụng. | 5. Vừa sạc pin vừa sử dụng điện thoại thông minh, máy tính bảng,... |\n\n:::note\nBảo đảm an toàn về điện khi sử dụng máy tính.\n:::\n\n<!-- page:18 -->\n:::question\n1. Trong phòng thực hành, khi phát hiện dây của chuột máy tính không được cắm vào máy tính, em sẽ làm gì?\nA. Cắm lại.\nB. Thông báo với thầy cô.\nC. Lấy ra chơi.\n2. Để vệ sinh bàn phím máy tính, em nên sử dụng công cụ nào?\nA. Bình xịt.\nB. Khăn ướt.\nC. Chổi phủi bụi.\n:::\n\n### LUYỆN TẬP\n\n:::question\n1. Em hãy ghép mỗi mục ở cột A với một mục thích hợp ở cột B.\n- Cột A: 1) Màn hình; 2) Bộ xử lí trong thân máy; 3) Chuột; 4) Bàn phím.\n- Cột B: a) dùng để nhập thông tin vào máy tính; b) giúp em điều khiển máy tính thuận lợi hơn; c) hiển thị kết quả làm việc của máy tính; d) điều khiển mọi hoạt động của máy tính.\n2. Trong máy tính bảng và điện thoại thông minh, bộ phận nào tiếp nhận thông tin vào?\nA. Thân máy.\nB. Loa.\nC. Màn hình cảm ứng.\n3. Minh đang sử dụng máy tính trong phòng thì phát hiện có mùi khét từ dây điện, theo em Minh nên làm gì?\nA. Tiếp tục công việc của mình.\nB. Mở cửa to cho bớt mùi khét.\nC. Chạy ra ngoài báo với người lớn.\nD. Rút dây cắm điện.\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\nMáy tính để bàn nhà Minh có đầy đủ các bộ phận cơ bản nhưng Minh không nghe được âm thanh. Để nghe được âm thanh, máy tính nhà Minh cần lắp thêm thiết bị nào?\n:::\n\n<!-- page:19 -->"
+    },
+    {
+      "metadata": {
+        "grade": 3,
+        "subject": "Tin học",
+        "strand": "Máy tính và em",
+        "topic": "Chủ đề 1: Máy tính và em",
+        "lesson_title": "Làm việc với máy tính",
+        "lesson_id": "VN_GDPT2018_G03_TINHOC_BAI04",
+        "curriculum": "GDPT 2018",
+        "book_id": "03-sgk-tin-hoc-3",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Ngồi đúng tư thế khi làm việc với máy tính và giữ khoảng cách an toàn cho mắt.",
+        "Cầm chuột đúng cách và thực hiện các thao tác chuột cơ bản.",
+        "Biết cách bật và tắt máy tính an toàn, đúng quy trình."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Tư thế làm việc với máy tính",
+          "type": "rule",
+          "statement": "Ngồi thẳng lưng, hai bàn chân chạm sàn, mắt cách màn hình từ 50cm đến 80cm ngang tầm mắt để bảo vệ cột sống và thị lực."
+        },
+        {
+          "concept": "Thao tác với chuột máy tính",
+          "type": "procedure",
+          "statement": "Chuột gồm nút trái, nút phải và nút cuộn. Các thao tác cơ bản: di chuyển chuột, nháy chuột, nháy đúp chuột, nháy nút phải và kéo thả chuột."
+        },
+        {
+          "concept": "Quy trình tắt máy tính",
+          "type": "procedure",
+          "statement": "Để tắt máy tính an toàn: đóng các ứng dụng đang mở, nháy chọn Start -> Power -> Shut down; không tắt máy bằng cách rút điện đột ngột."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Tắt máy tính bằng cách ấn giữ nút nguồn hoặc rút phích cắm điện trực tiếp.",
+          "remediation": "Tắt đột ngột có thể làm mất dữ liệu chưa lưu và gây hỏng hệ điều hành hoặc phần cứng; phải tắt qua lệnh Shut down."
+        }
+      ],
+      "full_transcript": "## Bài 4. Làm việc với máy tính\n\n:::objectives\n- Biết và ngồi đúng tư thế khi làm việc với máy tính, biết vị trí phù hợp của màn hình. Nêu được tác hại của việc ngồi sai tư thế hoặc sử dụng máy tính quá thời gian quy định cho lứa tuổi.\n- Biết cầm chuột đúng cách và thực hiện được các thao tác cơ bản: di chuyển chuột, nháy chuột, nháy nút phải chuột, nháy đúp chuột, kéo thả chuột.\n- Khởi động được máy tính. Kích hoạt được một phần mềm ứng dụng. Ra khỏi hệ thống đang chạy theo đúng cách.\n- Nêu được ví dụ cụ thể về những thao tác không đúng cách sẽ gây tổn hại cho thiết bị khi sử dụng.\n:::\n\n:::activity title=\"Khởi động\"\nHôm nay, Khoa và các bạn có buổi học đầu tiên với máy tính. Cả lớp rất háo hức vì được sử dụng máy tính. Khoa có một thắc mắc muốn hỏi thầy cô giáo về cách cầm chuột và tư thế ngồi trước máy tính thế nào là đúng? Chúng ta cùng tìm hiểu với bạn Khoa nhé.\n:::\n\n### 1. TƯ THẾ NGỒI KHI SỬ DỤNG MÁY TÍNH\n\n:::activity title=\"Hoạt động 1: Tìm hiểu về tư thế ngồi khi sử dụng máy tính\"\nTư thế ngồi khi sử dụng máy tính của bạn nào sau đây chưa đúng? Vì sao?\n:::\n\n:::figure ref=\"Hình 18\" caption=\"Một số tư thế ngồi khi sử dụng máy tính\"\n:::\n\n<!-- page:20 -->\nKhi sử dụng máy tính, em ngồi thẳng lưng, tư thế thoải mái. Mắt hướng ngang tầm màn hình và cách xa màn hình khoảng 50 - 80 cm. Tay đặt ngang tầm với bàn phím. Hai chân để trên mặt sàn.\n\nNgồi đúng tư thế giúp em tránh được các bệnh về cột sống và mắt.\n\nEm không nên sử dụng máy tính trong thời gian dài, nên dừng lại, nghỉ ngơi và thư giãn sau khoảng 30 phút sử dụng máy tính.\n\nĐặt máy tính ở vị trí sao cho ánh sáng không trực tiếp chiếu vào màn hình hoặc mắt.\n\n:::figure ref=\"Hình 19\" caption=\"Tư thế ngồi đúng: ngồi thẳng lưng, vai thả lỏng, tay đặt ngang tầm bàn phím, mắt cách màn hình 50-80 cm\"\n:::\n\n:::note\nKhi sử dụng máy tính cần ngồi đúng tư thế và giữ đúng khoảng cách để bảo vệ sức khoẻ.\n:::\n\n:::question\n1. Tư thế ngồi khi sử dụng máy tính đúng sẽ giúp em tránh nguy cơ mắc những bệnh nào sau đây?\nA. Vẹo cột sống.\nB. Đau tai.\nC. Cận thị.\nD. Đau chân.\n2. Tư thế nào sau đây là đúng khi sử dụng máy tính?\n:::\n\n### 2. CHUỘT MÁY TÍNH\n\n:::activity title=\"Hoạt động 2: Tìm hiểu về chuột máy tính\"\nEm hãy quan sát Hình 20 và ghép các cụm từ nút trái, nút phải, nút cuộn tương ứng với các bộ phận được đánh số của chuột máy tính.\n:::\n\n:::figure ref=\"Hình 20\" caption=\"Chuột máy tính gồm nút trái, nút phải, nút cuộn\"\n:::\n\n<!-- page:21 -->\nChuột thường có nút trái, nút phải và nút cuộn.\n\n**Cách cầm chuột**: Cầm chuột bằng tay phải, ngón trỏ đặt vào nút trái chuột, ngón giữa đặt vào nút phải chuột, ngón cái và các ngón còn lại giữ hai bên thân chuột.\n\n:::figure ref=\"Hình 21\" caption=\"Cách cầm chuột bằng tay phải\"\n:::\n\n**Các thao tác cơ bản với chuột**: Thao tác với chuột chính là thao tác để điều khiển con trỏ chuột trên màn hình. Các thao tác cơ bản với chuột gồm có:\n- **Di chuyển chuột**: Thay đổi vị trí của chuột đến vị trí khác.\n- **Nháy chuột**: Dùng ngón trỏ nhấn nút trái chuột một lần.\n- **Nháy nút phải chuột**: Dùng ngón giữa nhấn nút phải chuột một lần.\n- **Nháy đúp chuột**: Dùng ngón trỏ nhấn nút trái chuột nhanh hai lần liên tiếp.\n- **Kéo thả chuột**: Nhấn giữ nút trái chuột, di chuyển con trỏ chuột đến vị trí mới thì thả ngón tay.\n\n:::figure ref=\"Hình 22-23\" caption=\"Hình 22: Con trỏ chuột trên màn hình; Hình 23: Các thao tác với chuột\"\n:::\n\n:::note\nChuột máy tính thường có: nút trái, nút phải, nút cuộn.\nCác thao tác cơ bản với chuột gồm: Di chuyển chuột, nháy chuột, nháy nút phải chuột, nháy đúp chuột, kéo thả chuột.\n:::\n\n:::question\nKhi điều khiển chuột cũng là điều khiển con trỏ chuột trên màn hình?\nA. Đúng.\nB. Sai.\n:::\n\n<!-- page:22 -->\n### 3. THỰC HÀNH LÀM VIỆC VỚI MÁY TÍNH\n\n:::activity title=\"Nhiệm vụ 1: Ngồi đúng tư thế khi sử dụng máy tính và cầm chuột đúng cách\"\n- Bước 1: Em ngồi vào máy tính đúng tư thế như mô tả ở Hình 19. Chú ý giữ đúng khoảng cách giữa mắt với màn hình.\n- Bước 2: Em cầm chuột đúng như mô tả ở Hình 21.\n:::\n\n:::activity title=\"Nhiệm vụ 2: Bật máy tính, quan sát sự thay đổi trên màn hình\"\n- Bước 1: Quan sát để đảm bảo máy tính đã kết nối với nguồn điện, nhấn nút công tắc trên thân máy và màn hình máy tính. Chờ để máy tính khởi động xong.\n- Bước 2: Sau khi khởi động xong, quan sát màn hình máy tính (màn hình nền). Màn hình nền gồm các biểu tượng phần mềm và nút Start ở góc dưới bên trái.\n:::\n\n:::figure ref=\"Hình 24-25\" caption=\"Hình 24: Bật máy tính qua nút công tắc; Hình 25: Màn hình nền (Desktop) với nút Start và các biểu tượng phần mềm\"\n:::\n\n<!-- page:23 -->\n:::activity title=\"Nhiệm vụ 3: Thực hiện các thao tác cơ bản với chuột trên màn hình nền\"\nDi chuyển chuột, nháy chuột để chọn biểu tượng, kéo thả chuột để di chuyển một biểu tượng đến vị trí khác, nháy đúp chuột để khởi động phần mềm, nháy chuột để thoát khỏi phần mềm.\n- Di chuyển chuột máy tính trên bàn di chuột, quan sát sự di chuyển của con trỏ chuột trên màn hình nền.\n- Nháy chuột vào một biểu tượng trên màn hình nền, quan sát sự thay đổi của tên biểu tượng trên màn hình nền.\n- Nháy nút phải chuột vào một biểu tượng trên màn hình nền, quan sát sự thay đổi của màn hình.\n- Nháy chuột vào một biểu tượng trên màn hình nền, kéo thả chuột để di chuyển biểu tượng đó đến vị trí khác.\n:::\n\n:::figure ref=\"Hình 26-27\" caption=\"Hình 26: Nháy chuột, nháy nút phải chuột vào biểu tượng; Hình 27: Kéo thả chuột để di chuyển biểu tượng\"\n:::\n\n<!-- page:24 -->\n- Nháy đúp chuột vào biểu tượng Microsoft Word trên màn hình nền. Cửa sổ phần mềm Microsoft Word được mở ra tương tự Hình 28.\n- Nháy chuột vào nút X ở góc trên, bên phải cửa sổ để đóng phần mềm.\n\n:::figure ref=\"Hình 28\" caption=\"Cửa sổ phần mềm Microsoft Word và nút đóng cửa sổ (X)\"\n:::\n\n:::activity title=\"Nhiệm vụ 4: Tắt máy tính đúng cách và một số thao tác cần lưu ý khi làm việc với máy tính\"\nCác bước tắt máy tính:\n- Bước 1: Nháy chuột vào nút Start ở góc dưới, bên trái màn hình nền để mở bảng chọn như Hình 29.\n- Bước 2: Nháy chuột vào nút Power.\n- Bước 3: Nháy chuột vào lệnh Shut down để tắt máy.\n- Bước 4: Nhấn nút công tắc để tắt màn hình (đối với máy tính để bàn).\n:::\n\n:::figure ref=\"Hình 29\" caption=\"Các bước tắt máy tính qua Start -> Power -> Shut down\"\n:::\n\n<!-- page:25 -->\n:::note\nMỘT SỐ LƯU Ý KHI LÀM VIỆC VỚI MÁY TÍNH:\n- Không nhấn nút công tắc trên thân máy để tắt máy tính.\n- Không ngắt điện khi máy tính đang hoạt động.\n- Trước khi tắt máy tính cần đóng các phần mềm đang mở.\n- Không tự ý xoá các biểu tượng trên màn hình nền.\n- Không di chuyển màn hình, thân máy khi máy tính để bàn đang hoạt động.\n:::\n\n:::figure ref=\"Hình 30\" caption=\"Thao tác không đúng khi tắt máy tính\"\n:::\n\n### LUYỆN TẬP\n\n:::question\n1. Thao tác nào đúng khi tắt máy tính?\nA. Rút phích cắm điện.\nB. Nhấn nút công tắc trên thân máy tính.\nC. Đóng các phần mềm đang mở và chọn Start \\\\ Power \\\\ Shut down.\n2. Em sử dụng thao tác nào để di chuyển biểu tượng Recycle Bin từ vị trí này sang vị trí khác trên màn hình nền?\nA. Nháy chuột.\nB. Nháy đúp chuột.\nC. Kéo thả chuột.\n3. Em hãy di chuyển biểu tượng Recycle Bin sang một vị trí khác trên màn hình nền.\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\n1. Hãy nháy nút phải chuột vào biểu tượng This PC trên màn hình nền, xem bảng chọn được mở ra, nháy chuột ra màn hình nền để đóng bảng chọn.\n2. Em hãy luyện tập tư thế ngồi và cầm chuột đúng cách khi sử dụng máy tính.\n:::\n\n<!-- page:26 -->"
+    },
+    {
+      "metadata": {
+        "grade": 3,
+        "subject": "Tin học",
+        "strand": "Máy tính và em",
+        "topic": "Chủ đề 1: Máy tính và em",
+        "lesson_title": "Sử dụng bàn phím",
+        "lesson_id": "VN_GDPT2018_G03_TINHOC_BAI05",
+        "curriculum": "GDPT 2018",
+        "book_id": "03-sgk-tin-hoc-3",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Chỉ ra được khu vực chính của bàn phím và các hàng phím.",
+        "Xác định được hai phím có gờ F và J trên hàng phím cơ sở.",
+        "Đặt tay đúng cách trên hàng phím cơ sở khi gõ phím."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Khu vực chính của bàn phím",
+          "type": "fact",
+          "statement": "Khu vực chính của bàn phím gồm 5 hàng phím: hàng phím số, hàng phím trên, hàng phím cơ sở, hàng phím dưới và hàng phím chứa phím cách (Space)."
+        },
+        {
+          "concept": "Hàng phím cơ sở và vị trí đặt ngón tay",
+          "type": "procedure",
+          "statement": "Hàng phím cơ sở chứa hai phím có gờ định vị F và J. Ngón trỏ tay trái đặt lên phím F, ngón trỏ tay phải đặt lên phím J, các ngón còn lại đặt lần lượt trên các phím A, S, D và K, L, ; hai ngón cái đặt trên phím cách."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Chỉ dùng một ngón trỏ để gõ tất cả các phím.",
+          "remediation": "Cần luyện tập đặt tay đầy đủ trên hàng phím cơ sở và dùng đúng ngón phụ trách từng phím để tăng tốc độ và độ chính xác khi gõ văn bản."
+        }
+      ],
+      "full_transcript": "## Bài 5. Sử dụng bàn phím\n\n:::objectives\n- Chỉ ra được khu vực chính của bàn phím và gọi được tên các hàng phím.\n- Biết vị trí đặt các ngón tay trên hàng phím cơ sở và thực hiện được thao tác gõ các phím ở hàng phím cơ sở, hàng phím trên, hàng phím dưới đúng quy định.\n:::\n\n:::activity title=\"Khởi động\"\nSau buổi thực hành đầu tiên, Khoa quan sát thấy có nhiều bạn đặt tay vào hàng phím số, có bạn đặt vào hàng phím chữ, có bạn gõ một tay. Khoa có băn khoăn muốn hỏi thầy giáo cách gõ bàn phím như thế nào cho đúng và nhanh. Chúng ta cùng tìm hiểu với bạn Khoa nhé.\n:::\n\n### 1. BÀN PHÍM MÁY TÍNH\n\n:::activity title=\"Hoạt động 1: Tìm hiểu về bàn phím máy tính\"\nQuan sát bàn phím và các khu vực của bàn phím ở Hình 31, em hãy chỉ ra khu vực nào có nhiều phím nhất?\n:::\n\n:::figure ref=\"Hình 31\" caption=\"Bàn phím máy tính với khu vực chính có nhiều phím nhất\"\n:::\n\nKhu vực số 2 ở Hình 31 là khu vực chính của bàn phím. Khu vực này gồm có các hàng phím sau:\n- Hàng phím số\n- Hàng phím trên\n- Hàng phím cơ sở\n- Hàng phím dưới\n- Hàng phím chứa phím dấu cách\n\n<!-- page:27 -->\n:::figure ref=\"Hình 32\" caption=\"Khu vực chính của bàn phím: Hàng phím số, Hàng phím trên, Hàng phím cơ sở (với hai phím có gờ F và J), Hàng phím dưới, Hàng phím chứa phím dấu cách\"\n:::\n\n**Cách đặt tay trên bàn phím**: Khi gõ bàn phím em đặt tay ở vị trí xuất phát trên **hàng phím cơ sở** (xem Hình 33).\n- Hai ngón trỏ đặt lên hai phím có gờ (**F** và **J**).\n- Hai ngón cái đặt vào phím cách.\n- Các ngón khác đặt tương ứng các phím trên hàng phím cơ sở: ngón giữa trái đặt vào D, ngón áp út trái đặt vào S, ngón út trái đặt vào A; ngón giữa phải đặt vào K, ngón áp út phải đặt vào L, ngón út phải đặt vào ;.\n\n:::figure ref=\"Hình 33\" caption=\"Cách đặt tay và gõ các phím tương ứng với màu do tay trái và tay phải phụ trách\"\n:::\n\nĐể gõ nhanh và chính xác mỗi ngón tay chỉ gõ một số phím nhất định. Hình 33 minh hoạ các phím tương ứng với các ngón tay khi gõ. Mỗi khi gõ xong, em đưa ngón tay về vị trí xuất phát trên hàng phím cơ sở.\n\n:::note\nKhu vực chính gồm: hàng phím số, hàng phím trên, hàng phím cơ sở, hàng phím dưới và hàng phím chứa phím dấu cách.\nMỗi ngón tay gõ đúng các phím phụ trách. Khi gõ xong, đưa ngón tay về vị trí xuất phát trên hàng phím cơ sở.\n:::\n\n<!-- page:28 -->\n:::question\n1. Các phím F, J thuộc hàng phím nào?\nA. Hàng phím trên.\nB. Hàng phím cơ sở.\nC. Hàng phím dưới.\n2. Khi gõ xong, các ngón tay của em phải đặt ở hàng phím nào?\nA. Hàng phím trên.\nB. Hàng phím cơ sở.\nC. Hàng phím dưới.\n:::\n\n### 2. THỰC HÀNH SỬ DỤNG BÀN PHÍM\n\n:::activity title=\"Nhiệm vụ 1: Đặt tay đúng cách trên bàn phím\"\n- Bước 1: Đặt các ngón tay đúng vị trí xuất phát trên hàng phím cơ sở như Hình 33.\n- Bước 2: Di chuyển các ngón tay đến các phím mà mỗi ngón phụ trách ở hàng phím trên và hàng phím dưới.\n:::\n\n:::activity title=\"Nhiệm vụ 2: Tập gõ 10 ngón với phần mềm Kiran's Typing Tutor\"\nNháy đúp chuột vào biểu tượng phần mềm Kiran's Typing Tutor để khởi động. Màn hình chính có các mục: Typing Lessons, Typing Practice, Typing Tests, Typing Games, Kids Typing, Numeric Keyboard.\n:::\n\n:::figure ref=\"Hình 34\" caption=\"Màn hình chính của phần mềm Kiran's Typing Tutor\"\n:::\n\n<!-- page:29 -->\nĐể luyện tập với Kiran's Typing Tutor em thực hiện các bước sau:\n- Bước 1: Nhập tên vào ô User Name để bắt đầu luyện gõ. Nếu trước đó nhập rồi thì tên em đã được lưu lại, em có thể chọn tên ở mục này.\n- Bước 2: Chọn Typing Practice để luyện tập gõ với các hàng phím.\n- Bước 3: Để chọn hàng phím luyện tập, em nháy chuột vào tam giác nhỏ trong mục Course rồi chọn một mục:\n  - HomeKeys-Qwerty: Hàng phím cơ sở\n  - UpperKeys-Qwerty: Hàng phím trên\n  - LowerKeys-Qwerty: Hàng phím dưới\n- Nhiệm vụ của em là sử dụng đúng ngón tay khi gõ phím. Lưu ý, phím cần gõ sẽ được tô màu và ở góc dưới màn hình có gợi ý ngón tay gõ phím.\n\n:::figure ref=\"Hình 35-36\" caption=\"Hình 35: Màn hình luyện tập gõ phím; Hình 36: Chọn hàng phím trong mục Course\"\n:::\n\n<!-- page:30 -->\nCác thông tin bên phải màn hình cho biết kết quả luyện tập:\n- Lesson Number: Bài luyện tập số\n- Accuracy: Độ chính xác\n- Time Taken: Thời gian luyện tập\n- Word per Minute: Số từ gõ trong một phút\n- Key per Minute: Số phím gõ trong một phút\n\n:::figure ref=\"Hình 37\" caption=\"Kết quả luyện tập trên Kiran's Typing Tutor\"\n:::\n\n- Bước 4: Luyện tập nhiều lần và so sánh các kết quả luyện tập như độ chính xác, số từ gõ trong một phút và số phím gõ trong một phút giữa các lần.\n\n### LUYỆN TẬP\n\n:::question\n1. Trong hình sau, ngón tay nào đã đặt sai vị trí xuất phát trên hàng phím cơ sở?\n2. Em hãy mở phần mềm Kiran's Typing Tutor và đặt tay ở vị trí xuất phát trên hàng phím cơ sở. Lần lượt luyện tập hai lần với các hàng phím: hàng phím cơ sở, hàng phím trên, hàng phím dưới. Sau đó, em hãy so sánh kết quả luyện tập như độ chính xác, số từ gõ được trong một phút sau mỗi lượt.\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\nEm hãy luyện tập thêm cách gõ phím bằng phần mềm Kiran's Typing Tutor.\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 3,
+        "subject": "Tin học",
+        "strand": "Mạng máy tính và Internet",
+        "topic": "Chủ đề 2: Mạng máy tính và Internet",
+        "lesson_title": "Khám phá thông tin trên Internet",
+        "lesson_id": "VN_GDPT2018_G03_TINHOC_BAI06",
+        "curriculum": "GDPT 2018",
+        "book_id": "03-sgk-tin-hoc-3",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết được thông tin trên Internet rất phong phú và đa dạng.",
+        "Biết sử dụng trình duyệt web để xem thông tin trên một trang web cụ thể dưới sự hướng dẫn của người lớn.",
+        "Nhận biết được thông tin trên Internet không phải lúc nào cũng hoàn toàn chính xác hoặc phù hợp với lứa tuổi."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Internet và thông tin trên web",
+          "type": "fact",
+          "statement": "Internet là mạng toàn cầu kết nối các máy tính, chứa kho thông tin khổng lồ gồm văn bản, hình ảnh, âm thanh và video phục vụ học tập và giải trí."
+        },
+        {
+          "concept": "Trình duyệt web",
+          "type": "procedure",
+          "statement": "Trình duyệt web (như Google Chrome, Microsoft Edge) là phần mềm giúp người dùng truy cập và xem nội dung các trang web bằng cách nhập địa chỉ trang web vào ô địa chỉ."
+        },
+        {
+          "concept": "An toàn khi sử dụng Internet",
+          "type": "rule",
+          "statement": "Học sinh tiểu học cần có sự hướng dẫn của thầy cô hoặc cha mẹ khi truy cập Internet, chỉ vào các trang web bổ ích và thông báo cho người lớn khi gặp nội dung lạ."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng mọi thông tin và hình ảnh tìm thấy trên Internet đều đúng sự thật.",
+          "remediation": "Thông tin trên mạng do nhiều nguồn đăng tải, có thể có thông tin sai lệch, cần được người lớn hoặc giáo viên kiểm chứng."
+        }
+      ],
+      "full_transcript": "## Bài 6. Khám phá thông tin trên Internet\n\n:::objectives\n- Nêu được ví dụ về tin tức và chương trình giải trí có thể xem được khi truy cập Internet.\n- Nêu được ví dụ về thông tin không có sẵn trong máy tính đang sử dụng nhưng có thể tìm thấy trên Internet.\n- Biết được không phải thông tin nào trên Internet cũng phù hợp với lứa tuổi.\n:::\n\n:::activity title=\"Khởi động\"\nHãy kể những điều em biết về Internet. Em thường sử dụng Internet để làm gì?\n:::\n\n### 1. THÔNG TIN TRÊN INTERNET\n\n:::activity title=\"Hoạt động 1: Thông tin trên Internet\"\nEm hãy theo dõi câu chuyện của bạn Khoa và cho biết các thành viên trong gia đình Khoa nhận được những thông tin gì từ Internet?\n- Chiều Chủ nhật, Khoa được bố mẹ cho phép truy cập Internet bằng máy tính để tìm hiểu về đội bóng đá mà Khoa yêu thích.\n- Bố ngồi cạnh Khoa đọc tin tức trong nước và thế giới trên Internet bằng điện thoại thông minh.\n- Mẹ và chị gái của Khoa cũng sử dụng Internet để tìm một số công thức nấu ăn.\n:::\n\n<!-- page:32 -->\nSau bữa cơm tối vui vẻ, cả gia đình bật ti vi có kết nối Internet để xem một số chương trình giải trí.\n\n:::note\nKhi truy cập Internet, em có thể xem tin tức và các chương trình giải trí như phim hoạt hình, phim truyện, ca nhạc,...\n:::\n\n:::question\nEm có thể xem những tin tức hay chương trình giải trí nào dưới đây trên Internet?\nA. Lịch thi đấu bóng đá.\nB. Phim hoạt hình dành cho thiếu nhi.\nC. Video giới thiệu các danh lam thắng cảnh, điểm du lịch nổi tiếng.\nD. Cả A, B và C.\n:::\n\n### 2. KHÁM PHÁ THÔNG TIN TRÊN INTERNET\n\n:::activity title=\"Hoạt động 2: Thông tin trong máy tính và trên Internet\"\nAn vào Internet để tìm hiểu thông tin cho lễ Kết nạp Đội viên vào thứ Hai tuần tới. Em hãy quan sát Hình 38 và cho biết thông tin An tìm là gì? Thông tin đó có sẵn trong máy tính không?\n:::\n\n:::figure ref=\"Hình 38\" caption=\"Thông tin bạn An tìm kiếm trên Internet: Video hướng dẫn cách quàng khăn đỏ đúng nghi thức Đội và hình ảnh minh hoạ\"\n:::\n\n<!-- page:33 -->\nCó những thông tin không có sẵn trong máy tính nhưng có thể tìm thấy trên Internet. Internet là kho thông tin khổng lồ và được cập nhật thường xuyên.\n\n:::note\nInternet là kho thông tin khổng lồ. Khi cần, chúng ta có thể tìm thông tin trên Internet.\n:::\n\n:::question\nHình 39 là thông tin dự báo thời tiết tuần tới ở địa phương của An trên Internet. Em hãy quan sát và cho biết: Ngày thứ Hai, lớp bạn An nên tổ chức lễ Kết nạp Đội viên ở trong lớp hay ngoài sân trường? Vì sao?\n:::\n\n:::figure ref=\"Hình 39\" caption=\"Dự báo thời tiết tuần tới trên Internet: Thứ Hai có mây, có mưa rào và dông (22 - 26 độ C)\"\n:::\n\n### 3. THÔNG TIN PHÙ HỢP TRÊN INTERNET\n\n:::activity title=\"Hoạt động 3: Chọn thông tin phù hợp trên Internet\"\nEm hãy theo dõi câu chuyện của hai bạn Minh, Khoa và cho biết tại sao các bạn cần sự hướng dẫn, trợ giúp của người lớn khi sử dụng Internet?\n- Minh: Hôm qua tớ vào Internet tìm hiểu về cách phân loại thực vật theo đặc điểm của rễ để làm bài tập môn Tự nhiên và Xã hội nhưng thấy toàn những nội dung khó hiểu.\n- Khoa: Vậy cậu phải làm thế nào?\n- Minh: Tớ phải nhờ sự trợ giúp của mẹ để tìm được trang thông tin phù hợp.\n- Khoa: Ừ đúng rồi! Ở nhà tớ, mỗi lần dùng Internet đều phải có người lớn cho phép và hướng dẫn.\n:::\n\n<!-- page:34 -->\nThông tin trên Internet rất đa dạng và phong phú nhưng cũng có những thông tin không chính xác hoặc khó hiểu với các em. Một số thông tin còn có nội dung xấu hoặc doạ nạt, khiến các em lo lắng, sợ hãi. Vì vậy, khi sử dụng Internet, các em phải được thầy cô hoặc bố mẹ cho phép, hướng dẫn. Hãy chia sẻ với người lớn mà em tin cậy về những vấn đề gặp phải khi sử dụng Internet.\n\n:::note\nKhông phải thông tin nào trên Internet cũng phù hợp với các em.\n:::\n\n:::question\nTrong những trang thông tin sau, trang nào có nội dung không phù hợp với các em?\nA. Trang thông tin về các trò chơi dân gian.\nB. Trang thông tin về lịch sử, địa lí.\nC. Trang thông tin có nội dung bạo lực.\n:::\n\n### LUYỆN TẬP\n\n:::question\n1. Internet có thể giúp em trong những tình huống nào sau đây?\nA. Em muốn xem lại những bàn thắng đẹp mắt của đội bóng mà em yêu thích.\nB. Em muốn giúp mẹ quét nhà sau khi học bài xong.\nC. Em muốn biết kỉ lục xoay ru-bíc 3x3 hiện nay trên thế giới là bao nhiêu giây và tên người lập kỉ lục.\nD. Em muốn nói chuyện, hỏi thăm ông bà, người thân hay bạn bè ở xa.\n2. Ý nào dưới đây không phải là đặc điểm của thông tin trên Internet?\nA. Đáng tin cậy, luôn chính xác.\nB. Được cập nhật thường xuyên.\nC. Đa dạng và phong phú.\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\n1. Trước khi đi mua một món đồ nào đó, chị của Khoa thường vào Internet để tìm hiểu trước. Tại sao chị của Khoa lại làm như vậy?\n2. Em hãy nhờ sự trợ giúp của người thân hoặc thầy cô giáo để vào Internet xem các chương trình phù hợp mà em yêu thích.\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 3,
+        "subject": "Tin học",
+        "strand": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "topic": "Chủ đề 3: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson_title": "Sắp xếp để dễ tìm",
+        "lesson_id": "VN_GDPT2018_G03_TINHOC_BAI07",
+        "curriculum": "GDPT 2018",
+        "book_id": "03-sgk-tin-hoc-3",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Giải thích được tại sao cần sắp xếp đồ vật hoặc thông tin một cách hợp lí.",
+        "Thực hiện được việc sắp xếp đồ vật hoặc thông tin theo các tiêu chí cụ thể để dễ tìm kiếm."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Ý nghĩa của việc sắp xếp hợp lí",
+          "type": "rule",
+          "statement": "Sắp xếp đồ vật và dữ liệu theo tiêu chí rõ ràng (theo loại, công dụng, tên) giúp việc quản lí gọn gàng và tìm kiếm nhanh chóng, tiết kiệm thời gian."
+        },
+        {
+          "concept": "Tiêu chí phân loại và sắp xếp",
+          "type": "procedure",
+          "statement": "Để sắp xếp hiệu quả, cần xác định nhóm đặc điểm chung của đối tượng (như sách giáo khoa, vở bài tập, đồ dùng học tập) và xếp từng nhóm vào ngăn quy định."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Cho rằng đồ vật để ở đâu cũng được miễn là bản thân tự nhớ.",
+          "remediation": "Khi số lượng đồ vật hay thông tin tăng lên, việc không sắp xếp có trật tự sẽ dẫn đến thất lạc hoặc tốn rất nhiều thời gian tìm kiếm."
+        }
+      ],
+      "full_transcript": "## Bài 7. Sắp xếp để dễ tìm\n\n:::objectives\n- Giải thích được nếu sắp xếp những gì ta có một cách hợp lí thì khi cần sẽ tìm được nhanh hơn.\n- Sắp xếp được đồ vật hay dữ liệu hợp lí theo một số yêu cầu cụ thể.\n- Nêu được cách tìm đúng và nhanh đối tượng cần tìm dựa trên sự sắp xếp.\n:::\n\n:::activity title=\"Khởi động\"\nTrong cửa hàng có rất nhiều mặt hàng. Theo em, chủ cửa hàng đã làm gì để khách hàng có thể tìm kiếm mặt hàng nhanh hơn?\n:::\n\n:::figure ref=\"Hình 40\" caption=\"Trong cửa hàng các mặt hàng được sắp xếp theo từng kệ riêng biệt\"\n:::\n\n### 1. SẮP XẾP HỢP LÍ\n\n:::activity title=\"Hoạt động 1: Sắp xếp đồ dùng học tập\"\nTheo em, khi An cần tìm cục tẩy thì cách để đồ ở hình nào dưới đây giúp An tìm nhanh hơn?\n- Hình 41: Đồ dùng chưa được sắp xếp (để lộn xộn).\n- Hình 42: Đồ dùng được sắp xếp (để ngăn nắp trong từng ô phân loại).\n:::\n\n:::figure ref=\"Hình 41-42\" caption=\"Hình 41: Đồ dùng chưa được sắp xếp; Hình 42: Đồ dùng được sắp xếp\"\n:::\n\n<!-- page:36 -->\nChúng ta nên sắp xếp các đồ vật hợp lí để dễ dàng hơn trong việc quản lí và tìm kiếm.\n\nSắp xếp các đồ vật cùng loại thành một nhóm hợp lí, khi có nhu cầu tìm một đồ vật, ta chỉ cần tìm trong nhóm tương ứng đã được sắp xếp. Nhờ vậy, việc tìm kiếm sẽ nhanh hơn.\n\nVí dụ, trong tủ quần áo của gia đình, quần áo của em được sắp xếp vào các ngăn riêng: ngăn đựng quần, ngăn đựng áo. Trong mỗi ngăn có thể lại chia thành chồng, chẳng hạn chồng áo dài tay, chồng áo cộc tay,...\n\n:::figure ref=\"Hình 43\" caption=\"Tủ quần áo của gia đình được sắp xếp ngăn nắp theo loại trang phục\"\n:::\n\n:::note\nSắp xếp các đồ vật hợp lí sẽ giúp em tìm kiếm được nhanh hơn nhờ vào việc tìm kiếm theo quy tắc sắp xếp.\n:::\n\n:::question\n1. Sắp xếp đồ vật hợp lí sẽ giúp chúng ta:\nA. Quản lí đồ vật dễ dàng hơn.\nB. Quản lí đồ vật để người khác khó tìm thấy.\nC. Tìm kiếm đồ vật nhanh hơn.\nD. Cả A và C đều đúng.\n2. Em hãy sắp xếp các thiết bị sau vào hai nhóm (Hình: 1 - Màn hình, 2 - Chuột, 3 - Nồi cơm điện, 4 - Máy sấy tóc, 5 - Thân máy, 6 - Tủ lạnh, 7 - Bàn phím, 8 - Quạt điện). Sau khi sắp xếp, muốn tìm đúng, nhanh chuột máy tính thì em sẽ tìm như thế nào?\n:::\n\n### 2. SẮP XẾP THEO YÊU CẦU\n\n:::activity title=\"Hoạt động 2: Sắp xếp thẻ tên các con vật vào nhóm\"\nHình 44 gồm các thẻ: 1 - Cá mập, 2 - Tôm, 3 - Mèo, 4 - Ngựa, 5 - Chó, 6 - Cá hề, 7 - Voi, 8 - Sư tử.\n1. Hãy sắp xếp các thẻ tên con vật vào hai hộp tương ứng với môi trường sống của chúng (dưới nước và trên cạn). Sau khi sắp xếp, em hãy tìm thẻ con voi.\n2. Với hộp các con vật sống trên cạn, em hãy phân loại các con vật sống trong rừng và các con vật nuôi trong gia đình. Sau khi sắp xếp, em hãy tìm lại thẻ con voi.\n3. Thảo luận với bạn cách em đã tìm thẻ con voi trong mỗi trường hợp trên. Theo em, cách nào tìm nhanh hơn? Vì sao?\n:::\n\n<!-- page:37 -->\n:::figure ref=\"Hình 44-45\" caption=\"Hình 44: Thẻ tên con vật; Hình 45: Các hộp chứa thẻ (Các con vật sống dưới nước, Các con vật sống trên cạn)\"\n:::\n\n:::note\nSắp xếp là việc phân loại đồ vật, dữ liệu vào các nhóm sao cho đồ vật, dữ liệu trong mỗi nhóm có một số đặc điểm chung.\n:::\n\n:::question\n1. Em hãy sắp xếp sách lên giá sách cho hợp lí (Các loại sách: Thơ học trò, Truyện cười, Dế Mèn phiêu lưu kí, Tiếng Anh 3, Tiếng Việt 3, Truyện tranh, Tự nhiên và Xã hội 3, Âm nhạc 3, Toán 3, Truyện cổ tích, Hoàng tử bé; Các ngăn trên giá: Truyện, thơ; Sách giáo khoa; Vở viết).\n2. Trong mỗi nhóm dưới đây, bạn An đã sắp xếp một đồ chơi không phù hợp vào nhóm. Em hãy giúp bạn An chỉ ra đồ chơi đó nhé.\n- Nhóm 1: Ô tô đỏ, ô tô vàng, vợt cầu lông, xe jeep.\n- Nhóm 2: Quả bóng cam, xe đạp, bóng chuyền, bóng đá.\n- Nhóm 3: Ghế bành cam, ghế gỗ, ghế bành nâu, tủ quần áo.\n:::\n\n<!-- page:38 -->\n### LUYỆN TẬP\n\n:::question\n1. Em hãy xếp các loại rau củ quả sau vào ba nhóm phù hợp (Nhãn, Dưa hấu, Su hào, Cà rốt, Mồng tơi, Mít, Nho, Khoai tây, Bắp cải, Cà tím) vào 3 nhóm: Củ, Quả, Rau.\n2. An đố Minh: Sắp xếp các số từ 1 đến 20 (gọi là dữ liệu) vào hai nhóm sao cho mỗi nhóm có 10 số và các số trong cùng một nhóm phải có điểm chung. Em hãy giúp Minh thực hiện yêu cầu của An nhé. Em hãy chọn một bạn trong lớp để đưa ra yêu cầu sắp xếp khác.\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\n1. Em hãy nêu một ví dụ ở trường hoặc ở gia đình mà em thấy nhờ sắp xếp hợp lí, việc tìm kiếm sẽ nhanh hơn.\n2. Em hãy phân loại, sắp xếp lại đồ trong tủ quần áo, góc học tập, ngăn bàn học,... của gia đình em để tìm kiếm đồ vật được nhanh hơn khi cần.\n:::\n\n<!-- page:39 -->"
+    },
+    {
+      "metadata": {
+        "grade": 3,
+        "subject": "Tin học",
+        "strand": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "topic": "Chủ đề 3: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson_title": "Sơ đồ hình cây. Tổ chức thông tin trong máy tính",
+        "lesson_id": "VN_GDPT2018_G03_TINHOC_BAI08",
+        "curriculum": "GDPT 2018",
+        "book_id": "03-sgk-tin-hoc-3",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết được sơ đồ hình cây trong biểu diễn cách sắp xếp phân loại.",
+        "Nhận biết được tệp và thư mục trong máy tính.",
+        "Hiểu được thông tin trong máy tính được lưu trữ theo cấu trúc cây gồm các ổ đĩa, thư mục và tệp."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Sơ đồ hình cây",
+          "type": "definition",
+          "statement": "Sơ đồ hình cây là dạng biểu diễn phân nhánh từ gốc đến các cành và lá, dùng để mô tả trực quan cấu trúc phân loại hoặc thứ bậc sắp xếp."
+        },
+        {
+          "concept": "Tổ chức tệp và thư mục",
+          "type": "fact",
+          "statement": "Trong máy tính, dữ liệu được lưu thành các tệp (file). Thư mục (folder) chứa các tệp và các thư mục con, tạo nên cây thư mục trên các ổ đĩa."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nhầm lẫn giữa tệp và thư mục.",
+          "remediation": "Thư mục là nơi chứa (như chiếc kẹp hồ sơ hay ngăn kéo), còn tệp là tài liệu cụ thể (như văn bản, tranh ảnh, bài hát)."
+        }
+      ],
+      "full_transcript": "## Bài 8. Sơ đồ hình cây. Tổ chức thông tin trong máy tính\n\n:::objectives\n- Biết được có thể biểu diễn một cách sắp xếp, phân loại cụ thể bằng sơ đồ hình cây.\n- Nhận biết được tệp, thư mục và ổ đĩa trong máy tính.\n- Mô tả được sơ lược vai trò của cấu trúc cây thư mục trong việc lưu các tệp và các thư mục.\n:::\n\n:::activity title=\"Khởi động\"\nCác bộ phận chính của một cây xanh gồm rễ, thân, cành và lá. Vận dụng cấu tạo đó, chúng ta có thể biểu diễn một cách sắp xếp, phân loại bằng sơ đồ hình cây để dễ hình dung và tìm kiếm.\n:::\n\n### 1. SƠ ĐỒ HÌNH CÂY\n\n:::activity title=\"Hoạt động 1: Trò chơi dán sở thích\"\nCây sở thích gồm nhiều cành, mỗi cành là tên của một nhóm có sẵn. Nhiệm vụ của các em là thêm lá vào mỗi cành bằng cách:\n- Bước 1: Mỗi em viết sở thích của mình vào một mặt của lá, mặt còn lại ghi tên của mình và dán vào cành phù hợp trên cây. Ví dụ, lá viết sở thích Đá bóng dán ở cành Thể thao.\n- Bước 2: Một em sẽ mô tả sở thích của mình bằng lời để bạn khác tìm.\n:::\n\n:::figure ref=\"Hình 46\" caption=\"Hình 46: Cây sở thích với các cành Thể thao, Giải trí, Học tập, Làm việc nhà\"\n:::\n\nCây sở thích ở Hoạt động 1 được biểu diễn thành sơ đồ hình cây như Hình 47.\n\n<!-- page:40 -->\n:::figure ref=\"Hình 47\" caption=\"Hình 47: Sơ đồ hình cây của cây sở thích\"\n:::\n\nSơ đồ hình cây là một loại sơ đồ đơn giản, dễ sử dụng. Sơ đồ hình cây bắt đầu với một \"gốc\", phân thành các nhánh. Mỗi nhánh lại phân thành các nhánh con hoặc lá,...\n\n:::note\nCó thể biểu diễn một cách sắp xếp, phân loại cụ thể bằng sơ đồ hình cây.\n:::\n\n:::question\nEm hãy biểu diễn cách sắp xếp giá sách thành sơ đồ hình cây theo thông tin gợi ý trong bảng sau:\n- Giá sách của em: Truyện, thơ (Thơ học trò, Truyện cổ tích, Truyện tranh); Sách vở (Sách giáo khoa, Vở viết).\n:::\n\n### 2. TỆP, THƯ MỤC, Ổ ĐĨA TRONG MÁY TÍNH\n\n:::activity title=\"Hoạt động 2: Nhận biết biểu tượng\"\nEm hãy đọc các thông tin về Tệp, Thư mục, Ổ đĩa ở trang 40, sau đó quan sát Hình 48 và cho biết biểu tượng nào là tệp, biểu tượng nào là thư mục?\n:::\n\n:::figure ref=\"Hình 48\" caption=\"Một số biểu tượng trên màn hình nền: Thư mục (Khoa hoc, Tieng Viet, Toan) và Tệp (Bai tap du an.ppt, Ke hoach hoc tap.docx, Thoi khoa bieu.pdf)\"\n:::\n\n<!-- page:41 -->\n- **Tệp**: Thông tin trong máy tính được lưu trữ thành các tệp (tệp văn bản, tệp hình ảnh, tệp video,...). Mỗi tệp đều có tên và biểu tượng.\n- **Thư mục**: Các tệp được sắp xếp trong các thư mục để dễ quản lí và tìm kiếm, giống như việc chúng ta sắp xếp các cuốn sách vào các ngăn. Mỗi thư mục có tên riêng và biểu tượng của thư mục thường là hình kẹp giấy màu vàng (Hình 49). Một thư mục có thể chứa các thư mục khác gọi là các thư mục con. Các thư mục con trong cùng thư mục không được trùng tên.\n- **Ổ đĩa**: Các thư mục và tệp được lưu trữ trong các ổ đĩa. Ổ đĩa thường được đặt tên là C:, D:, E:,... Ổ đĩa còn gọi là thư mục gốc.\n\n:::figure ref=\"Hình 49-50\" caption=\"Hình 49: Một số hình ảnh thư mục; Hình 50: Sơ đồ cây thư mục trên ổ đĩa Du lieu (D:)\"\n:::\n\nSử dụng sơ đồ hình cây, em có thể dễ dàng hình dung việc tổ chức lưu trữ thông tin trong máy tính (Hình 50).\n\n:::note\nỔ đĩa, thư mục và tệp trong máy tính được tổ chức, sắp xếp dưới dạng sơ đồ hình cây.\n:::\n\n:::question\n1. Câu nào sau đây là sai?\nA. Một ổ đĩa có thể chứa nhiều thư mục.\nB. Một thư mục có thể chứa nhiều tệp và thư mục con.\nC. Thư mục có thể chứa nhiều thư mục con cùng tên.\nD. Có thể có hai tệp cùng tên nằm ở hai thư mục khác nhau.\n2. Trong Hình 50, ổ đĩa tên là gì? Thư mục Truyen tranh chứa tệp và thư mục nào?\n:::\n\n<!-- page:42 -->\n### LUYỆN TẬP\n\n:::question\n1. Sơ đồ nào sau đây không phải là sơ đồ hình cây? (Hình A: Sơ đồ phân nhánh Môi trường sống; Hình B: Vòng tuần hoàn kén bướm; Hình C: Sơ đồ phân nhánh Môn học).\n2. Trong Hình 50, thư mục Co-nan nằm trong thư mục nào?\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\n1. Hãy vẽ sơ đồ hình cây biểu diễn sở thích của các thành viên trong gia đình em.\n2. Gia đình em có nhiều tệp ảnh chụp khi đi du lịch. Em hãy vẽ sơ đồ hình cây biểu diễn tên các thư mục để sắp xếp ảnh hợp lí.\n:::\n\n<!-- page:43 -->"
+    },
+    {
+      "metadata": {
+        "grade": 3,
+        "subject": "Tin học",
+        "strand": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "topic": "Chủ đề 3: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson_title": "Thực hành với tệp và thư mục trong máy tính",
+        "lesson_id": "VN_GDPT2018_G03_TINHOC_BAI09",
+        "curriculum": "GDPT 2018",
+        "book_id": "03-sgk-tin-hoc-3",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Mở được cửa sổ quản lí tệp và thư mục (File Explorer).",
+        "Tạo được thư mục mới và đặt tên phù hợp.",
+        "Đổi tên và xoá được thư mục khi cần thiết."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Cửa sổ làm việc với tệp và thư mục",
+          "type": "procedure",
+          "statement": "Sử dụng File Explorer để xem cấu trúc các ổ đĩa, di chuyển qua các thư mục và quản lí dữ liệu."
+        },
+        {
+          "concept": "Thao tác tạo, đổi tên, xoá thư mục",
+          "type": "procedure",
+          "statement": "Để tạo thư mục: chọn New Folder hoặc chuột phải chọn New -> Folder. Đổi tên thư mục bằng Rename hoặc F2. Xoá thư mục bằng lệnh Delete."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng xoá thư mục thì các tệp con bên trong vẫn còn nguyên ở vị trí cũ.",
+          "remediation": "Khi xoá một thư mục, tất cả các tệp và thư mục con nằm bên trong nó cũng sẽ bị xoá theo vào thùng rác."
+        }
+      ],
+      "full_transcript": "## Bài 9. Thực hành với tệp và thư mục trong máy tính\n\n:::objectives\n- Tìm hiểu được cấu trúc cây của một thư mục để biết nó chứa những thư mục con nào, những tệp nào.\n- Thực hiện được việc tạo, xoá, đổi tên thư mục.\n- Tìm được tệp ở thư mục cho trước theo yêu cầu.\n:::\n\n:::activity title=\"Khởi động\"\nAn: Buổi học trước được học về tệp và thư mục trong máy tính, hôm nay chúng ta được thực hành trên máy tính đấy.\nKhoa: Tớ đã vẽ sơ đồ hình cây biểu diễn các thư mục ảnh của gia đình tớ. Hôm nay tớ sẽ thực hành để tạo các thư mục này trên máy tính.\nAn: Tuyệt quá!\n:::\n\n### THỰC HÀNH VỚI TỆP VÀ THƯ MỤC\n\n:::activity title=\"Nhiệm vụ 1: Mở và tìm hiểu cấu trúc của một thư mục\"\nHƯỚNG DẪN:\n- Bước 1: Nháy đúp chuột vào biểu tượng This PC trên màn hình nền. Cửa sổ This PC mở ra có dạng như Hình 51.\n- Bước 2:\n  1. Nháy chuột vào This PC ở khung bên trái, quan sát khung bên phải.\n  2. Nháy đúp chuột vào ổ đĩa D: ở khung bên phải, quan sát để xem bên trong ổ đĩa D: chứa gì.\n:::\n\n<!-- page:44 -->\n:::figure ref=\"Hình 51\" caption=\"Cửa sổ làm việc với tệp và thư mục trong This PC với Khung bên trái và Khung bên phải\"\n:::\n\n:::activity title=\"Nhiệm vụ 2: Thực hiện thao tác với thư mục\"\na) Tạo thư mục mới theo cây thư mục ở Hình 52.\nb) Đổi tên thư mục Do-re-mon thành Hoang tu Ech.\nc) Xoá thư mục Co-nan.\n:::\n\n:::figure ref=\"Hình 52\" caption=\"Cây thư mục ổ đĩa D: gồm thư mục Truyen tranh (con: Do-re-mon, Co-nan, Trang Quynh) và Truyen co tich\"\n:::\n\nHƯỚNG DẪN:\na) Tạo một thư mục mới:\n- Bước 1: Trong khung bên trái của cửa sổ This PC, em nháy chuột vào ổ đĩa D:.\n- Bước 2: Trong dải lệnh Home, chọn lệnh New folder ở Hình 53.\n- Bước 3: Thư mục mới có tên mặc định là New folder ở Hình 54. Gõ tên thư mục, chẳng hạn là Truyen tranh. Nhấn phím Enter để kết thúc. Sau bước này, em đã tạo thư mục Truyen tranh trên ổ đĩa D:. Tương tự, em tạo thêm thư mục Truyen co tich ở ổ đĩa D:.\n- Bước 4: Nháy đúp chuột vào thư mục Truyen tranh ở khung bên phải để mở thư mục Truyen tranh. Tạo tiếp các thư mục mới là Do-re-mon, Trang Quynh và Co-nan.\n\n<!-- page:45 -->\n:::figure ref=\"Hình 53-54\" caption=\"Hình 53: Chọn lệnh New folder trên dải lệnh Home; Hình 54: Tạo thư mục mới và gõ tên\"\n:::\n\nb) Đổi tên thư mục Do-re-mon thành Hoang tu Ech:\n- Bước 1: Nháy chuột vào thư mục Do-re-mon để chọn.\n- Bước 2: Trong dải lệnh Home, chọn lệnh Rename ở Hình 55.\n- Bước 3: Gõ tên mới Hoang tu Ech. Nhấn phím Enter để kết thúc (Hình 56).\n\n:::figure ref=\"Hình 55-56\" caption=\"Hình 55: Chọn lệnh Rename trên dải lệnh Home; Hình 56: Đổi tên thư mục\"\n:::\n\nc) Xoá thư mục Co-nan:\n- Bước 1: Nháy chuột vào thư mục Co-nan.\n- Bước 2: Trong dải lệnh Home, chọn lệnh Delete ở Hình 57 (có thể nhấn phím Delete trên bàn phím).\nLưu ý: Em hãy cân nhắc kĩ trước khi quyết định xoá thư mục để tránh mất thông tin.\n\n:::figure ref=\"Hình 57\" caption=\"Chọn lệnh Delete trên dải lệnh Home\"\n:::\n\n<!-- page:46 -->\n:::activity title=\"Nhiệm vụ 3: Tìm tệp ở trong thư mục cho trước theo yêu cầu\"\nHƯỚNG DẪN:\n- Bước 1: Mở cửa sổ làm việc với tệp và thư mục.\n- Bước 2: Lần lượt mở các thư mục theo yêu cầu để đến được tệp cần tìm. Ta có thể mở các thư mục và thư mục con ở khung bên trái hoặc nháy đúp vào mỗi thư mục ở khung bên phải.\nVí dụ, để tìm tệp Anh.jpg trong thư mục Truyen tranh như cây thư mục Hình 58:\n1. Mở cửa sổ làm việc với tệp và thư mục, nháy chuột vào ổ đĩa D: ở khung bên trái.\n2. Tìm thư mục Truyen tranh ở khung bên phải, nháy đúp chuột vào thư mục Truyen tranh để mở, ta sẽ thấy tệp Anh.jpg.\nLưu ý: Mỗi máy tính sẽ có tên tệp và thư mục khác nhau, em hãy thực hiện theo hướng dẫn cụ thể của thầy, cô giáo.\n:::\n\n:::figure ref=\"Hình 58\" caption=\"Ví dụ cây thư mục trên ổ đĩa D: chứa thư mục Truyen tranh (chứa tệp Anh.jpg)\"\n:::\n\n### LUYỆN TẬP\n\n:::question\n1. Hãy tạo các thư mục theo sơ đồ hình cây biểu diễn cách sắp xếp sách trên giá như sau: GIA SACH CUA EM -> Truyen tho (Tho hoc tro, Truyen co tich, Truyen tranh); Sach vo (Sach giao khoa, Vo viet).\n- Đổi tên thư mục Truyen co tich thành Truyen thieu nhi.\n- Xoá thư mục Vo viet.\n2. Em hãy tìm một tệp nằm trong một thư mục ở ổ đĩa C: hoặc ổ đĩa D: của máy tính em đang thực hành.\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\nEm hãy tạo thư mục Anh chup và các thư mục con để lưu ảnh của mình một cách hợp lí.\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 3,
+        "subject": "Tin học",
+        "strand": "Đạo đức, pháp luật và văn hoá trong môi trường số",
+        "topic": "Chủ đề 4: Đạo đức, pháp luật và văn hoá trong môi trường số",
+        "lesson_title": "Bảo vệ thông tin khi dùng máy tính",
+        "lesson_id": "VN_GDPT2018_G03_TINHOC_BAI10",
+        "curriculum": "GDPT 2018",
+        "book_id": "03-sgk-tin-hoc-3",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết được thông tin cá nhân và gia đình cần được bảo vệ khi sử dụng máy tính và Internet.",
+        "Nêu được một số biện pháp cơ bản để bảo vệ thông tin cá nhân và mật khẩu.",
+        "Có ý thức không tự ý xem hoặc xoá dữ liệu của người khác."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Thông tin cá nhân cần bảo mật",
+          "type": "fact",
+          "statement": "Họ tên, địa chỉ nhà, số điện thoại, ngày sinh, tên trường lớp và mật khẩu tài khoản là thông tin riêng tư cần được giữ bí mật, không tuỳ tiện chia sẻ trên mạng."
+        },
+        {
+          "concept": "Quy tắc ứng xử và bảo vệ dữ liệu",
+          "type": "rule",
+          "statement": "Không chia sẻ mật khẩu cho người lạ, đặt mật khẩu khó đoán, và tôn trọng quyền riêng tư bằng cách không xem trộm hay thay đổi tệp tin của người khác."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Cho rằng việc cung cấp số điện thoại và địa chỉ nhà cho người quen trên mạng Internet là vô hại.",
+          "remediation": "Kẻ xấu có thể lợi dụng thông tin cá nhân để mạo danh hoặc gây nguy hiểm cho bản thân và gia đình; luôn hỏi ý kiến bố mẹ trước khi cung cấp thông tin."
+        }
+      ],
+      "full_transcript": "## Bài 10. Bảo vệ thông tin khi dùng máy tính\n\n:::objectives\n- Biết được thông tin cá nhân và gia đình có thể được lưu trữ và trao đổi nhờ máy tính.\n- Có ý thức bảo vệ thông tin cá nhân và gia đình khi giao tiếp qua máy tính; biết được việc người xấu có thể lợi dụng những thông tin này gây hại cho em và gia đình.\n:::\n\n:::activity title=\"Khởi động\"\nAn: Kẻ trộm có thể đột nhập vào nhà chúng ta để lấy trộm đồ. Tương tự, người xấu cũng có thể truy cập vào máy tính của chúng ta đấy.\nMinh: Đúng vậy. Chúng ta cần bảo vệ thông tin của mình và gia đình trong máy tính.\n:::\n\n### 1. LƯU TRỮ, TRAO ĐỔI THÔNG TIN NHỜ MÁY TÍNH\n\n:::activity title=\"Hoạt động 1: Thông tin được lưu trữ, trao đổi nhờ máy tính\"\n1. Những thông tin nào của em và gia đình có thể được lưu trữ trong máy tính?\n2. Theo em, những thông tin lưu trữ trong máy tính có thể gửi cho người khác được không? Nếu có thì gửi bằng cách nào?\n:::\n\nTuỳ mục đích sử dụng của mỗi người (học tập, làm việc, giải trí,...), nhiều thông tin của cá nhân em và gia đình có thể được lưu trữ trong máy tính, ví dụ: họ tên (Nguyễn Đăng Khoa), địa chỉ (P 515, E102, tập thể Đặng Tôn,...), ngày sinh (23/08/2013).\n\n<!-- page:48 -->\n:::figure ref=\"Hình 59\" caption=\"Thông tin có thể lưu trữ trong máy tính: Mật khẩu, Thông tin ngân hàng, Giọng nói, giọng hát, Số điện thoại, Ảnh, video\"\n:::\n\nThông tin lưu trữ trong máy tính có thể gửi đến các máy tính khác thông qua Internet hoặc các thiết bị lưu trữ như USB, thẻ nhớ,...\n\n:::figure ref=\"Hình 60\" caption=\"Các cách trao đổi thông tin: Thông qua thiết bị lưu trữ (USB, thẻ nhớ) hoặc Thông qua Internet\"\n:::\n\n:::note\nThông tin của em và gia đình có thể được lưu trữ trong máy tính.\nThông tin trong máy tính có thể được trao đổi nhờ thiết bị lưu trữ hoặc qua Internet.\n:::\n\n:::question\n1. Mỗi phát biểu dưới đây là Đúng hay Sai?\na) Máy tính có thể lưu trữ thông tin cá nhân. Khi cần thiết, chúng ta có thể gửi những thông tin đó đến máy tính khác.\nb) Chỉ có thể trao đổi thông tin giữa các máy tính khi có kết nối Internet.\nc) USB là thiết bị lưu trữ và trao đổi thông tin giữa các máy tính.\nd) Máy tính không có khả năng lưu trữ giọng nói của em.\n:::\n\n<!-- page:49 -->\n:::question\n2. Em muốn gửi ảnh đã lưu trong máy tính cho bạn. Em có thể sử dụng cách nào sau đây?\nA. Nhờ người lớn gửi tệp ảnh qua thư điện tử.\nB. Nhờ người lớn sao chép tệp ảnh vào USB, rồi gửi USB cho bạn.\nC. Cả A và B.\n:::\n\n### 2. BẢO VỆ THÔNG TIN KHI GIAO TIẾP QUA MÁY TÍNH\n\n:::activity title=\"Hoạt động 2: Làm gì để bảo vệ thông tin của em và gia đình?\"\nEm hãy thảo luận với các bạn trong nhóm để tìm ra cách bảo vệ thông tin lưu trữ trong máy tính hay trao đổi qua Internet.\n:::\n\nEm có thể sử dụng máy tính để trò chuyện, gửi thư, gửi tệp,... đến người khác. Trong quá trình trao đổi, thông tin có thể sẽ bị lộ ra bên ngoài nếu chúng ta không có ý thức bảo vệ.\n\nNếu thông tin đó rơi vào tay kẻ xấu thì chúng có thể lợi dụng để thực hiện các mục đích đen tối. Kẻ xấu có thể lấy địa chỉ, thông tin liên lạc của em để gửi lên các trang web có nội dung xấu, độc hại hoặc dụ dỗ, mời gọi các em tham gia các trò chơi trực tuyến. Kẻ xấu có thể sử dụng các thông tin bí mật của em để đe doạ, bắt nạt em trên Internet, thậm chí là lừa đảo, tống tiền gia đình em,...\n\nVì vậy, chúng ta cần có ý thức bảo vệ thông tin cá nhân và gia đình.\n\n:::figure ref=\"Hình 61\" caption=\"Kẻ xấu lợi dụng thông tin cá nhân để đe doạ, bắt nạt\"\n:::\n\n:::note\nBảo vệ thông tin cá nhân và gia đình: không cung cấp tên và địa chỉ cho người lạ, không gửi và nhận tệp từ người không quen biết, bảo vệ mật khẩu khi dùng máy tính.\n:::\n\n<!-- page:50 -->\n:::question\n1. Khi có thông tin cá nhân của em hoặc gia đình em thì người xấu có thể:\nA. Tìm đến em để thực hiện ý đồ xấu.\nB. Đăng tin nói xấu em hay gia đình em trên Internet.\nC. Mạo danh em hoặc các thành viên trong gia đình em để làm việc xấu.\nD. Tất cả các ý trên.\n2. Em không nên chia sẻ rộng rãi trên Internet những thông tin nào sau đây?\nA. Họ tên, địa chỉ của nhà em.\nB. Bài thơ em thích.\nC. Số điện thoại của bố.\nD. Nơi làm việc của mẹ.\n:::\n\n### LUYỆN TẬP\n\n:::question\n1. Em hãy kể tên ba ví dụ về thông tin của cá nhân hay gia đình có thể được lưu trữ trong máy tính.\n2. Em hãy ghép mỗi mục ở cột A với một mục thích hợp ở cột B.\n- Cột A: 1) Không tuỳ tiện cung cấp thông tin cá nhân; 2) Tìm hiểu cách sử dụng Internet hợp lí; 3) Đặt mật khẩu cho máy tính.\n- Cột B: a) giúp em có kĩ năng tự bảo vệ mình trên Internet; b) để người khác không thể tự ý sử dụng thông tin trong máy tính; c) vì người xấu có thể lợi dụng thông tin cá nhân gây hại cho em và gia đình.\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\n1. Nếu gia đình em có sử dụng máy tính, em hãy thảo luận với bố mẹ để cùng nhau thống nhất 3 đến 5 điều lưu ý cho cả gia đình khi trao đổi thông tin qua máy tính.\n2. Em hãy kể ví dụ về hậu quả của việc lộ thông tin cá nhân trên Internet mà em biết.\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 3,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 5: Ứng dụng tin học",
+        "lesson_title": "Bài trình chiếu của em",
+        "lesson_id": "VN_GDPT2018_G03_TINHOC_BAI11",
+        "curriculum": "GDPT 2018",
+        "book_id": "03-sgk-tin-hoc-3",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Khởi động được phần mềm trình chiếu và nhận biết các thành phần trên màn hình làm việc.",
+        "Tạo được trang chiếu mới, nhập văn bản đơn giản và chèn hình ảnh vào trang chiếu.",
+        "Lưu tệp bài trình chiếu và trình chiếu toàn màn hình."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Phần mềm trình chiếu",
+          "type": "definition",
+          "statement": "Phần mềm trình chiếu (như PowerPoint) dùng để tạo các trang chiếu phục vụ bài thuyết trình, cho phép kết hợp văn bản, hình ảnh, âm thanh và video sinh động."
+        },
+        {
+          "concept": "Các thao tác cơ bản trong phần mềm trình chiếu",
+          "type": "procedure",
+          "statement": "Khởi động phần mềm, tạo slide mới bằng New Slide, nhập chữ vào khung văn bản, chèn ảnh qua Insert -> Picture, trình chiếu toàn màn hình bằng phím F5 và lưu bài bằng lệnh Save."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng phần mềm trình chiếu chỉ để gõ văn bản tương tự như phần mềm soạn thảo văn bản thông thường.",
+          "remediation": "Bài trình chiếu hướng đến việc trình bày trực quan trước nhiều người, tập trung vào ý chính và kết hợp hình ảnh, bố cục trang chiếu sinh động."
+        }
+      ],
+      "full_transcript": "## Bài 11. Bài trình chiếu của em\n\n:::objectives\n- Nhận biết được biểu tượng của phần mềm trình chiếu và khởi động được phần mềm.\n- Tạo được tệp trình chiếu, thêm trang chiếu mới, gõ được một vài dòng văn bản đơn giản không dấu, đưa được hình ảnh vào một trang chiếu, lưu và đặt được tên cho tệp trình chiếu.\n:::\n\n:::activity title=\"Khởi động\"\nEm đã được học bài mà các thầy cô chiếu các hình ảnh, video,... trên bảng chiếu chưa? Các thầy cô giáo sử dụng phần mềm nào để tạo ra các trang chiếu đó nhỉ? Hôm nay chúng ta sẽ tìm hiểu phần mềm tạo ra các trang chiếu đó nhé!\n(Những hướng dẫn dưới đây sử dụng phần mềm Microsoft PowerPoint 2010 để minh hoạ).\n:::\n\n### THỰC HÀNH TẠO BÀI TRÌNH CHIẾU\n\n:::activity title=\"Nhiệm vụ 1: Nhận biết biểu tượng của phần mềm trình chiếu, khởi động phần mềm trình chiếu và quan sát các thành phần của màn hình làm việc\"\nHƯỚNG DẪN:\nNháy đúp chuột vào biểu tượng PowerPoint trên màn hình nền để khởi động phần mềm trình chiếu. Màn hình làm việc của phần mềm trình chiếu có dạng như sau:\n- Dải lệnh\n- Trang chiếu thu nhỏ\n- Vùng soạn thảo\n- Các khung văn bản để chứa nội dung\n:::\n\n:::figure ref=\"Hình 62\" caption=\"Màn hình làm việc của phần mềm trình chiếu\"\n:::\n\n<!-- page:52 -->\n:::activity title=\"Nhiệm vụ 2: Nhập văn bản, tạo trang mới và thêm hình ảnh vào trang chiếu về chủ đề các loài hoa\"\nHƯỚNG DẪN:\n- Bước 1: Nhập văn bản vào trang chiếu. Thông thường trang đầu tiên của bài trình chiếu có sẵn hai Khung văn bản. Nháy chuột vào Khung văn bản để nhập nội dung:\n  1. Nhập tiêu đề: HOA MAI\n  2. Nhập tên người trình bày: Cao Thu Trang\n- Bước 2: Thêm một trang chiếu:\n  1. Trong dải lệnh Home, nháy chuột vào nút lệnh New Slide.\n  2. Trang chiếu mới được tạo.\n:::\n\n:::figure ref=\"Hình 63-64\" caption=\"Hình 63: Nhập văn bản vào trang đầu tiên; Hình 64: Thêm trang chiếu mới\"\n:::\n\n<!-- page:53 -->\n- Bước 3: Thêm hình ảnh minh hoạ:\n  1. Trong dải lệnh Insert, nháy chuột vào nút lệnh Picture (Hình 65). Cửa sổ Insert Picture mở ra như Hình 66.\n  2. Chọn thư mục chứa tệp hình ảnh.\n  3. Chọn tệp hình ảnh muốn chèn (ví dụ: hoa_mai.jpg).\n  4. Nháy chuột vào nút Insert.\n- Bước 4: Điều chỉnh kích thước và vị trí của hình ảnh trên trang chiếu. Khi chèn hình ảnh vào trang chiếu, hình ảnh có thể chưa đúng vị trí hoặc kích thước mong muốn. Em có thể điều chỉnh kích thước của hình ảnh như sau:\n  1. Nháy chuột để chọn hình ảnh. Hình ảnh được chọn sẽ có 8 nút tròn.\n  2. Di chuyển con trỏ chuột đến nút tròn ở góc đến khi con trỏ chuột có dạng mũi tên hai chiều thì kéo thả chuột để phóng to hoặc thu nhỏ hình ảnh.\n:::\n\n:::figure ref=\"Hình 65-66\" caption=\"Hình 65: Chọn nút lệnh để chèn hình ảnh; Hình 66: Cửa sổ Insert Picture\"\n:::\n\n<!-- page:54 -->\nEm cũng có thể thay đổi vị trí của hình ảnh như sau:\n1. Di chuyển con trỏ chuột vào hình ảnh đến khi con trỏ chuột có dạng mũi tên bốn chiều.\n2. Kéo thả chuột để di chuyển hình ảnh đến vị trí thích hợp.\n\nNhập thêm văn bản: \"Hoa to: 3cm - 5cm\", \"Cao: 100cm - 125cm\". Kết quả có thể như Hình 67.\n\n:::figure ref=\"Hình 67\" caption=\"Kết quả chèn hình ảnh vào trang chiếu và Nút trình chiếu\"\n:::\n\n:::note\nLưu ý:\n- Nhấn phím F5 (hoặc nháy chuột vào nút Slide show) để trình chiếu toàn màn hình. Nhấn phím mũi tên trái để quay lại trang chiếu trước, nhấn phím mũi tên phải để chuyển sang trang chiếu tiếp theo. Nhấn phím Esc để tắt chế độ trình chiếu.\n- Nếu gõ sai, em nhấn phím Backspace để xoá.\n:::\n\n<!-- page:55 -->\n:::activity title=\"Nhiệm vụ 3: Lưu bài trình chiếu\"\nHƯỚNG DẪN:\nTrong bảng chọn File, chọn lệnh Save. Cửa sổ Save As hiện ra tương tự như sau:\n1. Chọn thư mục lưu tệp.\n2. Nhập tên tệp (ví dụ: Hoa mai).\n3. Nháy chuột vào nút Save để lưu.\n:::\n\n:::figure ref=\"Hình 68\" caption=\"Lưu bài trình chiếu trong cửa sổ Save As\"\n:::\n\n### LUYỆN TẬP\n\n:::question\nEm hãy tạo bài trình chiếu có 2 đến 3 trang để giới thiệu về trường em với các yêu cầu sau:\na) Trang chiếu có tên trường.\nb) Trang chiếu có hình ảnh của trường.\nc) Trình chiếu toàn màn hình.\nd) Lưu bài trình chiếu vào thư mục phù hợp trong máy tính.\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\nEm hãy tạo bài trình chiếu về sở thích của mình và chia sẻ với các bạn.\n:::\n\n<!-- page:56 -->"
+    },
+    {
+      "metadata": {
+        "grade": 3,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 5: Ứng dụng tin học",
+        "lesson_title": "Tìm hiểu về thế giới tự nhiên",
+        "lesson_id": "VN_GDPT2018_G03_TINHOC_BAI12",
+        "curriculum": "GDPT 2018",
+        "book_id": "03-sgk-tin-hoc-3",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận thấy máy tính giúp con người quan sát và học hỏi về thế giới tự nhiên trực quan, sinh động.",
+        "Sử dụng được phần mềm giáo dục để tìm hiểu kiến thức khoa học (Hệ Mặt Trời, vòng đời động vật).",
+        "Kể lại được những hiểu biết mới sau khi trải nghiệm phần mềm."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Ứng dụng máy tính trong học tập và khám phá",
+          "type": "fact",
+          "statement": "Các phần mềm giáo dục mô phỏng trực quan giúp người học quan sát những sự vật, hiện tượng khó thấy trong thực tế như các hành tinh trong vũ trụ hay chu trình sinh trưởng của sinh vật."
+        },
+        {
+          "concept": "Tương tác học tập với phần mềm mô phỏng",
+          "type": "procedure",
+          "statement": "Thao tác kéo thả, điều khiển nhân vật và chọn câu đố trên phần mềm giúp tiếp thu kiến thức chủ động và ghi nhớ sâu sắc hơn."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Xem phần mềm học tập mô phỏng chỉ thuần tuý là trò chơi điện tử để giải trí.",
+          "remediation": "Phần mềm giáo dục lồng ghép kiến thức khoa học vào các trò chơi tương tác, mục tiêu chính là giúp học sinh khám phá và tiếp thu kiến thức tự nhiên."
+        }
+      ],
+      "full_transcript": "## Bài 12. Tìm hiểu về thế giới tự nhiên\n\n:::objectives\n- Nhận thấy nhờ sử dụng máy tính mà con người quan sát được và biết thêm về thế giới tự nhiên một cách sinh động và trực quan.\n- Kể lại được những hiểu biết mới đã học được sau khi quan sát.\n:::\n\n:::activity title=\"Khởi động\"\nKhoa: Cuối tuần này là đến lượt nhóm mình tổ chức trò chơi trong hội vui học tập. Chúng mình mượn sách ở thư viện để tìm kiếm thông tin về Hệ Mặt Trời, các loài động vật, thực vật và làm câu hỏi nhé.\nMinh: Để có tư liệu sinh động mình sẽ mượn bố máy ảnh để quay phim và chụp ảnh.\nAn: Máy ảnh chụp được động vật và thực vật nhưng chụp Hệ Mặt Trời thì khó lắm.\nKhoa: Chúng ta hãy nhờ người lớn dùng máy tính có kết nối Internet để tìm kiếm hình ảnh, đoạn phim hoặc phần mềm trò chơi,... Máy tính sẽ giúp chúng ta khám phá thế giới tự nhiên.\n:::\n\n### KHÁM PHÁ THẾ GIỚI TỰ NHIÊN VỚI PHẦN MỀM\n\n:::activity title=\"Nhiệm vụ 1: Mở phần mềm khám phá thế giới tự nhiên và tìm hiểu về Hệ Mặt Trời\"\nHƯỚNG DẪN:\n- Bước 1: Nháy đúp chuột vào biểu tượng phần mềm Kids Games Learning Science, màn hình của phần mềm mở ra như sau: Thông tin dành cho phụ huynh, Bảng nhãn dán khen thưởng (Hình 69).\n:::\n\n:::figure ref=\"Hình 69\" caption=\"Màn hình phần mềm Kids Games Learning Science\"\n:::\n\n<!-- page:57 -->\n- Bước 2: Nháy chuột vào biểu tượng Space Mission để tìm hiểu Hệ Mặt Trời.\n- Bước 3: Nháy chuột vào hình tương ứng để chọn nhân vật (Hình 70).\n- Bước 4: Kéo thả các bộ phận vào đúng vị trí để lắp ráp tên lửa (Hình 71).\n- Bước 5: Nháy chuột vào hình Kim tinh trong Hệ Mặt Trời (Hình 72: gồm Thổ tinh, Kim tinh, Thuỷ tinh, Hải Vương tinh, Thiên Vương tinh, Hoả tinh, Trái Đất, Mộc tinh).\n- Bước 6: Nháy chuột sang trái hoặc sang phải tên lửa để điều khiển tên lửa lấy sao hoặc tránh các thiên thạch và các vật thể bay khác (Hình 73).\n- Bước 7: Quan sát hành tinh em đã chọn khi tên lửa về đích (Hình 74).\n:::\n\n:::figure ref=\"Hình 70-72\" caption=\"Hình 70: Chọn nhân vật; Hình 71: Lắp ráp tên lửa; Hình 72: Chọn hành tinh trong Hệ Mặt Trời\"\n:::\n\n<!-- page:58 -->\n:::figure ref=\"Hình 73-74\" caption=\"Hình 73: Điều khiển tên lửa (Khoảng cách đến hành tinh đã chọn, Số sao thu được); Hình 74: Quan sát hành tinh đã chọn (Welcome to Venus)\"\n:::\n\n- Bước 8: Em hãy ghi lại một số đặc điểm của Kim tinh mà em quan sát và đọc được vào vở.\n\n:::activity title=\"Nhiệm vụ 2: Khám phá vòng đời của động vật\"\nHƯỚNG DẪN:\n- Bước 1: Nháy chuột vào biểu tượng quả địa cầu.\n- Bước 2: Chọn khám phá vòng đời của loài sâu bướm.\n- Bước 3: Chọn hình ảnh và kéo thả vào vị trí tương ứng (Hình 75: Eggs - Những quả trứng, Caterpillar - Sâu bướm, Pupa - Con nhộng, Butterfly - Con bướm).\n- Bước 4: Em hãy ghi lại các giai đoạn phát triển của loài sâu bướm vào vở.\n:::\n\n:::figure ref=\"Hình 75\" caption=\"Đưa hình vào vị trí đúng trong vòng đời của bướm (Thoát, Chọn loài động vật khác)\"\n:::\n\n<!-- page:59 -->\n:::activity title=\"Nhiệm vụ 3: Kể lại những gì em quan sát được khi sử dụng phần mềm\"\nHƯỚNG DẪN:\nEm hãy trao đổi với bạn và kể cho nhau về thế giới tự nhiên mà em vừa khám phá, cùng nhau trả lời một số câu hỏi sau:\n1. Nhờ sử dụng máy tính, em đã quan sát được Kim tinh trong Hệ Mặt Trời. Nó có đặc điểm gì?\nA. Kim tinh là hành tinh có kích thước lớn nhất.\nB. Kim tinh là hành tinh sáng nhất và nóng nhất.\nC. Kim tinh là hành tinh gần Mặt Trời nhất.\n2. Vòng đời của bướm gồm mấy giai đoạn phát triển? Đó là những giai đoạn nào?\nA. Ba giai đoạn: trứng, sâu bướm, bướm.\nB. Bốn giai đoạn: trứng, sâu bướm, kén, nhộng.\nC. Bốn giai đoạn: trứng, sâu bướm, nhộng, bướm.\n:::\n\n### LUYỆN TẬP\n\n:::question\n1. Em hãy sử dụng phần mềm để quan sát các hành tinh trong Hệ Mặt Trời: Thuỷ tinh, Trái Đất, Hoả tinh, Mộc tinh, Thổ tinh, Thiên Vương tinh, Hải Vương tinh.\n2. Em hãy sử dụng phần mềm để quan sát vòng đời của các loài động vật như gà, cá, rùa, bọ rùa, ếch.\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\nEm hãy khám phá tiếp các nội dung trong phần mềm để hiểu thêm về thế giới tự nhiên nhé (Hình 76).\n:::\n\n:::figure ref=\"Hình 76\" caption=\"Các nội dung khám phá trong phần mềm Kids Games Learning Science\"\n:::\n\n<!-- page:60 -->"
+    },
+    {
+      "metadata": {
+        "grade": 3,
+        "subject": "Tin học",
+        "strand": "Ứng dụng tin học",
+        "topic": "Chủ đề 5: Ứng dụng tin học",
+        "lesson_title": "Luyện tập sử dụng chuột",
+        "lesson_id": "VN_GDPT2018_G03_TINHOC_BAI13",
+        "curriculum": "GDPT 2018",
+        "book_id": "03-sgk-tin-hoc-3",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Cầm chuột đúng cách và linh hoạt.",
+        "Thực hiện thành thạo các thao tác chuột: di chuyển, nháy chuột, kéo thả, nháy nút phải, nháy đúp và lăn nút cuộn.",
+        "Sử dụng phần mềm luyện chuột để nâng cao tốc độ và độ chính xác."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Kĩ năng thao tác chuột máy tính",
+          "type": "procedure",
+          "statement": "Luyện tập thao tác chuột qua các cấp độ: di chuyển trỏ chuột chính xác, nháy đơn chọn đối tượng, nháy đúp mở tệp/phần mềm, nháy phải mở menu ngữ cảnh, kéo thả di chuyển vật thể, và lăn nút cuộn để cuộn trang."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Dùng lực quá mạnh hoặc nhấc chuột lên khỏi mặt bàn khi di chuyển con trỏ.",
+          "remediation": "Giữ tay thả lỏng nhẹ nhàng trên thân chuột, rê chuột phẳng trên mặt bàn di để điều khiển con trỏ chính xác."
+        }
+      ],
+      "full_transcript": "## Bài 13. Luyện tập sử dụng chuột\n\n:::objectives\n- Cầm chuột đúng cách.\n- Thực hiện được các thao tác với chuột: di chuyển chuột, nháy chuột, kéo thả chuột, nháy nút phải chuột, nháy đúp chuột, sử dụng nút cuộn của chuột.\n- Nhận thấy phần mềm đã hướng dẫn thao tác đúng với chuột máy tính.\n:::\n\n:::activity title=\"Khởi động\"\nHình nào sau đây minh hoạ cách cầm chuột đúng? (Hình A, Hình B, Hình C).\nEm hãy cầm chuột đúng cách, thực hiện thật chính xác và nhanh chóng các thao tác với chuột.\n:::\n\n### LUYỆN TẬP CÁC THAO TÁC VỚI CHUỘT\n\n:::activity title=\"Nhiệm vụ 1: Thực hành đúng thao tác di chuyển chuột, kéo thả chuột, nháy chuột, nháy nút phải chuột, nháy đúp chuột\"\nHƯỚNG DẪN:\n- Bước 1: Nháy đúp chuột vào biểu tượng Basic Mouse Skills trên màn hình nền để khởi động phần mềm luyện tập chuột Basic Mouse Skills.\n- Bước 2: Khi màn hình phần mềm hiện ra, nhấn phím bất kì trên bàn phím hoặc nháy chuột để bắt đầu.\n- Bước 3: Trên màn hình sẽ xuất hiện một hình vuông, nhiệm vụ của em là di chuyển con trỏ chuột đến vị trí hình vuông đó và thực hiện thao tác tương ứng với chuột.\n:::\n\n<!-- page:61 -->\n:::figure ref=\"Hình 77\" caption=\"Màn hình luyện tập với chuột (Thông báo làm đúng, Xếp hạng lượt luyện tập, Số điểm cho lần thao tác, Mức tiếp theo)\"\n:::\n\nPhần mềm Basic Mouse Skills có các bài tập theo 5 mức:\n- Mức 1: Luyện thao tác di chuyển chuột.\n- Mức 2: Luyện thao tác nháy chuột.\n- Mức 3: Luyện thao tác nháy đúp chuột.\n- Mức 4: Luyện thao tác nháy nút phải chuột.\n- Mức 5: Luyện thao tác kéo thả chuột.\n\nVới mỗi mức, phần mềm quy định 10 lần luyện tập. Phần mềm sẽ tính điểm cho từng mức và thông báo tổng số điểm khi em hoàn thành xong cả 5 mức.\n- Ở các mức 1, 2, 3, 4 trên màn hình sẽ xuất hiện một hình vuông. Các hình vuông sẽ xuất hiện ngẫu nhiên trên màn hình với kích thước ngày càng nhỏ. Kết thúc mỗi mức độ, em sẽ nhận được thông báo. Nhấn phím bất kì để chuyển sang mức tiếp theo.\n- Ở mức 5, trên màn hình sẽ có một cửa sổ nhỏ và một biểu tượng. Nhiệm vụ của em là kéo thả biểu tượng vào trong cửa sổ nhỏ đó.\n\n:::figure ref=\"Hình 78\" caption=\"Màn hình luyện tập kéo thả chuột ở Mức 5 (Biểu tượng Notes.doc, Cửa sổ nhỏ My Documents)\"\n:::\n\n<!-- page:62 -->\n- Nhấn phím N để chuyển sang mức tiếp theo.\n- Nhấn phím F2 để luyện tập lại từ đầu.\n- Nhấn phím Q để kết thúc luyện tập.\n- Bước 4: Tổng kết. Khi kết thúc 5 mức luyện tập, phần mềm sẽ đưa ra tổng điểm của em (Hình 79: Tổng điểm ghi được, Luyện tập lại Try Again, Thoát khỏi phần mềm Quit).\n:::\n\n:::figure ref=\"Hình 79\" caption=\"Màn hình tổng kết điểm trong Basic Mouse Skills\"\n:::\n\nHãy luyện tập ba lần, ghi kết quả vào vở theo mẫu dưới đây để theo dõi sự tiến bộ của mình: Lần luyện tập (1, 2, 3) - Tổng điểm ghi được.\n\n:::activity title=\"Nhiệm vụ 2: Sử dụng nút cuộn chuột để chuyển giữa các trang chiếu của bài trình chiếu\"\nHƯỚNG DẪN:\n- Bước 1: Tìm tệp trình chiếu mà em đã hoàn thành ở bài 11.\n- Bước 2: Nháy đúp chuột vào tệp để mở bài trình chiếu đó.\n:::\n\n<!-- page:63 -->\n- Bước 3: Đưa con trỏ chuột vào vùng soạn thảo, lăn nút cuộn tiến, lùi và theo dõi các thay đổi trên màn hình.\nTự khám phá và ghép mỗi mục ở cột Thao tác với một mục thích hợp ở cột Tác dụng:\n- Cột Thao tác: 1) Lăn nút cuộn tiến; 2) Lăn nút cuộn lùi.\n- Cột Tác dụng: a) Chuyển tới trang chiếu sau trang chiếu hiện tại; b) Chuyển tới trang chiếu trước trang chiếu hiện tại.\n- Bước 4: Đóng phần mềm trình chiếu khi kết thúc luyện tập.\n:::\n\n### LUYỆN TẬP\n\n:::question\n1. Tiếp tục thực hành các thao tác với chuột bằng phần mềm Basic Mouse Skills để ghi được số điểm cao nhất. Nếu em chưa thành thạo thao tác ở mức luyện tập nào đó, hãy nhấn phím N để chuyển tới luyện tập riêng với mức đó.\n2. Em có thể luyện tập các thao tác với chuột bằng các phần mềm trò chơi khác dưới sự hướng dẫn của thầy, cô giáo.\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\n1. Em cần sử dụng thao tác nháy đúp chuột trong những tình huống nào sau đây?\nA. Khởi động một phần mềm trên màn hình nền.\nB. Chọn lệnh New Folder trên dải lệnh Home của cửa sổ làm việc với tệp và thư mục để tạo thư mục mới.\nC. Mở một thư mục trên máy tính.\n2. Hãy cho ví dụ về một tình huống mà em cần thao tác nháy nút phải chuột hoặc dùng nút cuộn chuột khi sử dụng máy tính.\n:::"
+    },
+    {
+      "metadata": {
+        "grade": 3,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson_title": "Em thực hiện công việc như thế nào?",
+        "lesson_id": "VN_GDPT2018_G03_TINHOC_BAI14",
+        "curriculum": "GDPT 2018",
+        "book_id": "03-sgk-tin-hoc-3",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nêu được ví dụ công việc hằng ngày thực hiện theo từng bước tuần tự.",
+        "Nhận biết được lợi ích của việc chia một việc lớn thành các việc nhỏ hơn.",
+        "Biết chia một công việc quen thuộc thành các bước nhỏ theo thứ tự hợp lí."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Thực hiện công việc theo từng bước tuần tự",
+          "type": "rule",
+          "statement": "Nhiều công việc trong đời sống được thực hiện qua một dãy các bước nhỏ sắp xếp theo thứ tự nhất định; làm đúng trình tự giúp công việc hoàn thành hiệu quả."
+        },
+        {
+          "concept": "Chia nhỏ công việc (phân rã bài toán)",
+          "type": "procedure",
+          "statement": "Chia một việc phức tạp thành nhiều việc nhỏ hơn giúp dễ hiểu, dễ quản lí và dễ thực hiện; khi tất cả các việc nhỏ hoàn thành thì việc lớn ban đầu cũng được hoàn thành."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng thứ tự các bước trong mọi công việc đều có thể xáo trộn tuỳ ý.",
+          "remediation": "Đa số các công việc đòi hỏi thứ tự logic bắt buộc (ví dụ: phải mở nắp bút trước khi bơm mực, phải thức dậy trước khi rửa mặt)."
+        }
+      ],
+      "full_transcript": "## Bài 14. Em thực hiện công việc như thế nào?\n\n:::objectives\n- Nêu được một số công việc hằng ngày có thể thực hiện theo từng bước, mỗi bước là một việc nhỏ, các bước phải được sắp xếp theo thứ tự.\n- Nhận biết được nên chia một việc thành những việc nhỏ hơn để dễ hiểu và dễ thực hiện.\n- Nêu được ví dụ về một việc có thể chia thành những việc nhỏ hơn.\n:::\n\n:::activity title=\"Khởi động\"\nMỗi buổi sáng, khi chuông đồng hồ báo thức reo là An bắt đầu thực hiện công việc trước khi đi học. Hình 80 cho biết những việc mà An thường làm: Thức dậy, Vệ sinh cá nhân, Thay quần áo, Ăn sáng, Đi giày dép.\n1. Em hãy sắp thứ tự thực hiện những việc đó.\n2. Em hãy kể những việc em thường làm vào mỗi buổi sáng trước khi đi học theo đúng thứ tự mà em đã thực hiện?\n:::\n\n:::figure ref=\"Hình 80\" caption=\"Những việc thường làm trước khi đi học\"\n:::\n\n### 1. THỰC HIỆN CÔNG VIỆC THEO TỪNG BƯỚC\n\nTrong Hoạt động 1, mỗi buổi sáng bạn An thực hiện các việc theo từng bước, mỗi bước là một việc nhỏ. Các bước phải được thực hiện theo một thứ tự nhất định. Ví dụ, bạn An phải Thức dậy rồi mới Vệ sinh cá nhân, phải Đi giày dép trước khi đi học.\n\n<!-- page:65 -->\nThực hiện theo đúng thứ tự đã sắp xếp thì công việc sẽ dễ dàng hoàn thành.\n\n:::note\nCó nhiều công việc được thực hiện theo từng bước, mỗi bước là một việc nhỏ và các bước phải được sắp xếp theo một thứ tự nhất định.\n:::\n\n:::question\n1. Em hãy xếp mỗi việc sau với một bước vẽ hình cho thích hợp:\na) Vẽ cánh cửa ra vào.\nb) Vẽ hai cửa sổ.\nc) Vẽ khung và mái nhà.\nd) Vẽ khung cửa ra vào.\n(Bước 1: Khung và mái nhà; Bước 2: Thêm khung cửa ra vào; Bước 3: Thêm cánh cửa ra vào; Bước 4: Thêm hai cửa sổ).\n2. Dựa vào các hình vẽ sau, em hãy nêu các bước thực hiện vẽ máy bay (Hình: a - thân máy bay, b - thêm cánh lớn, c - thêm cánh đuôi, d - tô màu hoàn chỉnh).\n:::\n\n### 2. CHIA MỘT VIỆC THÀNH NHỮNG VIỆC NHỎ HƠN\n\n:::activity title=\"Hoạt động 2: Chia một việc thành những việc nhỏ hơn\"\nEm hãy giúp bạn An chia việc đánh răng thành các bước, mỗi bước là một việc nhỏ hơn.\n:::\n\n<!-- page:66 -->\nKhi thực hiện một việc, chúng ta có thể chia việc đó thành những việc nhỏ hơn để dễ hiểu và dễ thực hiện. Hoàn thành các việc nhỏ thì việc ban đầu cũng hoàn thành.\n\nVí dụ, việc Đánh răng có thể thực hiện theo năm bước, mỗi bước là một việc nhỏ, các bước được sắp xếp theo một thứ tự nhất định:\n1. Chuẩn bị\n2. Lấy kem đánh răng\n3. Chải răng\n4. Súc miệng\n5. Rửa sạch bàn chải\n\n:::figure ref=\"Hình 81\" caption=\"Việc đánh răng gồm 5 bước\"\n:::\n\nViệc Chải răng lại có thể chia thành các việc nhỏ hơn: Chải răng cửa, Chải răng hàm trái, Chải răng hàm phải (Hình 82).\n\n:::figure ref=\"Hình 82\" caption=\"Sơ đồ phân chia việc chải răng\"\n:::\n\n:::note\nMột việc có thể chia thành những việc nhỏ hơn.\nChia một việc thành những việc nhỏ giúp chúng ta dễ hiểu và dễ thực hiện.\n:::\n\n:::question\n1. Hằng ngày, lớp em đều thực hiện việc trực nhật. Em hãy chia việc trực nhật lớp thành những việc nhỏ hơn để phân công cho mỗi bạn trong nhóm thực hiện.\n2. Em hãy nêu ví dụ về một việc có thể chia thành những việc nhỏ hơn.\n:::\n\n<!-- page:67 -->\n### LUYỆN TẬP\n\n:::question\n1. Các bước sau đây mô tả công việc gì? Em hãy nêu việc được thực hiện ở mỗi bước.\n- Bước 1: Mở nắp bút mực.\n- Bước 2: Bơm mực từ lọ mực vào bút.\n- Bước 3: Lau sạch ngòi bút.\n- Bước 4: Đóng nắp bút.\n2. Rô-bốt có khả năng thực hiện các lệnh: tiến 1 ô, quay trái và quay phải.\na) Rô-bốt đang ở vị trí như Hình 83a, em hãy chỉ dẫn để rô-bốt di chuyển về đích (ô có cờ).\nb) Rô-bốt đang ở vị trí như Hình 83b, nhiệm vụ của rô-bốt là đến ô có quyển sách, rồi di chuyển về đích. Rô-bốt phải thực hiện những việc gì? Em hãy đưa ra chỉ dẫn giúp rô-bốt thực hiện những việc đó.\n:::\n\n:::figure ref=\"Hình 83a-83b\" caption=\"Hình 83a: Rô-bốt về đích; Hình 83b: Rô-bốt đến ô có quyển sách, rồi về đích\"\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\n1. Em hãy chia việc chuẩn bị bài và đồ dùng học tập cho ngày hôm sau thành những việc nhỏ. Trong mỗi việc nhỏ, em hãy liệt kê các bước thực hiện.\nGợi ý: Những việc nhỏ: xem trước bài học, chuẩn bị đồ dùng học tập, soạn sách vở theo thời khoá biểu,...\n2. Trò chơi: Chia mỗi tổ thành hai nhóm, một nhóm nêu tên một việc và nhóm còn lại đưa ra các bước thực hiện việc đó. Ví dụ, một nhóm đưa ra việc vẽ một cái máy bay. Nhóm thứ hai liệt kê các bước cần thiết để vẽ máy bay. Đổi vai trò của hai nhóm trong lượt chơi tiếp theo. Sau hai lượt chơi, hai nhóm cùng thảo luận xem trình tự của các bước có thể thay đổi không.\n:::\n\n<!-- page:68 -->"
+    },
+    {
+      "metadata": {
+        "grade": 3,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson_title": "Công việc được thực hiện theo điều kiện",
+        "lesson_id": "VN_GDPT2018_G03_TINHOC_BAI15",
+        "curriculum": "GDPT 2018",
+        "book_id": "03-sgk-tin-hoc-3",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Nhận biết một việc có được thực hiện hay không phụ thuộc vào điều kiện cụ thể.",
+        "Sử dụng được cấu trúc câu 'Nếu ... thì ...' để diễn đạt hành động có điều kiện.",
+        "Xác định được điều kiện và hành động tương ứng trong tình huống thực tế."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Hành động phụ thuộc điều kiện",
+          "type": "definition",
+          "statement": "Trong cuộc sống và trong lập trình, có những hành động chỉ được thực thi khi một điều kiện xác định thoả mãn."
+        },
+        {
+          "concept": "Cấu trúc điều kiện Nếu ... thì ...",
+          "type": "rule",
+          "statement": "Cấu trúc 'Nếu [điều kiện xảy ra] thì [thực hiện hành động]' dùng để biểu đạt mối quan hệ nhân quả và rẽ nhánh logic."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nhầm lẫn giữa điều kiện (nguyên nhân) và việc cần làm (kết quả/hành động).",
+          "remediation": "Vế sau từ 'Nếu' là điều kiện kiểm tra, vế sau từ 'thì' là hành động được thực hiện khi điều kiện đó đúng."
+        }
+      ],
+      "full_transcript": "## Bài 15. Công việc được thực hiện theo điều kiện\n\n:::objectives\n- Biết một việc có được thực hiện hay không tuỳ thuộc vào điều kiện.\n- Sử dụng được cách nói \"Nếu ... thì ...\" để diễn đạt một việc có được thực hiện hay không tuỳ thuộc vào điều kiện.\n:::\n\n:::activity title=\"Khởi động\"\nEm hãy quan sát hai tình huống sau và trả lời câu hỏi:\n1. Chuẩn bị đi học, em thấy trời mưa, em sẽ chọn đồ vật nào trên móc treo?\n2. Đèn giao thông dành cho người đi bộ màu gì thì em có thể sang đường?\n:::\n\n### 1. CÔNG VIỆC TUỲ THUỘC VÀO ĐIỀU KIỆN\n\nTrong cuộc sống, có những việc chúng ta chỉ thực hiện nếu một điều kiện nào đó xảy ra. Ví dụ, chuẩn bị đi học, thấy trời mưa nên em mặc áo mưa để không bị ướt. Như vậy, việc mặc áo mưa tuỳ thuộc vào điều kiện trời có mưa hay không.\n\n<!-- page:69 -->\nĐang đi đến ngã tư có đèn tín hiệu giao thông, em dừng lại hay đi tiếp phụ thuộc vào màu đèn giao thông dành cho người đi bộ.\n\n:::note\nCó những việc được thực hiện hay không tuỳ thuộc vào một điều kiện nào đó có xảy ra hay không.\n:::\n\n:::question\n1. Em hãy ghép mỗi mục ở cột A với một mục thích hợp ở cột B.\n- Cột A: 1) Gặp cô giáo; 2) Giặt xong quần áo; 3) Bị sốt; 4) Bút bị hết mực.\n- Cột B: a) bơm mực; b) cặp nhiệt độ; c) phơi quần áo; d) em nói \"Em chào cô ạ!\".\n2. Mỗi việc sau đây được thực hiện nếu điều gì xảy ra?\na) Gọi số điện thoại bảo vệ trẻ em 111.\nb) Gọi số điện thoại cứu nạn 112.\nc) Gọi số điện thoại cho cảnh sát 113.\nd) Gọi số điện thoại báo cháy 114.\ne) Gọi số điện thoại cấp cứu 115.\n:::\n\n### 2. SỬ DỤNG CÁCH NÓI \"NẾU .... THÌ ...\"\n\n:::activity title=\"Hoạt động 2: Nếu ... thì...\"\nHôm nay là Chủ nhật, Khoa dự định buổi chiều sẽ đá bóng cùng các bạn. Việc đá bóng của bạn Khoa có diễn ra hay không phụ thuộc vào thời tiết. Em hãy chọn cách nói \"Nếu ... thì ...\" để diễn đạt dự định của bạn Khoa cho phù hợp.\n:::\n\n<!-- page:70 -->\nChúng ta sử dụng cách nói \"Nếu ... thì ...\" để diễn đạt một việc có được thực hiện hay không tuỳ thuộc vào một điều kiện có xảy ra hay không. Ví dụ: \"Nếu trời không mưa thì Khoa sẽ đi đá bóng\".\n- Điều kiện: Nếu trời không mưa\n- Việc: thì Khoa sẽ đi đá bóng.\n\n:::note\nNếu &lt;điều kiện xảy ra&gt; thì &lt;thực hiện việc&gt;.\n:::\n\n:::question\nEm hãy ghép mỗi mục ở cột A với một mục thích hợp ở cột B để được câu \"Nếu ... thì ...\".\n- Cột A:\n  1) Nếu đồng hồ báo thức vào buổi sáng\n  2) Nếu phát hiện phích cắm của máy tính bị lỏng hoặc tuột\n  3) Nếu đèn giao thông chuyển sang màu đỏ\n  4) Nếu máy tính bị bụi bẩn\n- Cột B:\n  a) thì em phải thông báo cho người lớn biết.\n  b) thì em phải dừng lại.\n  c) thì em dùng khăn mềm hoặc chổi phủi bụi để vệ sinh máy tính.\n  d) thì em sẽ thức dậy.\n:::\n\n### LUYỆN TẬP\n\n:::question\n1. Em hãy chuyển mỗi câu sau đây thành cách nói \"Nếu ... thì ...\":\na) Khi đang sử dụng máy tính em phát hiện mùi khét từ dây điện, em cần chạy ra ngoài và báo với người lớn.\nb) Khi em đi học muộn, lớp em sẽ bị trừ điểm thi đua.\nc) Khi đi bộ đi học, em cần đi trên vỉa hè.\nd) Khi máy tính xách tay báo hiệu sắp hết pin, em cần thông báo cho người lớn để cắm dây sạc.\n2. Em hãy cho ví dụ một số việc hằng ngày có thực hiện hay không tuỳ thuộc vào điều kiện.\n:::\n\n<!-- page:71 -->\n:::question\n3. Rô-bốt có khả năng bước từng bước về phía trước, mỗi bước là một ô và có thể quay trái, quay phải. Nhiệm vụ của rô-bốt là di chuyển đến ô chứa sách hoặc quả cầu, sau đó di chuyển về ô đích (ô có cờ).\na) Nếu đi đến ô chứa quyển sách rồi về ô đích thì rô-bốt đi như thế nào?\nb) Nếu đi đến ô chứa quả cầu rồi về ô đích thì rô-bốt đi thế nào?\n:::\n\n:::figure ref=\"Hình 84\" caption=\"Đường đi của rô-bốt\"\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Vận dụng\"\n1. Em hãy hướng dẫn các bạn phân rác thành ba loại như Hình 85 bằng cách nói \"Nếu ... thì ...\".\nMẫu: Nếu rác là hạt táo thì bỏ vào thùng chứa rác hữu cơ.\n(Thùng rác: Rác hữu cơ, Giấy loại, Rác khác).\n2. Trò chơi: \"Nếu ... thì ...\"\nChuẩn bị: Mỗi học sinh có một mẩu giấy nhỏ.\nCách chơi: Mỗi tổ chia thành hai nhóm A, B.\n- Mỗi học sinh của nhóm A viết một nửa vế câu \"Nếu ...\".\n- Mỗi học sinh của nhóm B viết một nửa vế câu \"thì ...\".\nNgười quản trò thu lại tất cả các mẩu giấy của nhóm A và nhóm B thành hai tập riêng. Sau đó, người quản trò lấy một mẩu giấy chứa vế câu \"Nếu ...\" của nhóm A ghép với một mẩu giấy chứa vế câu \"thì ...\" của nhóm B.\nVới mỗi cặp được ghép, cả tổ xem xét để giữ lại câu diễn đạt một việc thực hiện phụ thuộc vào điều kiện. Tổ nào có số lượng câu đạt yêu cầu nhiều nhất, tổ đó thắng cuộc.\n:::\n\n:::figure ref=\"Hình 85\" caption=\"Phân loại rác\"\n:::\n\n<!-- page:72 -->"
+    },
+    {
+      "metadata": {
+        "grade": 3,
+        "subject": "Tin học",
+        "strand": "Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson_title": "Công việc của em và sự trợ giúp của máy tính",
+        "lesson_id": "VN_GDPT2018_G03_TINHOC_BAI16",
+        "curriculum": "GDPT 2018",
+        "book_id": "03-sgk-tin-hoc-3",
+        "attribution": {
+          "organization": "Elixverse Labs",
+          "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+        }
+      },
+      "learning_objectives": [
+        "Phát biểu được nhiệm vụ: xác định điều đã cho và kết quả/sản phẩm cần tạo ra.",
+        "Chia được một công việc cụ thể thành các việc nhỏ, nhận biết việc nào có thể thực hiện với trợ giúp của máy tính.",
+        "Sử dụng máy tính để hoàn thành một nhiệm vụ học tập cụ thể."
+      ],
+      "core_knowledge": [
+        {
+          "concept": "Xác định nhiệm vụ và mục tiêu",
+          "type": "procedure",
+          "statement": "Trước khi thực hiện công việc, cần xác định rõ thông tin/dữ liệu đã có trước và sản phẩm mong muốn đạt được (ví dụ: bài trình chiếu, báo cáo)."
+        },
+        {
+          "concept": "Ứng dụng máy tính giải quyết công việc",
+          "type": "rule",
+          "statement": "Khi phân chia công việc thành các bước nhỏ, cần nhận diện bước nào máy tính có thể hỗ trợ (như tìm kiếm thông tin, gõ bài, vẽ hình, trình chiếu) để tận dụng thế mạnh của công nghệ."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Nghĩ rằng máy tính có thể tự động hoàn thành toàn bộ công việc mà không cần con người lên ý tưởng và chuẩn bị nội dung.",
+          "remediation": "Máy tính chỉ là công cụ hỗ trợ thực thi; con người vẫn giữ vai trò chủ đạo trong việc lên ý tưởng, chuẩn bị nội dung và thẩm định kết quả."
+        }
+      ],
+      "full_transcript": "## Bài 16. Công việc của em và sự trợ giúp của máy tính\n\n:::objectives\n- Phát biểu được nhiệm vụ đặt ra bằng cách xác định những gì đã cho trước, cần làm gì hay cần tạo ra sản phẩm số nào.\n- Chia được một công việc cụ thể thành những việc nhỏ hơn, trong đó có những việc có thể thực hiện với trợ giúp của máy tính.\n- Thực hiện được nhiệm vụ do giáo viên đặt ra, có sử dụng máy tính.\n:::\n\n:::activity title=\"Khởi động\"\nMinh: Các bạn ơi, nhà trường có thông báo về phong trào trồng cây, trồng hoa vì môi trường. Nhóm mình sẽ xây dựng bài trình chiếu để thuyết minh trước cả lớp về kế hoạch trồng hoa.\nAn: Để xây dựng bài trình chiếu, chúng ta cần dựa trên thông báo của nhà trường và kế hoạch của lớp mình.\nKhoa: Bắt đầu thôi các bạn!\n:::\n\n:::figure ref=\"Hình 86\" caption=\"Trồng hoa trước cửa lớp\"\n:::\n\n### 1. CÔNG VIỆC CỦA EM\n\n:::activity title=\"Hoạt động 1: Công việc cần làm\"\nEm hãy đọc đoạn hội thoại trên và cho biết:\n1. Ba bạn An, Minh, Khoa cần tạo ra sản phẩm gì?\n2. Các bạn dựa vào những gì để tạo ra sản phẩm đó?\n:::\n\nĐể thực hiện tốt một việc, trước tiên chúng ta cần xác định những gì đã có và kết quả cần đạt được của việc đó là gì.\n\nViệc cần làm của nhóm An, Minh, Khoa là xây dựng bài trình chiếu để trình bày với cô giáo và các bạn về kế hoạch trồng hoa. Thông báo của nhà trường và kế hoạch của lớp là những điều đã cho để các bạn xây dựng bài trình chiếu. Để xây dựng bài trình chiếu, nhóm An, Minh, Khoa cần xác định các việc nhỏ hơn cần thực hiện như sau:\n1. Lên ý tưởng\n2. Chuẩn bị nội dung\n3. Tạo bài trình chiếu\n4. Hoàn thiện sản phẩm\n\n<!-- page:73 -->\n:::figure ref=\"Hình 87\" caption=\"Các việc nhỏ để xây dựng bài trình chiếu\"\n:::\n\n- Việc 1: Lên ý tưởng: Ý tưởng của nhóm An, Minh, Khoa là xây dựng bài trình chiếu để trình bày với thầy cô giáo và các bạn về dự án trồng hoa. Ý tưởng này sẽ là tên của bài trình chiếu.\n- Việc 2: Chuẩn bị nội dung: Các bạn xác định cần trình bày những nội dung gì? Số trang cần trình bày, sưu tầm hình ảnh nào để đưa vào các trang chiếu,... An, Minh, Khoa dự kiến bài trình chiếu có 6 trang như sau:\n  - Trang 1: Giới thiệu (Tên bài trình chiếu, Tên các thành viên trong nhóm)\n  - Trang 2: Các việc cần làm (1. Chuẩn bị, 2. Trồng hoa, 3. Chăm sóc)\n  - Trang 3: 1. Chuẩn bị (Dụng cụ, Cây hoa: số lượng, loại, Đất trồng, chậu)\n  - Trang 4: 2. Trồng hoa (Chia nhóm, Nhận dụng cụ, cây hoa, Trồng cây)\n  - Trang 5: 3. Chăm sóc (Phân công chăm sóc, Tưới nước hằng ngày, Nhặt cỏ, tỉa cành,...)\n  - Trang 6: Cảm ơn (Cảm ơn thầy cô, các bạn)\n\n<!-- page:74 -->\n- Việc 3: Tạo bài trình chiếu: Sử dụng phần mềm trình chiếu để tạo các trang chiếu với nội dung đã chuẩn bị trong việc 2.\n- Việc 4: Hoàn thiện sản phẩm: Xem lại bố cục các trang đã hợp lí chưa, thêm hình ảnh minh hoạ và chỉnh sửa nội dung của các trang chiếu. Hoàn thiện về mặt thẩm mĩ. Lưu tệp trình chiếu.\n\n:::note\nCông việc được chia thành những việc nhỏ hơn, có những việc được thực hiện trên máy tính.\n:::\n\n:::question\nTrong các việc nhỏ để xây dựng bài trình chiếu ở trên, việc nào cần sử dụng máy tính?\n:::\n\n### 2. THỰC HÀNH \"GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH\"\n\n:::activity title=\"Nhiệm vụ: Em hãy tạo bài trình chiếu trên máy tính theo nội dung ở mục 1 để trình bày ý tưởng trồng hoa trước cửa lớp\"\nHƯỚNG DẪN:\n- Bước 1: Khởi động phần mềm trình chiếu.\n- Bước 2: Tạo 6 trang chiếu theo gợi ý sau:\n  - Trang 1: Dự án trồng hoa trước cửa lớp - Nhóm học sinh: An, Minh, Khoa\n  - Trang 2: Các công việc cần làm: 1. Chuẩn bị; 2. Trồng hoa; 3. Chăm sóc\n  - Trang 3: 1. Chuẩn bị: Dụng cụ, Cây hoa, Đất trồng và chậu\n  - Trang 4: 2. Trồng hoa: Chia nhóm, Nhận dụng cụ và cây hoa, Trồng cây\n  - Trang 5: 3. Chăm sóc: Phân công chăm sóc, Tưới nước hằng ngày, Nhặt cỏ, tỉa cành,...\n  - Trang 6: Cảm ơn thầy cô giáo và các bạn đã lắng nghe!\nLưu ý: Em có thể gõ chữ không dấu.\n- Bước 3: Chèn thêm hình ảnh minh hoạ để trang chiếu sinh động hơn.\n- Bước 4: Trình chiếu toàn màn hình và lưu tệp trình chiếu.\n:::\n\n<!-- page:75 -->\n### LUYỆN TẬP\n\nTạo bài trình chiếu trên máy tính để giới thiệu cảnh đẹp quê hương em.\n:::question\n1. Em hãy ghép mỗi mục ở cột A với một mục thích hợp ở cột B:\n- Cột A: 1) Cần chuẩn bị; 2) Kết quả.\n- Cột B: a) Nội dung giới thiệu; b) Bài trình chiếu cảnh đẹp quê hương em; c) Phần mềm tạo bài trình chiếu.\n2. Em hãy chuẩn bị nội dung giới thiệu cảnh đẹp quê hương em.\n3. Em hãy tạo bài trình chiếu trên máy tính với nội dung đã chuẩn bị ở câu 2.\n:::\n\n### VẬN DỤNG\n\n:::activity title=\"Trò chơi: Em làm rô-bốt\"\nChuẩn bị: Vẽ một lưới hình vuông (mỗi chiều 5 ô) trên sàn và đánh dấu ô vuông ở chính giữa. Đặt đồ vật vào một số ô vuông của lưới như ở Hình 88.\nCách chơi: Trong thời gian 2 phút, nhóm ba bạn A, B, C cùng chơi như sau:\n- A, B, C oẳn-tù-tì để chọn ra ai thua làm rô-bốt, ai thắng thì được chơi trước. Ví dụ, A thua cả B và C thì làm rô-bốt, B thắng C được chơi trước.\n- A đứng ở ô vuông chính giữa đóng vai rô-bốt. A chỉ thực hiện theo các lệnh: tiến 1 ô, quay trái và quay phải.\n- B chỉ dẫn để A di chuyển đến ô chứa một đồ vật, A nhặt đồ vật trong ô và đưa cho B. A vẫn đứng tại vị trí đó.\n- C chỉ dẫn để A lấy một đồ vật.\n- B và C tiếp tục trò chơi cho đến khi tất cả các đồ vật được nhặt hết hoặc kết thúc thời gian 2 phút.\nKết quả: Trong hai bạn B và C, bạn nào nhận được ít đồ vật hơn sẽ trở thành rô-bốt trong lần chơi tiếp theo.\n:::\n\n:::figure ref=\"Hình 88\" caption=\"Trò chơi Em làm rô-bốt\"\n:::"
+    }
+  ],
+  "provenance": {
+    "pipeline": "Google Gemini Multimodal Vision Pipeline",
+    "model": "gemini-3.8-flash",
+    "provider": "google",
+    "mode": "single",
+    "verbatim": true,
+    "currency": "USD",
+    "organization": "Elixverse Labs",
+    "dataset_copyright": "Copyright (c) 2026 Elixverse Labs. All rights reserved."
+  },
+  "title": "Tin học 3"
+}

@@ -2,7 +2,12 @@ import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { getServerSession } from "@/lib/auth";
 import { verifyTeacherClassScope } from "@/lib/submission-guard";
-import { autoSyncClassTrackingSheetNonBlocking } from "@/lib/google-workspace";
+import {
+  autoSyncClassTrackingSheetNonBlocking,
+  getEffectiveGeminiServerConfig,
+  redactStudentPiiForExternalAi,
+  callGeminiGenerateContentWithFallback,
+} from "@/lib/google-workspace";
 
 export async function POST(req: Request) {
   try {
@@ -36,6 +41,132 @@ export async function POST(req: Request) {
     }
 
     const body = await req.json();
+
+    if (body?.action === "SUGGEST_FEEDBACK") {
+      const targetSubmissionId =
+        typeof body.submissionId === "string" ? body.submissionId.trim() : "";
+      if (!targetSubmissionId) {
+        return NextResponse.json(
+          { error: "Thiếu mã bài nộp (submissionId)." },
+          { status: 400 }
+        );
+      }
+
+      const targetSub = await prisma.submission.findUnique({
+        where: { id: targetSubmissionId },
+        include: {
+          assignment: { include: { subject: true, schoolClass: true } },
+        },
+      });
+      if (!targetSub) {
+        return NextResponse.json(
+          { error: "Không tìm thấy bài nộp." },
+          { status: 404 }
+        );
+      }
+
+      const suggestScopeCheck = await verifyTeacherClassScope(
+        session.user.id,
+        session.role,
+        targetSub.assignment.classId
+      );
+      if (!suggestScopeCheck.allowed) {
+        await prisma.auditLog.create({
+          data: {
+            actorId: session.user.id,
+            actorEmail: session.user.email,
+            actorRole: session.role,
+            action: "CROSS_CLASS_GRADING_BLOCKED",
+            resource: "GRADE",
+            resourceId: targetSubmissionId,
+            status: "DENIED",
+            details: JSON.stringify({ reason: suggestScopeCheck.reason }),
+          },
+        });
+        return NextResponse.json(
+          { error: suggestScopeCheck.reason || "FORBIDDEN_CLASS_SCOPE" },
+          { status: 403 }
+        );
+      }
+
+      const gemini = await getEffectiveGeminiServerConfig();
+      if (!gemini.isConfigured || !gemini.apiKey) {
+        return NextResponse.json(
+          {
+            code: "GEMINI_NOT_CONFIGURED",
+            error:
+              "Chưa cấu hình khóa Gemini API trên máy chủ nên chưa thể tạo gợi ý AI. Thầy/Cô vui lòng nhập nhận xét trực tiếp.",
+          },
+          { status: 503 }
+        );
+      }
+
+      const safeContent = redactStudentPiiForExternalAi(
+        targetSub.content || "(Học sinh không nhập phần văn bản)"
+      );
+      let attachmentSummaries = "Không có";
+      if (targetSub.attachments) {
+        try {
+          const parsedAtt = JSON.parse(targetSub.attachments);
+          if (Array.isArray(parsedAtt) && parsedAtt.length > 0) {
+            attachmentSummaries = parsedAtt
+              .map((a: any) =>
+                redactStudentPiiForExternalAi(
+                  String(a?.title || a?.fileName || a?.url || "Tệp đính kèm")
+                )
+              )
+              .join(", ");
+          }
+        } catch {
+          // Ignore malformed attachments JSON
+        }
+      }
+
+      const rScores =
+        body.rubricScores && typeof body.rubricScores === "object"
+          ? body.rubricScores
+          : {};
+      const promptText = [
+        `Môn học: ${targetSub.assignment.subject?.name || "Tin học"}`,
+        `Bài tập: ${targetSub.assignment.title}`,
+        `Yêu cầu bài tập: ${targetSub.assignment.description || ""}`,
+        `Nội dung bài làm của học sinh (đã ẩn PII): ${safeContent}`,
+        `Tệp/Liên kết đính kèm: ${attachmentSummaries}`,
+        `Điểm dự kiến 4 tiêu chí Rubric — Chính xác & khoa học: ${rScores.crit_1 ?? "?"}/3.0; Sáng tạo & thẩm mỹ: ${rScores.crit_2 ?? "?"}/3.0; Ứng dụng & phản biện: ${rScores.crit_3 ?? "?"}/2.5; Tự đánh giá & trách nhiệm: ${rScores.crit_4 ?? "?"}/1.5.`,
+      ].join("\n");
+
+      const geminiResult = await callGeminiGenerateContentWithFallback({
+        apiKey: gemini.apiKey,
+        preferredModel: gemini.modelName,
+        systemInstruction:
+          "Bạn là trợ lý sư phạm của Giáo viên bộ môn THCS tại trường UNIGO. Hãy viết 2 đến 4 câu nhận xét ngắn gọn, khách quan, mang tính khích lệ (xưng 'Thầy/Cô' - 'em') dựa CHÍNH XÁC trên nội dung bài nộp, tệp đính kèm và điểm 4 tiêu chí Rubric được cung cấp. Nếu bài nộp thiếu nội dung chi tiết, hãy nêu đúng mức độ quan sát được và gợi ý hướng hoàn thiện. Tuyệt đối KHÔNG bịa đặt chi tiết không có trong bài nộp. Chỉ trả về đoạn văn tiếng Việt thuần, không tiêu đề, không markdown.",
+        contents: [{ role: "user", parts: [{ text: promptText }] }],
+      });
+
+      if (!geminiResult.ok || !geminiResult.text) {
+        return NextResponse.json(
+          {
+            error:
+              geminiResult.errorMessage ||
+              "Không thể kết nối Gemini AI để tạo gợi ý nhận xét lúc này. Thầy/Cô vui lòng thử lại hoặc tự nhập nhận xét.",
+          },
+          { status: 502 }
+        );
+      }
+
+      await prisma.submission
+        .update({
+          where: { id: targetSub.id },
+          data: { aiSuggestion: geminiResult.text },
+        })
+        .catch(() => null);
+
+      return NextResponse.json({
+        suggestion: geminiResult.text,
+        modelUsed: geminiResult.modelUsed,
+      });
+    }
+
     const { submissionId, score, teacherComment, rubricScores, gradedBy } = body;
     const numericScore = parseFloat(score);
     if (!Number.isFinite(numericScore) || numericScore < 0) {
