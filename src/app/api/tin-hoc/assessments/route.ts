@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { getServerSession } from "@/lib/auth";
 import { verifyTeacherClassScope, withKeyLock } from "@/lib/submission-guard";
+import { getTeacherClassScope, classKeyFilter } from "@/lib/teacher-scope";
 import { autoSyncClassTrackingSheetNonBlocking } from "@/lib/google-workspace";
 import crypto from "crypto";
 
@@ -86,8 +87,21 @@ export async function GET(request: NextRequest) {
     }
   }
 
+  // Giáo viên chỉ thấy đề (và lượt làm bài) của lớp mình phụ trách hoặc đề do chính mình tạo.
+  let teacherAssessmentFilter: Record<string, unknown> = {};
+  if (teacherView) {
+    const scope = await getTeacherClassScope(session.user.id, session.role);
+    if (requestedClassId) {
+      teacherAssessmentFilter = { classId: requestedClassId };
+    } else if (!scope.unrestricted) {
+      teacherAssessmentFilter = {
+        OR: [{ classId: classKeyFilter(scope) }, { createdById: session.user.id }],
+      };
+    }
+  }
+
   const assessments = await prisma.assessment.findMany({
-    where: teacherView ? {} : studentAssessmentFilter,
+    where: teacherView ? teacherAssessmentFilter : studentAssessmentFilter,
     include: {
       items: {
         orderBy: { orderIndex: "asc" },
@@ -238,13 +252,30 @@ export async function POST(request: NextRequest) {
       ? await prisma.schoolClass.findFirst({ where: { academicYearId: year.id } })
       : null;
 
+    // Giáo viên chỉ được tạo đề cho lớp mình phụ trách; không chọn lớp thì lấy lớp đầu tiên trong phạm vi.
+    let targetClassId: string = body.classId || defaultClass?.id || "7A1";
+    if (session.role === "TEACHER") {
+      const scope = await getTeacherClassScope(session.user.id, session.role);
+      const fallbackClassId = scope.unrestricted ? targetClassId : scope.classIds[0];
+      targetClassId = body.classId || fallbackClassId || "";
+      const scopeCheck = targetClassId
+        ? await verifyTeacherClassScope(session.user.id, session.role, targetClassId)
+        : { allowed: false, message: "FORBIDDEN_CLASS_SCOPE: Thầy/cô chưa được phân công lớp nào.", status: 403 };
+      if (!scopeCheck.allowed) {
+        return NextResponse.json(
+          { error: scopeCheck.message, code: "FORBIDDEN_CLASS_SCOPE" },
+          { status: scopeCheck.status || 403 }
+        );
+      }
+    }
+
     const code = `ASM-${mode}-${Date.now().toString(36).toUpperCase()}`;
     const created = await prisma.assessment.create({
       data: {
         code,
         title,
         description: description || "Đề bài môn Tin học",
-        classId: body.classId || defaultClass?.id || "7A1",
+        classId: targetClassId,
         gradeLevel: Number(gradeLevel),
         lessonTitle: lessonTitle || "Tin học",
         mode: mode === "EXAM" ? "EXAM" : "PRACTICE",
