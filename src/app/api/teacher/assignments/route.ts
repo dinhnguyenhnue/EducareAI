@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { getServerSession } from "@/lib/auth";
+import { verifyTeacherClassScope } from "@/lib/submission-guard";
 import {
   syncAssignmentToClassroom,
   syncAssignmentDeadlineToCalendar,
@@ -40,6 +41,27 @@ export async function POST(req: Request) {
       return NextResponse.json(
         { error: "Vui lòng điền đầy đủ tiêu đề, mô tả, lớp và môn học." },
         { status: 400 }
+      );
+    }
+
+    // Giáo viên chỉ được giao bài cho lớp chủ nhiệm hoặc lớp được phân công giảng dạy.
+    const scopeCheck = await verifyTeacherClassScope(session.user.id, session.role, classId);
+    if (!scopeCheck.allowed) {
+      await prisma.auditLog.create({
+        data: {
+          actorId: session.user.id,
+          actorEmail: session.user.email,
+          actorRole: session.role,
+          action: "CROSS_CLASS_ASSIGNMENT_BLOCKED",
+          resource: "ASSIGNMENT",
+          resourceId: classId,
+          status: "DENIED",
+          details: JSON.stringify({ reason: scopeCheck.code }),
+        },
+      });
+      return NextResponse.json(
+        { error: scopeCheck.message || scopeCheck.reason, code: scopeCheck.code },
+        { status: scopeCheck.status || 403 }
       );
     }
 

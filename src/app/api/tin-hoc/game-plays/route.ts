@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { getServerSession } from "@/lib/auth";
+import { getTeacherClassScope, classIdFilter } from "@/lib/teacher-scope";
 import { prisma } from "@/lib/prisma";
 import { normalizeHtmlGamePlayPayload } from "@/lib/game-play-recorder";
 
@@ -186,8 +187,14 @@ export async function GET(req: Request) {
   const projectId = searchParams.get("projectId");
   const isStaff = ["SUPER_ADMIN", "SCHOOL_ADMIN", "TEACHER"].includes(session.role);
 
-  let studentFilter: { studentId?: string } = {};
-  if (!isStaff) {
+  let studentFilter: { studentId?: string; student?: { classId: { in: string[] } | undefined } } = {};
+  if (isStaff) {
+    // Giáo viên chỉ xem lượt chơi của học sinh thuộc lớp mình phụ trách.
+    const scope = await getTeacherClassScope(session.user.id, session.role);
+    if (!scope.unrestricted) {
+      studentFilter = { student: { classId: classIdFilter(scope) } };
+    }
+  } else {
     const profile = await prisma.studentProfile.findUnique({
       where: { userId: session.user.id },
       select: { id: true },

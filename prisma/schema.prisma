@@ -203,6 +203,7 @@ model TeacherProfile {
   homeroomClasses SchoolClass[]
   lessonsCreated  Lesson[]
   assignments     Assignment[]
+  teachingAssignments TeachingAssignment[]
 }
 
 model ParentProfile {
@@ -251,8 +252,25 @@ model SchoolClass {
   students          StudentProfile[]
   enrollments       Enrollment[]
   assignments       Assignment[]
+  teachingAssignments TeachingAssignment[]
 
   @@unique([name, academicYearId])
+}
+
+// Phân công giảng dạy: giáo viên bộ môn được nhà trường giao dạy một lớp.
+// Giáo viên chỉ xem/chấm dữ liệu của lớp chủ nhiệm + các lớp có bản ghi ở đây.
+model TeachingAssignment {
+  id           String         @id @default(uuid())
+  teacherId    String
+  teacher      TeacherProfile @relation(fields: [teacherId], references: [id], onDelete: Cascade)
+  classId      String
+  schoolClass  SchoolClass    @relation(fields: [classId], references: [id], onDelete: Cascade)
+  subjectLabel String?        // "Tin học", "Toán"... (chỉ để hiển thị)
+  assignedById String?        // User.id của quản trị viên đã phân công
+  createdAt    DateTime       @default(now())
+
+  @@unique([teacherId, classId])
+  @@index([classId])
 }
 
 model Enrollment {
