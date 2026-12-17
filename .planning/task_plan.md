@@ -164,3 +164,5 @@
 - [x] **A2** (complete 2026-12-01, đã hợp nhất từ `origin/main` `d7fb8be`): Sửa P0-1 (claims Google không ký ở `/api/auth/session`) và P0-2 (`GET /api/google/workspace` thiếu RBAC, lộ token/hash) kèm test hồi quy; sau đó P1-1 (fallback `NEXTAUTH_SECRET`).
 - [x] **P2 & Gemini 3.8 Fallback** (complete 2026-12-13): Đồng bộ khóa Gemini API mới (`gemini-3.8-flash` + chuỗi fallback 404/429/503 `callGeminiGenerateContentWithFallback`); đồng bộ/reset 4 tiêu chí Rubric khi chuyển bài nộp (`extractRubricScores`), thay nhận xét AI gán cứng bằng `SUGGEST_FEEDBACK` đọc bài nộp thật + kiểm tra class scope + ẩn PII + `503` khi thiếu khóa (`tests/p2-grading-and-gemini.test.ts`); lập `BAN_GIAO.md`.
 - [ ] **Bước 3 — Tích hợp 12 tệp JSON SGK Tin học KNTT (Lớp 3–12)** (`pending`): Chuyển 12 file từ `docs/` sang thư mục dữ liệu chuyên biệt, nạp danh mục bài học & ngữ cảnh SGK thật cho Gia sư AI.
+
+- [x] **Kênh hỏi đáp 4 vai trò (17/12/2026)** (`complete` trên nhánh `claude/project-thread-24c5vy`, chờ duyệt push/PR): xem `docs/MESSAGING_PLAN.md`. Còn lại: `prisma db push` lên DB thật, thông báo (email/Zalo), đính kèm tệp, AI gợi ý trả lời.

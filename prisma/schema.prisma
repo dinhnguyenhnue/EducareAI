@@ -85,6 +85,10 @@ model User {
   promptsAuthored  PromptTemplate[]
   syncLogs         SyncLog[]
   googleConnection GoogleConnection?
+
+  conversationsCreated   Conversation[]            @relation("ConversationCreator")
+  conversationMemberships ConversationParticipant[]
+  conversationMessages   ConversationMessage[]     @relation("ConversationMessageSender")
 }
 
 model RoleDefinition {
@@ -185,6 +189,7 @@ model StudentProfile {
   peerReviews     PeerReview[]
   learningRecords LearningRecord[]
   parents         ParentStudent[]
+  conversations   Conversation[]
 }
 
 model TeacherProfile {
@@ -334,6 +339,7 @@ model Assignment {
 
   submissions           Submission[]
   grades                Grade[]
+  conversations         Conversation[]
 }
 
 model Submission {
@@ -1081,4 +1087,58 @@ model StudentInsight {
 
   @@index([studentUserId, status])
   @@index([classId, status])
+}
+
+// ─── Kênh hỏi đáp HS – PH – GV – QL (docs/MESSAGING_PLAN.md) ───────────────
+model Conversation {
+  id            String                    @id @default(uuid())
+  kind          String                    // STUDENT_TEACHER, PARENT_TEACHER
+  subject       String
+  studentId     String                    // Học sinh mà cuộc trao đổi nói về
+  student       StudentProfile            @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  assignmentId  String?
+  assignment    Assignment?               @relation(fields: [assignmentId], references: [id], onDelete: SetNull)
+  classId       String?
+  createdById   String
+  createdBy     User                      @relation("ConversationCreator", fields: [createdById], references: [id], onDelete: Cascade)
+  status        String                    @default("OPEN") // OPEN, RESOLVED, LOCKED
+  lastMessageAt DateTime                  @default(now())
+  createdAt     DateTime                  @default(now())
+  updatedAt     DateTime                  @updatedAt
+
+  participants  ConversationParticipant[]
+  messages      ConversationMessage[]
+
+  @@index([studentId])
+  @@index([status, lastMessageAt])
+}
+
+model ConversationParticipant {
+  id             String       @id @default(uuid())
+  conversationId String
+  conversation   Conversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  userId         String
+  user           User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  role           String       // STUDENT, PARENT, TEACHER, SCHOOL_ADMIN, SUPER_ADMIN
+  lastReadAt     DateTime?
+  joinedAt       DateTime     @default(now())
+
+  @@unique([conversationId, userId])
+  @@index([userId])
+}
+
+model ConversationMessage {
+  id             String       @id @default(uuid())
+  conversationId String
+  conversation   Conversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  senderId       String
+  sender         User         @relation("ConversationMessageSender", fields: [senderId], references: [id], onDelete: Cascade)
+  senderRole     String
+  body           String       // Văn bản thuần, hiển thị như text (không innerHTML)
+  status         String       @default("VISIBLE") // VISIBLE, HIDDEN
+  hiddenById     String?
+  hiddenReason   String?
+  createdAt      DateTime     @default(now())
+
+  @@index([conversationId, createdAt])
 }

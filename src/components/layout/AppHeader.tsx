@@ -69,6 +69,7 @@ const BREADCRUMB_MAP: Record<string, string> = {
   "bai-tap-kiem-tra": "Bài tập & kiểm tra",
   "diem-manh-can-cai-thien": "Điểm mạnh & cần cải thiện",
   "goi-y-dong-hanh": "Gợi ý đồng hành",
+  "hoi-dap": "Hỏi đáp",
   "design-lab": "Phòng thử nghiệm thiết kế",
 };
 
