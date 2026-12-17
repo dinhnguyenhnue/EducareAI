@@ -100,6 +100,7 @@ function fakeDb() {
   const teacherA = { id: "tp-a", user: u("u-ta", "Cô An") }; // GVCN 6A1
   const teacherB = { id: "tp-b", user: u("u-tb", "Thầy Bình") }; // giao bài 6A1
   const teacherC = { id: "tp-c", user: u("u-tc", "Thầy Cường", false) }; // đã khoá
+  const teacherD = { id: "tp-d", user: u("u-td", "Thầy Dũng") }; // được phân công dạy 6A1, chưa giao bài
   const classes: Record<string, any> = {
     "c-6a1": {
       name: "6A1",
@@ -108,6 +109,7 @@ function fakeDb() {
         { id: "as-1", title: "Thực hành Scratch", teacher: teacherB },
         { id: "as-2", title: "Ôn tập chương 1", teacher: teacherC },
       ],
+      teachingAssignments: [{ subjectLabel: "Tin học", teacher: teacherD }],
     },
   };
   return {
@@ -137,8 +139,15 @@ function fakeDb() {
     teacherProfile: {
       findUnique: async ({ where }: any) =>
         where.userId === "u-tb"
-          ? { id: "tp-b", homeroomClasses: [], assignments: [{ id: "as-1", title: "Thực hành Scratch", classId: "c-6a1" }] }
-          : null,
+          ? {
+              id: "tp-b",
+              homeroomClasses: [],
+              teachingAssignments: [],
+              assignments: [{ id: "as-1", title: "Thực hành Scratch", classId: "c-6a1" }],
+            }
+          : where.userId === "u-td"
+            ? { id: "tp-d", homeroomClasses: [], teachingAssignments: [{ classId: "c-6a1" }], assignments: [] }
+            : null,
     },
     user: {},
     assignment: {},
@@ -148,7 +157,8 @@ function fakeDb() {
 test("Messaging contacts — student sees homeroom + assigning teachers, not inactive ones", async () => {
   const contacts = await getMessagingContacts(fakeDb(), { userId: "u-s1", role: "STUDENT" });
   const ids = contacts.map((c) => c.userId).sort();
-  assert.deepEqual(ids, ["u-ta", "u-tb"]);
+  assert.deepEqual(ids, ["u-ta", "u-tb", "u-td"]);
+  assert.ok(contacts.find((c) => c.userId === "u-td")!.relation.includes("bộ môn"));
   const b = contacts.find((c) => c.userId === "u-tb")!;
   assert.deepEqual(b.assignments.map((a) => a.id), ["as-1"]);
   assert.equal(b.studentId, "sp-1");
@@ -157,7 +167,7 @@ test("Messaging contacts — student sees homeroom + assigning teachers, not ina
 
 test("Messaging contacts — parent reaches the child's teachers only through verified links", async () => {
   const contacts = await getMessagingContacts(fakeDb(), { userId: "u-p1", role: "PARENT" });
-  assert.deepEqual(contacts.map((c) => c.userId).sort(), ["u-ta", "u-tb"]);
+  assert.deepEqual(contacts.map((c) => c.userId).sort(), ["u-ta", "u-tb", "u-td"]);
   assert.ok(contacts.every((c) => c.studentId === "sp-1"));
   const stranger = await getMessagingContacts(fakeDb(), { userId: "u-p2", role: "PARENT" });
   assert.equal(stranger.length, 0);
@@ -166,6 +176,9 @@ test("Messaging contacts — parent reaches the child's teachers only through ve
 test("Messaging contacts — teacher reaches students and parents of classes they teach; admin starts none", async () => {
   const contacts = await getMessagingContacts(fakeDb(), { userId: "u-tb", role: "TEACHER" });
   assert.deepEqual(contacts.map((c) => `${c.role}:${c.userId}`).sort(), ["PARENT:u-p1", "STUDENT:u-s1"]);
+  // Giáo viên được phân công dạy lớp (chưa giao bài) vẫn nhắn được học sinh và phụ huynh lớp đó
+  const assigned = await getMessagingContacts(fakeDb(), { userId: "u-td", role: "TEACHER" });
+  assert.deepEqual(assigned.map((c) => `${c.role}:${c.userId}`).sort(), ["PARENT:u-p1", "STUDENT:u-s1"]);
   assert.deepEqual(await getMessagingContacts(fakeDb(), { userId: "u-x", role: "TEACHER" }), []);
   assert.deepEqual(await getMessagingContacts(fakeDb(), { userId: "u-admin", role: "ADMIN" }), []);
 });

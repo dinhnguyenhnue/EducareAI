@@ -167,7 +167,7 @@ interface ClassTeacherInfo {
   assignments: { id: string; title: string }[];
 }
 
-/** Giáo viên phụ trách một lớp: GVCN + giáo viên đã giao bài cho lớp. */
+/** Giáo viên phụ trách một lớp: GVCN + giáo viên được phân công dạy lớp + giáo viên đã giao bài cho lớp. */
 async function getTeachersForClass(db: Db, classId: string): Promise<{
   className: string;
   teachers: ClassTeacherInfo[];
@@ -187,6 +187,11 @@ async function getTeachersForClass(db: Db, classId: string): Promise<{
           teacher: { select: { id: true, user: { select: { id: true, fullName: true, isActive: true } } } },
         },
       },
+      teachingAssignments: {
+        select: {
+          teacher: { select: { id: true, user: { select: { id: true, fullName: true, isActive: true } } } },
+        },
+      },
     },
   });
   if (!schoolClass) return { className: "", teachers: [] };
@@ -199,6 +204,16 @@ async function getTeachersForClass(db: Db, classId: string): Promise<{
       fullName: hr.user.fullName,
       teacherProfileId: hr.id,
       isHomeroom: true,
+      assignments: [],
+    });
+  }
+  for (const ta of schoolClass.teachingAssignments ?? []) {
+    if (!ta.teacher.user.isActive || byUser.has(ta.teacher.user.id)) continue;
+    byUser.set(ta.teacher.user.id, {
+      userId: ta.teacher.user.id,
+      fullName: ta.teacher.user.fullName,
+      teacherProfileId: ta.teacher.id,
+      isHomeroom: false,
       assignments: [],
     });
   }
@@ -278,6 +293,7 @@ export async function getMessagingContacts(
       select: {
         id: true,
         homeroomClasses: { select: { id: true } },
+        teachingAssignments: { select: { classId: true } },
         assignments: {
           where: { status: { not: "DRAFT" } },
           orderBy: { assignedAt: "desc" },
@@ -289,6 +305,7 @@ export async function getMessagingContacts(
 
     const classIds = new Set<string>([
       ...tp.homeroomClasses.map((c) => c.id),
+      ...(tp.teachingAssignments ?? []).map((t) => t.classId),
       ...tp.assignments.map((a) => a.classId),
     ]);
     if (classIds.size === 0) return [];
