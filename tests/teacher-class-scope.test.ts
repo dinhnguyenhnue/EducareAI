@@ -160,6 +160,8 @@ describe("changeTeachingAssignment (quản trị viên phân công)", () => {
     // Phân công lại không tạo bản ghi trùng
     await changeTeachingAssignment({ actor: admin, action: "ASSIGN", teacherProfileId: "tp-tin", classId: "cls-8a2" }, db);
     assert.equal(db.rows.size, 1);
+    // Để trống "Môn dạy" khi phân công lại thì giữ nhãn môn cũ
+    assert.equal(db.rows.get("tp-tin:cls-8a2").subjectLabel, "Tin học");
 
     const removed = await changeTeachingAssignment(
       { actor: admin, action: "UNASSIGN", teacherProfileId: "tp-tin", classId: "cls-8a2" },

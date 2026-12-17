@@ -52,7 +52,8 @@ export async function changeTeachingAssignment(
     const row = await db.teachingAssignment.upsert({
       where: { teacherId_classId: { teacherId: teacher.id, classId: schoolClass.id } },
       create: { teacherId: teacher.id, classId: schoolClass.id, subjectLabel, assignedById: actor.id },
-      update: { subjectLabel, assignedById: actor.id },
+      // Ô "Môn dạy" để trống khi phân công lại thì giữ nhãn môn đã lưu.
+      update: subjectLabel ? { subjectLabel, assignedById: actor.id } : { assignedById: actor.id },
     });
     assignmentId = row.id;
     message = `Đã phân công ${teacher.user.fullName} dạy lớp ${schoolClass.name}.`;
