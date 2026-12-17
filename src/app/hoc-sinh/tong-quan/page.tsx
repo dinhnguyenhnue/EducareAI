@@ -101,9 +101,9 @@ export default async function StudentDashboardPage() {
         <PageHeader
           variant="card"
           tone="overview"
-          badge={schoolClass ? `Lớp ${schoolClass.name} • UNIGO` : "Học sinh UNIGO"}
+          badge={schoolClass ? `Lớp ${schoolClass.name}` : "Học sinh"}
           badgeIcon={<BookOpen className="w-3.5 h-3.5" />}
-          title={`Chào em, ${student?.fullName ?? "Học sinh UNIGO"}!`}
+          title={`Chào em, ${student?.fullName ?? "em"}!`}
           description="Không gian học tập số cá nhân hóa: Theo dõi nhiệm vụ cần làm, học bài mới, sáng tạo sản phẩm và nhận phản hồi trực tiếp từ thầy cô."
           actions={
             <div className="flex flex-wrap items-center gap-2.5">
@@ -467,7 +467,7 @@ export default async function StudentDashboardPage() {
                 <span className="w-6 h-6 rounded-md bg-violet-100 text-violet-700 flex items-center justify-center">
                   <Sparkles className="w-3.5 h-3.5" />
                 </span>
-                <h3 className="text-sm font-bold text-ink">Gia sư Socratic UNIGO</h3>
+                <h3 className="text-sm font-bold text-ink">Gia sư Socratic Educare AI</h3>
               </div>
               <p className="text-xs text-ink-muted leading-relaxed">
                 Thầy cô AI không giải bài hộ em, mà sẽ đặt câu hỏi gợi mở từng bước giúp em tự tìm ra cách giải quyết vấn đề.

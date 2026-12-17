@@ -139,7 +139,7 @@ export default async function TeacherAnalyticsPage() {
             tone="overview"
             label="Tổng học sinh trên hệ thống"
             value={`${studentsCount} học sinh`}
-            hint="Khối 6, 7, 8 UNIGO"
+            hint="Khối 6, 7, 8"
             icon={<Users className="w-4 h-4" />}
           />
         </div>

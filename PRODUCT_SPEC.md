@@ -1,6 +1,6 @@
 # PRODUCT_SPEC.md — Đặc tả Sản phẩm & Trải nghiệm Người dùng EDUCARE AI
 
-> **Dự án**: Hệ sinh thái Học tập Số EDUCARE AI (Trường Tiểu học & THCS UNIGO)
+> **Dự án**: EDUCARE AI — nền tảng học Tin học trực tuyến của **Thầy Nguyên Tin học** (chủ sở hữu). Trường Tiểu học & THCS UNIGO là một trường được cấp quyền sử dụng phần mềm, không phải thương hiệu của nền tảng (quyết định 17/12/2026). Hằng số thương hiệu: `src/lib/brand.ts`.
 > **Công nghệ nền tảng**: Next.js 15.5.29 (App Router), React 19, TypeScript, Tailwind CSS, Framer Motion 14.12, Prisma 6.19 (SQLite/PostgreSQL)
 > **Cập nhật**: `2026-11-15`
 

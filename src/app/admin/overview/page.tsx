@@ -86,7 +86,7 @@ export default async function SuperAdminOverviewPage() {
           badge="SUPER_ADMIN CONSOLE"
           badgeIcon={<ShieldCheck className="w-3.5 h-3.5" />}
           tone="security"
-          title="Trung tâm Điều hành Tối cao EDUCARE AI – UNIGO"
+          title="Trung tâm Điều hành Tối cao EDUCARE AI"
           description="Toàn bộ chỉ số được truy vấn trực tiếp từ PostgreSQL thực tế (Năm học 2026–2027). Không sử dụng số liệu cố định."
           meta={
             <div className="flex flex-wrap items-center gap-2">
@@ -211,7 +211,7 @@ export default async function SuperAdminOverviewPage() {
           <ChartCard
             className="lg:col-span-5"
             title="Cơ cấu tài khoản theo vai trò"
-            subtitle="Thống kê người dùng thực tế trong hệ sinh thái UNIGO"
+            subtitle="Thống kê người dùng thực tế trên Educare AI"
             data={[
               { label: "Học sinh", value: studentsCount, tone: "progress" },
               { label: "Phụ huynh", value: parentsCount, tone: "aiTutor" },

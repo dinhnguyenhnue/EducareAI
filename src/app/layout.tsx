@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { BRAND_FULL } from "@/lib/brand";
 import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { RoleProvider } from "@/context/RoleContext";
@@ -23,8 +24,8 @@ const jetbrainsMono = JetBrains_Mono({
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "EDUCARE AI — UNIGO Digital Learning Ecosystem",
-  description: "Hệ sinh thái học tập số Trường Tiểu học và THCS UNIGO",
+  title: BRAND_FULL,
+  description: "Nền tảng học Tin học trực tuyến của Thầy Nguyên: bài tập đa dạng, AI chấm chữa bài, kết nối học sinh, phụ huynh, giáo viên và nhà trường.",
 };
 
 const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem("educare_theme")||"light";var d=t==="dark"||(t==="system"&&window.matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.dataset.theme=d?"dark":"light";var r=localStorage.getItem("educare_reduced_motion");if(r==="true"){document.documentElement.dataset.reducedMotion="true";}}catch(e){}})();`;

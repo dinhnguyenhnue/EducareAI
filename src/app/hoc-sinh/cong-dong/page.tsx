@@ -30,7 +30,7 @@ const INITIAL_POSTS: CommunityPost[] = [
   {
     id: "cp-1",
     author: "Nguyễn Minh Anh (Lớp 7A1)",
-    title: "Trò chơi tương tác 'Bảo vệ thành phố số UNIGO' bằng Scratch",
+    title: "Trò chơi tương tác 'Bảo vệ thành phố số' bằng Scratch",
     desc: "Trò chơi giúp các bạn khối 6 & 7 nhận diện nguy cơ mã độc và email giả mạo thông qua các tình huống thực tế.",
     category: "Sáng tạo với AI & Công nghệ",
     zone: "STUDENT_SHOWCASE",
@@ -55,7 +55,7 @@ const INITIAL_POSTS: CommunityPost[] = [
   },
   {
     id: "cp-3",
-    author: "Tổ Chuyên môn Tin học UNIGO",
+    author: "Thầy Nguyên Tin học",
     title: "Cẩm nang: Phương pháp tự học Tin học qua đặt câu hỏi Socratic",
     desc: "Tài liệu học liệu mở định hướng cho học sinh khối 6, 7 tự nghiên cứu tại nhà.",
     category: "Khám phá tri thức",
@@ -63,7 +63,7 @@ const INITIAL_POSTS: CommunityPost[] = [
     views: 340,
     comments: 14,
     process: "Tổng kết kinh nghiệm giảng dạy và phản hồi của học sinh.",
-    selfEval: "Đã qua thẩm định chuyên môn của Tổ THCS UNIGO.",
+    selfEval: "Đã qua thẩm định chuyên môn của Thầy Nguyên Tin học.",
   },
 ];
 
@@ -124,7 +124,7 @@ export default function StudentCommunityPage() {
       const cleanTitle = title.trim();
       const newPost: CommunityPost = {
         id: `cp-user-${Date.now()}`,
-        author: "Học sinh UNIGO (Chờ duyệt)",
+        author: "Học sinh (Chờ duyệt)",
         title: cleanTitle,
         desc: description.trim(),
         category,
@@ -161,7 +161,7 @@ export default function StudentCommunityPage() {
           tone="community"
           badge="Learning Community"
           badgeIcon={<Compass className="w-3.5 h-3.5" />}
-          title="Cộng đồng học tập mở UNIGO"
+          title="Cộng đồng học tập mở Educare AI"
           description="Không gian chia sẻ tri thức, trưng bày sản phẩm số và rèn luyện kỹ năng phản biện văn minh giữa học sinh và thầy cô."
           actions={
             <OceanButton

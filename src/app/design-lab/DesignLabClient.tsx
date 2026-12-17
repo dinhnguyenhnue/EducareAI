@@ -345,7 +345,7 @@ export function DesignLabClient() {
           </span>
           <div className="space-y-3">
             <div className="text-fluid-display font-extrabold text-ink">
-              Học tập số UNIGO
+              Học tập số Educare AI
             </div>
             <div className="text-fluid-h1 font-bold text-ink">
               Tiêu đề H1 (24–32px): Kiến thức vững vàng, tư duy sáng tạo

@@ -139,7 +139,7 @@ export function AppHeader({
   const quickCommands = [
     { label: "Trung tâm Quản trị Nhà trường", href: "/quan-tri/tong-quan", group: "Quản trị" },
     { label: "Hub Tích hợp Hệ thống (Google & Gemini)", href: "/quan-tri/tich-hop", group: "Quản trị" },
-    { label: "Quản lý Người dùng & Nhập Excel UNIGO", href: "/quan-tri/nguoi-dung", group: "Quản trị" },
+    { label: "Quản lý Người dùng & Nhập danh sách Excel", href: "/quan-tri/nguoi-dung", group: "Quản trị" },
     { label: "Quản lý Năm học & Lớp học", href: "/quan-tri/lop-hoc", group: "Quản trị" },
     { label: "Nhật ký Bảo mật & Audit Logs", href: "/quan-tri/nhat-ky", group: "Quản trị" },
     { label: "Bàn làm việc Giáo viên", href: "/giao-vien/tong-quan", group: "Giáo viên" },
