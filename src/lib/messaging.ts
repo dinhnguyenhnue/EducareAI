@@ -75,6 +75,17 @@ export function sanitizeMessageBody(
   return cleaned;
 }
 
+/** Lỗi khi tạo cuộc trao đổi mới: nói rõ trường nào sai (tiêu đề hay nội dung); null nếu hợp lệ. */
+export function newConversationInputError(rawSubject: unknown, rawMessage: unknown): string | null {
+  if (!sanitizeMessageBody(rawSubject, SUBJECT_MAX_LENGTH)) {
+    return `Cần có tiêu đề (tối đa ${SUBJECT_MAX_LENGTH} ký tự).`;
+  }
+  if (!sanitizeMessageBody(rawMessage)) {
+    return `Nội dung trống hoặc quá dài (tối đa ${MESSAGE_MAX_LENGTH} ký tự).`;
+  }
+  return null;
+}
+
 export function canViewConversation(viewer: MessagingRole | null, isParticipant: boolean): boolean {
   if (!viewer) return false;
   return viewer === "ADMIN" || isParticipant;

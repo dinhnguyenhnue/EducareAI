@@ -12,12 +12,23 @@ import {
   canViewConversation,
   conversationKindFor,
   getMessagingContacts,
+  newConversationInputError,
   presentMessageBody,
   sanitizeMessageBody,
   toMessagingRole,
 } from "../src/lib/messaging";
 
 const ROOT = process.cwd();
+
+test("Messaging — new conversation errors name the field that is wrong", () => {
+  assert.equal(newConversationInputError("Hỏi bài", "Nội dung"), null);
+  assert.match(newConversationInputError("", "Nội dung") ?? "", /tiêu đề/i);
+  assert.match(newConversationInputError("a".repeat(161), "Nội dung") ?? "", /tiêu đề.*160/i);
+  const tooLong = newConversationInputError("Hỏi bài", "a".repeat(MESSAGE_MAX_LENGTH + 1)) ?? "";
+  assert.match(tooLong, /nội dung.*4000/i);
+  assert.doesNotMatch(tooLong, /tiêu đề/i);
+  assert.match(newConversationInputError("Hỏi bài", "   ") ?? "", /nội dung/i);
+});
 
 test("Messaging — system roles map to messaging roles; super admin always ADMIN", () => {
   assert.equal(toMessagingRole("STUDENT"), "STUDENT");

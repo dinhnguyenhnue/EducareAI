@@ -7,6 +7,7 @@ import {
   canStartConversation,
   conversationKindFor,
   getMessagingContacts,
+  newConversationInputError,
   presentMessageBody,
   sanitizeMessageBody,
   toMessagingRole,
@@ -138,11 +139,9 @@ export async function POST(req: Request) {
   if (!recipientUserId || !studentId) {
     return NextResponse.json({ error: "Vui lòng chọn người nhận." }, { status: 400 });
   }
-  if (!subject || !message) {
-    return NextResponse.json(
-      { error: `Cần có tiêu đề (≤ ${SUBJECT_MAX_LENGTH} ký tự) và nội dung tin nhắn.` },
-      { status: 400 }
-    );
+  const inputError = newConversationInputError(body.subject, body.message);
+  if (inputError || !subject || !message) {
+    return NextResponse.json({ error: inputError ?? "Dữ liệu gửi lên không hợp lệ." }, { status: 400 });
   }
 
   // Luôn tính lại danh bạ ở server — không tin quan hệ do client gửi lên.
