@@ -40,7 +40,7 @@ export default async function StudentProductsPage() {
           badge="Portfolio Học tập số"
           badgeIcon={<Award className="w-3.5 h-3.5" />}
           title="Sản phẩm học tập của em (Portfolio)"
-          description="Hồ sơ số lưu giữ tất cả infographic, dự án Scratch, slide thuyết trình và bài nghiên cứu của em tại UNIGO."
+          description="Hồ sơ số lưu giữ tất cả infographic, dự án Scratch, slide thuyết trình và bài nghiên cứu của em trên Educare AI."
           actions={
             <Link
               href="/hoc-sinh/cong-dong"
@@ -60,14 +60,14 @@ export default async function StudentProductsPage() {
             tone="achievements"
             label="Sản phẩm đã ghi nhận"
             value={posts.length > 0 ? `${posts.length} dự án` : "Chưa có dữ liệu"}
-            hint="Lưu trữ trong hồ sơ UNIGO"
+            hint="Lưu trữ trong hồ sơ Educare AI"
             icon={<FolderKanban className="w-5 h-5" />}
           />
           <StatCard
             tone="community"
             label="Lượt bạn học xem & học hỏi"
             value={posts.length > 0 ? `${totalViews} lượt` : "Chưa có dữ liệu"}
-            hint="Cộng đồng THCS UNIGO"
+            hint="Cộng đồng Educare AI"
             icon={<Eye className="w-5 h-5" />}
           />
           <StatCard

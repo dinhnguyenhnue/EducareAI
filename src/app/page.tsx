@@ -282,7 +282,7 @@ export default function HomePage() {
           <div className="flex items-center gap-2.5">
             <span className="font-bold text-ink">EDUCARE AI</span>
             <span>•</span>
-            <span>Trường Tiểu học và THCS UNIGO</span>
+            <span>Thầy Nguyên Tin học</span>
           </div>
 
           <div className="flex flex-wrap items-center justify-center gap-5">

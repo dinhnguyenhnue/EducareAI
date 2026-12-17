@@ -220,7 +220,7 @@ export default function TeacherGoogleWorkspacePage() {
           <div className="space-y-1">
             <div className="flex items-center gap-2 text-xs font-bold text-sky-300">
               <ShieldCheck className="w-4 h-4" />
-              <span>CHẾ ĐỘ TÀI KHOẢN TRIỂN KHAI TẠI TRƯỜNG UNIGO (HỖ TRỢ ĐỒNG THỜI CẢ 2 MÔ HÌNH)</span>
+              <span>CHẾ ĐỘ TÀI KHOẢN TRIỂN KHAI TẠI TRƯỜNG (HỖ TRỢ ĐỒNG THỜI CẢ 2 MÔ HÌNH)</span>
             </div>
             <p className="text-xs text-slate-300 max-w-3xl">
               {accountMode === "PERSONAL_GMAIL_HYBRID" ? (
@@ -230,7 +230,7 @@ export default function TeacherGoogleWorkspacePage() {
                 </>
               ) : (
                 <>
-                  Đang chọn <strong>Chế độ Google Workspace for Education (@unigo.edu.vn)</strong>: Đồng bộ danh sách lớp trực tiếp từ Google Classroom của trường, lưu trữ trên Shared Drive của tổ bộ môn và tự động ánh xạ OU học sinh theo khối lớp 6–9.
+                  Đang chọn <strong>Chế độ Google Workspace for Education (tên miền của trường)</strong>: Đồng bộ danh sách lớp trực tiếp từ Google Classroom của trường, lưu trữ trên Shared Drive của tổ bộ môn và tự động ánh xạ OU học sinh theo khối lớp 6–9.
                 </>
               )}
             </p>

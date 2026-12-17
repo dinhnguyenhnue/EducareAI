@@ -15,9 +15,9 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "Điều khoản Sử dụng (Terms of Use / Terms of Service) | EDUCARE AI - UNIGO",
+  title: "Điều khoản Sử dụng (Terms of Use / Terms of Service) | EDUCARE AI - Thầy Nguyên Tin học",
   description:
-    "Điều khoản sử dụng chính thức của hệ sinh thái học tập số EDUCARE AI - Trường Tiểu học và THCS UNIGO, quy định về đăng nhập Google OAuth, liêm chính học thuật với AI và quy tắc cộng đồng học tập.",
+    "Điều khoản sử dụng chính thức của nền tảng học tập EDUCARE AI của Thầy Nguyên Tin học, quy định về đăng nhập Google OAuth, liêm chính học thuật với AI và quy tắc cộng đồng học tập.",
 };
 
 export default function TermsOfUsePage() {
@@ -63,7 +63,7 @@ export default function TermsOfUsePage() {
             <span>Quay lại Trang chủ EDUCARE AI</span>
           </Link>
           <span className="text-xs text-ink-muted font-mono">
-            Cập nhật lần cuối: 05/11/2026 • Áp dụng: Toàn hệ thống UNIGO
+            Cập nhật lần cuối: 05/11/2026 • Áp dụng: Toàn hệ thống Educare AI
           </span>
         </div>
 
@@ -71,7 +71,7 @@ export default function TermsOfUsePage() {
         <section className="p-8 rounded-2xl bg-surface border border-border shadow-card space-y-4">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-ocean-50 border border-ocean-200 text-ocean-700 text-xs font-semibold">
             <FileText className="w-4 h-4" />
-            <span>Điều khoản Sử dụng & Quy tắc Học thuật Số UNIGO (Terms of Service)</span>
+            <span>Điều khoản Sử dụng & Quy tắc Học thuật Số Educare AI (Terms of Service)</span>
           </div>
 
           <h1 className="text-2xl sm:text-3xl font-extrabold text-ink tracking-tight">
@@ -79,11 +79,11 @@ export default function TermsOfUsePage() {
           </h1>
 
           <p className="text-sm text-ink-muted leading-relaxed">
-            Văn bản này quy định quyền và nghĩa vụ pháp lý giữa người sử dụng (Học sinh, Giáo viên, Phụ huynh, Quản trị viên và Thành viên Cộng đồng) với <strong>Trường Tiểu học và THCS UNIGO</strong> khi truy cập và sử dụng hệ sinh thái học tập số <strong>EDUCARE AI</strong>, bao gồm các tích hợp với <strong>Google Workspace</strong> và <strong>Google Gemini AI</strong>.
+            Văn bản này quy định quyền và nghĩa vụ pháp lý giữa người sử dụng (Học sinh, Giáo viên, Phụ huynh, Quản trị viên và Thành viên Cộng đồng) với <strong>Thầy Nguyên Tin học</strong> (chủ sở hữu và vận hành) khi truy cập và sử dụng nền tảng học tập <strong>EDUCARE AI</strong>. Các trường (ví dụ Trường Tiểu học và THCS UNIGO) là đơn vị được cấp quyền sử dụng phần mềm cho giáo viên, học sinh và phụ huynh của trường mình. Điều khoản này áp dụng cho mọi tài khoản và cho các tích hợp với <strong>Google Workspace</strong> và <strong>Google Gemini AI</strong>.
           </p>
 
           <div className="p-4 rounded-xl bg-canvas border border-border text-xs text-ink-muted leading-relaxed">
-            <strong className="text-ink">English Summary for Google OAuth Verification:</strong> By signing in with Google OAuth 2.0 or using EDUCARE AI, users agree to use the platform exclusively for educational, instructional, and academic assessment purposes under the supervision of UNIGO Primary &amp; Secondary School. Users retain full ownership of their Google Drive files, Docs, Sheets, and Calendar events, and may revoke OAuth permissions at any time.
+            <strong className="text-ink">English Summary for Google OAuth Verification:</strong> By signing in with Google OAuth 2.0 or using EDUCARE AI, users agree to use the platform exclusively for educational, instructional, and academic assessment purposes under the supervision of the platform owner (Thay Nguyen Tin hoc) and the licensed school the user belongs to. Users retain full ownership of their Google Drive files, Docs, Sheets, and Calendar events, and may revoke OAuth permissions at any time.
           </div>
         </section>
 
@@ -101,16 +101,16 @@ export default function TermsOfUsePage() {
               <h3 className="font-bold text-ink text-sm">1.1. Bốn vai trò chính thức & Tài khoản Cộng đồng</h3>
               <ul className="space-y-1.5 text-ink-muted list-disc list-inside">
                 <li>
-                  <strong>Học sinh UNIGO đã xác thực:</strong> Được truy cập lớp học, bài giảng, nộp bài, AI Tutor, Prompt Lab và đăng sản phẩm.
+                  <strong>Học sinh đã xác thực:</strong> Được truy cập lớp học, bài giảng, nộp bài, AI Tutor, Prompt Lab và đăng sản phẩm.
                 </li>
                 <li>
-                  <strong>Giáo viên UNIGO:</strong> Quản lý lớp, soạn bài, chấm điểm theo Rubric, phê duyệt nhận xét AI và kiểm duyệt cộng đồng.
+                  <strong>Giáo viên:</strong> Quản lý lớp, soạn bài, chấm điểm theo Rubric, phê duyệt nhận xét AI và kiểm duyệt cộng đồng.
                 </li>
                 <li>
                   <strong>Phụ huynh:</strong> Xem tiến độ học tập, điểm số được chia sẻ và nhận gợi ý đồng hành (không xâm phạm hội thoại AI riêng tư của con).
                 </li>
                 <li>
-                  <strong>Tài khoản ngoài trường (Cộng đồng):</strong> Chỉ được xem nội dung công khai và gửi bài qua quy trình kiểm duyệt; tuyệt đối không được truy cập dữ liệu nội bộ của học sinh UNIGO.
+                  <strong>Tài khoản ngoài trường (Cộng đồng):</strong> Chỉ được xem nội dung công khai và gửi bài qua quy trình kiểm duyệt; tuyệt đối không được truy cập dữ liệu nội bộ của học sinh các trường.
                 </li>
               </ul>
             </div>
@@ -143,7 +143,7 @@ export default function TermsOfUsePage() {
 
           <div className="space-y-3 text-xs text-ink leading-relaxed">
             <p>
-              Căn cứ triết lý giáo dục của <strong>Tổ THCS UNIGO</strong> (<em>Giúp học sinh biết đặt câu hỏi, biết làm, biết phản biện, hạn chế học vẹt</em>), người dùng cam kết tuân thủ các nguyên tắc sử dụng AI sau:
+              Căn cứ triết lý giáo dục của <strong>Educare AI</strong> (<em>Giúp học sinh biết đặt câu hỏi, biết làm, biết phản biện, hạn chế học vẹt</em>), người dùng cam kết tuân thủ các nguyên tắc sử dụng AI sau:
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               <div className="p-4 rounded-xl bg-canvas border border-border space-y-1.5">
@@ -221,7 +221,7 @@ export default function TermsOfUsePage() {
               Xác nhận đồng ý Điều khoản & Chính sách Bảo mật
             </span>
             <p className="text-ink">
-              Bằng việc nhấn &ldquo;Đăng nhập bằng Google&rdquo; hoặc sử dụng tài khoản UNIGO, bạn xác nhận đã đọc, hiểu và đồng ý với toàn bộ Điều khoản Sử dụng và Chính sách Bảo mật này.
+              Bằng việc nhấn &ldquo;Đăng nhập bằng Google&rdquo; hoặc sử dụng tài khoản Educare AI, bạn xác nhận đã đọc, hiểu và đồng ý với toàn bộ Điều khoản Sử dụng và Chính sách Bảo mật này.
             </p>
           </div>
 

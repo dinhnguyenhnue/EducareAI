@@ -515,7 +515,7 @@ export function TeacherLessonsClient({
               />
               <span>
                 Tự động khởi tạo{" "}
-                <strong>Giáo án / Phiếu học tập Google Docs</strong> từ mẫu chuẩn UNIGO
+                <strong>Giáo án / Phiếu học tập Google Docs</strong> từ mẫu chuẩn Educare AI
               </span>
             </label>
           </div>

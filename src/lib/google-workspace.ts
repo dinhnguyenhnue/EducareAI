@@ -3116,7 +3116,7 @@ export async function syncAssignmentDeadlineToCalendar(
             "Content-Type": "application/json",
           },
           body: JSON.stringify({
-            summary: `[Hạn nộp UNIGO] ${params.title} - Lớp ${params.className}`,
+            summary: `[Hạn nộp Educare AI] ${params.title} - Lớp ${params.className}`,
             description: `Nhắc hạn nộp bài tập lớp ${params.className} trên hệ thống EDUCARE AI.`,
             start: { dateTime: startIso },
             end: { dateTime: endIso },
@@ -3159,8 +3159,8 @@ export async function syncAssignmentDeadlineToCalendar(
     eventId,
     htmlLink,
     connectionState: effectiveStatus,
-    calendarName: `Lịch học tập & Kiểm tra Lớp ${params.className} - UNIGO`,
-    summary: `[Hạn nộp UNIGO] ${params.title}`,
+    calendarName: `Lịch học tập & Kiểm tra Lớp ${params.className} - Educare AI`,
+    summary: `[Hạn nộp Educare AI] ${params.title}`,
     dueDate: params.dueDate,
     reminders: {
       useDefault: false,

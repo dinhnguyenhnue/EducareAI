@@ -91,7 +91,7 @@ export default function ForgotPasswordPage() {
             Khôi phục mật khẩu
           </h1>
           <p className="text-xs sm:text-sm text-ink-muted mt-1.5 leading-relaxed">
-            Nhập email tài khoản UNIGO của bạn để nhận liên kết đặt lại mật khẩu an toàn.
+            Nhập email tài khoản Educare AI của bạn để nhận liên kết đặt lại mật khẩu an toàn.
           </p>
         </div>
 
@@ -149,7 +149,7 @@ export default function ForgotPasswordPage() {
                   type="email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="ten.nguoidung@unigo.edu.vn"
+                  placeholder="ten.nguoidung@truong.edu.vn"
                   required
                   className="w-full pl-10 pr-4 py-2.5 rounded-button bg-canvas border border-border focus:bg-surface focus:border-ocean-600 focus:ring-2 focus:ring-ocean-light text-sm text-ink outline-none transition-all placeholder:text-ink-muted/55"
                 />

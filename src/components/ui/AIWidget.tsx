@@ -38,7 +38,7 @@ export function AIWidget({
           </div>
           <div className="min-w-0">
             <h3 className="text-xs sm:text-sm font-bold truncate">{title}</h3>
-            <p className="text-[10px] text-white/85 truncate">UNIGO AI Pedagogy</p>
+            <p className="text-[10px] text-white/85 truncate">Educare AI Pedagogy</p>
           </div>
         </div>
         <span className="text-[10px] font-bold bg-white/20 backdrop-blur-sm px-2.5 py-0.5 rounded-full shrink-0">

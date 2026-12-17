@@ -512,7 +512,7 @@ export function AppSidebar({
         open={mobileOpen}
         onClose={() => onCloseMobile && onCloseMobile()}
         side="left"
-        title={<BrandLogo href="/" subtitle="Trường TH & THCS UNIGO" size="sm" />}
+        title={<BrandLogo href="/" subtitle="Thầy Nguyên Tin học" size="sm" />}
         widthClass="w-[272px]"
       >
         <div className="py-4">{renderLinks(false, "mobile")}</div>

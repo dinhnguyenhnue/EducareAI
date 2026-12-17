@@ -436,7 +436,7 @@ export function UserManagementTable({
             className="px-3.5 py-2 rounded-xl bg-ocean-600 text-white text-xs font-semibold hover:bg-ocean-700 transition-colors shadow-sm flex items-center gap-1.5"
           >
             <Upload className="w-3.5 h-3.5" />
-            <span>Nhập danh sách Học sinh UNIGO (.xlsx)</span>
+            <span>Nhập danh sách Học sinh (.xlsx)</span>
           </button>
         </div>
       </div>
@@ -583,7 +583,7 @@ export function UserManagementTable({
         </div>
       </div>
 
-      {/* Modal: Nhập danh sách Học sinh UNIGO (Section IX) */}
+      {/* Modal: Nhập danh sách Học sinh (Section IX) */}
       <Modal
         open={showImportModal}
         onClose={() => setShowImportModal(false)}
@@ -728,7 +728,7 @@ export function UserManagementTable({
                       DANH SÁCH HỌC SINH NĂM HỌC 2026 - 2027.xlsx
                     </h4>
                     <p className="text-xs text-ink-muted mt-1 leading-relaxed">
-                      Đọc trực tiếp workbook chuẩn của trường UNIGO (gồm 3 sheet Khối 6, Khối 7, Khối 8) để xem trước trước khi lưu vào CSDL.
+                      Đọc trực tiếp workbook danh sách của trường (ví dụ mẫu UNIGO gồm 3 sheet Khối 6, Khối 7, Khối 8) để xem trước trước khi lưu vào CSDL.
                     </p>
                   </div>
                   <button

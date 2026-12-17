@@ -16,9 +16,9 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "Chính sách Bảo mật & Quyền riêng tư (Privacy Policy) | EDUCARE AI - UNIGO",
+  title: "Chính sách Bảo mật & Quyền riêng tư (Privacy Policy) | EDUCARE AI - Thầy Nguyên Tin học",
   description:
-    "Chính sách bảo vệ dữ liệu cá nhân, tuân thủ Nghị định 13/2023/NĐ-CP và Google API Services User Data Policy (Limited Use) của hệ sinh thái học tập số EDUCARE AI - Trường Tiểu học và THCS UNIGO.",
+    "Chính sách bảo vệ dữ liệu cá nhân, tuân thủ Nghị định 13/2023/NĐ-CP và Google API Services User Data Policy (Limited Use) của nền tảng học tập EDUCARE AI do Thầy Nguyên Tin học vận hành.",
 };
 
 export default function PrivacyPolicyPage() {
@@ -125,7 +125,7 @@ export default function PrivacyPolicyPage() {
           </h1>
 
           <p className="text-sm text-ink-muted leading-relaxed">
-            Chào mừng bạn đến với <strong>EDUCARE AI — Hệ sinh thái Học tập số Trường Tiểu học và THCS UNIGO</strong>. Chính sách này giải thích rõ cách chúng tôi thu thập, sử dụng, lưu trữ, bảo vệ dữ liệu cá nhân của học sinh, giáo viên, phụ huynh và cách chúng tôi tích hợp với các dịch vụ <strong>Google Workspace</strong> và <strong>Google Gemini AI</strong> theo chuẩn pháp lý Việt Nam và quốc tế.
+            Chào mừng bạn đến với <strong>EDUCARE AI — nền tảng học Tin học trực tuyến của Thầy Nguyên Tin học</strong>. Chính sách này giải thích rõ cách chúng tôi thu thập, sử dụng, lưu trữ, bảo vệ dữ liệu cá nhân của học sinh, giáo viên, phụ huynh và cách chúng tôi tích hợp với các dịch vụ <strong>Google Workspace</strong> và <strong>Google Gemini AI</strong> theo chuẩn pháp lý Việt Nam và quốc tế.
           </p>
 
           {/* Mandatory Google Limited Use Disclosure Box */}
@@ -190,7 +190,7 @@ export default function PrivacyPolicyPage() {
               <h3 className="font-bold text-ink text-sm">1.2. Sự đồng ý của Phụ huynh & Nhà trường</h3>
               <ul className="space-y-1.5 text-ink-muted list-disc list-inside">
                 <li>
-                  Tài khoản học sinh UNIGO được cấp phát và quản lý dưới sự ủy quyền chính thức của <strong>Trường Tiểu học và THCS UNIGO</strong> và sự đồng thuận của cha/mẹ hoặc người giám hộ hợp pháp.
+                  Tài khoản học sinh được cấp phát và quản lý dưới sự ủy quyền chính thức của <strong>trường được cấp quyền sử dụng</strong> mà học sinh theo học (ví dụ Trường Tiểu học và THCS UNIGO) và sự đồng thuận của cha/mẹ hoặc người giám hộ hợp pháp.
                 </li>
                 <li>
                   <strong>Không yêu cầu mật khẩu Google:</strong> EDUCARE AI tuyệt đối không bao giờ yêu cầu học sinh hay giáo viên nhập mật khẩu Google trực tiếp trên nền tảng. Mọi kết nối đều qua chuẩn ủy quyền <strong>OAuth 2.0</strong> chính thức của Google.
@@ -309,7 +309,7 @@ export default function PrivacyPolicyPage() {
                 <strong className="text-ink">Quyền yêu cầu xóa dữ liệu (Data Deletion):</strong> Khi thu hồi quyền hoặc gửi yêu cầu xóa tài khoản tới Quản trị viên nhà trường, hệ thống sẽ xóa toàn bộ OAuth Access/Refresh Token đã lưu ngay lập tức và ẩn danh/xóa dữ liệu cá nhân trong vòng 72 giờ theo quy trình lưu trữ hồ sơ học đường.
               </li>
               <li>
-                <strong className="text-ink">Không bán hoặc chia sẻ cho bên thứ ba:</strong> Dữ liệu học tập chỉ được lưu chuyển nội bộ giữa Học sinh, Giáo viên phụ trách, Phụ huynh được liên kết và Ban Giám hiệu/Tổ chuyên môn Trường Tiểu học & THCS UNIGO.
+                <strong className="text-ink">Không bán hoặc chia sẻ cho bên thứ ba:</strong> Dữ liệu học tập chỉ được lưu chuyển nội bộ giữa Học sinh, Giáo viên phụ trách, Phụ huynh được liên kết và Ban Giám hiệu/Tổ chuyên môn của chính trường học sinh theo học, cùng chủ sở hữu nền tảng khi cần hỗ trợ kỹ thuật.
               </li>
             </ul>
           </div>
@@ -318,12 +318,12 @@ export default function PrivacyPolicyPage() {
         {/* Contact Info Footer Card */}
         <section className="p-6 rounded-2xl bg-canvas border border-border flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs">
           <div className="space-y-1">
-            <h3 className="font-bold text-ink text-sm">Thông tin Liên hệ Bộ phận Bảo vệ Dữ liệu (DPO) — UNIGO</h3>
+            <h3 className="font-bold text-ink text-sm">Thông tin Liên hệ Bộ phận Bảo vệ Dữ liệu (DPO) — Educare AI</h3>
             <p className="text-ink-muted">
-              Đơn vị chủ quản: <strong>Trường Tiểu học và Trung học Cơ sở UNIGO</strong> (Bộ phận Công nghệ Giáo dục & Tổ THCS)
+              Chủ sở hữu và vận hành: <strong>Thầy Nguyên Tin học</strong>. Trường được cấp quyền sử dụng: Trường Tiểu học và Trung học Cơ sở UNIGO
             </p>
             <p className="text-ink-muted">
-              Email hỗ trợ pháp lý & quyền riêng tư:{" "}
+              Email hỗ trợ quyền riêng tư cho tài khoản trường UNIGO:{" "}
               <a href="mailto:privacy@unigo.edu.vn" className="text-ocean-600 hover:text-ocean-700 font-semibold underline">
                 privacy@unigo.edu.vn
               </a>{" "}
