@@ -144,6 +144,7 @@ export function AppHeader({
     { label: "Nhật ký Bảo mật & Audit Logs", href: "/quan-tri/nhat-ky", group: "Quản trị" },
     { label: "Bàn làm việc Giáo viên", href: "/giao-vien/tong-quan", group: "Giáo viên" },
     { label: "Biên soạn Bài giảng & Học liệu", href: "/giao-vien/bai-giang", group: "Giáo viên" },
+    { label: "Kho học liệu Tin học (slide Canva, video, KHBD)", href: "/giao-vien/hoc-lieu", group: "Giáo viên" },
     { label: "Chấm bài & Đánh giá Rubric", href: "/giao-vien/cham-bai", group: "Giáo viên" },
     { label: "Không gian Học tập Học sinh", href: "/hoc-sinh/tong-quan", group: "Học sinh" },
     { label: "Luyện tập & Kiểm tra Trực tuyến", href: "/hoc-sinh/kiem-tra", group: "Học sinh" },
