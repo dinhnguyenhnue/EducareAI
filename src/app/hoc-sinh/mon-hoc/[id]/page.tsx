@@ -5,6 +5,8 @@ import { prisma } from "@/lib/prisma";
 import { getServerSession } from "@/lib/auth";
 import { parseLessonDriveLinksJson } from "@/lib/drive-url";
 import { DriveMaterialList } from "@/components/materials/DriveMaterialViewer";
+import { LessonHocLieuPanel } from "@/components/materials/LessonHocLieuPanel";
+import { buildLessonPanelData } from "@/lib/hoc-lieu/library";
 import {
   getSgkLessonBySlug,
   isSgkLessonSlug,
@@ -188,6 +190,11 @@ export default async function LessonPlayerPage({ params }: Props) {
       sgkSlug: sgkLesson.slug,
     }).toString();
 
+    const viewerIsTeacher = Boolean(
+      session && (session.role === "TEACHER" || session.role === "SCHOOL_ADMIN" || session.isSuperAdmin)
+    );
+    const hocLieu = buildLessonPanelData(sgkLesson.slug, { isTeacher: viewerIsTeacher });
+
     return (
       <AppShell>
         <div className="max-w-6xl mx-auto space-y-6 pb-16">
@@ -257,6 +264,13 @@ export default async function LessonPlayerPage({ params }: Props) {
                     <p className="text-sm text-ink leading-relaxed">{sgkLesson.leadInPrompt}</p>
                   </div>
                 )}
+
+                <LessonHocLieuPanel
+                  videos={hocLieu.videos}
+                  slides={hocLieu.slides}
+                  teacherDocs={hocLieu.teacherDocs}
+                  showTeacherTools={viewerIsTeacher}
+                />
 
                 {sgkLesson.coreKnowledge.length > 0 && (
                   <div className="space-y-3">

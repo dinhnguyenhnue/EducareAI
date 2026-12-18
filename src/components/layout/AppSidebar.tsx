@@ -174,6 +174,12 @@ export function buildNavigationGroups(isSuperAdmin: boolean): Record<
           tone: "materials",
         },
         {
+          label: "Kho học liệu Tin học",
+          href: "/giao-vien/hoc-lieu",
+          icon: <BookOpen className="w-4 h-4" />,
+          tone: "materials",
+        },
+        {
           label: "Ôn tập",
           href: "/giao-vien/on-tap",
           icon: <BookOpen className="w-4 h-4" />,
