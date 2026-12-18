@@ -3,6 +3,7 @@ import Link from "next/link";
 import { AppShell } from "@/components/layout/AppShell";
 import { prisma } from "@/lib/prisma";
 import { getServerSession } from "@/lib/auth";
+import { getTeacherClassScope, emptyTeacherScope, classIdFilter, classKeyFilter } from "@/lib/teacher-scope";
 import {
   PageHeader,
   StatCard,
@@ -28,6 +29,9 @@ export const dynamic = "force-dynamic";
 export default async function TeacherDashboardPage() {
   const session = await getServerSession();
   const isTeacherSession = session?.user.role === "TEACHER" && !session.isSuperAdmin;
+  const scope = session
+    ? await getTeacherClassScope(session.user.id, session.role)
+    : emptyTeacherScope();
 
   const [teacher, pendingSubmissions, pendingGamesCount] = await Promise.all([
     prisma.user.findFirst({
@@ -51,7 +55,10 @@ export default async function TeacherDashboardPage() {
       },
     }),
     prisma.submission.findMany({
-      where: { status: "SUBMITTED" },
+      where: {
+        status: "SUBMITTED",
+        ...(scope.unrestricted ? {} : { assignment: { classId: classIdFilter(scope) } }),
+      },
       include: {
         student: {
           include: {
@@ -64,7 +71,10 @@ export default async function TeacherDashboardPage() {
       orderBy: { submittedAt: "desc" },
     }),
     prisma.project.count({
-      where: { status: "PENDING_REVIEW" },
+      where: {
+        status: "PENDING_REVIEW",
+        ...(scope.unrestricted ? {} : { classId: classKeyFilter(scope) }),
+      },
     }),
   ]);
 

@@ -4,6 +4,10 @@ import { redirect } from "next/navigation";
 import { AppShell } from "@/components/layout/AppShell";
 import { PageHeader, StatCard } from "@/components/ui";
 import { AdminSchoolTabs } from "@/components/admin/AdminSchoolTabs";
+import {
+  TeachingAssignmentManager,
+  type TeachingAssignmentRow,
+} from "@/components/admin/TeachingAssignmentManager";
 import { prisma } from "@/lib/prisma";
 import { Layers, Users, Calendar, FileSpreadsheet } from "lucide-react";
 
@@ -32,6 +36,36 @@ export default async function AdminClassesPage({
     },
     orderBy: [{ gradeLevel: "asc" }, { name: "asc" }],
   });
+
+  const teachers = await prisma.teacherProfile.findMany({
+    select: { id: true, specialization: true, user: { select: { fullName: true } } },
+    orderBy: { user: { fullName: "asc" } },
+  });
+
+  let teachingAssignments: TeachingAssignmentRow[] = [];
+  try {
+    const rows = await prisma.teachingAssignment.findMany({
+      select: {
+        id: true,
+        classId: true,
+        subjectLabel: true,
+        teacherId: true,
+        schoolClass: { select: { name: true } },
+        teacher: { select: { user: { select: { fullName: true } } } },
+      },
+      orderBy: { createdAt: "asc" },
+    });
+    teachingAssignments = rows.map((r) => ({
+      id: r.id,
+      classId: r.classId,
+      className: r.schoolClass.name,
+      teacherProfileId: r.teacherId,
+      teacherName: r.teacher.user.fullName,
+      subjectLabel: r.subjectLabel,
+    }));
+  } catch (err) {
+    console.warn("Chưa đọc được bảng phân công giảng dạy (cần chạy prisma db push):", err);
+  }
 
   return (
     <AppShell>
@@ -112,6 +146,20 @@ export default async function AdminClassesPage({
             </tbody>
           </table>
         </div>
+
+        <TeachingAssignmentManager
+          classes={classes.map((c) => ({
+            id: c.id,
+            name: c.name,
+            homeroomTeacherName: c.homeroomTeacher?.user.fullName ?? null,
+          }))}
+          teachers={teachers.map((t) => ({
+            id: t.id,
+            fullName: t.user.fullName,
+            specialization: t.specialization,
+          }))}
+          assignments={teachingAssignments}
+        />
       </div>
     </AppShell>
   );
