@@ -28,6 +28,7 @@ import {
   PanelLeftOpen,
   Gamepad2,
   FileCheck2,
+  MessagesSquare,
 } from "lucide-react";
 
 export interface NavItem {
@@ -90,6 +91,12 @@ export function buildNavigationGroups(isSuperAdmin: boolean): Record<
           href: "/hoc-sinh/kiem-tra",
           icon: <FileCheck2 className="w-4 h-4" />,
           tone: "assessments",
+        },
+        {
+          label: "Hỏi thầy cô",
+          href: "/hoc-sinh/hoi-dap",
+          icon: <MessagesSquare className="w-4 h-4" />,
+          tone: "community",
         },
       ],
     },
@@ -161,6 +168,12 @@ export function buildNavigationGroups(isSuperAdmin: boolean): Record<
           matchPaths: ["/giao-vien/lop-hoc", "/giao-vien/phan-tich"],
           icon: <Users className="w-4 h-4" />,
           tone: "overview",
+        },
+        {
+          label: "Hỏi đáp",
+          href: "/giao-vien/hoi-dap",
+          icon: <MessagesSquare className="w-4 h-4" />,
+          tone: "community",
         },
       ],
     },
@@ -273,6 +286,12 @@ export function buildNavigationGroups(isSuperAdmin: boolean): Record<
           icon: <Sparkles className="w-4 h-4" />,
           tone: "aiTutor",
         },
+        {
+          label: "Nhắn giáo viên",
+          href: "/phu-huynh/hoi-dap",
+          icon: <MessagesSquare className="w-4 h-4" />,
+          tone: "community",
+        },
       ],
     },
   ];
@@ -343,6 +362,12 @@ export function buildNavigationGroups(isSuperAdmin: boolean): Record<
           href: "/quan-tri/nhat-ky",
           icon: <Database className="w-4 h-4" />,
           tone: "assessments",
+        },
+        {
+          label: "Giám sát hỏi đáp",
+          href: "/quan-tri/hoi-dap",
+          icon: <MessagesSquare className="w-4 h-4" />,
+          tone: "community",
         },
       ],
     },

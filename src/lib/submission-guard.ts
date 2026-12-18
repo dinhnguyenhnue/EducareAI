@@ -1,5 +1,6 @@
 import crypto from "crypto";
 import { prisma } from "./prisma";
+import { getTeacherClassScope, isClassInScope, UNRESTRICTED_STAFF_ROLES } from "./teacher-scope";
 
 // In-process async mutex keyed by resource (e.g. `attempt:${studentId}:${assessmentId}`)
 // Combined with database transactions to prevent race conditions under concurrent requests.
@@ -140,7 +141,7 @@ export async function verifyTeacherClassScope(
   userId: string,
   role: string,
   targetClassId: string,
-  db: Pick<typeof prisma, "teacherProfile"> = prisma
+  db: Parameters<typeof getTeacherClassScope>[2] = prisma
 ): Promise<{
   allowed: boolean;
   reason?: string;
@@ -148,7 +149,7 @@ export async function verifyTeacherClassScope(
   code?: string;
   status?: number;
 }> {
-  if (role === "SUPER_ADMIN" || role === "SCHOOL_ADMIN" || role === "ADMIN") {
+  if (UNRESTRICTED_STAFF_ROLES.has(role)) {
     return { allowed: true, status: 200 };
   }
   if (role !== "TEACHER") {
@@ -162,15 +163,9 @@ export async function verifyTeacherClassScope(
     };
   }
 
-  const teacherProfile = await db.teacherProfile.findUnique({
-    where: { userId },
-    include: {
-      homeroomClasses: { select: { id: true, name: true } },
-      assignments: { select: { classId: true } },
-    },
-  });
+  const scope = await getTeacherClassScope(userId, role, db);
 
-  if (!teacherProfile) {
+  if (!scope.unrestricted && !scope.teacherProfileId) {
     const msg = "Không tìm thấy hồ sơ giáo viên.";
     return {
       allowed: false,
@@ -181,13 +176,7 @@ export async function verifyTeacherClassScope(
     };
   }
 
-  const allowedIds = new Set<string>([
-    ...teacherProfile.homeroomClasses.map((c) => c.id),
-    ...teacherProfile.homeroomClasses.map((c) => c.name),
-    ...teacherProfile.assignments.map((a) => a.classId),
-  ]);
-
-  if (!allowedIds.has(targetClassId)) {
+  if (!isClassInScope(scope, targetClassId)) {
     const msg = `FORBIDDEN_CLASS_SCOPE: Giáo viên không được phân công phụ trách lớp (${targetClassId}).`;
     return {
       allowed: false,
