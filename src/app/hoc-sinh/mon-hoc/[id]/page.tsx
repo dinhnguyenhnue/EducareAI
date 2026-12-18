@@ -673,6 +673,31 @@ export default async function LessonPlayerPage({ params }: Props) {
                       </div>
                     );
                   }
+                  if (block.type === "list" && Array.isArray(block.items)) {
+                    return (
+                      <ul key={idx} className="list-disc pl-6 space-y-1.5 text-base text-ink leading-relaxed">
+                        {block.items.map((item: string, i: number) => (
+                          <li key={i}>{item}</li>
+                        ))}
+                      </ul>
+                    );
+                  }
+                  if (block.type === "image" && typeof block.src === "string" && block.src.startsWith("/lesson-media/")) {
+                    return (
+                      <figure key={idx} className="space-y-2">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          src={block.src}
+                          alt={block.alt || ""}
+                          loading="lazy"
+                          className="w-full max-w-2xl rounded-2xl border border-slate-200 bg-white"
+                        />
+                        {block.caption && (
+                          <figcaption className="text-sm text-ink-muted">{block.caption}</figcaption>
+                        )}
+                      </figure>
+                    );
+                  }
                   return (
                     <p key={idx} className="text-base text-ink leading-relaxed">
                       {block.content}
