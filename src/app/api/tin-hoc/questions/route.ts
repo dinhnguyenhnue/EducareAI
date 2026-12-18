@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { getServerSession } from "@/lib/auth";
+import { normalizeApproveIds } from "@/lib/question-review";
 
 function isTeacherOrAdmin(role: string): boolean {
   return role === "TEACHER" || role === "SCHOOL_ADMIN" || role === "SUPER_ADMIN";
@@ -48,7 +49,7 @@ export async function GET(request: NextRequest) {
 
   const questions = await prisma.question.findMany({
     where,
-    orderBy: [{ isAiDraft: "desc" }, { code: "asc" }],
+    orderBy: [{ isAiDraft: "desc" }, { gradeLevel: "asc" }, { code: "asc" }],
   });
 
   return NextResponse.json({
@@ -210,6 +211,42 @@ export async function POST(request: NextRequest) {
     });
 
     return NextResponse.json({ question: updated });
+  }
+
+  if (action === "APPROVE_MANY") {
+    const parsed = normalizeApproveIds(body.ids);
+    if ("error" in parsed) {
+      return NextResponse.json({ error: parsed.error }, { status: 400 });
+    }
+    // Chỉ những câu còn chờ duyệt; câu đã duyệt giữ nguyên người duyệt cũ.
+    const pending = await prisma.question.findMany({
+      where: { id: { in: parsed.ids }, status: { not: "APPROVED" } },
+      select: { id: true },
+    });
+    const pendingIds = pending.map((q) => q.id);
+    if (pendingIds.length > 0) {
+      await prisma.$transaction([
+        prisma.question.updateMany({
+          where: { id: { in: pendingIds }, status: { not: "APPROVED" } },
+          data: { status: "APPROVED", approvedById: session.user.id },
+        }),
+        prisma.moderationLog.createMany({
+          data: pendingIds.map((targetId) => ({
+            moderatorId: session.user.id,
+            moderatorName: session.user.fullName,
+            moderatorRole: session.role,
+            targetType: "QUESTION",
+            targetId,
+            action: "APPROVE",
+            reason: "Giáo viên duyệt nhiều câu hỏi cùng lúc vào Ngân hàng câu hỏi chính thức.",
+          })),
+        }),
+      ]);
+    }
+    return NextResponse.json({
+      approved: pendingIds.length,
+      skipped: parsed.ids.length - pendingIds.length,
+    });
   }
 
   if (action === "IMPORT_CSV_BATCH") {
