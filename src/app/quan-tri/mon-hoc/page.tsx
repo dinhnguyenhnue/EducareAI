@@ -16,7 +16,7 @@ export default async function AdminSubjectsPage() {
       },
       assignments: true,
     },
-    orderBy: { code: "asc" },
+    orderBy: [{ gradeLevel: "asc" }, { code: "asc" }],
   });
 
   return (

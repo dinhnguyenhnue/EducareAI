@@ -80,7 +80,10 @@ export default async function StudentSubjectsPage({
   const availableGrades = Array.from(new Set(capBooks.map((b) => b.grade))).sort((a, b) => a - b);
   const totalSgkLessons = allSgkBooks.reduce((sum, b) => sum + b.lessonCount, 0);
 
+  // Học sinh chỉ thấy môn của khối mình (trang bài học cũng chặn khối khác).
   const subjects = await prisma.subject.findMany({
+    where: studentGrade ? { gradeLevel: studentGrade } : undefined,
+    orderBy: [{ gradeLevel: "asc" }, { code: "asc" }],
     include: {
       topics: {
         include: { lessons: true },

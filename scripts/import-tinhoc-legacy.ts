@@ -7,7 +7,7 @@
  * An toàn:
  *  - Mặc định chỉ in kế hoạch (dry-run). Cần --apply mới ghi.
  *  - Từ chối DATABASE_URL không phải localhost/127.0.0.1 trừ khi có --allow-remote (để thầy tự chạy trên DB thật khi sẵn sàng).
- *  - Câu hỏi dùng mã cố định LEGACY-TH-Q<id> → chạy lại không tạo trùng.
+ *  - Câu hỏi dùng mã cố định LEGACY-TH-Q<id 4 chữ số> → chạy lại không tạo trùng.
  *  - Câu hỏi nhập vào ở trạng thái PENDING_REVIEW (giáo viên duyệt trong Ngân hàng câu hỏi); thêm --approve để duyệt luôn.
  *  - Bài học đã có cùng tên trong cùng chủ đề sẽ được giữ nguyên (không ghi đè).
  */

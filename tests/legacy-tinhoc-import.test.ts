@@ -86,7 +86,7 @@ const sample: LegacyContent = {
 };
 
 test("Legacy import — question code is stable and difficulty maps to cognitive level", () => {
-  assert.equal(legacyQuestionCode(42), "LEGACY-TH-Q42");
+  assert.equal(legacyQuestionCode(42), "LEGACY-TH-Q0042");
   assert.equal(mapCognitiveLevel("easy"), "REMEMBER");
   assert.equal(mapCognitiveLevel("medium"), "UNDERSTAND");
   assert.equal(mapCognitiveLevel("hard"), "APPLY");
@@ -98,7 +98,7 @@ test("Legacy import — multiple choice question maps to Educare Question with l
   const plan = planLegacyImport(sample);
   const q = mapLegacyQuestion(sample.questions[0], plan.context);
   assert.ok(q);
-  assert.equal(q!.code, "LEGACY-TH-Q2");
+  assert.equal(q!.code, "LEGACY-TH-Q0002");
   assert.equal(q!.subjectCode, "TIN6");
   assert.equal(q!.gradeLevel, 6);
   assert.equal(q!.topicName, "Máy tính và cộng đồng");
@@ -157,7 +157,7 @@ test("Legacy import — the committed data file is complete and every question m
   const data = JSON.parse(fs.readFileSync(file, "utf8")) as LegacyContent;
   const plan = planLegacyImport(data);
   assert.equal(plan.subjects.length, 12);
-  assert.equal(plan.topics.length, 68);
+  assert.equal(plan.topics.length, 21); // chỉ chủ đề có bài học
   assert.equal(plan.lessons.length, 55);
   assert.equal(plan.questions.length, 322);
   assert.equal(plan.skippedQuestions.length, 0);

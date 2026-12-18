@@ -69,7 +69,8 @@ export const LEGACY_SUBJECT_NAME = "Tin học";
 const LETTERS = ["A", "B", "C", "D", "E", "F"];
 
 export function legacyQuestionCode(id: number): string {
-  return `LEGACY-TH-Q${id}`;
+  // Đệm 4 chữ số để danh sách sắp theo mã đúng thứ tự (Q0001, Q0002, …).
+  return `LEGACY-TH-Q${String(id).padStart(4, "0")}`;
 }
 
 export function subjectCodeForGrade(level: number): string {
@@ -212,7 +213,9 @@ export function planLegacyImport(data: LegacyContent) {
     gradeLevel,
   }));
 
-  const topics = data.topics.map((t) => {
+  // Chỉ nhập chủ đề có bài học, tránh hàng loạt chủ đề rỗng trong danh mục.
+  const usedTopicIds = new Set(data.lessons.map((l) => l.topic_id));
+  const topics = data.topics.filter((t) => usedTopicIds.has(t.id)).map((t) => {
     const info = context.topicById.get(t.id)!;
     return { legacyId: t.id, subjectCode: subjectCodeForGrade(info.gradeLevel), name: info.name, orderIndex: info.sortOrder };
   });
