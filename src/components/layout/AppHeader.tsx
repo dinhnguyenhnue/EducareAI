@@ -69,6 +69,7 @@ const BREADCRUMB_MAP: Record<string, string> = {
   "bai-tap-kiem-tra": "Bài tập & kiểm tra",
   "diem-manh-can-cai-thien": "Điểm mạnh & cần cải thiện",
   "goi-y-dong-hanh": "Gợi ý đồng hành",
+  "goc-video": "Góc video Tin học",
   "design-lab": "Phòng thử nghiệm thiết kế",
 };
 
@@ -150,6 +151,8 @@ export function AppHeader({
     { label: "Luyện tập & Kiểm tra Trực tuyến", href: "/hoc-sinh/kiem-tra", group: "Học sinh" },
     { label: "Gia sư Socratic & Trợ lý AI", href: "/hoc-sinh/ai-tutor", group: "Học sinh" },
     { label: "Xưởng Trò chơi & Sáng tạo", href: "/hoc-sinh/xuong-tro-choi", group: "Học sinh" },
+    { label: "Góc video Tin học", href: "/hoc-sinh/goc-video", group: "Học sinh" },
+    { label: "Góc video Tin học (đăng, duyệt)", href: "/giao-vien/goc-video", group: "Giáo viên" },
     { label: "Cổng Đồng hành Phụ huynh", href: "/phu-huynh/tong-quan", group: "Phụ huynh" },
   ].filter(
     (item) =>

@@ -28,6 +28,7 @@ import {
   PanelLeftOpen,
   Gamepad2,
   FileCheck2,
+  PlayCircle,
 } from "lucide-react";
 
 export interface NavItem {
@@ -106,6 +107,12 @@ export function buildNavigationGroups(isSuperAdmin: boolean): Record<
           ],
           icon: <Gamepad2 className="w-4 h-4" />,
           tone: "games",
+        },
+        {
+          label: "Góc video",
+          href: "/hoc-sinh/goc-video",
+          icon: <PlayCircle className="w-4 h-4" />,
+          tone: "community",
         },
       ],
     },
@@ -231,6 +238,12 @@ export function buildNavigationGroups(isSuperAdmin: boolean): Record<
           icon: <Network className="w-4 h-4" />,
           tone: "workspace",
         },
+        {
+          label: "Góc video",
+          href: "/giao-vien/goc-video",
+          icon: <PlayCircle className="w-4 h-4" />,
+          tone: "community",
+        },
       ],
     },
   ];
@@ -256,6 +269,12 @@ export function buildNavigationGroups(isSuperAdmin: boolean): Record<
           href: "/phu-huynh/bai-tap-kiem-tra",
           icon: <ClipboardList className="w-4 h-4" />,
           tone: "assignments",
+        },
+        {
+          label: "Góc video",
+          href: "/phu-huynh/goc-video",
+          icon: <PlayCircle className="w-4 h-4" />,
+          tone: "community",
         },
       ],
     },
@@ -321,6 +340,12 @@ export function buildNavigationGroups(isSuperAdmin: boolean): Record<
           matchPaths: ["/quan-tri/lop-hoc", "/quan-tri/mon-hoc"],
           icon: <Layers className="w-4 h-4" />,
           tone: "progress",
+        },
+        {
+          label: "Góc video",
+          href: "/quan-tri/goc-video",
+          icon: <PlayCircle className="w-4 h-4" />,
+          tone: "community",
         },
       ],
     },

@@ -1,7 +1,8 @@
 "use client";
 
 import React, { useState } from "react";
-import { ExternalLink, FileText, MonitorPlay, Presentation, Video } from "lucide-react";
+import Link from "next/link";
+import { ExternalLink, FileText, MessagesSquare, MonitorPlay, Presentation, Video } from "lucide-react";
 
 export interface PanelVideo {
   id: string;
@@ -10,6 +11,10 @@ export interface PanelVideo {
   mode: "youtube" | "file";
   src: string;
   url?: string;
+  /** Tên nguồn hiện dưới tên video, mặc định theo mode. */
+  hint?: string;
+  /** Trang Góc video để đặt câu hỏi về video này. */
+  discussHref?: string;
 }
 
 export interface PanelSlide {
@@ -106,11 +111,19 @@ export function LessonHocLieuPanel({ videos, slides, teacherDocs = [], showTeach
               items={videos.map((v) => ({
                 id: v.id,
                 label: v.title,
-                hint: v.mode === "youtube" ? "YouTube" : "Video trên máy",
+                hint: v.hint ?? (v.mode === "youtube" ? "YouTube" : "Video trên máy"),
               }))}
               active={videoIdx}
               onPick={setVideoIdx}
             />
+            {video.discussHref && (
+              <Link
+                href={video.discussHref}
+                className="inline-flex items-center gap-1.5 min-h-[44px] text-sm font-semibold text-ocean-700 hover:underline"
+              >
+                <MessagesSquare className="w-4 h-4" /> Đặt câu hỏi về video này
+              </Link>
+            )}
           </>
         )}
 

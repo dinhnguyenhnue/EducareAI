@@ -7,6 +7,8 @@ import { parseLessonDriveLinksJson } from "@/lib/drive-url";
 import { DriveMaterialList } from "@/components/materials/DriveMaterialViewer";
 import { LessonHocLieuPanel } from "@/components/materials/LessonHocLieuPanel";
 import { buildLessonPanelData } from "@/lib/hoc-lieu/library";
+import { getLearningVideos } from "@/lib/video-corner-server";
+import { mergeLearningVideos } from "@/lib/video-corner";
 import {
   getSgkLessonBySlug,
   isSgkLessonSlug,
@@ -194,6 +196,11 @@ export default async function LessonPlayerPage({ params }: Props) {
       session && (session.role === "TEACHER" || session.role === "SCHOOL_ADMIN" || session.isSuperAdmin)
     );
     const hocLieu = buildLessonPanelData(sgkLesson.slug, { isTeacher: viewerIsTeacher });
+    const lessonVideos = mergeLearningVideos(
+      hocLieu.videos,
+      session ? await getLearningVideos(sgkLesson.slug) : [],
+      "/hoc-sinh/goc-video"
+    );
 
     return (
       <AppShell>
@@ -266,7 +273,7 @@ export default async function LessonPlayerPage({ params }: Props) {
                 )}
 
                 <LessonHocLieuPanel
-                  videos={hocLieu.videos}
+                  videos={lessonVideos}
                   slides={hocLieu.slides}
                   teacherDocs={hocLieu.teacherDocs}
                   showTeacherTools={viewerIsTeacher}
