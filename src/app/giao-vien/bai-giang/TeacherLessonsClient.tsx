@@ -198,7 +198,8 @@ export function TeacherLessonsClient({
               <div className="space-y-2">
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="text-[11px] font-semibold bg-sky-100 text-sky-700 px-2.5 py-0.5 rounded-full">
-                    {l.topic?.subject?.name} • {l.topic?.name}
+                    {l.topic?.subject?.name}
+                    {l.topic?.subject?.gradeLevel ? ` (Khối ${l.topic.subject.gradeLevel})` : ""} • {l.topic?.name}
                   </span>
                   <span className="text-[11px] font-semibold bg-status-success-soft text-status-success px-2.5 py-0.5 rounded-full">
                     {l.status}
