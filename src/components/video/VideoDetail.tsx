@@ -10,6 +10,7 @@ import {
   LessonPicker,
   Pill,
   ROLE_LABEL,
+  VideoCover,
   VideoPills,
   api,
   formatWhen,
@@ -98,8 +99,17 @@ export function VideoDetail({ videoId, basePath, lessons }: { videoId: string; b
       {back}
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
         <div className="xl:col-span-7 space-y-4 min-w-0">
-          <div ref={playerRef} className="aspect-video w-full overflow-hidden rounded-panel bg-slate-900">
-            {video.embedUrl ? (
+          <div ref={playerRef} className="relative aspect-video w-full overflow-hidden rounded-panel bg-slate-900">
+            {video.embedUrl && !seek && video.provider !== "DRIVE" ? (
+              <button
+                type="button"
+                onClick={() => setSeek({ at: 0, n: 1 })}
+                aria-label={`Phát video: ${video.title}`}
+                className="absolute inset-0 h-full w-full text-left focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-inset focus-visible:ring-white"
+              >
+                <VideoCover video={video} large />
+              </button>
+            ) : video.embedUrl ? (
               <iframe
                 key={seek?.n ?? 0}
                 src={embedAt(video.provider, video.embedUrl, seek?.at ?? null)}

@@ -6,7 +6,7 @@ import { useRouter } from "next/navigation";
 import { Brain, Library, MessagesSquare, PlayCircle, Plus, Search } from "lucide-react";
 import { EmptyState, ErrorState, Modal, OceanButton, PageHeader, Skeleton, useToast } from "@/components/ui";
 import { PROVIDER_LABEL } from "@/lib/video-corner";
-import { FIELD, GRADES, LessonPicker, VideoPills, api, type LessonOption, type VideoItem } from "./shared";
+import { FIELD, GRADES, LessonPicker, VideoCover, VideoPills, api, type LessonOption, type VideoItem } from "./shared";
 
 type ListItem = VideoItem & { questionCount: number; openChallenges: number };
 type Filter = "tat-ca" | "cau-hoi" | "hoc-lieu" | "cho-duyet";
@@ -161,21 +161,9 @@ export function VideoCornerList({ basePath, lessons }: { basePath: string; lesso
                 href={`${basePath}?video=${v.id}`}
                 className="group flex h-full flex-col overflow-hidden rounded-panel border border-border bg-surface shadow-1 transition-shadow hover:shadow-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-600"
               >
-                <div className="relative aspect-video bg-slate-900 flex items-center justify-center text-white">
-                  <PlayCircle className="w-10 h-10 opacity-80" aria-hidden="true" />
-                  {v.provider === "YOUTUBE" && (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img
-                      src={`https://i.ytimg.com/vi/${v.externalId}/mqdefault.jpg`}
-                      alt=""
-                      loading="lazy"
-                      onError={(e) => {
-                        e.currentTarget.style.display = "none";
-                      }}
-                      className="absolute inset-0 w-full h-full object-cover"
-                    />
-                  )}
-                  <span className="absolute bottom-2 right-2 rounded bg-slate-900/85 px-1.5 py-0.5 text-xs font-semibold">
+                <div className="relative aspect-video">
+                  <VideoCover video={v} />
+                  <span className="absolute bottom-2 right-2 rounded bg-slate-900/85 px-1.5 py-0.5 text-xs font-semibold text-white">
                     {PROVIDER_LABEL[v.provider] ?? v.provider}
                   </span>
                 </div>

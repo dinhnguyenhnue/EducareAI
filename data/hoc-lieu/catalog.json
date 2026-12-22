@@ -14,7 +14,7 @@
   {
    "key": "youtube",
    "label": "YouTube @tinhoc_teacherN",
-   "found": 76
+   "found": 18
   },
   {
    "key": "KHBD",
@@ -4228,6 +4228,171 @@
    "matchBy": "tieu-de"
   },
   {
+   "id": "25e21065181b",
+   "kind": "video-youtube",
+   "source": "youtube",
+   "title": "Tin học 3 · Bài 1: Thông tin và quyết định",
+   "grade": 3,
+   "audience": "all",
+   "url": "https://www.youtube.com/shorts/U_CEd0I-l6A",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/U_CEd0I-l6A",
+   "externalId": "U_CEd0I-l6A",
+   "sgkSlugs": [
+    "sgk--03-sgk-tin-hoc-3--VN_GDPT2018_G03_TINHOC_BAI01"
+   ],
+   "matchBy": "so-bai"
+  },
+  {
+   "id": "1e6c31f25b32",
+   "kind": "video-youtube",
+   "source": "youtube",
+   "title": "Tin học 3 · Bài 2: Xử lí thông tin",
+   "grade": 3,
+   "audience": "all",
+   "url": "https://www.youtube.com/shorts/1F95weEHwJo",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/1F95weEHwJo",
+   "externalId": "1F95weEHwJo",
+   "sgkSlugs": [
+    "sgk--03-sgk-tin-hoc-3--VN_GDPT2018_G03_TINHOC_BAI02"
+   ],
+   "matchBy": "so-bai"
+  },
+  {
+   "id": "0365662fdad1",
+   "kind": "video-youtube",
+   "source": "youtube",
+   "title": "Tin học 3 · Bài 3: Máy tính và em",
+   "grade": 3,
+   "audience": "all",
+   "url": "https://www.youtube.com/shorts/D9KBA8wPbVk",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/D9KBA8wPbVk",
+   "externalId": "D9KBA8wPbVk",
+   "sgkSlugs": [
+    "sgk--03-sgk-tin-hoc-3--VN_GDPT2018_G03_TINHOC_BAI03"
+   ],
+   "matchBy": "so-bai"
+  },
+  {
+   "id": "169f0be79e98",
+   "kind": "video-youtube",
+   "source": "youtube",
+   "title": "Tin học 3 · Bài 4: Làm việc với máy tính",
+   "grade": 3,
+   "audience": "all",
+   "url": "https://www.youtube.com/shorts/CgNa9ciKui0",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/CgNa9ciKui0",
+   "externalId": "CgNa9ciKui0",
+   "sgkSlugs": [
+    "sgk--03-sgk-tin-hoc-3--VN_GDPT2018_G03_TINHOC_BAI04"
+   ],
+   "matchBy": "so-bai"
+  },
+  {
+   "id": "340565ce602e",
+   "kind": "video-youtube",
+   "source": "youtube",
+   "title": "Tin học 3 · Bài 5: Sử dụng bàn phím",
+   "grade": 3,
+   "audience": "all",
+   "url": "https://www.youtube.com/shorts/2oZZiCJvaWM",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/2oZZiCJvaWM",
+   "externalId": "2oZZiCJvaWM",
+   "sgkSlugs": [
+    "sgk--03-sgk-tin-hoc-3--VN_GDPT2018_G03_TINHOC_BAI05"
+   ],
+   "matchBy": "so-bai"
+  },
+  {
+   "id": "ef9af8505aa4",
+   "kind": "video-youtube",
+   "source": "youtube",
+   "title": "Tin học 3 · Bài 6: Khám phá thông tin trên Internet",
+   "grade": 3,
+   "audience": "all",
+   "url": "https://www.youtube.com/shorts/g-7FTx_KGWQ",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/g-7FTx_KGWQ",
+   "externalId": "g-7FTx_KGWQ",
+   "sgkSlugs": [
+    "sgk--03-sgk-tin-hoc-3--VN_GDPT2018_G03_TINHOC_BAI06"
+   ],
+   "matchBy": "so-bai"
+  },
+  {
+   "id": "83921170dfc5",
+   "kind": "video-youtube",
+   "source": "youtube",
+   "title": "Tin học 3 · Bài 7: Sắp xếp để dễ tìm",
+   "grade": 3,
+   "audience": "all",
+   "url": "https://www.youtube.com/shorts/DCObeum6Khs",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/DCObeum6Khs",
+   "externalId": "DCObeum6Khs",
+   "sgkSlugs": [
+    "sgk--03-sgk-tin-hoc-3--VN_GDPT2018_G03_TINHOC_BAI07"
+   ],
+   "matchBy": "so-bai"
+  },
+  {
+   "id": "1e98c791a22e",
+   "kind": "video-youtube",
+   "source": "youtube",
+   "title": "Tin học 3 · Bài 8: Sơ đồ hình cây. Tổ chức thông tin trong máy tính",
+   "grade": 3,
+   "audience": "all",
+   "url": "https://www.youtube.com/shorts/gPWgHpUmHd0",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/gPWgHpUmHd0",
+   "externalId": "gPWgHpUmHd0",
+   "sgkSlugs": [
+    "sgk--03-sgk-tin-hoc-3--VN_GDPT2018_G03_TINHOC_BAI08"
+   ],
+   "matchBy": "so-bai"
+  },
+  {
+   "id": "494c11ed4cd5",
+   "kind": "video-youtube",
+   "source": "youtube",
+   "title": "Tin học 3 · Bài 9: Thực hành với tệp và thư mục trong máy tính",
+   "grade": 3,
+   "audience": "all",
+   "url": "https://www.youtube.com/shorts/u54vuyHdy2s",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/u54vuyHdy2s",
+   "externalId": "u54vuyHdy2s",
+   "sgkSlugs": [
+    "sgk--03-sgk-tin-hoc-3--VN_GDPT2018_G03_TINHOC_BAI09"
+   ],
+   "matchBy": "so-bai"
+  },
+  {
+   "id": "bebbb0c4be59",
+   "kind": "video-youtube",
+   "source": "youtube",
+   "title": "Tin học 3 · Bài 10: Bảo vệ thông tin khi dùng máy tính",
+   "grade": 3,
+   "audience": "all",
+   "url": "https://www.youtube.com/shorts/2X_Gsth8eJM",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/2X_Gsth8eJM",
+   "externalId": "2X_Gsth8eJM",
+   "sgkSlugs": [
+    "sgk--03-sgk-tin-hoc-3--VN_GDPT2018_G03_TINHOC_BAI10"
+   ],
+   "matchBy": "so-bai"
+  },
+  {
+   "id": "df457e68e7af",
+   "kind": "video-youtube",
+   "source": "youtube",
+   "title": "Bài 3: Máy tính và em",
+   "grade": 3,
+   "audience": "all",
+   "url": "https://www.youtube.com/watch?v=rcv3QnViVac",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/rcv3QnViVac",
+   "externalId": "rcv3QnViVac",
+   "sgkSlugs": [
+    "sgk--03-sgk-tin-hoc-3--VN_GDPT2018_G03_TINHOC_BAI03"
+   ],
+   "matchBy": "so-bai"
+  },
+  {
    "id": "396c399ac99b",
    "kind": "video-youtube",
    "source": "youtube",
@@ -4241,141 +4406,6 @@
     "sgk--03-sgk-tin-hoc-3--VN_GDPT2018_G03_TINHOC_BAI01"
    ],
    "matchBy": "so-bai"
-  },
-  {
-   "id": "68f75b2e8628",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Khi hát, mắt, tai và não làm gì? | Tin học 3 Bài 2",
-   "grade": 3,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/NDn03QWIvYQ",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/NDn03QWIvYQ",
-   "externalId": "NDn03QWIvYQ",
-   "sgkSlugs": [
-    "sgk--03-sgk-tin-hoc-3--VN_GDPT2018_G03_TINHOC_BAI02"
-   ],
-   "matchBy": "so-bai"
-  },
-  {
-   "id": "bbf678c0b9a5",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Máy tính để bàn có những gì? | Tin học 3 Bài 3",
-   "grade": 3,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/x9jRAL4eI0M",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/x9jRAL4eI0M",
-   "externalId": "x9jRAL4eI0M",
-   "sgkSlugs": [
-    "sgk--03-sgk-tin-hoc-3--VN_GDPT2018_G03_TINHOC_BAI03"
-   ],
-   "matchBy": "so-bai"
-  },
-  {
-   "id": "3e6707ce3484",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 3 · Bài 10: Bảo vệ thông tin khi dùng máy tính",
-   "grade": 3,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/qhFLxWtFakg",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/qhFLxWtFakg",
-   "externalId": "qhFLxWtFakg",
-   "sgkSlugs": [
-    "sgk--03-sgk-tin-hoc-3--VN_GDPT2018_G03_TINHOC_BAI10"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "886facf2dc08",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 3 · Bài 2: Xử lí thông tin",
-   "grade": 3,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/gLHIuRk2MlA",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/gLHIuRk2MlA",
-   "externalId": "gLHIuRk2MlA",
-   "sgkSlugs": [
-    "sgk--03-sgk-tin-hoc-3--VN_GDPT2018_G03_TINHOC_BAI02"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "2253d4ed5772",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 3 · Bài 3: Máy tính và em",
-   "grade": 3,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/BcmhHXY_xZY",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/BcmhHXY_xZY",
-   "externalId": "BcmhHXY_xZY",
-   "sgkSlugs": [
-    "sgk--03-sgk-tin-hoc-3--VN_GDPT2018_G03_TINHOC_BAI03"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "fa8c75f8c9b9",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 3 · Bài 4: Làm việc với máy tính",
-   "grade": 3,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/c6d5FWFCDSE",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/c6d5FWFCDSE",
-   "externalId": "c6d5FWFCDSE",
-   "sgkSlugs": [
-    "sgk--03-sgk-tin-hoc-3--VN_GDPT2018_G03_TINHOC_BAI04"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "804c50318974",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 3 · Bài 6: Khám phá thông tin trên Internet",
-   "grade": 3,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/BsL0c3M1q0g",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/BsL0c3M1q0g",
-   "externalId": "BsL0c3M1q0g",
-   "sgkSlugs": [
-    "sgk--03-sgk-tin-hoc-3--VN_GDPT2018_G03_TINHOC_BAI06"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "079dc6aaaf03",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 3 · Bài 7: Sắp xếp để dễ tìm",
-   "grade": 3,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/hcOoNK9oRK0",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/hcOoNK9oRK0",
-   "externalId": "hcOoNK9oRK0",
-   "sgkSlugs": [
-    "sgk--03-sgk-tin-hoc-3--VN_GDPT2018_G03_TINHOC_BAI07"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "2b9cddd7ae54",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 3 · Bài 9: Thực hành với tệp và thư mục trong máy tính",
-   "grade": 3,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/D2z3GikNkjs",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/D2z3GikNkjs",
-   "externalId": "D2z3GikNkjs",
-   "sgkSlugs": [
-    "sgk--03-sgk-tin-hoc-3--VN_GDPT2018_G03_TINHOC_BAI09"
-   ],
-   "matchBy": "tieu-de"
   },
   {
    "id": "397f71f118c4",
@@ -6021,21 +6051,6 @@
    "matchBy": "tieu-de"
   },
   {
-   "id": "dbbd33f6a053",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Gõ bằng hai ngón trỏ? | Tin học 4 Bài 2",
-   "grade": 4,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/-2RVEVmjBjo",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/-2RVEVmjBjo",
-   "externalId": "-2RVEVmjBjo",
-   "sgkSlugs": [
-    "sgk--04-sgk-tin-hoc-4--VN_GDPT2018_G04_TINHOC_BAI02"
-   ],
-   "matchBy": "so-bai"
-  },
-  {
    "id": "2e3ee4fd80ab",
    "kind": "video-youtube",
    "source": "youtube",
@@ -6049,111 +6064,6 @@
     "sgk--04-sgk-tin-hoc-4--VN_GDPT2018_G04_TINHOC_BAI01"
    ],
    "matchBy": "so-bai"
-  },
-  {
-   "id": "8edb5e5545db",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 4 · Bài 10: Phần mềm soạn thảo văn bản",
-   "grade": 4,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/G6Qo_KdrTVw",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/G6Qo_KdrTVw",
-   "externalId": "G6Qo_KdrTVw",
-   "sgkSlugs": [
-    "sgk--04-sgk-tin-hoc-4--VN_GDPT2018_G04_TINHOC_BAI10"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "610dacbb11ae",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 4 · Bài 2: Gõ bàn phím đúng cách",
-   "grade": 4,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/VRxKeAuWSfU",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/VRxKeAuWSfU",
-   "externalId": "VRxKeAuWSfU",
-   "sgkSlugs": [
-    "sgk--04-sgk-tin-hoc-4--VN_GDPT2018_G04_TINHOC_BAI02"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "f2c2807b522c",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 4 · Bài 3: Thông tin trên trang web",
-   "grade": 4,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/vd2mXPmvndM",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/vd2mXPmvndM",
-   "externalId": "vd2mXPmvndM",
-   "sgkSlugs": [
-    "sgk--04-sgk-tin-hoc-4--VN_GDPT2018_G04_TINHOC_BAI03"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "c71b4e6692e8",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 4 · Bài 4: Tìm kiếm thông tin trên Internet",
-   "grade": 4,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/1YncFmOk4uM",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/1YncFmOk4uM",
-   "externalId": "1YncFmOk4uM",
-   "sgkSlugs": [
-    "sgk--04-sgk-tin-hoc-4--VN_GDPT2018_G04_TINHOC_BAI04"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "425bea4a2075",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 4 · Bài 6: Sử dụng phần mềm khi được phép",
-   "grade": 4,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/5KRIS3o4XaQ",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/5KRIS3o4XaQ",
-   "externalId": "5KRIS3o4XaQ",
-   "sgkSlugs": [
-    "sgk--04-sgk-tin-hoc-4--VN_GDPT2018_G04_TINHOC_BAI06"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "042d815a67df",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 4 · Bài 7: Tạo bài trình chiếu",
-   "grade": 4,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/IMsC64m5LHA",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/IMsC64m5LHA",
-   "externalId": "IMsC64m5LHA",
-   "sgkSlugs": [
-    "sgk--04-sgk-tin-hoc-4--VN_GDPT2018_G04_TINHOC_BAI07"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "a51a659630f2",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 4 · Bài 9: Hiệu ứng chuyển trang",
-   "grade": 4,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/7mNjtDCEJsA",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/7mNjtDCEJsA",
-   "externalId": "7mNjtDCEJsA",
-   "sgkSlugs": [
-    "sgk--04-sgk-tin-hoc-4--VN_GDPT2018_G04_TINHOC_BAI09"
-   ],
-   "matchBy": "tieu-de"
   },
   {
    "id": "662bb31f9e21",
@@ -8004,111 +7914,6 @@
    "matchBy": "so-bai"
   },
   {
-   "id": "6c5a5b1431b8",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 5 · Bài 10: Cấu trúc tuần tự",
-   "grade": 5,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/p_mttLZtvUE",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/p_mttLZtvUE",
-   "externalId": "p_mttLZtvUE",
-   "sgkSlugs": [
-    "sgk--05-sgk-tin-hoc-5--VN_GDPT2018_G05_TINHOC_BAI10"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "08bf72ac632e",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 5 · Bài 2: Tìm kiếm thông tin trên website",
-   "grade": 5,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/eVNHdJj_XaQ",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/eVNHdJj_XaQ",
-   "externalId": "eVNHdJj_XaQ",
-   "sgkSlugs": [
-    "sgk--05-sgk-tin-hoc-5--VN_GDPT2018_G05_TINHOC_BAI02"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "106f2a59825f",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 5 · Bài 3: Tìm kiếm thông tin trong giải quyết vấn đề",
-   "grade": 5,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/xMqDBzxkXA4",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/xMqDBzxkXA4",
-   "externalId": "xMqDBzxkXA4",
-   "sgkSlugs": [
-    "sgk--05-sgk-tin-hoc-5--VN_GDPT2018_G05_TINHOC_BAI03"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "67d6856a90c2",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 5 · Bài 4: Cây thư mục",
-   "grade": 5,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/xLMtdzmnwCs",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/xLMtdzmnwCs",
-   "externalId": "xLMtdzmnwCs",
-   "sgkSlugs": [
-    "sgk--05-sgk-tin-hoc-5--VN_GDPT2018_G05_TINHOC_BAI04"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "6b0b8d117554",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 5 · Bài 6: Định dạng kí tự và bố trí hình ảnh trong văn bản",
-   "grade": 5,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/ByLkf_mvsjw",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/ByLkf_mvsjw",
-   "externalId": "ByLkf_mvsjw",
-   "sgkSlugs": [
-    "sgk--05-sgk-tin-hoc-5--VN_GDPT2018_G05_TINHOC_BAI06"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "b7b1e4feeda3",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 5 · Bài 7: Thực hành soạn thảo văn bản",
-   "grade": 5,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/Yb9WuduSgBI",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/Yb9WuduSgBI",
-   "externalId": "Yb9WuduSgBI",
-   "sgkSlugs": [
-    "sgk--05-sgk-tin-hoc-5--VN_GDPT2018_G05_TINHOC_BAI07"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "095e44a5b46e",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 5 · Bài 9: Sử dụng phần mềm đồ hoạ tạo sản phẩm số",
-   "grade": 5,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/ZN35JeJC5ZY",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/ZN35JeJC5ZY",
-   "externalId": "ZN35JeJC5ZY",
-   "sgkSlugs": [
-    "sgk--05-sgk-tin-hoc-5--VN_GDPT2018_G05_TINHOC_BAI09A"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
    "id": "340057f0b86c",
    "kind": "de-kiem-tra",
    "source": "may-tinh",
@@ -9891,96 +9696,6 @@
    "matchBy": "so-bai"
   },
   {
-   "id": "b375fe62ada9",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 6 · Bài 10: Sơ đồ tư duy",
-   "grade": 6,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/0xShCqzhB-8",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/0xShCqzhB-8",
-   "externalId": "0xShCqzhB-8",
-   "sgkSlugs": [
-    "sgk--06-sgk-tin-hoc-6--VN_GDPT2018_G6_TINHOC_BAI10"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "7447f5b4e16a",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 6 · Bài 2: Xử lí thông tin",
-   "grade": 6,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/liM2fj7GlGg",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/liM2fj7GlGg",
-   "externalId": "liM2fj7GlGg",
-   "sgkSlugs": [
-    "sgk--06-sgk-tin-hoc-6--VN_GDPT2018_G6_TINHOC_BAI02"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "5bbf244c0440",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 6 · Bài 3: Thông tin trong máy tính",
-   "grade": 6,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/bWkFItHDtFk",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/bWkFItHDtFk",
-   "externalId": "bWkFItHDtFk",
-   "sgkSlugs": [
-    "sgk--06-sgk-tin-hoc-6--VN_GDPT2018_G6_TINHOC_BAI03"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "39ab4eadfa48",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 6 · Bài 4: Mạng máy tính",
-   "grade": 6,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/FGQf7bHCRc4",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/FGQf7bHCRc4",
-   "externalId": "FGQf7bHCRc4",
-   "sgkSlugs": [
-    "sgk--06-sgk-tin-hoc-6--VN_GDPT2018_G6_TINHOC_BAI04"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "bc4db8039a15",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 6 · Bài 7: Tìm kiếm thông tin trên Internet",
-   "grade": 6,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/qyn11vFrluU",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/qyn11vFrluU",
-   "externalId": "qyn11vFrluU",
-   "sgkSlugs": [
-    "sgk--06-sgk-tin-hoc-6--VN_GDPT2018_G6_TINHOC_BAI07"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "4d56fa8611cf",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 6 · Bài 9: An toàn thông tin trên Internet",
-   "grade": 6,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/n9LZEfXHWFw",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/n9LZEfXHWFw",
-   "externalId": "n9LZEfXHWFw",
-   "sgkSlugs": [
-    "sgk--06-sgk-tin-hoc-6--VN_GDPT2018_G6_TINHOC_BAI09"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
    "id": "b28f48926593",
    "kind": "de-kiem-tra",
    "source": "may-tinh",
@@ -11701,96 +11416,6 @@
     "sgk--07-sgk-tin-hoc-7--VN_GDPT2018_G7_TINHOC_BAI01"
    ],
    "matchBy": "so-bai"
-  },
-  {
-   "id": "057340d50f64",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 7 · Bài 10: Hoàn thiện bảng tính",
-   "grade": 7,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/oxrkHE7cCJs",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/oxrkHE7cCJs",
-   "externalId": "oxrkHE7cCJs",
-   "sgkSlugs": [
-    "sgk--07-sgk-tin-hoc-7--VN_GDPT2018_G7_TINHOC_BAI10"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "cdda869c51ea",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 7 · Bài 2: Phần mềm máy tính",
-   "grade": 7,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/D6sc-rY12ok",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/D6sc-rY12ok",
-   "externalId": "D6sc-rY12ok",
-   "sgkSlugs": [
-    "sgk--07-sgk-tin-hoc-7--VN_GDPT2018_G7_TINHOC_BAI02"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "864ab55648cc",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 7 · Bài 3: Quản lí dữ liệu trong máy tính",
-   "grade": 7,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/WVMbpVzrr6c",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/WVMbpVzrr6c",
-   "externalId": "WVMbpVzrr6c",
-   "sgkSlugs": [
-    "sgk--07-sgk-tin-hoc-7--VN_GDPT2018_G7_TINHOC_BAI03"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "4d6e91c2e37e",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 7 · Bài 4: Mạng xã hội và một số kênh trao đổi thông tin trên Internet",
-   "grade": 7,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/nh3pO9pJfTY",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/nh3pO9pJfTY",
-   "externalId": "nh3pO9pJfTY",
-   "sgkSlugs": [
-    "sgk--07-sgk-tin-hoc-7--VN_GDPT2018_G7_TINHOC_BAI04"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "9eca2755e78e",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 7 · Bài 7: Tính toán tự động trên bảng tính",
-   "grade": 7,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/3uDj5Ezvtzs",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/3uDj5Ezvtzs",
-   "externalId": "3uDj5Ezvtzs",
-   "sgkSlugs": [
-    "sgk--07-sgk-tin-hoc-7--VN_GDPT2018_G7_TINHOC_BAI07"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "bd7e5323b54b",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 7 · Bài 9: Trình bày bảng tính",
-   "grade": 7,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/KZZjqh8S7LQ",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/KZZjqh8S7LQ",
-   "externalId": "KZZjqh8S7LQ",
-   "sgkSlugs": [
-    "sgk--07-sgk-tin-hoc-7--VN_GDPT2018_G7_TINHOC_BAI09"
-   ],
-   "matchBy": "tieu-de"
   },
   {
    "id": "cdcd84862c5d",
@@ -13575,96 +13200,6 @@
    "matchBy": "tieu-de"
   },
   {
-   "id": "1746d8977cd6",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 8 · Bài 10: Định dạng nâng cao cho trang chiếu",
-   "grade": 8,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/t5gy_7SaE9g",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/t5gy_7SaE9g",
-   "externalId": "t5gy_7SaE9g",
-   "sgkSlugs": [
-    "sgk--08-sgk-tin-hoc-8--VN_GDPT2018_G08_TINHOC_BAI10A"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "249ecf21b09c",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 8 · Bài 2: Thông tin trong môi trường số",
-   "grade": 8,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/-8xr2JTQ1mY",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/-8xr2JTQ1mY",
-   "externalId": "-8xr2JTQ1mY",
-   "sgkSlugs": [
-    "sgk--08-sgk-tin-hoc-8--VN_GDPT2018_G08_TINHOC_BAI02"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "a598b1703c08",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 8 · Bài 3: Thực hành: Khai thác thông tin số",
-   "grade": 8,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/uUDt2ivlgg4",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/uUDt2ivlgg4",
-   "externalId": "uUDt2ivlgg4",
-   "sgkSlugs": [
-    "sgk--08-sgk-tin-hoc-8--VN_GDPT2018_G08_TINHOC_BAI03"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "4ae5645832ba",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 8 · Bài 4: Đạo đức và văn hóa trong sử dụng công nghệ số",
-   "grade": 8,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/RwvwGC9tDYI",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/RwvwGC9tDYI",
-   "externalId": "RwvwGC9tDYI",
-   "sgkSlugs": [
-    "sgk--08-sgk-tin-hoc-8--VN_GDPT2018_G08_TINHOC_BAI04"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "93304e946668",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 8 · Bài 7: Trình bày dữ liệu bằng biểu đồ",
-   "grade": 8,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/YvVhgXI7wfM",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/YvVhgXI7wfM",
-   "externalId": "YvVhgXI7wfM",
-   "sgkSlugs": [
-    "sgk--08-sgk-tin-hoc-8--VN_GDPT2018_G08_TINHOC_BAI07"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "4b65ea9aec63",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 8 · Bài 9: Tạo đầu trang, chân trang cho văn bản",
-   "grade": 8,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/-kpdlXc9Qlk",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/-kpdlXc9Qlk",
-   "externalId": "-kpdlXc9Qlk",
-   "sgkSlugs": [
-    "sgk--08-sgk-tin-hoc-8--VN_GDPT2018_G08_TINHOC_BAI09A"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
    "id": "c4214ecf738d",
    "kind": "video-youtube",
    "source": "youtube",
@@ -14427,111 +13962,6 @@
    "matchBy": "tieu-de"
   },
   {
-   "id": "d6fff21de28c",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 9 · Bài 1: Thế giới kĩ thuật số",
-   "grade": 9,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/cW6EE6C2Iow",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/cW6EE6C2Iow",
-   "externalId": "cW6EE6C2Iow",
-   "sgkSlugs": [
-    "sgk--09-sgk-tin-hoc-9--VN_GDPT2018_G09_TINHOC_BAI01"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "5c46866d7e3e",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 9 · Bài 2: Thông tin trong giải quyết vấn đề",
-   "grade": 9,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/E1CBqNwVUfU",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/E1CBqNwVUfU",
-   "externalId": "E1CBqNwVUfU",
-   "sgkSlugs": [
-    "sgk--09-sgk-tin-hoc-9--VN_GDPT2018_G09_TINHOC_BAI02"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "0d4317bb1203",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 9 · Bài 3: Thực hành: Đánh giá chất lượng thông tin",
-   "grade": 9,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/5cnm2RibTKI",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/5cnm2RibTKI",
-   "externalId": "5cnm2RibTKI",
-   "sgkSlugs": [
-    "sgk--09-sgk-tin-hoc-9--VN_GDPT2018_G09_TINHOC_BAI03"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "5b9cf65453f4",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 9 · Bài 4: Một số vấn đề pháp lí về sử dụng dịch vụ Internet",
-   "grade": 9,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/EtQLMtGXui0",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/EtQLMtGXui0",
-   "externalId": "EtQLMtGXui0",
-   "sgkSlugs": [
-    "sgk--09-sgk-tin-hoc-9--VN_GDPT2018_G09_TINHOC_BAI04"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "23a8adf809a1",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 9 · Bài 7: Trình bày thông tin trong trao đổi và hợp tác",
-   "grade": 9,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/maMSAK4R1p8",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/maMSAK4R1p8",
-   "externalId": "maMSAK4R1p8",
-   "sgkSlugs": [
-    "sgk--09-sgk-tin-hoc-9--VN_GDPT2018_G09_TINHOC_BAI07"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "472cc9aec153",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 9 · Bài 9a: Sử dụng công cụ xác thực dữ liệu",
-   "grade": 9,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/hs1vprg7FKs",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/hs1vprg7FKs",
-   "externalId": "hs1vprg7FKs",
-   "sgkSlugs": [
-    "sgk--09-sgk-tin-hoc-9--VN_GDPT2018_G09_TINHOC_BAI09A"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "1716768614f9",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 9 · Bài 9b: Các chức năng chính của phần mềm làm video",
-   "grade": 9,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/dOwIehWRD4E",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/dOwIehWRD4E",
-   "externalId": "dOwIehWRD4E",
-   "sgkSlugs": [
-    "sgk--09-sgk-tin-hoc-9--VN_GDPT2018_G09_TINHOC_BAI09B"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
    "id": "8f1b042e8576",
    "kind": "video-bai-giang",
    "source": "may-tinh",
@@ -15104,111 +14534,6 @@
     "rel": "Lop_10/Bai_09_An_Toan_Tren_Khong_Gian_Mang/cartoon/film_16x9.mp4",
     "sizeMb": 14.1
    },
-   "sgkSlugs": [
-    "sgk--10-sgk-tin-hoc-10--VN_GDPT2018_G10_TINHOC_BAI09"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "cd7998887cf2",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 10 · Bài 1: Thông tin và xử lí thông tin",
-   "grade": 10,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/LEFgWgVNdrY",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/LEFgWgVNdrY",
-   "externalId": "LEFgWgVNdrY",
-   "sgkSlugs": [
-    "sgk--10-sgk-tin-hoc-10--VN_GDPT2018_G10_TINHOC_BAI01"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "c817271b46c1",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 10 · Bài 10: Thực hành khai thác tài nguyên trên Internet",
-   "grade": 10,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/v8CzcyFXGtU",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/v8CzcyFXGtU",
-   "externalId": "v8CzcyFXGtU",
-   "sgkSlugs": [
-    "sgk--10-sgk-tin-hoc-10--VN_GDPT2018_G10_TINHOC_BAI10"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "c6a7d2d3cf31",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 10 · Bài 2: Thiết bị thông minh và tin học với xã hội",
-   "grade": 10,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/cIlCBgCf0JU",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/cIlCBgCf0JU",
-   "externalId": "cIlCBgCf0JU",
-   "sgkSlugs": [
-    "sgk--10-sgk-tin-hoc-10--VN_GDPT2018_G10_TINHOC_BAI02"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "e26ae84dc711",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 10 · Bài 3: Một số kiểu dữ liệu và dữ liệu văn bản",
-   "grade": 10,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/InYEHgPhv4w",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/InYEHgPhv4w",
-   "externalId": "InYEHgPhv4w",
-   "sgkSlugs": [
-    "sgk--10-sgk-tin-hoc-10--VN_GDPT2018_G10_TINHOC_BAI03"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "6394fcc38917",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 10 · Bài 4: Hệ nhị phân và dữ liệu số nguyên",
-   "grade": 10,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/zwg2uaajIWw",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/zwg2uaajIWw",
-   "externalId": "zwg2uaajIWw",
-   "sgkSlugs": [
-    "sgk--10-sgk-tin-hoc-10--VN_GDPT2018_G10_TINHOC_BAI04"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "b10d8e6e2319",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 10 · Bài 7: Thực hành sử dụng thiết bị số thông dụng",
-   "grade": 10,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/8Q44ztr3dr0",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/8Q44ztr3dr0",
-   "externalId": "8Q44ztr3dr0",
-   "sgkSlugs": [
-    "sgk--10-sgk-tin-hoc-10--VN_GDPT2018_G10_TINHOC_BAI07"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "fd01417cd03c",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 10 · Bài 9: An toàn trên không gian mạng",
-   "grade": 10,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/6qvEgQ8oG9o",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/6qvEgQ8oG9o",
-   "externalId": "6qvEgQ8oG9o",
    "sgkSlugs": [
     "sgk--10-sgk-tin-hoc-10--VN_GDPT2018_G10_TINHOC_BAI09"
    ],
@@ -16004,115 +15329,6 @@
    "matchBy": "tieu-de"
   },
   {
-   "id": "2323fb09b964",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 11 · Bài 1: Hệ điều hành",
-   "grade": 11,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/EaKNsNHeKSM",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/EaKNsNHeKSM",
-   "externalId": "EaKNsNHeKSM",
-   "sgkSlugs": [],
-   "matchBy": null
-  },
-  {
-   "id": "253960991e7f",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 11 · Bài 10: Lưu trữ dữ liệu và khai thác thông tin phục vụ quản lí",
-   "grade": 11,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/hKijd79xVUE",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/hKijd79xVUE",
-   "externalId": "hKijd79xVUE",
-   "sgkSlugs": [
-    "sgk--11-sgk-tin-hoc-11-dinh-huong-khoa-hoc-may-tinh--VN_GDPT2018_G11_CS_BAI10",
-    "sgk--11-sgk-tin-hoc-11-dinh-huong-tin-hoc-ung-dung--VN_GDPT2018_G11_TINHOC_BAI10"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "ec0b5fc92e78",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 11 · Bài 2: Thực hành sử dụng hệ điều hành",
-   "grade": 11,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/SNOqLZtlTYs",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/SNOqLZtlTYs",
-   "externalId": "SNOqLZtlTYs",
-   "sgkSlugs": [
-    "sgk--11-sgk-tin-hoc-11-dinh-huong-khoa-hoc-may-tinh--VN_GDPT2018_G11_CS_BAI02",
-    "sgk--11-sgk-tin-hoc-11-dinh-huong-tin-hoc-ung-dung--VN_GDPT2018_G11_TINHOC_BAI02"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "ca301792f25f",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 11 · Bài 3: Phần mềm nguồn mở và phần mềm chạy trên Internet",
-   "grade": 11,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/YMJDnLiUKKQ",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/YMJDnLiUKKQ",
-   "externalId": "YMJDnLiUKKQ",
-   "sgkSlugs": [
-    "sgk--11-sgk-tin-hoc-11-dinh-huong-khoa-hoc-may-tinh--VN_GDPT2018_G11_CS_BAI03",
-    "sgk--11-sgk-tin-hoc-11-dinh-huong-tin-hoc-ung-dung--VN_GDPT2018_G11_TINHOC_BAI03"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "d7500c56ca13",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 11 · Bài 4: Bên trong máy tính",
-   "grade": 11,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/tZdYcAzuNO4",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/tZdYcAzuNO4",
-   "externalId": "tZdYcAzuNO4",
-   "sgkSlugs": [
-    "sgk--11-sgk-tin-hoc-11-dinh-huong-khoa-hoc-may-tinh--VN_GDPT2018_G11_CS_BAI04",
-    "sgk--11-sgk-tin-hoc-11-dinh-huong-tin-hoc-ung-dung--VN_GDPT2018_G11_TINHOC_BAI04"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "1eca885faa2d",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 11 · Bài 7: Thực hành tìm kiếm thông tin trên Internet",
-   "grade": 11,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/P7D8xFbWt9I",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/P7D8xFbWt9I",
-   "externalId": "P7D8xFbWt9I",
-   "sgkSlugs": [
-    "sgk--11-sgk-tin-hoc-11-dinh-huong-khoa-hoc-may-tinh--VN_GDPT2018_G11_CS_BAI07",
-    "sgk--11-sgk-tin-hoc-11-dinh-huong-tin-hoc-ung-dung--VN_GDPT2018_G11_TINHOC_BAI07"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "ea9ae61f14a6",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 11 · Bài 9: Giao tiếp an toàn trên Internet",
-   "grade": 11,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/bNcGqlQZVR4",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/bNcGqlQZVR4",
-   "externalId": "bNcGqlQZVR4",
-   "sgkSlugs": [
-    "sgk--11-sgk-tin-hoc-11-dinh-huong-khoa-hoc-may-tinh--VN_GDPT2018_G11_CS_BAI09",
-    "sgk--11-sgk-tin-hoc-11-dinh-huong-tin-hoc-ung-dung--VN_GDPT2018_G11_TINHOC_BAI09"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
    "id": "9261d0eb6c8f",
    "kind": "video-bai-giang",
    "source": "may-tinh",
@@ -16733,95 +15949,6 @@
     "rel": "Lop_12/Bai_09_Tao_Danh_Sach_Bang/cartoon/film_16x9.mp4",
     "sizeMb": 12.7
    },
-   "sgkSlugs": [
-    "sgk--12-sgk-tin-hoc-12-dinh-huong-tin-hoc-ung-dung--VN_GDPT2018_G12_TINHOC_BAI09"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "1cf3a18a7c4f",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 12 · Bài 1: Làm quen với Trí tuệ nhân tạo",
-   "grade": 12,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/dAiCZIXml0A",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/dAiCZIXml0A",
-   "externalId": "dAiCZIXml0A",
-   "sgkSlugs": [
-    "sgk--12-sgk-tin-hoc-12-dinh-huong-khoa-hoc-may-tinh--VN_GDPT2018_G12_TINHOC_BAI01",
-    "sgk--12-sgk-tin-hoc-12-dinh-huong-tin-hoc-ung-dung--VN_GDPT2018_G12_TINHOC_BAI01"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "7fc88e9de35f",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 12 · Bài 2: Trí tuệ nhân tạo trong khoa học và đời sống",
-   "grade": 12,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/MO5kAMGnIbg",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/MO5kAMGnIbg",
-   "externalId": "MO5kAMGnIbg",
-   "sgkSlugs": [
-    "sgk--12-sgk-tin-hoc-12-dinh-huong-khoa-hoc-may-tinh--VN_GDPT2018_G12_TINHOC_BAI02",
-    "sgk--12-sgk-tin-hoc-12-dinh-huong-tin-hoc-ung-dung--VN_GDPT2018_G12_TINHOC_BAI02"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "637724505852",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 12 · Bài 3: Một số thiết bị mạng thông dụng",
-   "grade": 12,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/VKROaArXrzw",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/VKROaArXrzw",
-   "externalId": "VKROaArXrzw",
-   "sgkSlugs": [
-    "sgk--12-sgk-tin-hoc-12-dinh-huong-khoa-hoc-may-tinh--VN_GDPT2018_G12_TINHOC_BAI03",
-    "sgk--12-sgk-tin-hoc-12-dinh-huong-tin-hoc-ung-dung--VN_GDPT2018_G12_TINHOC_BAI03"
-   ],
-   "matchBy": "tieu-de"
-  },
-  {
-   "id": "9372fe6184c2",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 12 · Bài 4: Giao thức mạng",
-   "grade": 12,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/EDOBY40SXRs",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/EDOBY40SXRs",
-   "externalId": "EDOBY40SXRs",
-   "sgkSlugs": [],
-   "matchBy": null
-  },
-  {
-   "id": "a7855709ff2d",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 12 · Bài 7: HTML và cấu trúc trang web",
-   "grade": 12,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/hCiOWllmWyE",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/hCiOWllmWyE",
-   "externalId": "hCiOWllmWyE",
-   "sgkSlugs": [],
-   "matchBy": null
-  },
-  {
-   "id": "15bb7b9e43fb",
-   "kind": "video-youtube",
-   "source": "youtube",
-   "title": "Tin học 12 · Bài 9: Tạo danh sách, bảng",
-   "grade": 12,
-   "audience": "all",
-   "url": "https://www.youtube.com/shorts/YSmvvrXljT8",
-   "embedUrl": "https://www.youtube-nocookie.com/embed/YSmvvrXljT8",
-   "externalId": "YSmvvrXljT8",
    "sgkSlugs": [
     "sgk--12-sgk-tin-hoc-12-dinh-huong-tin-hoc-ung-dung--VN_GDPT2018_G12_TINHOC_BAI09"
    ],

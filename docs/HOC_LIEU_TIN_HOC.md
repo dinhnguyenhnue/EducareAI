@@ -13,7 +13,7 @@ Không có bảng mới trong cơ sở dữ liệu: danh mục là file `data/ho
 |---|---|---|
 | Canva, thiết kế có chữ “Tin học” | 138 | Ảnh chụp ở `data/hoc-lieu/sources/canva-designs.json`, làm mới bằng connector Canva |
 | Video bài giảng hoạt hình trên máy (`D:\AI\Make-AI-video\Tin_hoc`) | 228 | `Lop_X/Bai_NN_*/cartoon/film_16x9.mp4` + `lesson.json` |
-| YouTube @tinhoc_teacherN | 76 | Lấy từ `_social/n8n/comment/inv.json` của tác vụ đăng video |
+| YouTube @tinhoc_teacherN | 18 | Đối chiếu với kênh ngày 22/12/2026: bỏ 69 video đã bị gỡ khỏi kênh, thêm 11 video mới. `_social/n8n/comment/inv.json` trên máy thầy còn danh sách cũ, cần cập nhật trước khi chạy lại `build-catalog.ts` |
 | KHBD + slide PowerPoint theo tuần (`D:\UNIGO\KHBD_Tin_học`, lớp 1–8) | 666 | Chỉ giáo viên |
 | Đề kiểm tra, đề cương, đáp án (`D:\UNIGO\Kiemtra_danhgia`) | 85 | Chỉ giáo viên, gắn theo khối |
 

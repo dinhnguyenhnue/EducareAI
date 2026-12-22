@@ -4,6 +4,7 @@ import {
   canAcceptAnswer,
   canPostVideo,
   canViewVideo,
+  coverUrl,
   embedAt,
   formatTimestamp,
   initialStatus,
@@ -96,6 +97,15 @@ test("Góc video: mốc thời gian", () => {
   assert.equal(formatTimestamp(3723), "1:02:03");
   assert.equal(embedAt("YOUTUBE", "https://e/x", 135), "https://e/x?start=135&autoplay=1");
   assert.equal(embedAt("DRIVE", "https://e/x", 135), "https://e/x");
+  assert.equal(embedAt("YOUTUBE", "https://e/x", 0), "https://e/x?autoplay=1");
+  assert.equal(embedAt("VIMEO", "https://e/x?h=ab", 10), "https://e/x?h=ab&autoplay=1#t=10s");
+});
+
+test("Góc video: ảnh bìa theo nơi lưu video", () => {
+  assert.equal(coverUrl("YOUTUBE", ID), `https://i.ytimg.com/vi/${ID}/hqdefault.jpg`);
+  assert.match(coverUrl("DRIVE", "abc") ?? "", /^https:\/\/drive\.google\.com\/thumbnail\?id=abc&/);
+  assert.equal(coverUrl("VIMEO", "123456"), null);
+  assert.equal(coverUrl("LINK", null), null);
 });
 
 test("Góc video: học liệu gộp vào bài không bị trùng với kho", () => {

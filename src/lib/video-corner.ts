@@ -133,13 +133,21 @@ export function formatTimestamp(seconds: number): string {
   return h > 0 ? `${h}:${String(m).padStart(2, "0")}:${s}` : `${m}:${s}`;
 }
 
-/** Địa chỉ nhúng bắt đầu từ một mốc thời gian (Drive không hỗ trợ). */
+/** Địa chỉ nhúng khi người xem bấm phát, có thể từ một mốc thời gian (Drive không hỗ trợ). */
 export function embedAt(provider: string, embedUrl: string, seconds: number | null): string {
-  if (!seconds) return embedUrl;
   const sep = embedUrl.includes("?") ? "&" : "?";
-  if (provider === "YOUTUBE") return `${embedUrl}${sep}start=${seconds}&autoplay=1`;
-  if (provider === "VIMEO") return `${embedUrl}#t=${seconds}s`;
+  if (provider === "YOUTUBE") return `${embedUrl}${sep}${seconds ? `start=${seconds}&` : ""}autoplay=1`;
+  if (provider === "VIMEO") return `${embedUrl}${sep}autoplay=1${seconds ? `#t=${seconds}s` : ""}`;
   return embedUrl;
+}
+
+/** Ảnh bìa do nơi lưu video cung cấp. Trả null nếu nơi đó không có địa chỉ ảnh cố định. */
+export function coverUrl(provider: string, externalId: string | null): string | null {
+  if (!externalId) return null;
+  if (provider === "YOUTUBE") return `https://i.ytimg.com/vi/${externalId}/hqdefault.jpg`;
+  // Chỉ hiện khi tệp Drive được chia sẻ cho người có link.
+  if (provider === "DRIVE") return `https://drive.google.com/thumbnail?id=${externalId}&sz=w640`;
+  return null;
 }
 
 export function cleanText(input: unknown, max: number): string | null {

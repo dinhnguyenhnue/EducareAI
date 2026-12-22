@@ -34,7 +34,7 @@ export interface CurrentUser {
 export const USERS: Record<UserRole, CurrentUser> = {
   ADMIN: {
     id: "super-admin-1",
-    name: "Đinh Nguyên (Quản trị)",
+    name: "Đậu Đình Nguyên (Quản trị)",
     email: "dinhnguyenhnue@gmail.com",
     role: "ADMIN",
     systemRole: "SUPER_ADMIN",
@@ -46,7 +46,7 @@ export const USERS: Record<UserRole, CurrentUser> = {
   },
   TEACHER: {
     id: "teacher-1",
-    name: "Thầy Trần Minh Tuấn",
+    name: "Thầy Đậu Đình Nguyên",
     email: "thay.tuan@unigo.edu.vn",
     role: "TEACHER",
     systemRole: "TEACHER",

@@ -1,7 +1,9 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
+import { PlayCircle } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { coverUrl } from "@/lib/video-corner";
 
 export interface LessonOption {
   slug: string;
@@ -46,6 +48,46 @@ const STATUS: Record<string, { text: string; className: string }> = {
 
 export const FIELD =
   "w-full min-h-[44px] px-3 py-2 rounded-button border border-border bg-surface text-sm text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-600";
+
+/**
+ * Ảnh bìa video. Nền minh họa có tên video luôn nằm dưới, nên khi ảnh thật
+ * không tải được (mạng chặn, video đã xóa, tệp Drive chưa chia sẻ) ô vẫn không bị đen.
+ */
+export function VideoCover({
+  video,
+  large = false,
+}: {
+  video: Pick<VideoItem, "title" | "provider" | "externalId" | "gradeLevel">;
+  large?: boolean;
+}) {
+  const [loaded, setLoaded] = useState(false);
+  const src = coverUrl(video.provider, video.externalId);
+  return (
+    <span className="absolute inset-0 block bg-gradient-to-br from-ocean-600 to-ocean-deep text-white" aria-hidden="true">
+      <span className={cn("absolute inset-x-0 top-0 flex flex-col gap-1", large ? "p-8" : "p-4")}>
+        <span className="text-xs font-semibold">Tin học{video.gradeLevel ? ` lớp ${video.gradeLevel}` : ""}</span>
+        <span className={cn("font-bold line-clamp-2", large ? "text-2xl" : "text-base")}>{video.title}</span>
+      </span>
+      {src && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={src}
+          alt=""
+          loading="lazy"
+          // YouTube trả ảnh xám rộng 120px cho video không còn tồn tại.
+          onLoad={(e) => setLoaded(e.currentTarget.naturalWidth > 120)}
+          className={cn("absolute inset-0 w-full h-full object-cover", !loaded && "opacity-0")}
+        />
+      )}
+      <PlayCircle
+        className={cn(
+          "absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-slate-900/60",
+          large ? "w-20 h-20" : "w-12 h-12"
+        )}
+      />
+    </span>
+  );
+}
 
 export function Pill({ className, children }: { className?: string; children: React.ReactNode }) {
   return (

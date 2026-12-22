@@ -28,3 +28,7 @@ Nút "Lấy video từ Kho học liệu" đưa các video YouTube trong `data/ho
 ## Triển khai
 
 Có 3 bảng mới: `VideoPost`, `VideoQuestion`, `VideoAnswer`. Chạy `pnpm exec prisma db push` trên cơ sở dữ liệu thật trước khi dùng. Khi chưa có bảng, trang bài học vẫn mở bình thường, chỉ Góc video báo lỗi.
+
+## Ảnh bìa
+
+YouTube và Google Drive (tệp chia sẻ cho người có link) hiện ảnh bìa thật. Khi không có ảnh (Vimeo, video đã bị gỡ, mạng chặn), ô video hiện hình minh họa có tên video và lớp. Trong trang xem, bấm ảnh bìa để phát ngay.
