@@ -37,7 +37,7 @@ export default function PromptLabPage() {
       difficulty: "Trung bình",
       content:
         "Bạn là gia sư Socratic môn Tin học cho học sinh lớp 7 trường UNIGO. Hãy giải thích khái niệm [KHÁI_NIỆM] không bằng cách đưa định nghĩa sẵn, mà bằng cách đặt 3 câu hỏi liên hệ với thực tế đời sống để tôi tự suy luận ra câu trả lời.",
-      author: "Thầy Trần Minh Tuấn (GV Tin học)",
+      author: "Thầy Đậu Đình Nguyên (GV Tin học)",
       useCount: 42,
     },
     {
@@ -48,7 +48,7 @@ export default function PromptLabPage() {
       difficulty: "Cơ bản",
       content:
         "Tôi có đoạn tin tức sau: [ĐOẠN_TIN]. Hãy giúp tôi đóng vai một biên tập viên kiểm chứng thông tin: chỉ ra 3 điểm nghi vấn cần kiểm tra nguồn, ai là tác giả và có dấu hiệu giật gân/sai lệch nào không?",
-      author: "Thầy Trần Minh Tuấn",
+      author: "Thầy Đậu Đình Nguyên",
       useCount: 29,
     },
     {

@@ -45,7 +45,7 @@ export interface HocLieuCatalog {
 export const HOC_LIEU_KIND_LABEL: Record<HocLieuKind, string> = {
   "slide-canva": "Slide Canva",
   "video-bai-giang": "Video bài giảng",
-  "video-youtube": "Video YouTube",
+  "video-youtube": "Video trực tuyến",
   khbd: "Kế hoạch bài dạy",
   "slide-pptx": "Slide PowerPoint",
   "de-kiem-tra": "Đề kiểm tra",

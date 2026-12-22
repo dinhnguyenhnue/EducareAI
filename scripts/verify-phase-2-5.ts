@@ -91,7 +91,7 @@ async function runVerificationSuite() {
         sub: "google-oidc-sub-dinhnguyen-2026",
         email: SUPER_ADMIN_EMAIL,
         email_verified: true,
-        name: "Đinh Nguyên (Super Admin UNIGO)",
+        name: "Đậu Đình Nguyên (Super Admin UNIGO)",
         exp: Math.floor(Date.now() / 1000) + 3600,
       },
       testClientId

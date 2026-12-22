@@ -83,6 +83,8 @@
   --radius-xl: 24px;
 
   /* Fluid Typography Scale (WCAG 1.4.4 max <= 2.5 * min) */
+  --font-sans: "Plus Jakarta Sans Variable";
+  --font-mono: "JetBrains Mono Variable";
   --font-size-body: clamp(1rem, 0.96rem + 0.18vw, 1.125rem);
   --font-size-h1: clamp(1.5rem, 1.3rem + 0.9vw, 2rem);
   --font-size-display: clamp(2rem, 1.6rem + 1.8vw, 3.25rem);
