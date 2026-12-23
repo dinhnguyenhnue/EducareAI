@@ -57,7 +57,7 @@ export function AuthSplitShell({
               <div className="relative z-10 space-y-5">
                 <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 text-white text-xs font-semibold backdrop-blur-sm border border-white/20">
                   <Sparkles className="w-3.5 h-3.5 text-amber-200" />
-                  <span>EDUCARE AI 3.0 • UNIGO Ecosystem</span>
+                  <span>EDUCARE AI 3.0 • Thầy Nguyên Tin học</span>
                 </div>
 
                 <div>
@@ -95,7 +95,7 @@ export function AuthSplitShell({
               </div>
 
               <div className="relative z-10 pt-4 border-t border-white/20 flex items-center justify-between text-[11px] text-white/85">
-                <span>Trường Tiểu học & THCS UNIGO</span>
+                <span>Nền tảng của Thầy Nguyên Tin học</span>
                 <span className="flex items-center gap-1 font-medium">
                   <CheckCircle2 className="w-3.5 h-3.5 text-emerald-200" /> Chuẩn bảo mật OIDC
                 </span>
@@ -112,7 +112,7 @@ export function AuthSplitShell({
 
       {/* Footer */}
       <footer className="py-4 px-6 text-center text-xs text-ink-muted border-t border-border/80 bg-surface/85 backdrop-blur-sm flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-5">
-        <span>© 2026 EDUCARE AI — Trường Tiểu học & THCS UNIGO.</span>
+        <span>© 2026 EDUCARE AI — Thầy Nguyên Tin học.</span>
         <div className="flex items-center gap-4">
           <Link href="/chinh-sach-bao-mat" className="hover:text-ocean-600 transition-colors">
             Chính sách bảo mật

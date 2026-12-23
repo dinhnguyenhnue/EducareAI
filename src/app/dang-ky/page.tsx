@@ -162,7 +162,7 @@ export default function RegisterPage() {
     <AuthSplitShell
       variant="register"
       heroTitle="Tham gia Hệ sinh thái Học tập Số EDUCARE AI"
-      heroSubtitle="Quy trình đăng ký và xác minh riêng biệt theo từng vai trò Học sinh, Giáo viên, Phụ huynh và Cộng đồng UNIGO."
+      heroSubtitle="Quy trình đăng ký và xác minh riêng biệt theo từng vai trò Học sinh, Giáo viên, Phụ huynh và Cộng đồng Educare AI."
       headerAction={
         <>
           <span className="hidden sm:inline text-ink-muted text-xs">
@@ -316,8 +316,8 @@ export default function RegisterPage() {
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder={
                     activeRole === "TEACHER"
-                      ? "thay.co@unigo.edu.vn"
-                      : "email@unigo.edu.vn hoặc gmail"
+                      ? "thay.co@truong.edu.vn"
+                      : "email@truong.edu.vn hoặc gmail"
                   }
                   required
                   autoComplete="email"
@@ -377,7 +377,7 @@ export default function RegisterPage() {
 
                   <div>
                     <label htmlFor="register-student-code" className="block text-xs font-bold text-ink uppercase tracking-wider mb-1.5">
-                      Mã học sinh UNIGO (Nếu đã có)
+                      Mã học sinh do trường cấp (Nếu đã có)
                     </label>
                     <input
                       id="register-student-code"

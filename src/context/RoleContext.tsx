@@ -40,7 +40,7 @@ export const USERS: Record<UserRole, CurrentUser> = {
     systemRole: "SUPER_ADMIN",
     avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
     badge: "Quản trị nhà trường",
-    subTitle: "Năm học 2026–2027 • THCS UNIGO",
+    subTitle: "Năm học 2026–2027 • Educare AI",
     isSuperAdmin: true,
     mfaRecommended: true,
   },
@@ -232,7 +232,7 @@ export function RoleProvider({ children }: { children: React.ReactNode }) {
         setIsSuperAdmin(Boolean(data.isSuperAdmin));
 
         const sysRole = data.user.role as SystemRoleCode;
-        let badge = "Thành viên UNIGO";
+        let badge = "Thành viên Educare AI";
         let subTitle = data.user.email;
 
         if (sysRole === "SUPER_ADMIN") {
