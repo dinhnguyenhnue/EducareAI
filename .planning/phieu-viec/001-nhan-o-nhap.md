@@ -2,7 +2,7 @@
 
 - Người giao và kiểm tra: Claude. Người làm: Antigravity.
 - Nhánh gốc: `claude/project-thread-ciu6uq`. Nhánh làm việc: `antigravity/phieu-001-nhan-o-nhap`.
-- Trạng thái: CHƯA LÀM
+- Trạng thái: CHỜ KIỂM TRA
 
 ## Vì sao
 Trình đọc màn hình đọc các ô này là "ô nhập" mà không nói ô dùng để làm gì. Bấm vào chữ nhãn cũng không đưa con trỏ vào ô.
@@ -51,5 +51,16 @@ Nếu vướng, ghi rõ vướng gì vào mục Kết quả và dừng, không �
 
 ## Kết quả (Antigravity điền)
 - Đã sửa:
+  - `src/app/admin/settings/integrations/IntegrationsDiagnosticsClient.tsx`: gắn `htmlFor`/`id` cho 5 ô cấu hình Google OAuth & Gemini API (`google-oauth-client-id`, `google-oauth-client-secret`, `google-account-mode`, `gemini-server-model`, `gemini-server-api-key`) và `id={`slot-url-${slot.slotKey}`}` + `aria-label={`URL Gem cho ${slot.title} (${slot.slotKey})`}` cho từng dòng Gem trong bảng.
+  - `src/app/hoc-sinh/sang-tao-cung-ai/page.tsx`: thêm `aria-label="URL Gem do Giáo viên cấu hình"` cho ô URL Gem và gắn `htmlFor`/`id` (`prompt-var-grade`, `prompt-var-lesson`, `prompt-var-source-notes`, `prompt-var-goal`, `prompt-var-idea`) cho 5 ô biến Prompt.
+  - `src/app/hoc-sinh/xuong-tro-choi/page.tsx`: thêm `aria-label` cho 2 ô lọc (`gradeFilter`, `typeFilter`) và ô nhận xét (`commentText`) ở tab thư viện; đồng thời gắn `htmlFor`/`id` (`submit-game-*`) cho 9 trường biểu mẫu ở tab gửi duyệt trò chơi đang đóng.
+  - `src/app/giao-vien/ngan-hang-cau-hoi/page.tsx`: thêm `aria-label="Lọc theo trạng thái duyệt"` và `aria-label="Lọc theo mức độ nhận thức"` cho 2 ô lọc còn thiếu.
+  - `src/app/quan-tri/nguoi-dung/UserManagementTable.tsx`: thêm `aria-label` cho ô tìm kiếm (`searchTerm`), ô lọc vai trò (`roleFilter`) và ô mật khẩu khởi tạo chung (`customInitialPassword`) trong modal nhập danh sách.
+  - `src/app/giao-vien/duyet-tro-choi/page.tsx`: thêm `aria-label="Nhận xét kiểm duyệt hoặc yêu cầu chỉnh sửa"` cho ô nhận xét kiểm duyệt.
 - Lệnh đã chạy và kết quả:
-- Còn vướng:
+  - `pnpm exec prisma generate`: PASS.
+  - `pnpm exec tsc --noEmit`: PASS (`0` lỗi).
+  - `pnpm test`: PASS (`187/187` tests trên `17` suites, `0` fail, `0` skipped).
+  - `pnpm build`: PASS (`First Load JS shared by all = 103 kB`).
+  - Quét TypeScript AST toàn bộ thẻ `<input>`, `<select>`, `<textarea>` trong 6 tệp: `0` ô thiếu nhãn, `0` `id` trùng.
+- Còn vướng: Không có.

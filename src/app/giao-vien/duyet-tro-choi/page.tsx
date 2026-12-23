@@ -433,6 +433,7 @@ export default function TeacherGameModerationPage() {
                 <div className="space-y-3">
                   <input
                     type="text"
+                    aria-label="Nhận xét kiểm duyệt hoặc yêu cầu chỉnh sửa"
                     value={feedback}
                     onChange={(e) => setFeedback(e.target.value)}
                     placeholder="Nhập nhận xét kiểm duyệt hoặc yêu cầu học sinh chỉnh sửa..."

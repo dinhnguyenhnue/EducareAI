@@ -397,6 +397,7 @@ export default function TeacherQuestionBankPage() {
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-2 text-xs">
             <select
+              aria-label="Lọc theo trạng thái duyệt"
               value={statusFilter}
               onChange={(e) => setStatusFilter(e.target.value)}
               className="rounded-lg border border-slate-300 px-3 py-1.5 text-slate-800 font-medium"
@@ -419,6 +420,7 @@ export default function TeacherQuestionBankPage() {
               ))}
             </select>
             <select
+              aria-label="Lọc theo mức độ nhận thức"
               value={cognitiveFilter}
               onChange={(e) => setCognitiveFilter(e.target.value)}
               className="rounded-lg border border-slate-300 px-3 py-1.5 text-slate-800 font-medium"

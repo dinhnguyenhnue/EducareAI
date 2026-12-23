@@ -374,6 +374,7 @@ export function UserManagementTable({
             <Search className="w-4 h-4 text-ink-muted absolute left-3 top-1/2 -translate-y-1/2" />
             <input
               type="text"
+              aria-label="Tìm người dùng theo tên, mã học sinh hoặc email"
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               placeholder="Tìm theo tên, mã HS hoặc email..."
@@ -382,6 +383,7 @@ export function UserManagementTable({
           </div>
 
           <select
+            aria-label="Lọc theo vai trò người dùng"
             value={roleFilter}
             onChange={(e) => setRoleFilter(e.target.value)}
             className="px-3 py-2 bg-canvas border border-border rounded-xl text-xs text-ink focus:outline-none focus:ring-2 focus:ring-ocean-500/20 focus:border-ocean-500"
@@ -845,6 +847,7 @@ export function UserManagementTable({
                   <div className="pt-1">
                     <input
                       type="password"
+                      aria-label="Mật khẩu khởi tạo chung cho đợt thí điểm"
                       value={customInitialPassword}
                       onChange={(e) => setCustomInitialPassword(e.target.value)}
                       placeholder="Nhập mật khẩu khởi tạo (tối thiểu 8 ký tự, băm scrypt an toàn)..."
