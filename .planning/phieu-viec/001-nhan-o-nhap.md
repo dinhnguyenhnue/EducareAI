@@ -2,7 +2,7 @@
 
 - Người giao và kiểm tra: Claude. Người làm: Antigravity.
 - Nhánh gốc: `claude/project-thread-ciu6uq`. Nhánh làm việc: `antigravity/phieu-001-nhan-o-nhap`.
-- Trạng thái: CHỜ KIỂM TRA
+- Trạng thái: ĐẠT (Claude kiểm tra 2026-12-23)
 
 ## Vì sao
 Trình đọc màn hình đọc các ô này là "ô nhập" mà không nói ô dùng để làm gì. Bấm vào chữ nhãn cũng không đưa con trỏ vào ô.

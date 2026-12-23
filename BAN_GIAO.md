@@ -15,7 +15,7 @@
 - Đang chặn bởi: không có (chỉ cần đối chiếu 4 biến môi trường trên Vercel Dashboard sau khi deploy).
 
 ## Việc tiếp theo
-- [ ] [Antigravity] Phiếu `.planning/phieu-viec/001-nhan-o-nhap.md` (Claude giao ngày 2026-12-23, Claude kiểm tra).
+- [x] [Antigravity] Phiếu `.planning/phieu-viec/001-nhan-o-nhap.md` (Claude giao ngày 2026-12-23, Claude kiểm tra).
 - [ ] Kiểm tra & đồng bộ 4 biến môi trường trên Vercel Dashboard (`NEXTAUTH_SECRET`, `APP_ENCRYPTION_KEY`, `GEMINI_API_KEY`, `GEMINI_MODEL=gemini-3.8-flash`).
 - [ ] Kiểm thử giao diện thực tế bằng trình duyệt nếu cần kiểm tra trực quan các trang SGK lớp 3–12, Gia sư AI và khung soạn bài giáo viên.
 
