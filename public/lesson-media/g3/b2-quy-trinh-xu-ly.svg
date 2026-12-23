@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="'Segoe UI', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg3b2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8eaf6"/>
+      <stop offset="100%" stop-color="#e0f2f1"/>
+    </linearGradient>
+    <filter id="sh3b2">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow3b2" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#5c6bc0"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="400" fill="url(#bg3b2)" rx="16"/>
+
+  <!-- Title -->
+  <text x="400" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#283593">
+    QUY TRÌNH XỬ LÝ THÔNG TIN (4 BƯỚC)
+  </text>
+
+  <!-- Step boxes with arrows -->
+  <!-- Step 1: Thu nhận -->
+  <rect x="30" y="90" width="160" height="200" rx="16" fill="#e3f2fd" stroke="#42a5f5" stroke-width="2.5" filter="url(#sh3b2)"/>
+  <circle cx="110" cy="130" r="28" fill="#bbdefb"/>
+  <text x="110" y="140" text-anchor="middle" font-size="32">📥</text>
+  <text x="110" y="180" text-anchor="middle" font-size="16" font-weight="bold" fill="#1565c0">1. Thu nhận</text>
+  <text x="110" y="202" text-anchor="middle" font-size="11" fill="#555">Mắt nhìn</text>
+  <text x="110" y="218" text-anchor="middle" font-size="11" fill="#555">Tai nghe</text>
+  <text x="110" y="234" text-anchor="middle" font-size="11" fill="#555">Tay chạm</text>
+  <text x="110" y="260" text-anchor="middle" font-size="10" fill="#888" font-style="italic">Tiếp nhận từ</text>
+  <text x="110" y="275" text-anchor="middle" font-size="10" fill="#888" font-style="italic">thế giới bên ngoài</text>
+
+  <!-- Arrow 1→2 -->
+  <line x1="195" y1="190" x2="225" y2="190" stroke="#5c6bc0" stroke-width="3" marker-end="url(#arrow3b2)"/>
+
+  <!-- Step 2: Lưu trữ -->
+  <rect x="230" y="90" width="160" height="200" rx="16" fill="#e8f5e9" stroke="#66bb6a" stroke-width="2.5" filter="url(#sh3b2)"/>
+  <circle cx="310" cy="130" r="28" fill="#c8e6c9"/>
+  <text x="310" y="140" text-anchor="middle" font-size="32">💾</text>
+  <text x="310" y="180" text-anchor="middle" font-size="16" font-weight="bold" fill="#2e7d32">2. Lưu trữ</text>
+  <text x="310" y="202" text-anchor="middle" font-size="11" fill="#555">Bộ não ghi nhớ</text>
+  <text x="310" y="218" text-anchor="middle" font-size="11" fill="#555">Viết vào vở</text>
+  <text x="310" y="234" text-anchor="middle" font-size="11" fill="#555">Lưu vào USB</text>
+  <text x="310" y="260" text-anchor="middle" font-size="10" fill="#888" font-style="italic">Giữ lại thông tin</text>
+  <text x="310" y="275" text-anchor="middle" font-size="10" fill="#888" font-style="italic">để dùng sau</text>
+
+  <!-- Arrow 2→3 -->
+  <line x1="395" y1="190" x2="425" y2="190" stroke="#5c6bc0" stroke-width="3" marker-end="url(#arrow3b2)"/>
+
+  <!-- Step 3: Xử lý -->
+  <rect x="430" y="90" width="160" height="200" rx="16" fill="#fff3e0" stroke="#ffa726" stroke-width="2.5" filter="url(#sh3b2)"/>
+  <circle cx="510" cy="130" r="28" fill="#ffe0b2"/>
+  <text x="510" y="140" text-anchor="middle" font-size="32">⚙️</text>
+  <text x="510" y="180" text-anchor="middle" font-size="16" font-weight="bold" fill="#e65100">3. Xử lý</text>
+  <text x="510" y="202" text-anchor="middle" font-size="11" fill="#555">Suy nghĩ</text>
+  <text x="510" y="218" text-anchor="middle" font-size="11" fill="#555">Tính toán</text>
+  <text x="510" y="234" text-anchor="middle" font-size="11" fill="#555">So sánh, phân tích</text>
+  <text x="510" y="260" text-anchor="middle" font-size="10" fill="#888" font-style="italic">Biến đổi thông tin</text>
+  <text x="510" y="275" text-anchor="middle" font-size="10" fill="#888" font-style="italic">thành hiểu biết</text>
+
+  <!-- Arrow 3→4 -->
+  <line x1="595" y1="190" x2="625" y2="190" stroke="#5c6bc0" stroke-width="3" marker-end="url(#arrow3b2)"/>
+
+  <!-- Step 4: Truyền đạt -->
+  <rect x="630" y="90" width="145" height="200" rx="16" fill="#fce4ec" stroke="#ef5350" stroke-width="2.5" filter="url(#sh3b2)"/>
+  <circle cx="702" cy="130" r="28" fill="#ffcdd2"/>
+  <text x="702" y="140" text-anchor="middle" font-size="32">📤</text>
+  <text x="702" y="180" text-anchor="middle" font-size="16" font-weight="bold" fill="#c62828">4. Truyền đạt</text>
+  <text x="702" y="202" text-anchor="middle" font-size="11" fill="#555">Nói cho bạn</text>
+  <text x="702" y="218" text-anchor="middle" font-size="11" fill="#555">Viết bài trình bày</text>
+  <text x="702" y="234" text-anchor="middle" font-size="11" fill="#555">Gửi tin nhắn</text>
+  <text x="702" y="260" text-anchor="middle" font-size="10" fill="#888" font-style="italic">Chia sẻ kết quả</text>
+  <text x="702" y="275" text-anchor="middle" font-size="10" fill="#888" font-style="italic">cho người khác</text>
+
+  <!-- Bottom example -->
+  <rect x="80" y="320" width="640" height="60" rx="12" fill="#fff" stroke="#b0bec5" stroke-width="1.5" filter="url(#sh3b2)"/>
+  <text x="400" y="345" text-anchor="middle" font-size="13" fill="#37474f" font-weight="bold">
+    💡 Ví dụ: Em đọc đề bài Toán → ghi nhớ dữ kiện → tính toán → nói đáp án cho thầy cô
+  </text>
+  <text x="400" y="365" text-anchor="middle" font-size="11" fill="#78909c">
+    Thu nhận (đọc) → Lưu trữ (nhớ) → Xử lý (tính) → Truyền đạt (nói)
+  </text>
+</svg>

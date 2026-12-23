@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="t d" font-family="Inter, system-ui, sans-serif">
+  <title id="t">Dòng thời gian 5 thế hệ máy tính</title>
+  <desc id="d">Thế hệ 1 đèn điện tử chân không (1945–1955), thế hệ 2 bóng bán dẫn (1955–1965), thế hệ 3 mạch tích hợp IC (1965–1974), thế hệ 4 mạch tích hợp mật độ rất cao VLSI và bộ vi xử lý (1974–nay), thế hệ 5 trí tuệ nhân tạo.</desc>
+  <rect width="960" height="360" rx="16" fill="#f8fafc"/>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">5 thế hệ máy tính</text>
+  <line x1="80" y1="170" x2="880" y2="170" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="880,160 900,170 880,180" fill="#94a3b8"/>
+
+  <!-- Thế hệ 1: đèn chân không -->
+  <g transform="translate(120,0)">
+    <circle cx="0" cy="170" r="14" fill="#f59e0b"/>
+    <text x="0" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+    <g transform="translate(-18,78)">
+      <rect x="6" y="0" width="24" height="44" rx="12" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+      <line x1="18" y1="10" x2="18" y2="34" stroke="#b45309" stroke-width="2"/>
+      <rect x="2" y="44" width="32" height="10" rx="2" fill="#78350f"/>
+    </g>
+    <text x="0" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">1945–1955</text>
+    <text x="0" y="236" text-anchor="middle" font-size="13" fill="#334155">Đèn điện tử</text>
+    <text x="0" y="253" text-anchor="middle" font-size="13" fill="#334155">chân không</text>
+    <text x="0" y="274" text-anchor="middle" font-size="12" fill="#64748b">Ví dụ: ENIAC</text>
+  </g>
+
+  <!-- Thế hệ 2: bóng bán dẫn -->
+  <g transform="translate(300,0)">
+    <circle cx="0" cy="170" r="14" fill="#10b981"/>
+    <text x="0" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+    <g transform="translate(-18,86)">
+      <path d="M4 22 A14 14 0 0 1 32 22 L32 30 L4 30 Z" fill="#1f2937"/>
+      <line x1="10" y1="30" x2="10" y2="50" stroke="#64748b" stroke-width="3"/>
+      <line x1="18" y1="30" x2="18" y2="50" stroke="#64748b" stroke-width="3"/>
+      <line x1="26" y1="30" x2="26" y2="50" stroke="#64748b" stroke-width="3"/>
+    </g>
+    <text x="0" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">1955–1965</text>
+    <text x="0" y="236" text-anchor="middle" font-size="13" fill="#334155">Bóng bán dẫn</text>
+    <text x="0" y="253" text-anchor="middle" font-size="13" fill="#334155">(transistor)</text>
+  </g>
+
+  <!-- Thế hệ 3: mạch tích hợp -->
+  <g transform="translate(480,0)">
+    <circle cx="0" cy="170" r="14" fill="#3b82f6"/>
+    <text x="0" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">3</text>
+    <g transform="translate(-24,90)">
+      <rect x="8" y="0" width="32" height="40" rx="3" fill="#1e293b"/>
+      <circle cx="16" cy="7" r="3" fill="#64748b"/>
+      <g stroke="#94a3b8" stroke-width="3">
+        <line x1="0" y1="8" x2="8" y2="8"/><line x1="0" y1="20" x2="8" y2="20"/><line x1="0" y1="32" x2="8" y2="32"/>
+        <line x1="40" y1="8" x2="48" y2="8"/><line x1="40" y1="20" x2="48" y2="20"/><line x1="40" y1="32" x2="48" y2="32"/>
+      </g>
+    </g>
+    <text x="0" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">1965–1974</text>
+    <text x="0" y="236" text-anchor="middle" font-size="13" fill="#334155">Mạch tích hợp</text>
+    <text x="0" y="253" text-anchor="middle" font-size="13" fill="#334155">(IC)</text>
+  </g>
+
+  <!-- Thế hệ 4: VLSI / vi xử lý -->
+  <g transform="translate(660,0)">
+    <circle cx="0" cy="170" r="14" fill="#8b5cf6"/>
+    <text x="0" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">4</text>
+    <g transform="translate(-26,84)">
+      <rect x="6" y="6" width="40" height="40" rx="4" fill="#4c1d95"/>
+      <rect x="16" y="16" width="20" height="20" rx="2" fill="#c4b5fd"/>
+      <g stroke="#a78bfa" stroke-width="2">
+        <line x1="14" y1="0" x2="14" y2="6"/><line x1="26" y1="0" x2="26" y2="6"/><line x1="38" y1="0" x2="38" y2="6"/>
+        <line x1="14" y1="46" x2="14" y2="52"/><line x1="26" y1="46" x2="26" y2="52"/><line x1="38" y1="46" x2="38" y2="52"/>
+      </g>
+    </g>
+    <text x="0" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">1974–nay</text>
+    <text x="0" y="236" text-anchor="middle" font-size="13" fill="#334155">VLSI,</text>
+    <text x="0" y="253" text-anchor="middle" font-size="13" fill="#334155">bộ vi xử lý (CPU)</text>
+  </g>
+
+  <!-- Thế hệ 5: AI -->
+  <g transform="translate(840,0)">
+    <circle cx="0" cy="170" r="14" fill="#ec4899"/>
+    <text x="0" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">5</text>
+    <g transform="translate(-26,84)" fill="none" stroke="#db2777" stroke-width="2.5">
+      <circle cx="10" cy="14" r="5" fill="#fbcfe8"/><circle cx="42" cy="14" r="5" fill="#fbcfe8"/>
+      <circle cx="26" cy="30" r="6" fill="#f9a8d4"/>
+      <circle cx="10" cy="46" r="5" fill="#fbcfe8"/><circle cx="42" cy="46" r="5" fill="#fbcfe8"/>
+      <line x1="14" y1="17" x2="21" y2="26"/><line x1="38" y1="17" x2="31" y2="26"/>
+      <line x1="14" y1="43" x2="21" y2="34"/><line x1="38" y1="43" x2="31" y2="34"/>
+    </g>
+    <text x="0" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Hiện tại &amp;</text>
+    <text x="0" y="232" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">tương lai</text>
+    <text x="0" y="253" text-anchor="middle" font-size="13" fill="#334155">Trí tuệ nhân tạo</text>
+  </g>
+
+  <text x="480" y="330" text-anchor="middle" font-size="13" fill="#475569">Mỗi thế hệ: linh kiện nhỏ hơn → máy nhanh hơn, tốn ít điện hơn, giá rẻ hơn.</text>
+</svg>

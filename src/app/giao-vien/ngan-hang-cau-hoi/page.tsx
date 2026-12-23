@@ -14,6 +14,12 @@ import {
   ShieldCheck,
   Edit3,
 } from "lucide-react";
+import {
+  formatQuestionSource,
+  MAX_BULK_APPROVE,
+  parseQuestionOptions,
+  questionStatusLabel,
+} from "@/lib/question-review";
 
 interface QuestionRecord {
   id: string;
@@ -40,6 +46,10 @@ export default function TeacherQuestionBankPage() {
   const [selectedIds, setSelectedIds] = useState<string[]>([]);
   const [statusFilter, setStatusFilter] = useState("ALL");
   const [cognitiveFilter, setCognitiveFilter] = useState("ALL");
+  const [gradeFilter, setGradeFilter] = useState("ALL");
+  // Câu chờ duyệt đang tích chọn để duyệt hàng loạt (tách khỏi selectedIds dùng cho phát hành đề).
+  const [reviewIds, setReviewIds] = useState<string[]>([]);
+  const [bulkApproving, setBulkApproving] = useState(false);
   const [loading, setLoading] = useState(true);
   const [feedbackMsg, setFeedbackMsg] = useState<string | null>(null);
 
@@ -74,16 +84,17 @@ export default function TeacherQuestionBankPage() {
     setLoading(true);
     try {
       const res = await fetch(
-        `/api/tin-hoc/questions?status=${statusFilter}&cognitiveLevel=${cognitiveFilter}`
+        `/api/tin-hoc/questions?status=${statusFilter}&cognitiveLevel=${cognitiveFilter}&gradeLevel=${gradeFilter}`
       );
       const data = await res.json();
       if (res.ok) {
         setQuestions(data.questions || []);
+        setReviewIds([]);
       }
     } finally {
       setLoading(false);
     }
-  }, [statusFilter, cognitiveFilter]);
+  }, [statusFilter, cognitiveFilter, gradeFilter]);
 
   useEffect(() => {
     loadQuestions();
@@ -102,6 +113,42 @@ export default function TeacherQuestionBankPage() {
         `Đã duyệt câu hỏi ${data.question.code} vào Ngân hàng câu hỏi chính thức.`
       );
       await loadQuestions();
+    }
+  };
+
+  const pendingQuestions = questions.filter((q) => q.status !== "APPROVED");
+
+  const toggleReview = (id: string) => {
+    setReviewIds((prev) =>
+      prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]
+    );
+  };
+
+  const handleApproveMany = async () => {
+    if (reviewIds.length === 0) return;
+    if (
+      !window.confirm(
+        `Duyệt ${reviewIds.length} câu hỏi đã chọn vào Ngân hàng câu hỏi chính thức?`
+      )
+    )
+      return;
+    setBulkApproving(true);
+    setFeedbackMsg(null);
+    try {
+      const res = await fetch("/api/tin-hoc/questions", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ action: "APPROVE_MANY", ids: reviewIds }),
+      });
+      const data = await res.json();
+      if (res.ok) {
+        setFeedbackMsg(`Đã duyệt ${data.approved} câu hỏi vào Ngân hàng câu hỏi chính thức.`);
+        await loadQuestions();
+      } else {
+        setFeedbackMsg(data.error || "Không duyệt được các câu đã chọn.");
+      }
+    } finally {
+      setBulkApproving(false);
     }
   };
 
@@ -327,7 +374,20 @@ export default function TeacherQuestionBankPage() {
             >
               <option value="ALL">Mọi trạng thái duyệt</option>
               <option value="APPROVED">Đã duyệt (APPROVED)</option>
-              <option value="PENDING_REVIEW">Bản nháp AI chờ duyệt (PENDING_REVIEW)</option>
+              <option value="PENDING_REVIEW">Chờ duyệt (PENDING_REVIEW)</option>
+            </select>
+            <select
+              value={gradeFilter}
+              onChange={(e) => setGradeFilter(e.target.value)}
+              aria-label="Lọc theo khối"
+              className="rounded-lg border border-slate-300 px-3 py-1.5 text-slate-800 font-medium"
+            >
+              <option value="ALL">Mọi khối</option>
+              {Array.from({ length: 12 }, (_, i) => i + 1).map((g) => (
+                <option key={g} value={String(g)}>
+                  Khối {g}
+                </option>
+              ))}
             </select>
             <select
               value={cognitiveFilter}
@@ -347,6 +407,44 @@ export default function TeacherQuestionBankPage() {
           </span>
         </div>
 
+        {!loading && pendingQuestions.length > 0 && (
+          <div className="rounded-lg border border-amber-200 bg-amber-50/60 px-3 py-2 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <span className="font-semibold text-amber-900">
+              {pendingQuestions.length} câu chờ duyệt trong danh sách • đã chọn {reviewIds.length}
+            </span>
+            <div className="flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                onClick={() =>
+                  setReviewIds(pendingQuestions.slice(0, MAX_BULK_APPROVE).map((q) => q.id))
+                }
+                className="font-semibold text-ocean-700 hover:underline"
+              >
+                Chọn tất cả câu chờ duyệt
+                {pendingQuestions.length > MAX_BULK_APPROVE ? ` (tối đa ${MAX_BULK_APPROVE})` : ""}
+              </button>
+              {reviewIds.length > 0 && (
+                <button
+                  type="button"
+                  onClick={() => setReviewIds([])}
+                  className="font-semibold text-slate-600 hover:underline"
+                >
+                  Bỏ chọn
+                </button>
+              )}
+              <button
+                type="button"
+                disabled={reviewIds.length === 0 || bulkApproving}
+                onClick={handleApproveMany}
+                className="inline-flex items-center gap-1 px-3 py-1 rounded-lg font-bold bg-ocean-600 hover:bg-ocean-700 text-white disabled:opacity-50 disabled:cursor-not-allowed"
+              >
+                <CheckCircle2 className="w-3.5 h-3.5" />
+                {bulkApproving ? "Đang duyệt..." : `Duyệt ${reviewIds.length} câu đã chọn`}
+              </button>
+            </div>
+          </div>
+        )}
+
         {loading ? (
           <div className="py-8 text-center text-sm text-slate-500">
             Đang tải Ngân hàng câu hỏi...
@@ -354,7 +452,11 @@ export default function TeacherQuestionBankPage() {
         ) : (
           <div className="space-y-3">
             {questions.map((q) => {
-              const isChecked = selectedIds.includes(q.id);
+              const isPending = q.status !== "APPROVED";
+              const isChecked = isPending
+                ? reviewIds.includes(q.id)
+                : selectedIds.includes(q.id);
+              const options = parseQuestionOptions(q.optionsJson);
               return (
                 <div
                   key={q.id}
@@ -371,12 +473,15 @@ export default function TeacherQuestionBankPage() {
                       <input
                         type="checkbox"
                         checked={isChecked}
-                        disabled={q.status !== "APPROVED"}
-                        onChange={() => toggleSelect(q.id)}
+                        onChange={() => (isPending ? toggleReview(q.id) : toggleSelect(q.id))}
+                        aria-label={isPending ? `Chọn ${q.code} để duyệt` : `Chọn ${q.code} vào đề`}
                         className="rounded border-slate-300 text-ocean-600"
                       />
                       <span className="font-mono text-xs font-bold text-slate-800 bg-slate-100 px-2 py-0.5 rounded">
                         {q.code} (v{q.version})
+                      </span>
+                      <span className="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-slate-100 text-slate-700">
+                        Khối {q.gradeLevel}
                       </span>
                       <span className="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-ocean-100 text-ocean-700">
                         {q.cognitiveLevel}
@@ -388,9 +493,7 @@ export default function TeacherQuestionBankPage() {
                             : "bg-amber-200 text-amber-900"
                         }`}
                       >
-                        {q.status === "APPROVED"
-                          ? "ĐÃ DUYỆT"
-                          : "BẢN NHÁP AI CHỜ DUYỆT"}
+                        {questionStatusLabel(q.status, q.isAiDraft)}
                       </span>
                       {q.isDemoData && (
                         <span className="px-2 py-0.5 rounded text-[11px] font-semibold bg-amber-100 text-amber-800">
@@ -407,7 +510,7 @@ export default function TeacherQuestionBankPage() {
                           className="inline-flex items-center gap-1 px-3 py-1 rounded-lg text-xs font-bold bg-ocean-600 hover:bg-ocean-700 text-white"
                         >
                           <CheckCircle2 className="w-3.5 h-3.5" />
-                          Duyệt câu hỏi AI này
+                          {q.isAiDraft ? "Duyệt câu hỏi AI này" : "Duyệt câu này"}
                         </button>
                       )}
                       <button
@@ -425,13 +528,35 @@ export default function TeacherQuestionBankPage() {
                     {q.questionText}
                   </p>
 
+                  {options.length > 0 && (
+                    <ul className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs">
+                      {options.map((o) => {
+                        const correct = o.id === q.correctAnswer;
+                        return (
+                          <li
+                            key={o.id}
+                            className={`rounded-lg border px-2.5 py-1.5 ${
+                              correct
+                                ? "border-emerald-300 bg-emerald-50 text-emerald-900 font-semibold"
+                                : "border-slate-200 bg-white text-slate-700"
+                            }`}
+                          >
+                            <span className="font-bold mr-1">{o.id}.</span>
+                            {o.text}
+                            {correct && <span className="ml-1">✓</span>}
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  )}
+
                   <div className="text-xs text-slate-600 flex flex-wrap items-center gap-3">
                     <span>
                       <strong>Bài học:</strong> {q.lessonTitle}
                     </span>
                     <span>•</span>
                     <span>
-                      <strong>Nguồn:</strong> {q.sourceBook} ({q.sourcePage})
+                      <strong>Nguồn:</strong> {formatQuestionSource(q.sourceBook, q.sourcePage)}
                     </span>
                     <span>•</span>
                     <span className="text-ocean-700 font-semibold">
@@ -439,12 +564,14 @@ export default function TeacherQuestionBankPage() {
                     </span>
                   </div>
 
+                  {q.explanation && (
                   <div className="rounded-lg bg-slate-50 border border-slate-200/80 p-2.5 text-xs text-slate-700 flex items-start gap-1.5">
                     <BookOpen className="w-3.5 h-3.5 text-sky-600 shrink-0 mt-0.5" />
                     <span>
                       <strong>Giải thích sư phạm:</strong> {q.explanation}
                     </span>
                   </div>
+                  )}
                 </div>
               );
             })}

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="'Segoe UI', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg3b4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3e5f5"/>
+      <stop offset="100%" stop-color="#e8f5e9"/>
+    </linearGradient>
+    <filter id="sh3b4">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="420" fill="url(#bg3b4)" rx="16"/>
+
+  <!-- Title -->
+  <text x="400" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#4a148c">
+    QUY TẮC VÀNG KHI SỬ DỤNG MÁY TÍNH
+  </text>
+
+  <!-- Rule 1: Tư thế ngồi -->
+  <rect x="25" y="60" width="230" height="155" rx="14" fill="#fff" stroke="#ab47bc" stroke-width="2" filter="url(#sh3b4)"/>
+  <text x="140" y="90" text-anchor="middle" font-size="36">🪑</text>
+  <text x="140" y="118" text-anchor="middle" font-size="14" font-weight="bold" fill="#7b1fa2">1. Tư thế ngồi đúng</text>
+  <text x="140" y="140" text-anchor="middle" font-size="11" fill="#555">• Ngồi thẳng lưng</text>
+  <text x="140" y="157" text-anchor="middle" font-size="11" fill="#555">• Chân đặt vuông góc trên sàn</text>
+  <text x="140" y="174" text-anchor="middle" font-size="11" fill="#555">• Mắt cách màn hình 50–70 cm</text>
+  <text x="140" y="198" text-anchor="middle" font-size="22">📏</text>
+
+  <!-- Rule 2: Nghỉ ngơi -->
+  <rect x="285" y="60" width="230" height="155" rx="14" fill="#fff" stroke="#42a5f5" stroke-width="2" filter="url(#sh3b4)"/>
+  <text x="400" y="90" text-anchor="middle" font-size="36">⏰</text>
+  <text x="400" y="118" text-anchor="middle" font-size="14" font-weight="bold" fill="#1565c0">2. Nghỉ ngơi đúng cách</text>
+  <text x="400" y="140" text-anchor="middle" font-size="11" fill="#555">• Cứ 30–45 phút nghỉ 1 lần</text>
+  <text x="400" y="157" text-anchor="middle" font-size="11" fill="#555">• Nhìn ra xa 5–10 phút</text>
+  <text x="400" y="174" text-anchor="middle" font-size="11" fill="#555">• Đứng dậy vận động nhẹ</text>
+  <text x="400" y="198" text-anchor="middle" font-size="22">👀🌳</text>
+
+  <!-- Rule 3: Khởi động -->
+  <rect x="545" y="60" width="230" height="155" rx="14" fill="#fff" stroke="#66bb6a" stroke-width="2" filter="url(#sh3b4)"/>
+  <text x="660" y="90" text-anchor="middle" font-size="36">🔘</text>
+  <text x="660" y="118" text-anchor="middle" font-size="14" font-weight="bold" fill="#2e7d32">3. Khởi động máy</text>
+  <text x="660" y="140" text-anchor="middle" font-size="11" fill="#555">• Bấm nút Power ⏻</text>
+  <text x="660" y="157" text-anchor="middle" font-size="11" fill="#555">  trên thân máy</text>
+  <text x="660" y="174" text-anchor="middle" font-size="11" fill="#555">• Đợi Windows khởi động</text>
+  <text x="660" y="198" text-anchor="middle" font-size="22">💻✨</text>
+
+  <!-- Rule 4: Tắt máy đúng cách -->
+  <rect x="100" y="240" width="280" height="155" rx="14" fill="#fff" stroke="#ef5350" stroke-width="2" filter="url(#sh3b4)"/>
+  <text x="240" y="270" text-anchor="middle" font-size="36">🛑</text>
+  <text x="240" y="298" text-anchor="middle" font-size="14" font-weight="bold" fill="#c62828">4. Tắt máy đúng cách</text>
+  <text x="240" y="320" text-anchor="middle" font-size="12" fill="#555">Start → Power → Shut Down</text>
+  <text x="240" y="345" text-anchor="middle" font-size="11" fill="#c62828" font-weight="bold">⚠️ KHÔNG tắt bằng rút điện!</text>
+  <text x="240" y="365" text-anchor="middle" font-size="11" fill="#777">Tắt sai cách có thể làm hỏng</text>
+  <text x="240" y="380" text-anchor="middle" font-size="11" fill="#777">dữ liệu hoặc hệ điều hành</text>
+
+  <!-- Rule 5: Bảo vệ thiết bị -->
+  <rect x="420" y="240" width="280" height="155" rx="14" fill="#fff" stroke="#ffa726" stroke-width="2" filter="url(#sh3b4)"/>
+  <text x="560" y="270" text-anchor="middle" font-size="36">🧹</text>
+  <text x="560" y="298" text-anchor="middle" font-size="14" font-weight="bold" fill="#e65100">5. Bảo vệ thiết bị</text>
+  <text x="560" y="320" text-anchor="middle" font-size="11" fill="#555">• Không ăn uống gần máy tính</text>
+  <text x="560" y="337" text-anchor="middle" font-size="11" fill="#555">• Lau bàn phím, chuột thường xuyên</text>
+  <text x="560" y="354" text-anchor="middle" font-size="11" fill="#555">• Để máy nơi khô ráo, thoáng mát</text>
+  <text x="560" y="378" text-anchor="middle" font-size="22">🚫🍔🥤</text>
+
+  <!-- Footer -->
+  <text x="400" y="412" text-anchor="middle" font-size="12" fill="#6a1b9a">
+    💜 Thực hiện đúng quy tắc → Sức khỏe tốt + Máy tính bền lâu!
+  </text>
+</svg>
