@@ -70,6 +70,7 @@ const BREADCRUMB_MAP: Record<string, string> = {
   "diem-manh-can-cai-thien": "Điểm mạnh & cần cải thiện",
   "goi-y-dong-hanh": "Gợi ý đồng hành",
   "hoi-dap": "Hỏi đáp",
+  "goc-video": "Góc video Tin học",
   "design-lab": "Phòng thử nghiệm thiết kế",
 };
 
@@ -145,11 +146,14 @@ export function AppHeader({
     { label: "Nhật ký Bảo mật & Audit Logs", href: "/quan-tri/nhat-ky", group: "Quản trị" },
     { label: "Bàn làm việc Giáo viên", href: "/giao-vien/tong-quan", group: "Giáo viên" },
     { label: "Biên soạn Bài giảng & Học liệu", href: "/giao-vien/bai-giang", group: "Giáo viên" },
+    { label: "Kho học liệu Tin học (slide Canva, video, KHBD)", href: "/giao-vien/hoc-lieu", group: "Giáo viên" },
     { label: "Chấm bài & Đánh giá Rubric", href: "/giao-vien/cham-bai", group: "Giáo viên" },
     { label: "Không gian Học tập Học sinh", href: "/hoc-sinh/tong-quan", group: "Học sinh" },
     { label: "Luyện tập & Kiểm tra Trực tuyến", href: "/hoc-sinh/kiem-tra", group: "Học sinh" },
     { label: "Gia sư Socratic & Trợ lý AI", href: "/hoc-sinh/ai-tutor", group: "Học sinh" },
     { label: "Xưởng Trò chơi & Sáng tạo", href: "/hoc-sinh/xuong-tro-choi", group: "Học sinh" },
+    { label: "Góc video Tin học", href: "/hoc-sinh/goc-video", group: "Học sinh" },
+    { label: "Góc video Tin học (đăng, duyệt)", href: "/giao-vien/goc-video", group: "Giáo viên" },
     { label: "Cổng Đồng hành Phụ huynh", href: "/phu-huynh/tong-quan", group: "Phụ huynh" },
   ].filter(
     (item) =>

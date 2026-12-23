@@ -1,25 +1,12 @@
 import type { Metadata } from "next";
 import { BRAND_FULL } from "@/lib/brand";
 import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
+// Phông nằm trong gói npm nên bản build không phụ thuộc Google Fonts.
+import "@fontsource-variable/plus-jakarta-sans";
+import "@fontsource-variable/jetbrains-mono";
 import "./globals.css";
 import { RoleProvider } from "@/context/RoleContext";
 import { MotionProvider, ToastProvider } from "@/components/ui";
-
-const plusJakarta = Plus_Jakarta_Sans({
-  subsets: ["latin", "vietnamese"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-sans",
-  display: "swap",
-  preload: true,
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin", "vietnamese"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-mono",
-  display: "swap",
-  preload: false,
-});
 
 export const dynamic = "force-dynamic";
 
@@ -36,11 +23,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="vi"
-      suppressHydrationWarning
-      className={`${plusJakarta.variable} ${jetbrainsMono.variable}`}
-    >
+    <html lang="vi" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
       </head>

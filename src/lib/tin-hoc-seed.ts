@@ -432,7 +432,7 @@ export async function seedTinHocDemoData(prisma: PrismaClient) {
       howToPlay: "Nhấn nút 'Bắt đầu thử thách 10 câu', đọc kỹ tình huống và chọn 1 trong 4 đáp án A, B, C, D. Đọc kỹ hộp giải thích trước khi sang câu tiếp theo.",
       knowledgeSummary: "Tổng hợp 10 khái niệm cốt lõi: Thiết bị vào/ra, Hệ điều hành và phần mềm ứng dụng, Quy tắc an toàn thông tin cá nhân, Công thức bảng tính và Thuật toán tìm kiếm/sắp xếp.",
       referenceSources: "SGK Tin học 7 - Kết nối tri thức với cuộc sống (Trang 6 - 84)",
-      aiToolsUsed: "Sử dụng Gem 'TIN HỌC SÁNG TẠO' do thầy Tuấn cấu hình để gợi ý bố cục khung HTML/CSS.",
+      aiToolsUsed: "Sử dụng Gem 'TIN HỌC SÁNG TẠO' do thầy Nguyên cấu hình để gợi ý bố cục khung HTML/CSS.",
       studentContribution: "Tự biên soạn và đối chiếu 10 câu hỏi/giải thích với SGK Tin học 7, tự chỉnh bảng màu xanh ngọc và kiểm thử nút Chơi lại.",
       status: "APPROVED",
       currentVersionNum: 1,

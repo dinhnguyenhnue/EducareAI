@@ -89,6 +89,9 @@ model User {
   conversationsCreated   Conversation[]            @relation("ConversationCreator")
   conversationMemberships ConversationParticipant[]
   conversationMessages   ConversationMessage[]     @relation("ConversationMessageSender")
+  videoPosts       VideoPost[]
+  videoQuestions   VideoQuestion[]
+  videoAnswers     VideoAnswer[]
 }
 
 model RoleDefinition {
@@ -1159,4 +1162,64 @@ model ConversationMessage {
   createdAt      DateTime     @default(now())
 
   @@index([conversationId, createdAt])
+// ─── Góc video Tin học (docs/GOC_VIDEO.md) ─────────────────────────────────
+// Chỉ lưu liên kết, không lưu tệp video.
+model VideoPost {
+  id                 String   @id @default(uuid())
+  title              String
+  description        String?
+  provider           String // YOUTUBE, DRIVE, VIMEO, LINK
+  externalId         String?
+  url                String
+  embedUrl           String? // null = chỉ mở ở tab mới
+  gradeLevel         Int?
+  sgkSlug            String? // Bài SGK mà video minh hoạ
+  status             String   @default("PENDING") // PENDING, APPROVED, REJECTED, HIDDEN
+  isLearningResource Boolean  @default(false) // Hiện trong bài SGK và Kho học liệu
+  reviewNote         String?
+  reviewedById       String?
+  authorId           String
+  author             User     @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  authorRole         String
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+
+  questions VideoQuestion[]
+
+  @@unique([url])
+  @@index([status, createdAt])
+  @@index([sgkSlug, status])
+}
+
+model VideoQuestion {
+  id               String    @id @default(uuid())
+  videoId          String
+  video            VideoPost @relation(fields: [videoId], references: [id], onDelete: Cascade)
+  authorId         String
+  author           User      @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  authorRole       String
+  kind             String    @default("DISCUSSION") // CHALLENGE (câu hỏi hóc búa), DISCUSSION (trao đổi)
+  body             String // Văn bản thuần
+  atSeconds        Int? // Mốc thời gian trong video
+  acceptedAnswerId String? // Lời giải được chọn
+  hidden           Boolean   @default(false)
+  createdAt        DateTime  @default(now())
+
+  answers VideoAnswer[]
+
+  @@index([videoId, createdAt])
+}
+
+model VideoAnswer {
+  id         String        @id @default(uuid())
+  questionId String
+  question   VideoQuestion @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  authorId   String
+  author     User          @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  authorRole String
+  body       String
+  hidden     Boolean       @default(false)
+  createdAt  DateTime      @default(now())
+
+  @@index([questionId, createdAt])
 }
