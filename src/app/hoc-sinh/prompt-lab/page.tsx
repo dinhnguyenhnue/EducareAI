@@ -37,8 +37,6 @@ export default function PromptLabPage() {
       difficulty: "Trung bình",
       content:
         "Bạn là gia sư Socratic môn Tin học cho học sinh lớp 7 trên Educare AI. Hãy giải thích khái niệm [KHÁI_NIỆM] không bằng cách đưa định nghĩa sẵn, mà bằng cách đặt 3 câu hỏi liên hệ với thực tế đời sống để tôi tự suy luận ra câu trả lời.",
-      author: "Thầy Trần Minh Tuấn (GV Tin học)",
-        "Bạn là gia sư Socratic môn Tin học cho học sinh lớp 7 trường UNIGO. Hãy giải thích khái niệm [KHÁI_NIỆM] không bằng cách đưa định nghĩa sẵn, mà bằng cách đặt 3 câu hỏi liên hệ với thực tế đời sống để tôi tự suy luận ra câu trả lời.",
       author: "Thầy Đậu Đình Nguyên (GV Tin học)",
       useCount: 42,
     },

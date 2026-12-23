@@ -1162,6 +1162,8 @@ model ConversationMessage {
   createdAt      DateTime     @default(now())
 
   @@index([conversationId, createdAt])
+}
+
 // ─── Góc video Tin học (docs/GOC_VIDEO.md) ─────────────────────────────────
 // Chỉ lưu liên kết, không lưu tệp video.
 model VideoPost {

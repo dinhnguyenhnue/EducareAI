@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { BRAND_FULL } from "@/lib/brand";
-import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 // Phông nằm trong gói npm nên bản build không phụ thuộc Google Fonts.
 import "@fontsource-variable/plus-jakarta-sans";
 import "@fontsource-variable/jetbrains-mono";
