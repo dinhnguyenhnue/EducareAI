@@ -13,7 +13,7 @@ export function CourseCard({
   topicName,
   title,
   href,
-  footerLabel = "Học liệu số UNIGO",
+  footerLabel = "Học liệu số Educare AI",
   ctaLabel = "Vào học bài này",
   accentClass = "from-sky-500 to-ocean-600",
   badge,

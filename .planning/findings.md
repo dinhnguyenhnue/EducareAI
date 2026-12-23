@@ -67,3 +67,7 @@
 
 - 2026-12-01 | A1: Claim của Codex "auth nhận claims chưa ký" đúng ở `/api/auth/session` mode GOOGLE_ID_TOKEN (không phải cookie phiên — cookie có HMAC và getServerSession đối chiếu AuthSession trong DB). `/api/auth/google/callback` xác minh qua tokeninfo nên an toàn. GET `/api/google/workspace` trả `syncLog.user` đủ cột passwordHash và `fallbackConnection` của user khác.
 - 2026-12-01 | A2: route.ts của Next.js không cho export tên ngoài handler → hằng WORKSPACE_STAFF_ROLES để không export. Production thiếu NEXTAUTH_SECRET giờ làm đăng nhập lỗi 500 (cố ý) — phải có biến này trên Vercel trước khi deploy. Chưa lọc GET workspace theo lớp được phân công của giáo viên (giáo viên vẫn thấy mọi lớp như trước).
+
+## 2026-12-17 — Kênh hỏi đáp
+- Repo chưa có bảng phân công giảng dạy: "giáo viên của lớp" = GVCN (`SchoolClass.homeroomTeacherId`) ∪ giáo viên có `Assignment` cho lớp (không tính DRAFT). Nếu sau này thêm bảng phân công, chỉ cần sửa `getTeachersForClass` trong `src/lib/messaging.ts`.
+- Kiểm thử thật: Postgres 16 có sẵn trong container (`/usr/lib/postgresql/16/bin`), `prisma db push` lên DB tạm rồi `next dev`, đăng nhập bằng `POST /api/auth/session {mode:"CREDENTIALS"}`.

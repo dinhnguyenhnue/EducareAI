@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getServerSession } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
 import { verifyTeacherClassScope } from "@/lib/submission-guard";
+import { UNRESTRICTED_STAFF_ROLES } from "@/lib/teacher-scope";
 import {
   computeTransparentStudentMetrics,
   executeSheetImportBatch,
@@ -30,11 +31,26 @@ export async function GET(request: NextRequest) {
     }
   }
 
-  if (session.role === "TEACHER" && classId) {
+  if (session.role === "TEACHER") {
+    // Giáo viên phải chỉ rõ lớp hoặc học sinh, và lớp đó phải thuộc phạm vi phụ trách.
+    let scopeClassKey = classId;
+    if (!scopeClassKey && studentUserId) {
+      const target = await prisma.studentProfile.findUnique({
+        where: { userId: studentUserId },
+        select: { classId: true },
+      });
+      scopeClassKey = target?.classId ?? null;
+    }
+    if (!scopeClassKey) {
+      return NextResponse.json(
+        { error: "Vui lòng chọn lớp (classId) hoặc học sinh (studentUserId) thuộc lớp thầy/cô phụ trách." },
+        { status: 400 }
+      );
+    }
     const scopeCheck = await verifyTeacherClassScope(
       session.user.id,
       session.role,
-      classId
+      scopeClassKey
     );
     if (!scopeCheck.allowed) {
       return NextResponse.json(
@@ -42,6 +58,24 @@ export async function GET(request: NextRequest) {
         { status: scopeCheck.status || 403 }
       );
     }
+  } else if (session.role === "PARENT") {
+    // Phụ huynh chỉ xem được kết quả của con mình.
+    const links = await prisma.parentStudent.findMany({
+      where: { parent: { userId: session.user.id } },
+      select: { student: { select: { userId: true } } },
+    });
+    const childUserIds = new Set(links.map((l) => l.student.userId));
+    if (!studentUserId || !childUserIds.has(studentUserId)) {
+      return NextResponse.json(
+        { error: "FORBIDDEN: Phụ huynh chỉ xem được kết quả học tập của con mình." },
+        { status: 403 }
+      );
+    }
+  } else if (session.role !== "STUDENT" && !UNRESTRICTED_STAFF_ROLES.has(session.role)) {
+    return NextResponse.json(
+      { error: "FORBIDDEN: Vai trò này không được xem dữ liệu đánh giá." },
+      { status: 403 }
+    );
   }
 
   const targetStudentId =

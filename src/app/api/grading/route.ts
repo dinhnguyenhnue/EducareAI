@@ -1,3 +1,4 @@
+import { safeErrorMessage } from "@/lib/api-error";
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { getServerSession } from "@/lib/auth";
@@ -139,7 +140,7 @@ export async function POST(req: Request) {
         apiKey: gemini.apiKey,
         preferredModel: gemini.modelName,
         systemInstruction:
-          "Bạn là trợ lý sư phạm của Giáo viên bộ môn THCS tại trường UNIGO. Hãy viết 2 đến 4 câu nhận xét ngắn gọn, khách quan, mang tính khích lệ (xưng 'Thầy/Cô' - 'em') dựa CHÍNH XÁC trên nội dung bài nộp, tệp đính kèm và điểm 4 tiêu chí Rubric được cung cấp. Nếu bài nộp thiếu nội dung chi tiết, hãy nêu đúng mức độ quan sát được và gợi ý hướng hoàn thiện. Tuyệt đối KHÔNG bịa đặt chi tiết không có trong bài nộp. Chỉ trả về đoạn văn tiếng Việt thuần, không tiêu đề, không markdown.",
+          "Bạn là trợ lý sư phạm của Giáo viên bộ môn trên nền tảng Educare AI. Hãy viết 2 đến 4 câu nhận xét ngắn gọn, khách quan, mang tính khích lệ (xưng 'Thầy/Cô' - 'em') dựa CHÍNH XÁC trên nội dung bài nộp, tệp đính kèm và điểm 4 tiêu chí Rubric được cung cấp. Nếu bài nộp thiếu nội dung chi tiết, hãy nêu đúng mức độ quan sát được và gợi ý hướng hoàn thiện. Tuyệt đối KHÔNG bịa đặt chi tiết không có trong bài nộp. Chỉ trả về đoạn văn tiếng Việt thuần, không tiêu đề, không markdown.",
         contents: [{ role: "user", parts: [{ text: promptText }] }],
       });
 
@@ -318,7 +319,7 @@ export async function POST(req: Request) {
   } catch (err: any) {
     console.error("Grading API Error:", err);
     return NextResponse.json(
-      { error: err.message || "Lỗi server" },
+      { error: safeErrorMessage(err) },
       { status: 500 }
     );
   }

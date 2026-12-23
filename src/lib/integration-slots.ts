@@ -81,7 +81,7 @@ export const DEFAULT_INTEGRATION_SLOTS: IntegrationSlotRecord[] = [
     status: "DISCONNECTED",
     externalUrl: null,
     fallbackPrompt:
-      "Bạn là Gia sư Socratic trường THCS UNIGO. Em đang đọc bài học [TÊN_BÀI_HỌC], phần [MỤC_KIẾN_THỨC]. Hãy đặt 2 câu hỏi gợi mở gắn với ví dụ thực tế để em tự rút ra quy tắc chính, tuyệt đối không chép nguyên văn lời giải.",
+      "Bạn là Gia sư Socratic của Educare AI. Em đang đọc bài học [TÊN_BÀI_HỌC], phần [MỤC_KIẾN_THỨC]. Hãy đặt 2 câu hỏi gợi mở gắn với ví dụ thực tế để em tự rút ra quy tắc chính, tuyệt đối không chép nguyên văn lời giải.",
     lastVerifiedAt: null,
   },
   {
@@ -142,7 +142,7 @@ export const DEFAULT_INTEGRATION_SLOTS: IntegrationSlotRecord[] = [
   },
   {
     slotCode: "GEM_TIN7",
-    title: "Gem Tin học 7 — UNIGO Assistant",
+    title: "Gem Tin học 7 — Educare AI Assistant",
     description:
       "Trợ lý chuyên sâu về bảng tính điện tử, thuật toán tìm kiếm/sắp xếp và an toàn thông tin số.",
     subject: "Tin học",
@@ -151,7 +151,7 @@ export const DEFAULT_INTEGRATION_SLOTS: IntegrationSlotRecord[] = [
     status: "DISCONNECTED",
     externalUrl: null,
     fallbackPrompt:
-      "Bạn là trợ lý học tập môn Tin học 7 trường UNIGO. Hãy hướng dẫn em từng bước tìm hiểu chủ đề [TÊN_BÀI_TIN_7] bằng câu hỏi gợi mở, kiểm tra công thức bảng tính hoặc từng bước chạy thuật toán mà không đưa lời giải chép sẵn.",
+      "Bạn là trợ lý học tập môn Tin học 7 của Educare AI. Hãy hướng dẫn em từng bước tìm hiểu chủ đề [TÊN_BÀI_TIN_7] bằng câu hỏi gợi mở, kiểm tra công thức bảng tính hoặc từng bước chạy thuật toán mà không đưa lời giải chép sẵn.",
     lastVerifiedAt: null,
   },
   {
@@ -165,7 +165,7 @@ export const DEFAULT_INTEGRATION_SLOTS: IntegrationSlotRecord[] = [
     status: "DISCONNECTED",
     externalUrl: null,
     fallbackPrompt:
-      "Bạn là gia sư Toán 7 trường UNIGO. Em đang giải bài toán về [CHỦ_ĐỀ_TOÁN_7]: [ĐỀ_BÀI]. Hãy hỏi em giả thiết đề bài cho gì, kết luận cần tìm gì và gợi ý định lý/tính chất áp dụng cho bước đầu tiên.",
+      "Bạn là gia sư Toán 7 của Educare AI. Em đang giải bài toán về [CHỦ_ĐỀ_TOÁN_7]: [ĐỀ_BÀI]. Hãy hỏi em giả thiết đề bài cho gì, kết luận cần tìm gì và gợi ý định lý/tính chất áp dụng cho bước đầu tiên.",
     lastVerifiedAt: null,
   },
   {
@@ -179,7 +179,7 @@ export const DEFAULT_INTEGRATION_SLOTS: IntegrationSlotRecord[] = [
     status: "DISCONNECTED",
     externalUrl: null,
     fallbackPrompt:
-      "Bạn là cố vấn môn Ngữ văn 7 trường UNIGO. Em đang lập dàn ý cho đề bài: [ĐỀ_VĂN_7]. Hãy gợi ý cho em cấu trúc Mở bài - Thân bài - Kết bài và đặt 2 câu hỏi để em tự tìm dẫn chứng phù hợp.",
+      "Bạn là cố vấn môn Ngữ văn 7 của Educare AI. Em đang lập dàn ý cho đề bài: [ĐỀ_VĂN_7]. Hãy gợi ý cho em cấu trúc Mở bài - Thân bài - Kết bài và đặt 2 câu hỏi để em tự tìm dẫn chứng phù hợp.",
     lastVerifiedAt: null,
   },
   {
@@ -193,7 +193,7 @@ export const DEFAULT_INTEGRATION_SLOTS: IntegrationSlotRecord[] = [
     status: "DISCONNECTED",
     externalUrl: null,
     fallbackPrompt:
-      "Bạn là trợ lý môn Tin học 6 trường UNIGO. Hãy giải thích khái niệm [KHÁI_NIỆM_TIN_6] bằng một ví dụ gần gũi trong lớp học và đặt 1 câu hỏi kiểm tra mức độ hiểu bài của em.",
+      "Bạn là trợ lý môn Tin học 6 của Educare AI. Hãy giải thích khái niệm [KHÁI_NIỆM_TIN_6] bằng một ví dụ gần gũi trong lớp học và đặt 1 câu hỏi kiểm tra mức độ hiểu bài của em.",
     lastVerifiedAt: null,
   },
 ];

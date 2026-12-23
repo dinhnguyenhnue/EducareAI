@@ -36,8 +36,8 @@ export default function PromptLabPage() {
       grade: 7,
       difficulty: "Trung bình",
       content:
-        "Bạn là gia sư Socratic môn Tin học cho học sinh lớp 7 trường UNIGO. Hãy giải thích khái niệm [KHÁI_NIỆM] không bằng cách đưa định nghĩa sẵn, mà bằng cách đặt 3 câu hỏi liên hệ với thực tế đời sống để tôi tự suy luận ra câu trả lời.",
-      author: "Thầy Trần Minh Tuấn (GV Tin học)",
+        "Bạn là gia sư Socratic môn Tin học cho học sinh lớp 7 trên Educare AI. Hãy giải thích khái niệm [KHÁI_NIỆM] không bằng cách đưa định nghĩa sẵn, mà bằng cách đặt 3 câu hỏi liên hệ với thực tế đời sống để tôi tự suy luận ra câu trả lời.",
+      author: "Thầy Đậu Đình Nguyên (GV Tin học)",
       useCount: 42,
     },
     {
@@ -48,7 +48,7 @@ export default function PromptLabPage() {
       difficulty: "Cơ bản",
       content:
         "Tôi có đoạn tin tức sau: [ĐOẠN_TIN]. Hãy giúp tôi đóng vai một biên tập viên kiểm chứng thông tin: chỉ ra 3 điểm nghi vấn cần kiểm tra nguồn, ai là tác giả và có dấu hiệu giật gân/sai lệch nào không?",
-      author: "Thầy Trần Minh Tuấn",
+      author: "Thầy Đậu Đình Nguyên",
       useCount: 29,
     },
     {
@@ -75,7 +75,7 @@ export default function PromptLabPage() {
 [BỐI CẢNH]: ${context}.
 [NHIỆM VỤ]: ${task}.
 [ĐỊNH DẠNG ĐẦU RA]: ${outputFormat}.
-[TIÊU CHÍ UNIGO]: Không giải hộ trực tiếp; hãy đặt câu hỏi gợi mở và khuyến khích học sinh tự kiểm tra lại kết quả.`;
+[TIÊU CHÍ EDUCARE AI]: Không giải hộ trực tiếp; hãy đặt câu hỏi gợi mở và khuyến khích học sinh tự kiểm tra lại kết quả.`;
     setGeneratedPrompt(full);
   };
 
@@ -85,10 +85,10 @@ export default function PromptLabPage() {
         <StudentAiCenterTabs />
         <PageHeader
           tone="promptLab"
-          badge="UNIGO Innovation Hub"
+          badge="Educare AI Innovation Hub"
           badgeIcon={<Sparkles className="w-3.5 h-3.5" />}
           title="Prompt Lab — Không gian sáng tạo với AI"
-          description="Học sinh UNIGO không chỉ dùng AI mà phải làm chủ kỹ năng ra lệnh (Prompt Engineering) và chịu trách nhiệm với sản phẩm."
+          description="Học sinh Educare AI không chỉ dùng AI mà phải làm chủ kỹ năng ra lệnh (Prompt Engineering) và chịu trách nhiệm với sản phẩm."
           actions={
             <div className="flex items-center gap-1 p-1 bg-slate-100 rounded-xl border border-slate-200">
               <button
@@ -185,7 +185,7 @@ export default function PromptLabPage() {
             <div className="lg:col-span-6 p-6 rounded-2xl bg-surface border border-slate-200 shadow-card space-y-4">
               <h2 className="text-sm font-bold text-ink uppercase tracking-wide pb-2 border-b border-slate-100 flex items-center gap-2">
                 <Sparkles className="w-4 h-4 text-fuchsia-600" />
-                <span>Cấu trúc 4 thành phần của một Prompt chuẩn UNIGO</span>
+                <span>Cấu trúc 4 thành phần của một Prompt chuẩn Educare AI</span>
               </h2>
 
               <div>
@@ -276,7 +276,7 @@ export default function PromptLabPage() {
                 ) : (
                   <>
                     <span className="text-[11px] text-ink-muted">
-                      Em có thể chia sẻ prompt này với các bạn UNIGO
+                      Em có thể chia sẻ prompt này với các bạn trong lớp
                     </span>
                     <button
                       onClick={() => setSubmittedToReview(true)}

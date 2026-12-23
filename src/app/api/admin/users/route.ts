@@ -1,3 +1,4 @@
+import { safeErrorMessage } from "@/lib/api-error";
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { getServerSession, SUPER_ADMIN_EMAIL } from "@/lib/auth";
@@ -476,7 +477,7 @@ export async function POST(req: Request) {
 
     return NextResponse.json({ error: "Action không hợp lệ" }, { status: 400 });
   } catch (err: any) {
-    return NextResponse.json({ error: err.message }, { status: 500 });
+    return NextResponse.json({ error: safeErrorMessage(err) }, { status: 500 });
   }
 }
 

@@ -69,7 +69,7 @@ function ForbiddenContent() {
       </main>
 
       <footer className="py-4 text-center text-xs text-ink-muted border-t border-border bg-surface">
-        © 2026 EDUCARE AI — Hệ sinh thái học tập số UNIGO.
+        © 2026 EDUCARE AI — Thầy Nguyên Tin học.
       </footer>
     </div>
   );

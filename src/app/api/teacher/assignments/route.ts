@@ -1,6 +1,9 @@
+import { safeErrorMessage } from "@/lib/api-error";
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { getServerSession } from "@/lib/auth";
+import { parseDueAt } from "@/lib/assignment-input";
+import { verifyTeacherClassScope } from "@/lib/submission-guard";
 import {
   syncAssignmentToClassroom,
   syncAssignmentDeadlineToCalendar,
@@ -43,20 +46,55 @@ export async function POST(req: Request) {
       );
     }
 
-    // Resolve teacherProfileId
+    const due = parseDueAt(dueAt);
+    if (!due.ok) {
+      return NextResponse.json({ error: due.error }, { status: 400 });
+    }
+
+    // Giáo viên chỉ được giao bài cho lớp chủ nhiệm hoặc lớp được phân công giảng dạy.
+    const scopeCheck = await verifyTeacherClassScope(session.user.id, session.role, classId);
+    if (!scopeCheck.allowed) {
+      await prisma.auditLog.create({
+        data: {
+          actorId: session.user.id,
+          actorEmail: session.user.email,
+          actorRole: session.role,
+          action: "CROSS_CLASS_ASSIGNMENT_BLOCKED",
+          resource: "ASSIGNMENT",
+          resourceId: classId,
+          status: "DENIED",
+          details: JSON.stringify({ reason: scopeCheck.code }),
+        },
+      });
+      return NextResponse.json(
+        { error: scopeCheck.message || scopeCheck.reason, code: scopeCheck.code },
+        { status: scopeCheck.status || 403 }
+      );
+    }
+
+    const [schoolClass, subject] = await Promise.all([
+      prisma.schoolClass.findUnique({ where: { id: classId } }),
+      prisma.subject.findUnique({ where: { id: subjectId } }),
+    ]);
+    if (!schoolClass || !subject) {
+      return NextResponse.json(
+        { error: "Không tìm thấy lớp hoặc môn học đã chọn. Vui lòng tải lại trang rồi chọn lại." },
+        { status: 400 }
+      );
+    }
+
+    // Quản trị viên giao bài thay thì ghi cho GVCN của lớp; giáo viên luôn phải có hồ sơ của chính mình.
     const teacherProfileId =
       session.user.teacherProfile?.id ||
-      (await prisma.teacherProfile.findFirst())?.id;
+      (session.role === "TEACHER"
+        ? undefined
+        : schoolClass.homeroomTeacherId || (await prisma.teacherProfile.findFirst())?.id);
     if (!teacherProfileId) {
       return NextResponse.json(
         { error: "Không tìm thấy hồ sơ giáo viên trong CSDL." },
         { status: 404 }
       );
     }
-
-    const schoolClass = await prisma.schoolClass.findUnique({
-      where: { id: classId },
-    });
 
     const created = await prisma.assignment.create({
       data: {
@@ -68,7 +106,7 @@ export async function POST(req: Request) {
         teacherId: teacherProfileId,
         type: type || "PROJECT",
         maxScore: 10.0,
-        dueAt: dueAt ? new Date(dueAt) : new Date(Date.now() + 5 * 86400000),
+        dueAt: due.dueAt,
         status: "ASSIGNED",
         syncStatus: syncClassroom ? "PENDING" : "NONE",
       },
@@ -79,8 +117,10 @@ export async function POST(req: Request) {
       },
     });
 
+    let googleSynced = true;
     if (syncClassroom) {
-      await syncAssignmentToClassroom(session.user.id, created.id);
+      const classroomRes = await syncAssignmentToClassroom(session.user.id, created.id);
+      if (!classroomRes.courseworkId) googleSynced = false;
     }
 
     if (syncCalendar && schoolClass) {
@@ -91,6 +131,7 @@ export async function POST(req: Request) {
         reminder1Day: true,
         reminder1Hour: true,
       });
+      if (!calRes.eventId) googleSynced = false;
       await prisma.assignment.update({
         where: { id: created.id },
         data: { calendarEventId: calRes.eventId },
@@ -123,8 +164,8 @@ export async function POST(req: Request) {
       },
     });
 
-    return NextResponse.json({ success: true, assignment: refreshed });
+    return NextResponse.json({ success: true, assignment: refreshed, googleSynced });
   } catch (err: any) {
-    return NextResponse.json({ error: err.message }, { status: 500 });
+    return NextResponse.json({ error: safeErrorMessage(err) }, { status: 500 });
   }
 }

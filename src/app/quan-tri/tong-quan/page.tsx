@@ -1,6 +1,7 @@
 import React from "react";
 import { AppShell } from "@/components/layout/AppShell";
 import { prisma } from "@/lib/prisma";
+import { getServerSession } from "@/lib/auth";
 import {
   PageHeader,
   StatCard,
@@ -20,6 +21,7 @@ import {
 export const dynamic = "force-dynamic";
 
 export default async function AdminDashboardPage() {
+  const session = await getServerSession();
   const [
     usersCount,
     teachersCount,
@@ -54,11 +56,13 @@ export default async function AdminDashboardPage() {
           badgeIcon={<ShieldCheck className="w-3.5 h-3.5" />}
           tone="overview"
           title="Trung tâm Quản trị Hệ thống"
-          description="Giám sát toàn diện Trường Tiểu học và THCS UNIGO: Người dùng, Lớp học, Google Workspace, Gemini AI và CSDL thực."
+          description="Giám sát toàn diện nền tảng Educare AI và các trường được cấp quyền: Người dùng, Lớp học, Google Workspace, Gemini AI và CSDL thực."
           actions={
-            <OceanButtonLink href="/admin/overview" variant="soft" size="sm">
-              Mở Super Admin Console →
-            </OceanButtonLink>
+            session?.role === "SUPER_ADMIN" ? (
+              <OceanButtonLink href="/admin/overview" variant="soft" size="sm">
+                Mở Super Admin Console →
+              </OceanButtonLink>
+            ) : undefined
           }
         />
 
@@ -114,7 +118,7 @@ export default async function AdminDashboardPage() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
           <FeatureCard
             title="Quản lý & Nhập người dùng"
-            description="Thêm mới, phân quyền và nhập hàng loạt danh sách học sinh theo khối từ file Excel chuẩn UNIGO."
+            description="Thêm mới, phân quyền và nhập hàng loạt danh sách học sinh theo khối từ file Excel danh sách của trường."
             href="/quan-tri/nguoi-dung?nhap=excel"
             ctaLabel="Mở trang quản lý"
             tone="overview"

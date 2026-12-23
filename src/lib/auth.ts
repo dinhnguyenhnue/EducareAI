@@ -216,7 +216,7 @@ export async function authenticateVerifiedGoogleUser(
         data: {
           email: SUPER_ADMIN_EMAIL,
           googleSub: claims.sub,
-          fullName: claims.name || "Đinh Nguyên (Super Admin UNIGO)",
+          fullName: claims.name || "Đinh Nguyên (Super Admin Educare AI)",
           avatarUrl: claims.picture || undefined,
           role: "SUPER_ADMIN",
           emailVerified: true,

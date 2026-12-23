@@ -218,7 +218,7 @@ function LoginForm() {
               type="text"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="VD: HS26-7A1-01 hoặc email@unigo.edu.vn"
+              placeholder="VD: HS26-7A1-01 hoặc email@truong.edu.vn"
               required
               autoComplete="username"
               className="w-full pl-10 pr-4 py-2.5 rounded-button bg-canvas border border-border focus:bg-surface focus:border-ocean-600 focus:ring-2 focus:ring-ocean-light text-base sm:text-sm text-ink outline-none transition-all placeholder:text-ink-muted/55"
@@ -347,7 +347,7 @@ export default function LoginPage() {
     <AuthSplitShell
       variant="login"
       heroTitle="Hệ sinh thái Đánh giá Năng lực & Sáng tạo cùng AI"
-      heroSubtitle="Chuẩn Chương trình GDPT 2018 dành riêng cho Thầy, Trò và Phụ huynh Trường Tiểu học & THCS UNIGO."
+      heroSubtitle="Chuẩn Chương trình GDPT 2018 do Thầy Nguyên Tin học xây dựng cho Thầy, Trò và Phụ huynh các trường được cấp quyền sử dụng."
       headerAction={
         <>
           <span className="hidden sm:inline text-ink-muted text-xs">
@@ -374,7 +374,7 @@ export default function LoginPage() {
         },
         {
           icon: <Users className="w-4 h-4 text-sky-200" />,
-          title: "Liên thông 4 Phân hệ UNIGO",
+          title: "Liên thông 4 Phân hệ Educare AI",
           desc: "Nhà trường, Giáo viên, Học sinh và Phụ huynh cùng đồng hành minh bạch.",
         },
       ]}

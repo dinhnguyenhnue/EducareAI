@@ -41,7 +41,7 @@ export default async function StudentAssignmentsPage() {
 
   const assignments = await prisma.assignment.findMany({
     where:
-      isStudentSession && studentActiveClassIds.length > 0
+      isStudentSession
         ? {
             OR: [
               { classId: { in: studentActiveClassIds } },

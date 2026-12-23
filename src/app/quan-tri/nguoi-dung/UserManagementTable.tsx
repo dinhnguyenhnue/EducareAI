@@ -374,6 +374,7 @@ export function UserManagementTable({
             <Search className="w-4 h-4 text-ink-muted absolute left-3 top-1/2 -translate-y-1/2" />
             <input
               type="text"
+              aria-label="Tìm người dùng theo tên, mã học sinh hoặc email"
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               placeholder="Tìm theo tên, mã HS hoặc email..."
@@ -382,6 +383,7 @@ export function UserManagementTable({
           </div>
 
           <select
+            aria-label="Lọc theo vai trò người dùng"
             value={roleFilter}
             onChange={(e) => setRoleFilter(e.target.value)}
             className="px-3 py-2 bg-canvas border border-border rounded-xl text-xs text-ink focus:outline-none focus:ring-2 focus:ring-ocean-500/20 focus:border-ocean-500"
@@ -436,7 +438,7 @@ export function UserManagementTable({
             className="px-3.5 py-2 rounded-xl bg-ocean-600 text-white text-xs font-semibold hover:bg-ocean-700 transition-colors shadow-sm flex items-center gap-1.5"
           >
             <Upload className="w-3.5 h-3.5" />
-            <span>Nhập danh sách Học sinh UNIGO (.xlsx)</span>
+            <span>Nhập danh sách Học sinh (.xlsx)</span>
           </button>
         </div>
       </div>
@@ -583,7 +585,7 @@ export function UserManagementTable({
         </div>
       </div>
 
-      {/* Modal: Nhập danh sách Học sinh UNIGO (Section IX) */}
+      {/* Modal: Nhập danh sách Học sinh (Section IX) */}
       <Modal
         open={showImportModal}
         onClose={() => setShowImportModal(false)}
@@ -728,7 +730,7 @@ export function UserManagementTable({
                       DANH SÁCH HỌC SINH NĂM HỌC 2026 - 2027.xlsx
                     </h4>
                     <p className="text-xs text-ink-muted mt-1 leading-relaxed">
-                      Đọc trực tiếp workbook chuẩn của trường UNIGO (gồm 3 sheet Khối 6, Khối 7, Khối 8) để xem trước trước khi lưu vào CSDL.
+                      Đọc trực tiếp workbook danh sách của trường (ví dụ mẫu UNIGO gồm 3 sheet Khối 6, Khối 7, Khối 8) để xem trước trước khi lưu vào CSDL.
                     </p>
                   </div>
                   <button
@@ -845,6 +847,7 @@ export function UserManagementTable({
                   <div className="pt-1">
                     <input
                       type="password"
+                      aria-label="Mật khẩu khởi tạo chung cho đợt thí điểm"
                       value={customInitialPassword}
                       onChange={(e) => setCustomInitialPassword(e.target.value)}
                       placeholder="Nhập mật khẩu khởi tạo (tối thiểu 8 ký tự, băm scrypt an toàn)..."

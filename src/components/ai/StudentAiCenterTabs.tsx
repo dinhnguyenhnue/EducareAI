@@ -55,6 +55,9 @@ export const AI_CENTER_TABS = [
 export function StudentAiCenterTabs() {
   const pathname = usePathname();
 
+  // Các mục này nằm trong cổng Học sinh; ở cổng khác bấm vào sẽ bị báo "không có quyền".
+  if (!pathname.startsWith("/hoc-sinh")) return null;
+
   return (
     <nav
       aria-label="Các mục trong Trợ lý AI"

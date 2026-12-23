@@ -58,7 +58,7 @@ export function FloatingAIAssistant() {
       role: "assistant",
       text:
         role === "STUDENT"
-          ? "Chào em! Thầy là Trợ lý AI của UNIGO. Thầy không giải bài hộ mà sẽ cùng em đặt câu hỏi gợi mở để tự tìm ra cách làm. Em đang cần tìm hiểu bài nào hôm nay?"
+          ? "Chào em! Thầy là Trợ lý AI của Educare AI. Thầy không giải bài hộ mà sẽ cùng em đặt câu hỏi gợi mở để tự tìm ra cách làm. Em đang cần tìm hiểu bài nào hôm nay?"
           : role === "TEACHER"
           ? "Kính chào Thầy/Cô! Trợ lý chuyên môn sẵn sàng hỗ trợ soạn tiêu chí chấm, phân tích bài nộp hoặc sinh câu hỏi ôn tập."
           : role === "PARENT"
@@ -89,7 +89,7 @@ export function FloatingAIAssistant() {
           role: "assistant",
           text:
             data.reply ||
-            "Vui lòng đăng nhập để sử dụng Trợ lý AI của UNIGO.",
+            "Vui lòng đăng nhập để sử dụng Trợ lý AI của Educare AI.",
         },
       ]);
     } catch {
@@ -121,7 +121,7 @@ export function FloatingAIAssistant() {
             }}
             key="ai-fab"
             type="button"
-            aria-label="Mở Trợ lý AI Socratic UNIGO"
+            aria-label="Mở Trợ lý AI Socratic Educare AI"
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0.9 }}
@@ -129,19 +129,19 @@ export function FloatingAIAssistant() {
             whileTap={{ scale: 0.98 }}
             transition={OCEAN_TRANSITION.instant}
             onClick={() => setIsOpen(true)}
-            className="min-h-[44px] flex items-center gap-2.5 px-4 py-2.5 rounded-full bg-gradient-ai text-white shadow-ai hover:brightness-105 transition-all cursor-pointer"
+            className="min-h-[44px] flex items-center gap-2.5 min-w-[44px] justify-center px-3 sm:px-4 py-2.5 rounded-full bg-gradient-ai text-white shadow-ai hover:brightness-105 transition-all cursor-pointer"
           >
             <Sparkles className="w-4 h-4 text-amber-200" />
-            <span className="text-xs sm:text-sm font-bold tracking-wide">
+            <span className="hidden sm:inline text-sm font-bold tracking-wide">
               Hỏi Trợ lý AI
             </span>
-            <span className="w-2 h-2 rounded-full bg-emerald-300" />
+            <span className="hidden sm:inline-block w-2 h-2 rounded-full bg-emerald-300" />
           </m.button>
         ) : (
           <m.div
             key="ai-panel"
             role="dialog"
-            aria-label="Trợ lý AI Socratic UNIGO"
+            aria-label="Trợ lý AI Socratic Educare AI"
             variants={modalPanelVariants}
             initial="initial"
             animate="animate"
@@ -155,7 +155,7 @@ export function FloatingAIAssistant() {
                 </div>
                 <div>
                   <h4 className="text-sm font-bold flex items-center gap-1.5">
-                    <span>Trợ lý AI • UNIGO</span>
+                    <span>Trợ lý AI • Educare AI</span>
                   </h4>
                   <p className="text-xs text-white/85">
                     {role === "STUDENT"
@@ -165,14 +165,14 @@ export function FloatingAIAssistant() {
                 </div>
               </div>
               <div className="flex items-center gap-1">
-                <Link
+                {role === "STUDENT" && <Link
                   href="/hoc-sinh/ai-tutor"
                   aria-label="Mở Trợ lý AI toàn màn hình"
                   title="Mở toàn màn hình"
                   className="p-1.5 text-white/85 hover:text-white hover:bg-white/15 rounded-lg transition-colors"
                 >
                   <Maximize2 className="w-4 h-4" />
-                </Link>
+                </Link>}
                 <button
                   type="button"
                   onClick={() => setIsOpen(false)}

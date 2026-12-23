@@ -17,7 +17,7 @@ export default function NotFoundPage() {
       </a>
 
       <header className="h-16 px-6 sm:px-10 flex items-center justify-between border-b border-border bg-surface/85 backdrop-blur-md">
-        <BrandLogo href="/" subtitle="Hệ sinh thái học tập số UNIGO" size="sm" />
+        <BrandLogo href="/" subtitle="Thầy Nguyên Tin học" size="sm" />
       </header>
 
       <main
@@ -62,7 +62,7 @@ export default function NotFoundPage() {
       </main>
 
       <footer className="py-4 text-center text-xs text-ink-muted border-t border-border bg-surface">
-        © 2026 EDUCARE AI — Hệ sinh thái học tập số UNIGO.
+        © 2026 EDUCARE AI — Thầy Nguyên Tin học.
       </footer>
     </div>
   );

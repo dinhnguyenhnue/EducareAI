@@ -1,3 +1,4 @@
+import { safeErrorMessage } from "@/lib/api-error";
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { getServerSession } from "@/lib/auth";
@@ -26,7 +27,8 @@ export async function POST(req: Request) {
 
     const body = await req.json();
     const {
-      topicId,
+      topicId: requestedTopicId,
+      newTopic,
       title,
       objectiveText,
       summaryParagraph,
@@ -39,7 +41,13 @@ export async function POST(req: Request) {
       createGoogleDoc,
     } = body;
 
-    if (!topicId || !title) {
+    const newTopicName =
+      typeof newTopic?.name === "string" ? newTopic.name.trim().slice(0, 200) : "";
+    const newTopicSubjectId =
+      typeof newTopic?.subjectId === "string" ? newTopic.subjectId : "";
+    const wantsNewTopic = !requestedTopicId && Boolean(newTopicName && newTopicSubjectId);
+
+    if ((!requestedTopicId && !wantsNewTopic) || typeof title !== "string" || !title.trim()) {
       return NextResponse.json(
         { error: "Vui lòng chọn Chủ đề và nhập Tiêu đề bài giảng." },
         { status: 400 }
@@ -99,7 +107,7 @@ export async function POST(req: Request) {
 
     const teacherProfileId =
       session.user.teacherProfile?.id ||
-      (await prisma.teacherProfile.findFirst())?.id;
+      (session.role === "TEACHER" ? undefined : (await prisma.teacherProfile.findFirst())?.id);
     if (!teacherProfileId) {
       return NextResponse.json(
         { error: "Không tìm thấy hồ sơ giáo viên." },
@@ -107,13 +115,40 @@ export async function POST(req: Request) {
       );
     }
 
-    const topic = await prisma.topic.findUnique({
-      where: { id: topicId },
-      include: { subject: true },
-    });
+    let topic = requestedTopicId
+      ? await prisma.topic.findUnique({
+          where: { id: String(requestedTopicId) },
+          include: { subject: true },
+        })
+      : null;
+    if (wantsNewTopic) {
+      const subject = await prisma.subject.findUnique({ where: { id: newTopicSubjectId } });
+      if (subject) {
+        // Trùng tên trong cùng môn thì dùng lại, không tạo chủ đề thứ hai.
+        topic =
+          (await prisma.topic.findFirst({
+            where: { subjectId: subject.id, name: newTopicName },
+            include: { subject: true },
+          })) ??
+          (await prisma.topic.create({
+            data: {
+              subjectId: subject.id,
+              name: newTopicName,
+              orderIndex: await prisma.topic.count({ where: { subjectId: subject.id } }),
+            },
+            include: { subject: true },
+          }));
+      }
+    }
+    if (!topic) {
+      return NextResponse.json(
+        { error: "Không tìm thấy chủ đề hoặc môn học đã chọn. Vui lòng tải lại trang rồi chọn lại." },
+        { status: 400 }
+      );
+    }
 
     let googleDocId: string | null = null;
-    if (createGoogleDoc && topic) {
+    if (createGoogleDoc) {
       const docRes = await createGoogleDocFromTemplate(session.user.id, {
         title,
         templateType: "LESSON_PLAN",
@@ -159,7 +194,7 @@ export async function POST(req: Request) {
 
     const lesson = await prisma.lesson.create({
       data: {
-        topicId,
+        topicId: topic.id,
         teacherId: teacherProfileId,
         title: title.trim(),
         contentBlocks: JSON.stringify(contentBlocks),
@@ -176,6 +211,6 @@ export async function POST(req: Request) {
 
     return NextResponse.json({ success: true, lesson });
   } catch (err: any) {
-    return NextResponse.json({ error: err.message }, { status: 500 });
+    return NextResponse.json({ error: safeErrorMessage(err) }, { status: 500 });
   }
 }

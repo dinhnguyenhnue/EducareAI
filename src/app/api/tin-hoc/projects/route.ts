@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { getServerSession } from "@/lib/auth";
+import { getTeacherClassScope, classKeyFilter, isClassInScope } from "@/lib/teacher-scope";
 import {
   analyzeStudentHtmlCode,
   MAX_HTML_GAME_SIZE_BYTES,
@@ -126,20 +127,37 @@ export async function GET(request: NextRequest) {
   }
 
   if (teacherView) {
-    const [allProjects, moderationLogs] = await Promise.all([
-      prisma.project.findMany({
-        include: {
-          versions: { orderBy: { versionNumber: "desc" } },
-          comments: { orderBy: { createdAt: "desc" } },
-          reports: { orderBy: { createdAt: "desc" } },
-        },
-        orderBy: { updatedAt: "desc" },
-      }),
-      prisma.moderationLog.findMany({
-        orderBy: { createdAt: "desc" },
-        take: 30,
-      }),
-    ]);
+    // Giáo viên chỉ duyệt sản phẩm của học sinh thuộc lớp mình phụ trách.
+    const scope = await getTeacherClassScope(session.user.id, session.role);
+    const allProjects = await prisma.project.findMany({
+      where: scope.unrestricted
+        ? undefined
+        : {
+            OR: [
+              { classId: classKeyFilter(scope) },
+              { className: { in: scope.unrestricted ? [] : scope.classNames } },
+            ],
+          },
+      include: {
+        versions: { orderBy: { versionNumber: "desc" } },
+        comments: { orderBy: { createdAt: "desc" } },
+        reports: { orderBy: { createdAt: "desc" } },
+      },
+      orderBy: { updatedAt: "desc" },
+    });
+    const visibleProjectIds = allProjects.flatMap((p) => [p.id, ...p.versions.map((v) => v.id)]);
+    const moderationLogs = await prisma.moderationLog.findMany({
+      where: scope.unrestricted
+        ? undefined
+        : {
+            OR: [
+              { targetId: { in: visibleProjectIds } },
+              { moderatorId: session.user.id },
+            ],
+          },
+      orderBy: { createdAt: "desc" },
+      take: 30,
+    });
 
     return NextResponse.json({
       projects: allProjects,
@@ -394,6 +412,20 @@ export async function POST(request: NextRequest) {
 
     if (!project) {
       return NextResponse.json({ error: "Không tìm thấy dự án." }, { status: 404 });
+    }
+
+    const moderatorScope = await getTeacherClassScope(session.user.id, session.role);
+    if (
+      !isClassInScope(moderatorScope, project.classId) &&
+      !isClassInScope(moderatorScope, project.className)
+    ) {
+      return NextResponse.json(
+        {
+          error: `FORBIDDEN_CLASS_SCOPE: Giáo viên không được phân công phụ trách lớp ${project.className}.`,
+          code: "FORBIDDEN_CLASS_SCOPE",
+        },
+        { status: 403 }
+      );
     }
 
     const targetVersion = versionId

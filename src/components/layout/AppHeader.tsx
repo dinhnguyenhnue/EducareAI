@@ -69,6 +69,9 @@ const BREADCRUMB_MAP: Record<string, string> = {
   "bai-tap-kiem-tra": "Bài tập & kiểm tra",
   "diem-manh-can-cai-thien": "Điểm mạnh & cần cải thiện",
   "goi-y-dong-hanh": "Gợi ý đồng hành",
+  "hoc-lieu": "Kho học liệu Tin học",
+  "hoi-dap": "Hỏi đáp",
+  "goc-video": "Góc video Tin học",
   "design-lab": "Phòng thử nghiệm thiết kế",
 };
 
@@ -79,6 +82,17 @@ const PORTAL_ROOT_HREF: Record<string, string> = {
   "quan-tri": "/quan-tri/tong-quan",
   admin: "/admin/overview",
 };
+
+const GROUPS_BY_SYSTEM_ROLE: Record<string, string[]> = {
+  SCHOOL_ADMIN: ["Quản trị", "Giáo viên"],
+  TEACHER: ["Giáo viên"],
+  STUDENT: ["Học sinh"],
+  PARENT: ["Phụ huynh"],
+};
+
+function canOpenGroup(systemRole: string | undefined, group: string): boolean {
+  return Boolean(systemRole && GROUPS_BY_SYSTEM_ROLE[systemRole]?.includes(group));
+}
 
 export function AppHeader({
   onOpenMobileSidebar,
@@ -139,22 +153,27 @@ export function AppHeader({
   const quickCommands = [
     { label: "Trung tâm Quản trị Nhà trường", href: "/quan-tri/tong-quan", group: "Quản trị" },
     { label: "Hub Tích hợp Hệ thống (Google & Gemini)", href: "/quan-tri/tich-hop", group: "Quản trị" },
-    { label: "Quản lý Người dùng & Nhập Excel UNIGO", href: "/quan-tri/nguoi-dung", group: "Quản trị" },
+    { label: "Quản lý Người dùng & Nhập danh sách Excel", href: "/quan-tri/nguoi-dung", group: "Quản trị" },
     { label: "Quản lý Năm học & Lớp học", href: "/quan-tri/lop-hoc", group: "Quản trị" },
     { label: "Nhật ký Bảo mật & Audit Logs", href: "/quan-tri/nhat-ky", group: "Quản trị" },
     { label: "Bàn làm việc Giáo viên", href: "/giao-vien/tong-quan", group: "Giáo viên" },
     { label: "Biên soạn Bài giảng & Học liệu", href: "/giao-vien/bai-giang", group: "Giáo viên" },
+    { label: "Kho học liệu Tin học (slide Canva, video, KHBD)", href: "/giao-vien/hoc-lieu", group: "Giáo viên" },
     { label: "Chấm bài & Đánh giá Rubric", href: "/giao-vien/cham-bai", group: "Giáo viên" },
     { label: "Không gian Học tập Học sinh", href: "/hoc-sinh/tong-quan", group: "Học sinh" },
     { label: "Luyện tập & Kiểm tra Trực tuyến", href: "/hoc-sinh/kiem-tra", group: "Học sinh" },
     { label: "Gia sư Socratic & Trợ lý AI", href: "/hoc-sinh/ai-tutor", group: "Học sinh" },
     { label: "Xưởng Trò chơi & Sáng tạo", href: "/hoc-sinh/xuong-tro-choi", group: "Học sinh" },
+    { label: "Góc video Tin học", href: "/hoc-sinh/goc-video", group: "Học sinh" },
+    { label: "Góc video Tin học (đăng, duyệt)", href: "/giao-vien/goc-video", group: "Giáo viên" },
     { label: "Cổng Đồng hành Phụ huynh", href: "/phu-huynh/tong-quan", group: "Phụ huynh" },
   ].filter(
     (item) =>
-      !searchQuery ||
+      // Chỉ gợi ý trang mà tài khoản mở được (Super Admin xem được mọi cổng).
+      (isSuperAdmin || canOpenGroup(user.systemRole, item.group)) &&
+      (!searchQuery ||
       item.label.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      item.group.toLowerCase().includes(searchQuery.toLowerCase())
+      item.group.toLowerCase().includes(searchQuery.toLowerCase()))
   );
 
   const initials = (user.name || "EA")
@@ -240,7 +259,7 @@ export function AppHeader({
                 const segHref =
                   PORTAL_ROOT_HREF[seg] ||
                   `/${segments.slice(0, idx + 1).join("/")}`;
-                const label = BREADCRUMB_MAP[seg] || seg;
+                const label = BREADCRUMB_MAP[seg] || (idx > 1 ? "Chi tiết" : seg);
                 return (
                   <React.Fragment key={seg + idx}>
                     {idx > 0 && (
@@ -293,6 +312,7 @@ export function AppHeader({
           </button>
 
           {/* Google Workspace Status Pill */}
+          {(role === "ADMIN" || role === "TEACHER") && (
           <Link
             href={
               role === "ADMIN"
@@ -311,6 +331,7 @@ export function AppHeader({
             />
             <span>{user.googleConnected ? "Đã kiểm tra kết nối" : "Chờ cấp quyền"}</span>
           </Link>
+          )}
 
           {/* Role View Switcher (Strictly for SUPER_ADMIN) */}
           {isSuperAdmin && (

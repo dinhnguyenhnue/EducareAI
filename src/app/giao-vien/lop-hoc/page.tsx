@@ -5,6 +5,8 @@ import { AppShell } from "@/components/layout/AppShell";
 import { PageHeader, EmptyState } from "@/components/ui";
 import { TeacherClassAnalyticsTabs } from "@/components/teacher/TeacherClassAnalyticsTabs";
 import { prisma } from "@/lib/prisma";
+import { getCurrentTeacherScope } from "@/lib/teacher-scope-server";
+import { classIdFilter } from "@/lib/teacher-scope";
 import { Users } from "lucide-react";
 
 export const dynamic = "force-dynamic";
@@ -19,8 +21,10 @@ export default async function TeacherClassesPage({
     redirect("/giao-vien/phan-tich");
   }
 
+  const scope = await getCurrentTeacherScope();
   const [classes, trackingSheets] = await Promise.all([
     prisma.schoolClass.findMany({
+      where: scope.unrestricted ? undefined : { id: classIdFilter(scope) },
       include: {
         students: {
           include: {
@@ -60,7 +64,7 @@ export default async function TeacherClassesPage({
           <EmptyState
             tone="overview"
             title="Chưa có dữ liệu lớp học"
-            description="Nhà trường chưa tạo hoặc phân công lớp học trong hệ thống."
+            description="Thầy/cô chưa chủ nhiệm hoặc được phân công dạy lớp nào. Vui lòng liên hệ Quản trị viên để được phân công."
           />
         ) : (
           classes.map((cls) => {
@@ -151,10 +155,10 @@ export default async function TeacherClassesPage({
                           </td>
                           <td className="py-3 px-3 text-right">
                             <Link
-                              href="/hoc-sinh/ho-so-nang-luc"
+                              href="/giao-vien/phan-tich"
                               className="text-xs font-semibold text-ocean-600 hover:text-ocean-700 hover:underline"
                             >
-                              Hồ sơ chi tiết →
+                              Xem tiến độ →
                             </Link>
                           </td>
                         </tr>

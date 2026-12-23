@@ -4,23 +4,34 @@ import { PageHeader, StatCard, ChartCard, ProgressCard, EmptyState } from "@/com
 import { TeacherClassAnalyticsTabs } from "@/components/teacher/TeacherClassAnalyticsTabs";
 import { TeacherInsightReviewList } from "@/components/teacher/TeacherInsightReviewList";
 import { prisma } from "@/lib/prisma";
+import { getCurrentTeacherScope } from "@/lib/teacher-scope-server";
+import { classIdFilter, classKeyFilter } from "@/lib/teacher-scope";
 import { Award, Sparkles, TrendingUp, Users, FileCheck2 } from "lucide-react";
 
 export const dynamic = "force-dynamic";
 
 export default async function TeacherAnalyticsPage() {
+  const scope = await getCurrentTeacherScope();
+  // Giáo viên chỉ thấy học sinh thuộc lớp chủ nhiệm/được phân công; quản trị viên thấy toàn trường.
+  const studentWhere = scope.unrestricted ? undefined : { classId: classIdFilter(scope) };
+  const byStudent = scope.unrestricted ? {} : { student: studentWhere };
   const [submissions, grades, progressRecords, studentsCount, quizAttempts, gamePlayRecords] =
     await Promise.all([
       prisma.submission.findMany({
+        where: scope.unrestricted ? undefined : { assignment: { classId: classIdFilter(scope) } },
         include: { assignment: true, student: { include: { user: true } } },
       }),
-      prisma.grade.findMany(),
+      prisma.grade.findMany({ where: byStudent }),
       prisma.learningProgress.findMany({
+        where: byStudent,
         include: { subject: true, student: { include: { user: true } } },
       }),
-      prisma.studentProfile.count(),
+      prisma.studentProfile.count({ where: studentWhere }),
       prisma.attempt.findMany({
-        where: { status: { in: ["SUBMITTED", "EXPIRED_AUTO_SUBMITTED"] } },
+        where: {
+          status: { in: ["SUBMITTED", "EXPIRED_AUTO_SUBMITTED"] },
+          ...(scope.unrestricted ? {} : { classId: classKeyFilter(scope) }),
+        },
         include: {
           assessment: { select: { title: true, code: true, mode: true } },
           answers: {
@@ -32,7 +43,7 @@ export default async function TeacherAnalyticsPage() {
         take: 30,
       }),
       prisma.learningRecord.findMany({
-        where: { activityType: "HTML_GAME_PLAY" },
+        where: { activityType: "HTML_GAME_PLAY", ...byStudent },
         include: {
           student: {
             include: {
@@ -139,7 +150,7 @@ export default async function TeacherAnalyticsPage() {
             tone="overview"
             label="Tổng học sinh trên hệ thống"
             value={`${studentsCount} học sinh`}
-            hint="Khối 6, 7, 8 UNIGO"
+            hint="Khối 6, 7, 8"
             icon={<Users className="w-4 h-4" />}
           />
         </div>

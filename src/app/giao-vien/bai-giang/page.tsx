@@ -9,8 +9,9 @@ export const dynamic = "force-dynamic";
 export default async function TeacherLessonsPage() {
   let lessons: any[] = [];
   let topics: any[] = [];
+  let subjects: any[] = [];
   try {
-    [lessons, topics] = await Promise.all([
+    [lessons, topics, subjects] = await Promise.all([
       prisma.lesson.findMany({
         include: {
           topic: { include: { subject: true } },
@@ -21,6 +22,10 @@ export default async function TeacherLessonsPage() {
       prisma.topic.findMany({
         include: { subject: true },
         orderBy: { orderIndex: "asc" },
+      }),
+      prisma.subject.findMany({
+        select: { id: true, name: true, gradeLevel: true },
+        orderBy: [{ gradeLevel: "asc" }, { name: "asc" }],
       }),
     ]);
   } catch (err) {
@@ -34,6 +39,7 @@ export default async function TeacherLessonsPage() {
       <TeacherLessonsClient
         initialLessons={lessons}
         topics={topics}
+        subjects={subjects}
         sgkTemplates={sgkTemplates}
       />
     </AppShell>

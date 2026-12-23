@@ -455,10 +455,14 @@ export function IntegrationsDiagnosticsClient({
             </div>
 
             <div className="space-y-1">
-              <label className="block text-xs font-semibold text-ink">
+              <label
+                htmlFor="google-oauth-client-id"
+                className="block text-xs font-semibold text-ink"
+              >
                 Google Client ID
               </label>
               <input
+                id="google-oauth-client-id"
                 type="text"
                 value={clientId}
                 onChange={(e) => setClientId(e.target.value)}
@@ -468,10 +472,14 @@ export function IntegrationsDiagnosticsClient({
             </div>
 
             <div className="space-y-1">
-              <label className="block text-xs font-semibold text-ink">
+              <label
+                htmlFor="google-oauth-client-secret"
+                className="block text-xs font-semibold text-ink"
+              >
                 Google Client Secret (chỉ ghi — write-only)
               </label>
               <input
+                id="google-oauth-client-secret"
                 type="password"
                 value={clientSecret}
                 onChange={(e) => setClientSecret(e.target.value)}
@@ -485,10 +493,14 @@ export function IntegrationsDiagnosticsClient({
             </div>
 
             <div className="space-y-1">
-              <label className="block text-xs font-semibold text-ink">
+              <label
+                htmlFor="google-account-mode"
+                className="block text-xs font-semibold text-ink"
+              >
                 Chế độ tài khoản Google
               </label>
               <select
+                id="google-account-mode"
                 value={accountMode}
                 onChange={(e) =>
                   setAccountMode(
@@ -559,10 +571,14 @@ export function IntegrationsDiagnosticsClient({
             </div>
 
             <div className="space-y-1">
-              <label className="block text-xs font-semibold text-ink">
+              <label
+                htmlFor="gemini-server-model"
+                className="block text-xs font-semibold text-ink"
+              >
                 Gemini Model
               </label>
               <input
+                id="gemini-server-model"
                 type="text"
                 value={geminiModelName}
                 onChange={(e) => setGeminiModelName(e.target.value)}
@@ -572,10 +588,14 @@ export function IntegrationsDiagnosticsClient({
             </div>
 
             <div className="space-y-1">
-              <label className="block text-xs font-semibold text-ink">
+              <label
+                htmlFor="gemini-server-api-key"
+                className="block text-xs font-semibold text-ink"
+              >
                 Gemini API Key (chỉ ghi — write-only)
               </label>
               <input
+                id="gemini-server-api-key"
                 type="password"
                 value={geminiApiKey}
                 onChange={(e) => setGeminiApiKey(e.target.value)}
@@ -800,7 +820,9 @@ export function IntegrationsDiagnosticsClient({
                   <td className="py-2 px-3">
                     <div className="flex items-center gap-2">
                       <input
+                        id={`slot-url-${slot.slotKey}`}
                         type="url"
+                        aria-label={`URL Gem cho ${slot.title} (${slot.slotKey})`}
                         value={slotUrlDrafts[slot.slotKey] ?? ""}
                         onChange={(e) =>
                           setSlotUrlDrafts((prev) => ({

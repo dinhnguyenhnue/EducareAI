@@ -166,6 +166,7 @@ export default function CreativeWithAiPage() {
             <div className="flex gap-2">
               <input
                 type="url"
+                aria-label="URL Gem do Giáo viên cấu hình"
                 placeholder="Nhập URL Gem cụ thể đã được Giáo viên cấu hình..."
                 value={teacherGemUrl}
                 onChange={(e) => setTeacherGemUrl(e.target.value)}
@@ -281,10 +282,14 @@ export default function CreativeWithAiPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
               <div>
-                <label className="block font-semibold text-slate-700 mb-1">
+                <label
+                  htmlFor="prompt-var-grade"
+                  className="block font-semibold text-slate-700 mb-1"
+                >
                   Biến [Lớp]
                 </label>
                 <input
+                  id="prompt-var-grade"
                   type="text"
                   value={grade}
                   onChange={(e) => setGrade(e.target.value)}
@@ -292,10 +297,14 @@ export default function CreativeWithAiPage() {
                 />
               </div>
               <div>
-                <label className="block font-semibold text-slate-700 mb-1">
+                <label
+                  htmlFor="prompt-var-lesson"
+                  className="block font-semibold text-slate-700 mb-1"
+                >
                   Biến [Bài học]
                 </label>
                 <input
+                  id="prompt-var-lesson"
                   type="text"
                   value={lesson}
                   onChange={(e) => setLesson(e.target.value)}
@@ -305,10 +314,14 @@ export default function CreativeWithAiPage() {
             </div>
 
             <div className="text-xs">
-              <label className="block font-semibold text-slate-700 mb-1">
+              <label
+                htmlFor="prompt-var-source-notes"
+                className="block font-semibold text-slate-700 mb-1"
+              >
                 Biến [Nguồn kiến thức] (Dán tóm tắt từ SGK hoặc vở ghi — Không dán thông tin cá nhân)
               </label>
               <textarea
+                id="prompt-var-source-notes"
                 rows={2}
                 value={sourceNotes}
                 onChange={(e) => setSourceNotes(e.target.value)}
@@ -318,10 +331,14 @@ export default function CreativeWithAiPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
               <div>
-                <label className="block font-semibold text-slate-700 mb-1">
+                <label
+                  htmlFor="prompt-var-goal"
+                  className="block font-semibold text-slate-700 mb-1"
+                >
                   Biến [Mục tiêu]
                 </label>
                 <textarea
+                  id="prompt-var-goal"
                   rows={2}
                   value={goal}
                   onChange={(e) => setGoal(e.target.value)}
@@ -329,10 +346,14 @@ export default function CreativeWithAiPage() {
                 />
               </div>
               <div>
-                <label className="block font-semibold text-slate-700 mb-1">
+                <label
+                  htmlFor="prompt-var-idea"
+                  className="block font-semibold text-slate-700 mb-1"
+                >
                   Biến [Ý tưởng] / Vấn đề cần hỏi
                 </label>
                 <textarea
+                  id="prompt-var-idea"
                   rows={2}
                   value={idea}
                   onChange={(e) => setIdea(e.target.value)}

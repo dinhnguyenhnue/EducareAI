@@ -28,6 +28,8 @@ import {
   PanelLeftOpen,
   Gamepad2,
   FileCheck2,
+  MessagesSquare,
+  PlayCircle,
 } from "lucide-react";
 
 export interface NavItem {
@@ -91,6 +93,12 @@ export function buildNavigationGroups(isSuperAdmin: boolean): Record<
           icon: <FileCheck2 className="w-4 h-4" />,
           tone: "assessments",
         },
+        {
+          label: "Hỏi thầy cô",
+          href: "/hoc-sinh/hoi-dap",
+          icon: <MessagesSquare className="w-4 h-4" />,
+          tone: "community",
+        },
       ],
     },
     {
@@ -106,6 +114,12 @@ export function buildNavigationGroups(isSuperAdmin: boolean): Record<
           ],
           icon: <Gamepad2 className="w-4 h-4" />,
           tone: "games",
+        },
+        {
+          label: "Góc video",
+          href: "/hoc-sinh/goc-video",
+          icon: <PlayCircle className="w-4 h-4" />,
+          tone: "community",
         },
       ],
     },
@@ -162,6 +176,12 @@ export function buildNavigationGroups(isSuperAdmin: boolean): Record<
           icon: <Users className="w-4 h-4" />,
           tone: "overview",
         },
+        {
+          label: "Hỏi đáp",
+          href: "/giao-vien/hoi-dap",
+          icon: <MessagesSquare className="w-4 h-4" />,
+          tone: "community",
+        },
       ],
     },
     {
@@ -170,6 +190,12 @@ export function buildNavigationGroups(isSuperAdmin: boolean): Record<
         {
           label: "Bài giảng",
           href: "/giao-vien/bai-giang",
+          icon: <BookOpen className="w-4 h-4" />,
+          tone: "materials",
+        },
+        {
+          label: "Kho học liệu Tin học",
+          href: "/giao-vien/hoc-lieu",
           icon: <BookOpen className="w-4 h-4" />,
           tone: "materials",
         },
@@ -225,6 +251,12 @@ export function buildNavigationGroups(isSuperAdmin: boolean): Record<
           icon: <Network className="w-4 h-4" />,
           tone: "workspace",
         },
+        {
+          label: "Góc video",
+          href: "/giao-vien/goc-video",
+          icon: <PlayCircle className="w-4 h-4" />,
+          tone: "community",
+        },
       ],
     },
   ];
@@ -251,6 +283,12 @@ export function buildNavigationGroups(isSuperAdmin: boolean): Record<
           icon: <ClipboardList className="w-4 h-4" />,
           tone: "assignments",
         },
+        {
+          label: "Góc video",
+          href: "/phu-huynh/goc-video",
+          icon: <PlayCircle className="w-4 h-4" />,
+          tone: "community",
+        },
       ],
     },
     {
@@ -272,6 +310,12 @@ export function buildNavigationGroups(isSuperAdmin: boolean): Record<
           href: "/phu-huynh/goi-y-dong-hanh",
           icon: <Sparkles className="w-4 h-4" />,
           tone: "aiTutor",
+        },
+        {
+          label: "Nhắn giáo viên",
+          href: "/phu-huynh/hoi-dap",
+          icon: <MessagesSquare className="w-4 h-4" />,
+          tone: "community",
         },
       ],
     },
@@ -316,6 +360,12 @@ export function buildNavigationGroups(isSuperAdmin: boolean): Record<
           icon: <Layers className="w-4 h-4" />,
           tone: "progress",
         },
+        {
+          label: "Góc video",
+          href: "/quan-tri/goc-video",
+          icon: <PlayCircle className="w-4 h-4" />,
+          tone: "community",
+        },
       ],
     },
     {
@@ -343,6 +393,12 @@ export function buildNavigationGroups(isSuperAdmin: boolean): Record<
           href: "/quan-tri/nhat-ky",
           icon: <Database className="w-4 h-4" />,
           tone: "assessments",
+        },
+        {
+          label: "Giám sát hỏi đáp",
+          href: "/quan-tri/hoi-dap",
+          icon: <MessagesSquare className="w-4 h-4" />,
+          tone: "community",
         },
       ],
     },
@@ -498,9 +554,11 @@ export function AppSidebar({
                 <Link href="/dieu-khoan-su-dung" className="hover:text-ocean-600 transition-colors">
                   Điều khoản
                 </Link>
-                <Link href="/hoc-sinh/cong-dong" className="hover:text-ocean-600 transition-colors">
-                  Cộng đồng
-                </Link>
+                {role === "STUDENT" && (
+                  <Link href="/hoc-sinh/cong-dong" className="hover:text-ocean-600 transition-colors">
+                    Cộng đồng
+                  </Link>
+                )}
               </div>
             </>
           )}
@@ -512,7 +570,7 @@ export function AppSidebar({
         open={mobileOpen}
         onClose={() => onCloseMobile && onCloseMobile()}
         side="left"
-        title={<BrandLogo href="/" subtitle="Trường TH & THCS UNIGO" size="sm" />}
+        title={<BrandLogo href="/" subtitle="Thầy Nguyên Tin học" size="sm" />}
         widthClass="w-[272px]"
       >
         <div className="py-4">{renderLinks(false, "mobile")}</div>

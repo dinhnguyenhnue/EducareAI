@@ -34,19 +34,19 @@ export interface CurrentUser {
 export const USERS: Record<UserRole, CurrentUser> = {
   ADMIN: {
     id: "super-admin-1",
-    name: "Đinh Nguyên (Quản trị)",
+    name: "Đậu Đình Nguyên (Quản trị)",
     email: "dinhnguyenhnue@gmail.com",
     role: "ADMIN",
     systemRole: "SUPER_ADMIN",
     avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
     badge: "Quản trị nhà trường",
-    subTitle: "Năm học 2026–2027 • THCS UNIGO",
+    subTitle: "Năm học 2026–2027 • Educare AI",
     isSuperAdmin: true,
     mfaRecommended: true,
   },
   TEACHER: {
     id: "teacher-1",
-    name: "Thầy Trần Minh Tuấn",
+    name: "Thầy Đậu Đình Nguyên",
     email: "thay.tuan@unigo.edu.vn",
     role: "TEACHER",
     systemRole: "TEACHER",
@@ -232,7 +232,7 @@ export function RoleProvider({ children }: { children: React.ReactNode }) {
         setIsSuperAdmin(Boolean(data.isSuperAdmin));
 
         const sysRole = data.user.role as SystemRoleCode;
-        let badge = "Thành viên UNIGO";
+        let badge = "Thành viên Educare AI";
         let subTitle = data.user.email;
 
         if (sysRole === "SUPER_ADMIN") {

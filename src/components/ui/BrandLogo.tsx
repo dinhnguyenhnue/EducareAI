@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 
 export function BrandLogo({
   href = "/",
-  subtitle = "Hệ sinh thái học tập số",
+  subtitle = "Thầy Nguyên Tin học",
   showBadge = true,
   size = "md",
   className,
@@ -70,7 +70,7 @@ export function BrandLogo({
           </span>
           {showBadge && (
             <span className="text-[10px] font-bold bg-ocean-light text-ocean-deep px-1.5 py-0.5 rounded-md border border-ocean-200/70">
-              UNIGO
+              Tin học
             </span>
           )}
         </div>

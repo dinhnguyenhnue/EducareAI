@@ -5,6 +5,10 @@ import { prisma } from "@/lib/prisma";
 import { getServerSession } from "@/lib/auth";
 import { parseLessonDriveLinksJson } from "@/lib/drive-url";
 import { DriveMaterialList } from "@/components/materials/DriveMaterialViewer";
+import { LessonHocLieuPanel } from "@/components/materials/LessonHocLieuPanel";
+import { buildLessonPanelData } from "@/lib/hoc-lieu/library";
+import { getLearningVideos } from "@/lib/video-corner-server";
+import { mergeLearningVideos } from "@/lib/video-corner";
 import {
   getSgkLessonBySlug,
   isSgkLessonSlug,
@@ -148,6 +152,10 @@ export default async function LessonPlayerPage({ params }: Props) {
         })
       : null;
 
+  // Giáo viên/quản lý xem trước tại /giao-vien/bai-giang/[id]: ẩn các bước chỉ dành cho học sinh.
+  const isStaffPreview = session?.role === "TEACHER" || session?.role === "SCHOOL_ADMIN";
+  const lessonBasePath = isStaffPreview ? "/giao-vien/bai-giang" : "/hoc-sinh/mon-hoc";
+
   if (isSgkLessonSlug(id)) {
     const sgkLesson = getSgkLessonBySlug(id);
     if (!sgkLesson) {
@@ -187,6 +195,16 @@ export default async function LessonPlayerPage({ params }: Props) {
       bai: sgkLesson.lessonTitle,
       sgkSlug: sgkLesson.slug,
     }).toString();
+
+    const viewerIsTeacher = Boolean(
+      session && (session.role === "TEACHER" || session.role === "SCHOOL_ADMIN" || session.isSuperAdmin)
+    );
+    const hocLieu = buildLessonPanelData(sgkLesson.slug, { isTeacher: viewerIsTeacher });
+    const lessonVideos = mergeLearningVideos(
+      hocLieu.videos,
+      session ? await getLearningVideos(sgkLesson.slug) : [],
+      "/hoc-sinh/goc-video"
+    );
 
     return (
       <AppShell>
@@ -257,6 +275,13 @@ export default async function LessonPlayerPage({ params }: Props) {
                     <p className="text-sm text-ink leading-relaxed">{sgkLesson.leadInPrompt}</p>
                   </div>
                 )}
+
+                <LessonHocLieuPanel
+                  videos={lessonVideos}
+                  slides={hocLieu.slides}
+                  teacherDocs={hocLieu.teacherDocs}
+                  showTeacherTools={viewerIsTeacher}
+                />
 
                 {sgkLesson.coreKnowledge.length > 0 && (
                   <div className="space-y-3">
@@ -452,7 +477,7 @@ export default async function LessonPlayerPage({ params }: Props) {
     );
   }
 
-  let lesson = await prisma.lesson.findUnique({
+  const lesson = await prisma.lesson.findUnique({
     where: { id },
     include: {
       topic: { include: { subject: true, lessons: true } },
@@ -461,23 +486,11 @@ export default async function LessonPlayerPage({ params }: Props) {
   });
 
   if (!lesson) {
-    lesson = await prisma.lesson.findFirst({
-      where: studentProfile
-        ? { topic: { subject: { gradeLevel: studentProfile.gradeLevel } } }
-        : undefined,
-      include: {
-        topic: { include: { subject: true, lessons: true } },
-        teacher: { include: { user: true } },
-      },
-    });
-  }
-
-  if (!lesson) {
     return (
       <AppShell>
         <div className="p-8 rounded-2xl bg-surface border border-slate-200 text-center space-y-4">
           <p className="text-base font-bold text-ink">
-            Chưa tìm thấy bài học trong môn học này.
+            Không tìm thấy bài học này. Bài có thể đã được gỡ hoặc đường dẫn chưa đúng.
           </p>
           <Link
             href="/hoc-sinh/thi-diem"
@@ -566,11 +579,11 @@ export default async function LessonPlayerPage({ params }: Props) {
         {/* Navigation Breadcrumb */}
         <div className="flex flex-wrap items-center gap-2 text-xs text-ink-muted">
           <Link
-            href="/hoc-sinh/mon-hoc"
+            href={isStaffPreview ? "/giao-vien/bai-giang" : "/hoc-sinh/mon-hoc"}
             className="hover:text-ocean-700 font-semibold flex items-center gap-1 transition-colors"
           >
             <ArrowLeft className="w-3.5 h-3.5" />
-            <span>Môn học</span>
+            <span>{isStaffPreview ? "Bài giảng của thầy cô" : "Môn học"}</span>
           </Link>
           <span>/</span>
           <span>
@@ -673,6 +686,31 @@ export default async function LessonPlayerPage({ params }: Props) {
                       </div>
                     );
                   }
+                  if (block.type === "list" && Array.isArray(block.items)) {
+                    return (
+                      <ul key={idx} className="list-disc pl-6 space-y-1.5 text-base text-ink leading-relaxed">
+                        {block.items.map((item: string, i: number) => (
+                          <li key={i}>{item}</li>
+                        ))}
+                      </ul>
+                    );
+                  }
+                  if (block.type === "image" && typeof block.src === "string" && block.src.startsWith("/lesson-media/")) {
+                    return (
+                      <figure key={idx} className="space-y-2">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          src={block.src}
+                          alt={block.alt || ""}
+                          loading="lazy"
+                          className="w-full max-w-2xl rounded-2xl border border-slate-200 bg-white"
+                        />
+                        {block.caption && (
+                          <figcaption className="text-sm text-ink-muted">{block.caption}</figcaption>
+                        )}
+                      </figure>
+                    );
+                  }
                   return (
                     <p key={idx} className="text-base text-ink leading-relaxed">
                       {block.content}
@@ -682,6 +720,7 @@ export default async function LessonPlayerPage({ params }: Props) {
               </div>
 
               {/* Next Steps: 1. Luyện bằng trò chơi -> 2. Hỏi gia sư môn này -> 3. Bài kiểm tra liên quan */}
+              {!isStaffPreview && (
               <div className="pt-6 border-t border-slate-200 space-y-4">
                 <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-ink-muted">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600" />
@@ -737,6 +776,7 @@ export default async function LessonPlayerPage({ params }: Props) {
                   </div>
                 )}
               </div>
+              )}
             </div>
           </div>
 
@@ -752,7 +792,7 @@ export default async function LessonPlayerPage({ params }: Props) {
                   return (
                     <Link
                       key={item.id}
-                      href={`/hoc-sinh/mon-hoc/${item.id}`}
+                      href={`${lessonBasePath}/${item.id}`}
                       className={`block p-3 rounded-xl text-xs transition-all ${
                         isCurrent
                           ? "bg-sky-50 text-sky-800 font-bold border border-sky-200 shadow-xs"

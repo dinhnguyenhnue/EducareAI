@@ -1,6 +1,8 @@
+import { safeErrorMessage } from "@/lib/api-error";
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { getServerSession } from "@/lib/auth";
+import { getTeacherClassScope, classIdFilter, classKeyFilter, isClassInScope, UNRESTRICTED_STAFF_ROLES } from "@/lib/teacher-scope";
 import {
   getGoogleOAuthConfig,
   getGeminiServerConfig,
@@ -47,6 +49,9 @@ export async function GET() {
       );
     }
 
+    // Giáo viên chỉ thấy bài tập và bảng theo dõi của lớp mình phụ trách.
+    const scope = await getTeacherClassScope(session.user.id, session.role);
+
     const [
       assignments,
       syncLogs,
@@ -56,6 +61,7 @@ export async function GET() {
       servicesStatus,
     ] = await Promise.all([
       prisma.assignment.findMany({
+        where: scope.unrestricted ? undefined : { classId: classIdFilter(scope) },
         select: {
           id: true,
           title: true,
@@ -82,6 +88,14 @@ export async function GET() {
         orderBy: { folderPath: "asc" },
       }),
       prisma.classTrackingSheet.findMany({
+        where: scope.unrestricted
+          ? undefined
+          : {
+              OR: [
+                { classId: classKeyFilter(scope) },
+                { className: { in: scope.classNames } },
+              ],
+            },
         orderBy: { className: "asc" },
       }),
       prisma.systemBackupRecord.findMany({
@@ -123,7 +137,7 @@ export async function GET() {
       syncLogs,
     });
   } catch (err: any) {
-    return NextResponse.json({ error: err.message }, { status: 500 });
+    return NextResponse.json({ error: safeErrorMessage(err) }, { status: 500 });
   }
 }
 
@@ -201,6 +215,13 @@ export async function POST(req: Request) {
       }
 
       case "SYNC_SHEETS": {
+        // Xuất dữ liệu toàn trường: chỉ quản trị viên.
+        if (!UNRESTRICTED_STAFF_ROLES.has(session.role)) {
+          return NextResponse.json(
+            { error: "FORBIDDEN: Chỉ quản trị viên được đồng bộ dữ liệu toàn trường. Thầy/cô hãy đồng bộ theo từng lớp." },
+            { status: 403 }
+          );
+        }
         const result = await syncDatabaseToGoogleSheets(actorId);
         const isNotConfigured = result.connectionState === "DISCONNECTED";
         return NextResponse.json({
@@ -215,6 +236,13 @@ export async function POST(req: Request) {
 
       case "SYNC_CLASS_TRACKING_SHEET": {
         const className = payload?.className || "7A1";
+        const syncScope = await getTeacherClassScope(session.user.id, session.role);
+        if (!isClassInScope(syncScope, className)) {
+          return NextResponse.json(
+            { error: `FORBIDDEN_CLASS_SCOPE: Thầy/cô không phụ trách lớp ${className}.`, code: "FORBIDDEN_CLASS_SCOPE" },
+            { status: 403 }
+          );
+        }
         const result = await syncClassTrackingSheet(actorId, className);
         const isNotConfigured = result.connectionState === "DISCONNECTED";
         return NextResponse.json({
@@ -230,6 +258,13 @@ export async function POST(req: Request) {
       case "STAGE_SHEET_TEACHER_NOTES":
       case "CONFIRM_SHEET_TEACHER_NOTES": {
         const className = payload?.className || "7A1";
+        const notesScope = await getTeacherClassScope(session.user.id, session.role);
+        if (!isClassInScope(notesScope, className)) {
+          return NextResponse.json(
+            { error: `FORBIDDEN_CLASS_SCOPE: Thầy/cô không phụ trách lớp ${className}.`, code: "FORBIDDEN_CLASS_SCOPE" },
+            { status: 403 }
+          );
+        }
         const confirmImport = action === "CONFIRM_SHEET_TEACHER_NOTES";
         const incomingNotes = payload?.incomingNotes || [
           {
@@ -378,6 +413,6 @@ export async function POST(req: Request) {
         return NextResponse.json({ error: "Hành động không hợp lệ" }, { status: 400 });
     }
   } catch (err: any) {
-    return NextResponse.json({ error: err.message }, { status: 500 });
+    return NextResponse.json({ error: safeErrorMessage(err) }, { status: 500 });
   }
 }

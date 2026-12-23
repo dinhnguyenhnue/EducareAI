@@ -111,7 +111,7 @@ async function main() {
     },
     create: {
       email: "dinhnguyenhnue@gmail.com",
-      fullName: "Đinh Nguyên (Super Admin UNIGO)",
+      fullName: "Đậu Đình Nguyên (Super Admin UNIGO)",
       role: "SUPER_ADMIN",
       accountStatus: "ACTIVE",
       passwordHash: defaultPasswordHash,
@@ -176,7 +176,7 @@ async function main() {
     update: { role: "TEACHER", accountStatus: "ACTIVE", emailVerified: true, passwordHash: defaultPasswordHash },
     create: {
       email: "thay.tuan@unigo.edu.vn",
-      fullName: "Thầy Trần Minh Tuấn",
+      fullName: "Thầy Đậu Đình Nguyên",
       role: "TEACHER",
       accountStatus: "ACTIVE",
       emailVerified: true,
@@ -546,7 +546,7 @@ async function main() {
           score: sub.score,
           maxScore: sub.assignment.maxScore,
           gradeType: sub.assignment.type,
-          gradedBy: sub.gradedBy || "Thầy Trần Minh Tuấn",
+          gradedBy: sub.gradedBy || "Thầy Đậu Đình Nguyên",
           feedback: sub.teacherComment,
         },
       });
