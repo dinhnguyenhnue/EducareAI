@@ -11,8 +11,9 @@ import {
   Link2,
   BookOpen,
 } from "lucide-react";
+import { pickTinHocSubjectId } from "@/lib/assignment-input";
 import type { SgkTeacherTemplateBook } from "@/lib/sgk-tin-hoc-library";
-import { Modal } from "@/components/ui";
+import { EmptyState, Modal } from "@/components/ui";
 import {
   MultiFileAssetUploader,
   type UploadedAssetItem,
@@ -24,13 +25,18 @@ import {
 } from "@/lib/drive-url";
 import { DriveMaterialCard } from "@/components/materials/DriveMaterialViewer";
 
+/** Giá trị của lựa chọn "Tạo chủ đề mới" trong ô Chủ đề. */
+const NEW_TOPIC = "__new__";
+
 export function TeacherLessonsClient({
   initialLessons,
   topics,
+  subjects = [],
   sgkTemplates = [],
 }: {
   initialLessons: any[];
   topics: any[];
+  subjects?: Array<{ id: string; name: string; gradeLevel: number }>;
   sgkTemplates?: SgkTeacherTemplateBook[];
 }) {
   const [lessons, setLessons] = useState(initialLessons);
@@ -41,7 +47,9 @@ export function TeacherLessonsClient({
   const [selectedSgkLessonSlug, setSelectedSgkLessonSlug] = useState(
     sgkTemplates[0]?.lessons[0]?.slug || ""
   );
-  const [topicId, setTopicId] = useState(topics[0]?.id || "");
+  const [topicId, setTopicId] = useState(topics[0]?.id || NEW_TOPIC);
+  const [newTopicSubjectId, setNewTopicSubjectId] = useState(() => pickTinHocSubjectId(subjects));
+  const [newTopicName, setNewTopicName] = useState("");
   const [title, setTitle] = useState("");
   const [objectiveText, setObjectiveText] = useState("");
   const [summaryParagraph, setSummaryParagraph] = useState("");
@@ -63,6 +71,10 @@ export function TeacherLessonsClient({
     setTitle(lesson.lessonTitle);
     setObjectiveText(lesson.objectiveText);
     setSummaryParagraph(lesson.summaryParagraph);
+    if (topicId === NEW_TOPIC) {
+      setNewTopicName(lesson.topicTitle);
+      setNewTopicSubjectId(pickTinHocSubjectId(subjects, activeSgkBook?.grade));
+    }
   };
 
   // Primary: Google Drive Link state
@@ -107,7 +119,11 @@ export function TeacherLessonsClient({
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          topicId,
+          topicId: topicId === NEW_TOPIC ? undefined : topicId,
+          newTopic:
+            topicId === NEW_TOPIC
+              ? { subjectId: newTopicSubjectId, name: newTopicName }
+              : undefined,
           title,
           objectiveText,
           summaryParagraph,
@@ -145,6 +161,8 @@ export function TeacherLessonsClient({
           }.`
         );
       }
+    } catch {
+      setFormError("Không kết nối được máy chủ. Nội dung vẫn còn trong khung soạn, thầy cô thử lưu lại sau.");
     } finally {
       setIsSaving(false);
     }
@@ -185,6 +203,15 @@ export function TeacherLessonsClient({
           <CheckCircle2 className="w-4 h-4 shrink-0" />
           <span>{notice}</span>
         </div>
+      )}
+
+      {lessons.length === 0 && (
+        <EmptyState
+          tone="materials"
+          icon={<BookOpen className="w-6 h-6" />}
+          title="Chưa có bài giảng nào"
+          description='Bấm "Soạn bài giảng mới" để tạo bài đầu tiên. Có thể lấy sẵn mục tiêu và tóm tắt từ SGK Tin học lớp 3–12.'
+        />
       )}
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -230,7 +257,7 @@ export function TeacherLessonsClient({
 
               <div className="pt-3 border-t border-border/60 flex items-center justify-between text-xs">
                 <Link
-                  href={`/hoc-sinh/mon-hoc/${l.id}`}
+                  href={`/giao-vien/bai-giang/${l.id}`}
                   className="font-semibold text-sky-700 hover:text-ocean-600 hover:underline flex items-center gap-1"
                 >
                   <span>Xem giao diện bài học của Học sinh</span>
@@ -328,7 +355,36 @@ export function TeacherLessonsClient({
                     {t.subject?.name} — {t.name}
                   </option>
                 ))}
+                <option value={NEW_TOPIC}>+ Tạo chủ đề mới</option>
               </select>
+              {topicId === NEW_TOPIC && (
+                <div className="mt-2 space-y-2">
+                  <select
+                    aria-label="Môn học của chủ đề mới"
+                    required
+                    value={newTopicSubjectId}
+                    onChange={(e) => setNewTopicSubjectId(e.target.value)}
+                    className="w-full px-3 py-2 rounded-button bg-canvas border border-border text-ink"
+                  >
+                    {subjects.length === 0 && <option value="">Chưa có môn học nào</option>}
+                    {subjects.map((s) => (
+                      <option key={s.id} value={s.id}>
+                        {s.name} (Khối {s.gradeLevel})
+                      </option>
+                    ))}
+                  </select>
+                  <input
+                    type="text"
+                    aria-label="Tên chủ đề mới"
+                    required
+                    maxLength={200}
+                    value={newTopicName}
+                    onChange={(e) => setNewTopicName(e.target.value)}
+                    placeholder="Tên chủ đề, ví dụ: Máy tính và cộng đồng"
+                    className="w-full px-3 py-2 rounded-button bg-canvas border border-border text-ink"
+                  />
+                </div>
+              )}
             </div>
 
             <div>

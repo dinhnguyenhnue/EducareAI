@@ -129,13 +129,13 @@ export function FloatingAIAssistant() {
             whileTap={{ scale: 0.98 }}
             transition={OCEAN_TRANSITION.instant}
             onClick={() => setIsOpen(true)}
-            className="min-h-[44px] flex items-center gap-2.5 px-4 py-2.5 rounded-full bg-gradient-ai text-white shadow-ai hover:brightness-105 transition-all cursor-pointer"
+            className="min-h-[44px] flex items-center gap-2.5 min-w-[44px] justify-center px-3 sm:px-4 py-2.5 rounded-full bg-gradient-ai text-white shadow-ai hover:brightness-105 transition-all cursor-pointer"
           >
             <Sparkles className="w-4 h-4 text-amber-200" />
-            <span className="text-xs sm:text-sm font-bold tracking-wide">
+            <span className="hidden sm:inline text-sm font-bold tracking-wide">
               Hỏi Trợ lý AI
             </span>
-            <span className="w-2 h-2 rounded-full bg-emerald-300" />
+            <span className="hidden sm:inline-block w-2 h-2 rounded-full bg-emerald-300" />
           </m.button>
         ) : (
           <m.div
@@ -165,14 +165,14 @@ export function FloatingAIAssistant() {
                 </div>
               </div>
               <div className="flex items-center gap-1">
-                <Link
+                {role === "STUDENT" && <Link
                   href="/hoc-sinh/ai-tutor"
                   aria-label="Mở Trợ lý AI toàn màn hình"
                   title="Mở toàn màn hình"
                   className="p-1.5 text-white/85 hover:text-white hover:bg-white/15 rounded-lg transition-colors"
                 >
                   <Maximize2 className="w-4 h-4" />
-                </Link>
+                </Link>}
                 <button
                   type="button"
                   onClick={() => setIsOpen(false)}

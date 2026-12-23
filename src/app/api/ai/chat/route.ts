@@ -1,3 +1,4 @@
+import { safeErrorMessage } from "@/lib/api-error";
 import { NextRequest, NextResponse } from "next/server";
 import { getServerSession } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
@@ -338,6 +339,6 @@ export async function POST(req: Request) {
       reply,
     });
   } catch (err: any) {
-    return NextResponse.json({ error: err.message }, { status: 500 });
+    return NextResponse.json({ error: safeErrorMessage(err) }, { status: 500 });
   }
 }

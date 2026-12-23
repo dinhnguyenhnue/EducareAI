@@ -78,6 +78,8 @@ export default function TeacherQuestionBankPage() {
   // Create Assessment from Matrix Form
   const [asmTitle, setAsmTitle] = useState("");
   const [asmMode, setAsmMode] = useState<"PRACTICE" | "EXAM">("EXAM");
+  const [asmClasses, setAsmClasses] = useState<Array<{ id: string; name: string; gradeLevel: number }>>([]);
+  const [asmClassId, setAsmClassId] = useState("");
   const [asmMinutes, setAsmMinutes] = useState(15);
 
   const loadQuestions = useCallback(async () => {
@@ -99,6 +101,16 @@ export default function TeacherQuestionBankPage() {
   useEffect(() => {
     loadQuestions();
   }, [loadQuestions]);
+
+  useEffect(() => {
+    fetch("/api/teacher/classes")
+      .then((res) => (res.ok ? res.json() : { classes: [] }))
+      .then((data) => {
+        setAsmClasses(data.classes || []);
+        setAsmClassId((prev) => prev || data.classes?.[0]?.id || "");
+      })
+      .catch(() => setAsmClasses([]));
+  }, []);
 
   const handleApproveAiDraft = async (id: string) => {
     setFeedbackMsg(null);
@@ -230,6 +242,7 @@ export default function TeacherQuestionBankPage() {
         action: "CREATE_ASSESSMENT",
         title: asmTitle,
         mode: asmMode,
+        classId: asmClassId || undefined,
         timeLimitMinutes: asmMode === "EXAM" ? asmMinutes : null,
         maxAttempts: asmMode === "EXAM" ? 1 : 0,
         questionIds: selectedIds,
@@ -332,14 +345,29 @@ export default function TeacherQuestionBankPage() {
             value={asmTitle}
             onChange={(e) => setAsmTitle(e.target.value)}
             placeholder="Nhập tiêu đề đề bài (VD: Kiểm tra 15 phút Chủ đề F - Lớp 7A1)..."
-            className="md:col-span-5 rounded-lg border border-slate-300 px-3 py-2 text-slate-900"
+            aria-label="Tiêu đề đề bài"
+            className="md:col-span-12 rounded-lg border border-slate-300 px-3 py-2 text-slate-900"
           />
           <select
+            aria-label="Lớp nhận đề"
+            value={asmClassId}
+            onChange={(e) => setAsmClassId(e.target.value)}
+            className="md:col-span-3 rounded-lg border border-slate-300 px-3 py-2 text-slate-900 font-medium"
+          >
+            {asmClasses.length === 0 && <option value="">Chưa được phân công lớp</option>}
+            {asmClasses.map((c) => (
+              <option key={c.id} value={c.id}>
+                Giao cho lớp {c.name}
+              </option>
+            ))}
+          </select>
+          <select
+            aria-label="Chế độ làm bài"
             value={asmMode}
             onChange={(e) =>
               setAsmMode(e.target.value === "EXAM" ? "EXAM" : "PRACTICE")
             }
-            className="md:col-span-3 rounded-lg border border-slate-300 px-3 py-2 text-slate-900 font-medium"
+            className="md:col-span-5 rounded-lg border border-slate-300 px-3 py-2 text-slate-900 font-medium"
           >
             <option value="EXAM">Chế độ KIỂM TRA (1 lượt, ẩn đáp án)</option>
             <option value="PRACTICE">Chế độ LUYỆN TẬP (Nhiều lượt, giải thích ngay)</option>
@@ -351,6 +379,7 @@ export default function TeacherQuestionBankPage() {
             value={asmMinutes}
             onChange={(e) => setAsmMinutes(Number(e.target.value))}
             className="md:col-span-2 rounded-lg border border-slate-300 px-3 py-2 text-slate-900"
+            aria-label="Thời gian làm bài (phút)"
             title="Thời gian làm bài (phút)"
           />
           <button

@@ -1,6 +1,7 @@
 import React from "react";
 import { AppShell } from "@/components/layout/AppShell";
 import { prisma } from "@/lib/prisma";
+import { getServerSession } from "@/lib/auth";
 import {
   PageHeader,
   StatCard,
@@ -20,6 +21,7 @@ import {
 export const dynamic = "force-dynamic";
 
 export default async function AdminDashboardPage() {
+  const session = await getServerSession();
   const [
     usersCount,
     teachersCount,
@@ -56,9 +58,11 @@ export default async function AdminDashboardPage() {
           title="Trung tâm Quản trị Hệ thống"
           description="Giám sát toàn diện nền tảng Educare AI và các trường được cấp quyền: Người dùng, Lớp học, Google Workspace, Gemini AI và CSDL thực."
           actions={
-            <OceanButtonLink href="/admin/overview" variant="soft" size="sm">
-              Mở Super Admin Console →
-            </OceanButtonLink>
+            session?.role === "SUPER_ADMIN" ? (
+              <OceanButtonLink href="/admin/overview" variant="soft" size="sm">
+                Mở Super Admin Console →
+              </OceanButtonLink>
+            ) : undefined
           }
         />
 

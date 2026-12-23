@@ -554,9 +554,11 @@ export function AppSidebar({
                 <Link href="/dieu-khoan-su-dung" className="hover:text-ocean-600 transition-colors">
                   Điều khoản
                 </Link>
-                <Link href="/hoc-sinh/cong-dong" className="hover:text-ocean-600 transition-colors">
-                  Cộng đồng
-                </Link>
+                {role === "STUDENT" && (
+                  <Link href="/hoc-sinh/cong-dong" className="hover:text-ocean-600 transition-colors">
+                    Cộng đồng
+                  </Link>
+                )}
               </div>
             </>
           )}

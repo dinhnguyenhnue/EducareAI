@@ -1,3 +1,4 @@
+import { safeErrorMessage } from "@/lib/api-error";
 import { NextResponse } from "next/server";
 import { getServerSession, switchSuperAdminView, SUPER_ADMIN_EMAIL } from "@/lib/auth";
 import {
@@ -65,7 +66,7 @@ export async function POST(req: Request) {
     return response;
   } catch (err: any) {
     return NextResponse.json(
-      { error: err.message },
+      { error: safeErrorMessage(err) },
       { status: err.message?.includes("FORBIDDEN") ? 403 : 500 }
     );
   }

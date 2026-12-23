@@ -76,7 +76,7 @@ export default function PrivacyPolicyPage() {
         Chuyển đến nội dung chính
       </a>
       {/* Top Header */}
-      <header className="sticky top-0 z-30 h-16 bg-surface/95 backdrop-blur-md border-b border-border px-6 sm:px-12 flex items-center justify-between">
+      <header className="sticky top-0 z-30 h-16 bg-surface/95 backdrop-blur-md border-b border-border px-4 sm:px-12 gap-3 flex items-center justify-between">
         <div className="flex items-center gap-3">
           <BrandLogo size="md" subtitle="Cổng Pháp lý & Bảo vệ Dữ liệu Học đường" />
         </div>
@@ -84,15 +84,15 @@ export default function PrivacyPolicyPage() {
         <div className="flex items-center gap-3 text-xs font-semibold">
           <Link
             href="/terms"
-            className="px-3 py-1.5 rounded-xl bg-canvas hover:bg-surface-muted border border-border text-ink transition-colors"
+            className="hidden sm:inline-block px-3 py-1.5 rounded-xl bg-canvas hover:bg-surface-muted border border-border text-ink transition-colors"
           >
             Điều khoản sử dụng (Terms)
           </Link>
           <Link
             href="/dang-nhap"
-            className="px-4 py-2 rounded-xl bg-ocean-600 text-white hover:bg-ocean-700 shadow-sm transition-colors"
+            className="whitespace-nowrap px-4 py-2 rounded-xl bg-ocean-600 text-white hover:bg-ocean-700 shadow-sm transition-colors"
           >
-            Đăng nhập OAuth
+            Đăng nhập
           </Link>
         </div>
       </header>

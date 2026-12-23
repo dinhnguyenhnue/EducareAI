@@ -155,10 +155,10 @@ export default async function TeacherClassesPage({
                           </td>
                           <td className="py-3 px-3 text-right">
                             <Link
-                              href="/hoc-sinh/ho-so-nang-luc"
+                              href="/giao-vien/phan-tich"
                               className="text-xs font-semibold text-ocean-600 hover:text-ocean-700 hover:underline"
                             >
-                              Hồ sơ chi tiết →
+                              Xem tiến độ →
                             </Link>
                           </td>
                         </tr>

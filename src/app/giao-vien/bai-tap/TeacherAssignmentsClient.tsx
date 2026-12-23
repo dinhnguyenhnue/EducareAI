@@ -9,7 +9,7 @@ import {
   Network,
   RefreshCw,
 } from "lucide-react";
-import { Modal } from "@/components/ui";
+import { EmptyState, Modal } from "@/components/ui";
 
 export function TeacherAssignmentsClient({
   initialAssignments,
@@ -27,6 +27,8 @@ export function TeacherAssignmentsClient({
   const [instructions, setInstructions] = useState("");
   const [classId, setClassId] = useState(classes[0]?.id || "");
   const [subjectId, setSubjectId] = useState(subjects[0]?.id || "");
+  const [dueAt, setDueAt] = useState("");
+  const [formError, setFormError] = useState<string | null>(null);
   const [syncClassroom, setSyncClassroom] = useState(true);
   const [syncCalendar, setSyncCalendar] = useState(true);
   const [isCreating, setIsCreating] = useState(false);
@@ -44,6 +46,7 @@ export function TeacherAssignmentsClient({
   const handleCreateAssignment = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsCreating(true);
+    setFormError(null);
     setBannerMsg(null);
     try {
       const res = await fetch("/api/teacher/assignments", {
@@ -55,6 +58,7 @@ export function TeacherAssignmentsClient({
           instructions,
           classId,
           subjectId,
+          dueAt: dueAt ? new Date(dueAt).toISOString() : undefined,
           syncClassroom,
           syncCalendar,
         }),
@@ -66,10 +70,21 @@ export function TeacherAssignmentsClient({
         setTitle("");
         setDescription("");
         setInstructions("");
+        setDueAt("");
         setBannerMsg(
-          `Đã tạo bài tập "${data.assignment.title}" và đồng bộ ngữ cảnh Google Classroom / Calendar thành công.`
+          `Đã giao bài "${data.assignment.title}".${
+            !syncClassroom && !syncCalendar
+              ? ""
+              : data.googleSynced
+              ? " Đã đồng bộ sang Google."
+              : " Chưa đồng bộ được sang Google Classroom/Calendar, thầy cô kiểm tra kết nối ở mục Đồng bộ lớp."
+          }`
         );
+      } else {
+        setFormError(data.error || "Chưa giao được bài. Vui lòng thử lại.");
       }
+    } catch {
+      setFormError("Không kết nối được máy chủ. Nội dung vẫn còn, thầy cô thử lại sau.");
     } finally {
       setIsCreating(false);
     }
@@ -153,6 +168,18 @@ export function TeacherAssignmentsClient({
 
       {/* Assignments List */}
       <div className="space-y-4">
+        {assignments.length === 0 && (
+          <EmptyState
+            tone="assignments"
+            icon={<Calendar className="w-6 h-6" />}
+            title="Chưa giao bài tập nào"
+            description={
+              classes.length === 0
+                ? "Thầy cô chưa được phân công lớp. Quản trị viên phân công tại mục Lớp học."
+                : 'Bấm "Tạo bài tập mới" để giao bài đầu tiên cho lớp.'
+            }
+          />
+        )}
         {assignments.map((a) => {
           const gradedCount = (a.submissions || []).filter(
             (s: any) => s.status === "GRADED"
@@ -238,6 +265,11 @@ export function TeacherAssignmentsClient({
         maxWidth="max-w-lg"
       >
         <form onSubmit={handleCreateAssignment} className="space-y-4 text-xs">
+          {formError && (
+            <div role="alert" className="p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-800">
+              {formError}
+            </div>
+          )}
           <div className="grid grid-cols-2 gap-3">
             <div>
               <label htmlFor="assignment-class-select" className="font-semibold text-ink block mb-1">
@@ -303,6 +335,23 @@ export function TeacherAssignmentsClient({
               placeholder="Mô tả mục tiêu sản phẩm, cách thức tự nghiên cứu và tiêu chí tự đánh giá..."
               className="w-full px-3 py-2 rounded-button bg-canvas border border-border text-ink"
             />
+          </div>
+
+          <div>
+            <label htmlFor="assignment-due-input" className="font-semibold text-ink block mb-1">
+              Hạn nộp:
+            </label>
+            <input
+              id="assignment-due-input"
+              type="datetime-local"
+              value={dueAt}
+              onChange={(e) => setDueAt(e.target.value)}
+              aria-describedby="assignment-due-hint"
+              className="w-full px-3 py-2 rounded-button bg-canvas border border-border text-ink"
+            />
+            <p id="assignment-due-hint" className="mt-1 text-ink-muted">
+              Để trống thì hạn nộp là 5 ngày kể từ lúc giao.
+            </p>
           </div>
 
           {/* Contextual Google Workspace Options (Section X) */}

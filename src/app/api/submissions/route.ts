@@ -1,6 +1,8 @@
+import { safeErrorMessage } from "@/lib/api-error";
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { getServerSession } from "@/lib/auth";
+import { validateSubmissionPayload } from "@/lib/assignment-input";
 import { submitAssignmentTransactional } from "@/lib/submission-guard";
 import { autoSyncClassTrackingSheetNonBlocking } from "@/lib/google-workspace";
 
@@ -37,6 +39,11 @@ export async function POST(req: Request) {
         { error: "Thiếu mã bài tập (assignmentId)." },
         { status: 400 }
       );
+    }
+
+    const payloadError = validateSubmissionPayload({ content, driveUrl, assetIds });
+    if (payloadError) {
+      return NextResponse.json({ error: payloadError, errorCode: "INVALID_SUBMISSION" }, { status: 400 });
     }
 
     // If STUDENT, strictly enforce their own profile; if SUPER_ADMIN testing Student View, allow studentEmail
@@ -137,7 +144,7 @@ export async function POST(req: Request) {
   } catch (err: any) {
     console.error("Submission API Error:", err);
     return NextResponse.json(
-      { error: err.message || "Lỗi server" },
+      { error: safeErrorMessage(err) },
       { status: 500 }
     );
   }

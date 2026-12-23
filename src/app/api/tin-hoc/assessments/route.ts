@@ -58,6 +58,13 @@ export async function GET(request: NextRequest) {
   // Lọc danh sách đề cho học sinh theo đúng lớp hiện tại (và giữ các đề học sinh đã từng nộp bài)
   let studentAssessmentFilter: Record<string, unknown> = { status: "PUBLISHED" };
   if (!teacherView) {
+    // Học sinh chưa xếp lớp chỉ thấy đề mình đã làm, không thấy đề của mọi lớp.
+    if (session.role === "STUDENT") {
+      studentAssessmentFilter = {
+        status: "PUBLISHED",
+        attempts: { some: { studentId: session.user.id } },
+      };
+    }
     const profile = await prisma.studentProfile.findUnique({
       where: { userId: session.user.id },
       include: {
@@ -217,7 +224,7 @@ export async function POST(request: NextRequest) {
       title,
       description,
       mode = "PRACTICE",
-      gradeLevel = 7,
+      gradeLevel,
       lessonTitle,
       timeLimitMinutes,
       maxAttempts,
@@ -269,6 +276,11 @@ export async function POST(request: NextRequest) {
       }
     }
 
+    const targetClass = await prisma.schoolClass.findFirst({
+      where: { OR: [{ id: targetClassId }, { name: targetClassId }] },
+      select: { gradeLevel: true },
+    });
+
     const code = `ASM-${mode}-${Date.now().toString(36).toUpperCase()}`;
     const created = await prisma.assessment.create({
       data: {
@@ -276,7 +288,7 @@ export async function POST(request: NextRequest) {
         title,
         description: description || "Đề bài môn Tin học",
         classId: targetClassId,
-        gradeLevel: Number(gradeLevel),
+        gradeLevel: Number(gradeLevel || targetClass?.gradeLevel || 7),
         lessonTitle: lessonTitle || "Tin học",
         mode: mode === "EXAM" ? "EXAM" : "PRACTICE",
         timeLimitMinutes:

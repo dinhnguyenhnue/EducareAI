@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { AppShell } from "@/components/layout/AppShell";
+import { EmptyState, OceanButtonLink } from "@/components/ui";
 import { prisma } from "@/lib/prisma";
 import { getServerSession } from "@/lib/auth";
 import { AssignmentSubmissionForm } from "./AssignmentSubmissionForm";
@@ -36,25 +37,33 @@ export default async function StudentAssignmentDetailPage({ params }: Props) {
       subject: true,
       schoolClass: true,
       teacher: { include: { user: true } },
-      submissions: { where: submissionWhere },
+      submissions: { where: submissionWhere, orderBy: { attemptNumber: "desc" } },
     },
   });
 
-  if (!assignment) {
-    assignment = await prisma.assignment.findFirst({
-      include: {
-        subject: true,
-        schoolClass: true,
-        teacher: { include: { user: true } },
-        submissions: { where: submissionWhere },
-      },
+  // Học sinh chỉ mở được bài của lớp mình (hoặc bài mình đã nộp trước khi chuyển lớp).
+  if (assignment && isStudentSession && assignment.submissions.length === 0) {
+    const profile = await prisma.studentProfile.findUnique({
+      where: { userId: session.user.id },
+      select: { classId: true, enrollments: { where: { status: "ACTIVE" }, select: { classId: true } } },
     });
+    const classIds = [profile?.classId, ...(profile?.enrollments.map((e) => e.classId) ?? [])];
+    if (!classIds.includes(assignment.classId)) assignment = null;
   }
 
   if (!assignment) {
     return (
       <AppShell>
-        <div className="p-8 text-center text-sm text-ink-muted">Không tìm thấy bài tập.</div>
+        <EmptyState
+          tone="assignments"
+          title="Không tìm thấy bài tập"
+          description="Bài tập này không còn hoặc không thuộc lớp của em."
+          action={
+            <OceanButtonLink href="/hoc-sinh/bai-tap" size="sm">
+              Về danh sách bài tập
+            </OceanButtonLink>
+          }
+        />
       </AppShell>
     );
   }

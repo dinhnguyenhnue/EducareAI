@@ -1,3 +1,4 @@
+import { safeErrorMessage } from "@/lib/api-error";
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { getServerSession } from "@/lib/auth";
@@ -318,7 +319,7 @@ export async function POST(req: Request) {
   } catch (err: any) {
     console.error("Grading API Error:", err);
     return NextResponse.json(
-      { error: err.message || "Lỗi server" },
+      { error: safeErrorMessage(err) },
       { status: 500 }
     );
   }

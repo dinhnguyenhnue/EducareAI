@@ -152,6 +152,10 @@ export default async function LessonPlayerPage({ params }: Props) {
         })
       : null;
 
+  // Giáo viên/quản lý xem trước tại /giao-vien/bai-giang/[id]: ẩn các bước chỉ dành cho học sinh.
+  const isStaffPreview = session?.role === "TEACHER" || session?.role === "SCHOOL_ADMIN";
+  const lessonBasePath = isStaffPreview ? "/giao-vien/bai-giang" : "/hoc-sinh/mon-hoc";
+
   if (isSgkLessonSlug(id)) {
     const sgkLesson = getSgkLessonBySlug(id);
     if (!sgkLesson) {
@@ -473,7 +477,7 @@ export default async function LessonPlayerPage({ params }: Props) {
     );
   }
 
-  let lesson = await prisma.lesson.findUnique({
+  const lesson = await prisma.lesson.findUnique({
     where: { id },
     include: {
       topic: { include: { subject: true, lessons: true } },
@@ -482,23 +486,11 @@ export default async function LessonPlayerPage({ params }: Props) {
   });
 
   if (!lesson) {
-    lesson = await prisma.lesson.findFirst({
-      where: studentProfile
-        ? { topic: { subject: { gradeLevel: studentProfile.gradeLevel } } }
-        : undefined,
-      include: {
-        topic: { include: { subject: true, lessons: true } },
-        teacher: { include: { user: true } },
-      },
-    });
-  }
-
-  if (!lesson) {
     return (
       <AppShell>
         <div className="p-8 rounded-2xl bg-surface border border-slate-200 text-center space-y-4">
           <p className="text-base font-bold text-ink">
-            Chưa tìm thấy bài học trong môn học này.
+            Không tìm thấy bài học này. Bài có thể đã được gỡ hoặc đường dẫn chưa đúng.
           </p>
           <Link
             href="/hoc-sinh/thi-diem"
@@ -587,11 +579,11 @@ export default async function LessonPlayerPage({ params }: Props) {
         {/* Navigation Breadcrumb */}
         <div className="flex flex-wrap items-center gap-2 text-xs text-ink-muted">
           <Link
-            href="/hoc-sinh/mon-hoc"
+            href={isStaffPreview ? "/giao-vien/bai-giang" : "/hoc-sinh/mon-hoc"}
             className="hover:text-ocean-700 font-semibold flex items-center gap-1 transition-colors"
           >
             <ArrowLeft className="w-3.5 h-3.5" />
-            <span>Môn học</span>
+            <span>{isStaffPreview ? "Bài giảng của thầy cô" : "Môn học"}</span>
           </Link>
           <span>/</span>
           <span>
@@ -728,6 +720,7 @@ export default async function LessonPlayerPage({ params }: Props) {
               </div>
 
               {/* Next Steps: 1. Luyện bằng trò chơi -> 2. Hỏi gia sư môn này -> 3. Bài kiểm tra liên quan */}
+              {!isStaffPreview && (
               <div className="pt-6 border-t border-slate-200 space-y-4">
                 <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-ink-muted">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600" />
@@ -783,6 +776,7 @@ export default async function LessonPlayerPage({ params }: Props) {
                   </div>
                 )}
               </div>
+              )}
             </div>
           </div>
 
@@ -798,7 +792,7 @@ export default async function LessonPlayerPage({ params }: Props) {
                   return (
                     <Link
                       key={item.id}
-                      href={`/hoc-sinh/mon-hoc/${item.id}`}
+                      href={`${lessonBasePath}/${item.id}`}
                       className={`block p-3 rounded-xl text-xs transition-all ${
                         isCurrent
                           ? "bg-sky-50 text-sky-800 font-bold border border-sky-200 shadow-xs"
